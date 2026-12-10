@@ -2,7 +2,7 @@
 
 Bu dosya `veri/yemekler/denetim.py` tarafından üretilir; elle düzenleme. Ayrıntılı karne: `veri/yemekler/cikti/denetim_raporu.csv`, hesaba girmeyen kaynak satırları: `veri/yemekler/cikti/hesaba_girmeyen_satirlar.csv`.
 
-**158 yemek:** 61 uygun · 57 dikkat · 40 sorunlu
+**157 yemek:** 61 uygun · 57 dikkat · 39 sorunlu
 
 ## Ölçütler
 
@@ -33,7 +33,7 @@ Sınıf:
 
 Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Merdol, *Toplu Beslenme Yapılan Kurumlar İçin Standart Yemek Tarifeleri*) açık erişimde değil; bu denetim dış kaynaktan değer almaz, yalnız kaynak belgelerin kendisine ve resmî kcal beyanlarına dayanır.
 
-## Sorunlu (40)
+## Sorunlu (39)
 
 | Yemek | Durum | Kaynak | kcal | Bulgular |
 |---|---|---|---|---|
@@ -51,7 +51,6 @@ Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Me
 | Lokma tatlısı | taslak | 1 | 363.9 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Lokma tatlısı (hazır ürünle), tek kaynak |
 | Lokma tatlısı (hazır ürünle) | taslak | 1 | 696.8 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: LOKMA TATLISI (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: LOKMA TATLISI |
 | Mantı (hazır ürünle) | taslak | 3 | 116.4 | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: MANTI (DONDURULMUŞ), MANTI ETLİ HAZIR, Mantı (hazır) (3/3 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok) |
-| Meyve suyu | taslak | 1 | 88.0 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Meyve suyu (hazır ürünle), tek kaynak |
 | Sakızlı muhallebi (hazır ürünle) | taslak | 1 | 92.9 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: SAKIZLI MUHALLEBİ (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: SAKIZLI MUHALLEBİ |
 | Supangle (hazır ürünle) | taslak | 1 | 172.0 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: SUPANGLE TOZU (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: SUPANGLE TOZU |
 | Tarhana çorbası (hazır ürünle) | taslak | 4 | 63.8 | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: TARHANA, TARHANA ÇORBA, TARHANA HAZIR (4/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok) |

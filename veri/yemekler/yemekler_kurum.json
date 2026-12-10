@@ -9973,46 +9973,6 @@
       ]
     },
     {
-      "id": "meyve-suyu-kurum",
-      "ad": "Meyve suyu",
-      "kategori": "14",
-      "varyant": "kurum",
-      "durum": "taslak",
-      "pisirme_tipi": "normal",
-      "kizartma_secilebilir": false,
-      "kaynak_sayisi": 1,
-      "kaynaklar": [
-        {
-          "belge": "uludag_glutensiz_2024",
-          "sayfa": 37
-        }
-      ],
-      "porsiyon": {
-        "ad": "1 porsiyon",
-        "cig_g": 200.0,
-        "pismis_g": null,
-        "pismis_kaynak": ""
-      },
-      "malzemeler": [
-        {
-          "besin_id": "BLS_4_0:F110600",
-          "ad": "Elma suyu",
-          "g_porsiyon": 200.0,
-          "sinif": "meyve",
-          "aralik": [
-            200.0,
-            200.0
-          ]
-        }
-      ],
-      "opsiyonel": [],
-      "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "hazır ürün kullanan kaynaklar ayrı yemekte: Meyve suyu (hazır ürünle)",
-        "tek kaynak"
-      ]
-    },
-    {
       "id": "naneli-yogurt-corbasi-kurum",
       "ad": "Naneli yoğurt çorbası",
       "kategori": "01",

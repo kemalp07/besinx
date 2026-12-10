@@ -575,8 +575,9 @@ def main():
         if not hazir:
             continue
         sifirdan = {b: r for b, r in grp["belge_receteleri"].items() if b not in hazir}
-        if all(r["bolum"] == "cocuk" for r in hazir.values()):
-            # yalnız çocuk belgesi hazır ürün kullanıyor: ayrı yemek açılmaz, bu reçete hesaptan çıkar
+        if all(r["bolum"] == "cocuk" or r["belge"] == "omu_hastane_2021" for r in hazir.values()):
+            # yalnız çocuk belgesi ya da yalnız OMÜ Hastanesi hazır ürün kullanıyor: ayrı yemek açılmaz
+            # (ikisi de tek başına yemek açamaz), bu reçete hesaptan çıkar
             grp["belge_receteleri"] = sifirdan
             continue
         h_ad = st_ad + HAZIR_EK

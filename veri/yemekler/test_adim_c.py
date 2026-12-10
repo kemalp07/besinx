@@ -245,3 +245,15 @@ def test_demet_birimi_grama_cevrilir():
     assert g == pytest.approx(5.0) and not onaysiz  # Kemal onayı 10.12.2026
     g, _, eslenmedi = gram_coz("0.1", "demet", "USDA_SR:172233", "DEREOTU", "sebze", tablo)
     assert g is None and eslenmedi
+
+
+def test_hazir_urun_esi_var():
+    """'ayrı yemekte: X' uyarısı varsa X yemeği de çıktıda olmalı."""
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    yemekler = {y["ad"]: y for y in json.loads(CIKTI_JSON.read_text(encoding="utf-8"))["yemekler"]}
+    on_ek = "hazır ürün kullanan kaynaklar ayrı yemekte: "
+    for ad, y in yemekler.items():
+        for u in y["uyarilar"]:
+            if u.startswith(on_ek):
+                assert u[len(on_ek):] in yemekler, ad

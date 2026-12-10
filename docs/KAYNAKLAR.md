@@ -17,7 +17,7 @@ Lisans notu (iç): BLS 4.0'ın yeniden dağıtımı için Max Rubner-Institut'ta
 | Belge | Kurum | İl | Yıl | Porsiyon | Kopya grubu | Yemek | Bağlantı |
 |---|---|---|---|---|---|---|---|
 | `mersin_univ_hastane_2026` | Mersin Üniversitesi Hastanesi | Mersin | 2026 | yetişkin | — | 102 | [belge](https://hastane.mersin.edu.tr/media/procurement_announcements/TEKN%C4%B0K_%C5%9EARTNAME_VE_TEKL%C4%B0F_CETVEL%C4%B0.pdf) |
-| `uludag_glutensiz_2024` | Bursa Uludağ Üniversitesi SKS | Bursa | 2024 | yetişkin | — | 101 | [belge](https://uludag.edu.tr/dosyalar/saglikkultur/glutensiz_menu_teknik_sartname_v1.pdf) |
+| `uludag_glutensiz_2024` | Bursa Uludağ Üniversitesi SKS | Bursa | 2024 | yetişkin | — | 100 | [belge](https://uludag.edu.tr/dosyalar/saglikkultur/glutensiz_menu_teknik_sartname_v1.pdf) |
 | `ogu_yemek_2019` | Eskişehir Osmangazi Üniversitesi | Eskişehir | 2019 | yetişkin | — | 92 | [belge](https://ogu.edu.tr/files/duyuru/a4706877-aa2c-41a8-86da-10cdbc8896e0/YEMEKTEKNIKSARTNAME2019.pdf) |
 | `alanya_univ_2024` | Alanya Üniversitesi | Antalya | 2024 | yetişkin | — | 79 | [belge](https://3fcampus.alanyahep.edu.tr/uploads/cms/webadmin.ahep/6781_5.pdf) |
 | `meb_dhgm_2025` | Millî Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü | Türkiye geneli | 2026 | çocuk/ergen (yalnız oran için) | meb | 28 | [belge](https://dhgm.meb.gov.tr/meb_iys_dosyalar/2026_01/20142153_20252026yemekhizmetalimitekniksartname_guncel.pdf) |
