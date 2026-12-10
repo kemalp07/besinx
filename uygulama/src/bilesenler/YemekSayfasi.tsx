@@ -4,10 +4,12 @@ import type { BesinHaritasi, OgeKodu, PisirmeYontemi, Yemek } from '../hesap/tip
 import { OGE_META } from '../veri/arama';
 import { besinDegerBicimle, yemekMiktarAyristir } from '../veri/miktar';
 import { besinRotaHash } from '../veri/yonlendirme';
+import { kaynakRotaHash, sartnameKisaAd, type KaynakVerisi } from '../veri/kaynaklar';
 import stiller from './YemekSayfasi.module.css';
 
 interface YemekSayfasiProps {
   readonly yemek: Yemek;
+  readonly kaynaklar: KaynakVerisi;
   readonly besinHaritasi: BesinHaritasi;
   readonly miktarParam?: string;
   readonly onDiyeteYemekEkle: (
@@ -59,6 +61,7 @@ const KIZARTMA_TIP_AD: Record<string, string> = {
 
 export function YemekSayfasi({
   yemek,
+  kaynaklar,
   besinHaritasi,
   miktarParam,
   onDiyeteYemekEkle,
@@ -376,8 +379,9 @@ export function YemekSayfasi({
         <ul className={stiller.kaynakListe}>
           {yemek.kaynaklar.map((k, i) => (
             <li key={`${k.belge}:${i}`}>
-              {k.belge}
-              {k.sayfa > 0 ? ` (s. ${k.sayfa})` : ''}
+              <a href={kaynakRotaHash(k.belge)}>{sartnameKisaAd(k.belge, kaynaklar)}</a>
+              {k.sayfa > 0 ? ` · s. ${k.sayfa}` : ''}
+              {k.kopya_grubu ? ' · aynı şablon, tek kaynak sayılır' : ''}
             </li>
           ))}
         </ul>

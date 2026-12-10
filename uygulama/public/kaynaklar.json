@@ -1,0 +1,142 @@
+{
+ "bilesim_tablolari": [
+  {
+   "kod": "BLS_4_0",
+   "ad": "Bundeslebensmittelschlüssel (BLS) 4.0",
+   "kurum": "Max Rubner-Institut, Almanya",
+   "yil": "2025",
+   "ne": "Alman ulusal besin bileşim tablosu",
+   "lisans": "Ücretsiz kullanım",
+   "atif": "Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. DOI: 10.25826/Data20251217-134202-0",
+   "baglanti": "https://doi.org/10.25826/Data20251217-134202-0",
+   "besin_sayisi": 3814
+  },
+  {
+   "kod": "USDA_FOUNDATION",
+   "ad": "FoodData Central, Foundation Foods",
+   "kurum": "ABD Tarım Bakanlığı (USDA), Agricultural Research Service",
+   "yil": "2026",
+   "ne": "Laboratuvar analizli temel besinler",
+   "lisans": "Kamuya açık (CC0)",
+   "atif": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: Foundation Foods (29.10.2026).",
+   "baglanti": "https://fdc.nal.usda.gov/",
+   "besin_sayisi": 392
+  },
+  {
+   "kod": "USDA_SR",
+   "ad": "FoodData Central, SR Legacy",
+   "kurum": "ABD Tarım Bakanlığı (USDA), Agricultural Research Service",
+   "yil": "2018",
+   "ne": "Klasik ABD besin bileşim tablosu",
+   "lisans": "Kamuya açık (CC0)",
+   "atif": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy (2018).",
+   "baglanti": "https://fdc.nal.usda.gov/",
+   "besin_sayisi": 4870
+  }
+ ],
+ "sartnameler": [
+  {
+   "kod": "mersin_univ_hastane_2026",
+   "kurum": "Mersin Üniversitesi Hastanesi",
+   "il": "Mersin",
+   "yil": "2026",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 102,
+   "baglanti": "https://hastane.mersin.edu.tr/media/procurement_announcements/TEKN%C4%B0K_%C5%9EARTNAME_VE_TEKL%C4%B0F_CETVEL%C4%B0.pdf"
+  },
+  {
+   "kod": "uludag_glutensiz_2024",
+   "kurum": "Bursa Uludağ Üniversitesi SKS",
+   "il": "Bursa",
+   "yil": "2024",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 101,
+   "baglanti": "https://uludag.edu.tr/dosyalar/saglikkultur/glutensiz_menu_teknik_sartname_v1.pdf"
+  },
+  {
+   "kod": "ogu_yemek_2019",
+   "kurum": "Eskişehir Osmangazi Üniversitesi",
+   "il": "Eskişehir",
+   "yil": "2019",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 92,
+   "baglanti": "https://ogu.edu.tr/files/duyuru/a4706877-aa2c-41a8-86da-10cdbc8896e0/YEMEKTEKNIKSARTNAME2019.pdf"
+  },
+  {
+   "kod": "alanya_univ_2024",
+   "kurum": "Alanya Üniversitesi",
+   "il": "Antalya",
+   "yil": "2024",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 79,
+   "baglanti": "https://3fcampus.alanyahep.edu.tr/uploads/cms/webadmin.ahep/6781_5.pdf"
+  },
+  {
+   "kod": "meb_dhgm_2025",
+   "kurum": "Millî Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü",
+   "il": "Türkiye geneli",
+   "yil": "2026",
+   "porsiyon": "çocuk/ergen (yalnız oran için)",
+   "kopya_grubu": "meb",
+   "yemek_sayisi": 29,
+   "baglanti": "https://dhgm.meb.gov.tr/meb_iys_dosyalar/2026_01/20142153_20252026yemekhizmetalimitekniksartname_guncel.pdf"
+  },
+  {
+   "kod": "omu_sks_2020",
+   "kurum": "Ondokuz Mayıs Üniversitesi SKS",
+   "il": "Samsun",
+   "yil": "2020",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 26,
+   "baglanti": "https://portal.omu.edu.tr/upload/ihale/10010800/2020/06/files/YEMEKHIZMETIALIMITEKNIKSARTNAME.pdf"
+  },
+  {
+   "kod": "reyhanli_meb_2019",
+   "kurum": "Reyhanlı İlçe Millî Eğitim Müdürlüğü",
+   "il": "Hatay",
+   "yil": "2019",
+   "porsiyon": "çocuk/ergen (yalnız oran için)",
+   "kopya_grubu": "meb",
+   "yemek_sayisi": 9,
+   "baglanti": "https://reyhanli.meb.gov.tr/meb_iys_dosyalar/2019_01/30104731_5-ORTAYYRETYM_VE_YMAM_HATYP_ORTAOKULU_YYRENCYLERYNE_YYLE_YEMEYY_DAYITIMI_YYY_TEKNYK_YARTNAMESY.pdf"
+  },
+  {
+   "kod": "omu_hastane_2021",
+   "kurum": "Ondokuz Mayıs Üniversitesi Hastanesi",
+   "il": "Samsun",
+   "yil": "2021",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 8,
+   "baglanti": "https://portal.omu.edu.tr/upload/ihale/10011200/2021/07/files/yakla%C5%9F%C4%B1k%20maliyet%20istemi.pdf"
+  }
+ ],
+ "kopya_gruplari": {
+  "meb": "Reyhanlı İlçe MEB şartnamesi MEB şablonunu kullanıyor; ortak 8 yemeğin 2'sinde miktarlar birebir aynı, diğerlerinde aynı kcal beyanı ve neredeyse aynı reçete (ör. Etli kuru fasulye 296 kcal, 20 g et / 50 g fasulye / 15 g soğan / 3 g salça / 10 g yağ). Karar: Kemal, 10 Aralık 2026."
+ },
+ "yontem": [
+  {
+   "kod": "bognar_2002",
+   "konu": "Kızartmada yağ emilimi",
+   "atif": "Bognár, A. (2002). Tables on weight yield of food and retention factors of food constituents for the calculation of nutrient composition of cooked foods (dishes). BFE-R-02-03, Bundesforschungsanstalt für Ernährung, Karlsruhe.",
+   "kullanim": "Kızartma seçildiğinde emilim tahmini (tablo 10–13, 21, 23, 31); her zaman 'tahmini' etiketiyle gösterilir."
+  },
+  {
+   "kod": "tgk_yumurta_2014",
+   "konu": "Yumurta adedinin grama çevrilmesi",
+   "atif": "Türk Gıda Kodeksi Yumurta Tebliği (Tebliğ No: 2014/55), M boy 53–63 g; FAO besin tablosu kabuk atığı %11.",
+   "kullanim": "1 yumurta = 50 g yenen kısım (Kemal onayı, 10.12.2026)."
+  },
+  {
+   "kod": "usda_sr_172184",
+   "konu": "Yumurta sarısı adedinin grama çevrilmesi",
+   "atif": "USDA FoodData Central SR Legacy 172184, 'Egg, yolk, raw, fresh', porsiyon: 1 large = 17 g.",
+   "kullanim": "1 yumurta sarısı = 17 g (onay bekliyor)."
+  }
+ ]
+}

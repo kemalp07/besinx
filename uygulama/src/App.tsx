@@ -23,6 +23,7 @@ import { UstBaslik, type KuralEtkinlik } from './bilesenler/UstBaslik';
 import { UstCubuk } from './bilesenler/UstCubuk';
 import { VeritabaniListe } from './bilesenler/VeritabaniListe';
 import { YemekSayfasi } from './bilesenler/YemekSayfasi';
+import { KaynaklarSayfasi } from './bilesenler/KaynaklarSayfasi';
 import stiller from './App.module.css';
 
 interface GeriAlBildirimi {
@@ -451,6 +452,15 @@ export function App() {
     return null;
   }
 
+  if (rota.bolum === 'kaynaklar') {
+    return (
+      <div className={stiller.sayfa}>
+        <UstCubuk aktifBolum="kaynaklar" />
+        <KaynaklarSayfasi veri={veri.kaynaklar} secili={rota.secili} />
+      </div>
+    );
+  }
+
   if (rota.bolum === 'veritabani') {
     const seciliBesin =
       rota.sayfa === 'besin' ? veri.harita.get(rota.besinId) ?? null : null;
@@ -478,6 +488,7 @@ export function App() {
           seciliYemek ? (
             <YemekSayfasi
               yemek={seciliYemek}
+              kaynaklar={veri.kaynaklar}
               besinHaritasi={veri.harita}
               miktarParam={rota.miktarParam}
               onDiyeteYemekEkle={veritabanindanDiyeteYemekEkle}

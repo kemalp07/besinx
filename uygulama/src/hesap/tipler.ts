@@ -203,6 +203,8 @@ export interface YemekMalzeme {
 export interface YemekKaynak {
   readonly belge: string;
   readonly sayfa: number;
+  /** Aynı şablondan türeyen belgeler (ör. "meb"): yemekte tek kaynak sayılır. */
+  readonly kopya_grubu?: string;
 }
 
 export interface YemekPorsiyon {

@@ -27,6 +27,14 @@ if (existsSync(yemekKaynak)) {
   console.log(`Kopyalandı: ${yemekKaynak} -> ${yemekHedef}`);
 }
 
+// 1c. kaynaklar.json
+const kaynakListeKaynak = resolve(projeKoku, 'veri', 'web', 'kaynaklar.json');
+const kaynakListeHedef = resolve(uygulamaKoku, 'public', 'kaynaklar.json');
+if (existsSync(kaynakListeKaynak)) {
+  copyFileSync(kaynakListeKaynak, kaynakListeHedef);
+  console.log(`Kopyalandı: ${kaynakListeKaynak} -> ${kaynakListeHedef}`);
+}
+
 // 2. İkonlar (isaret/ ve cizim/ SVG'leri)
 for (const klasor of ['isaret', 'cizim']) {
   const ikonKaynak = resolve(projeKoku, 'tasarim', 'ikonlar', klasor);

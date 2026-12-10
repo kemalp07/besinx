@@ -1,0 +1,117 @@
+.sayfa {
+  max-width: 1080px;
+}
+
+.baslik {
+  margin: 0 0 var(--bosluk-2);
+  font-size: var(--boyut-xl);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.giris {
+  margin: 0 0 var(--bosluk-6);
+  max-width: 62ch;
+  font-size: var(--boyut-md);
+  color: var(--yazi-ikincil);
+}
+
+.bolum {
+  margin-bottom: var(--bosluk-7);
+}
+
+.bolumBaslik {
+  margin: 0 0 var(--bosluk-2);
+  font-size: var(--boyut-lg);
+  font-weight: 600;
+}
+
+.not {
+  margin: 0 0 var(--bosluk-4);
+  max-width: 80ch;
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+}
+
+.tablo {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--boyut-sm);
+  font-variant-numeric: tabular-nums;
+  margin-bottom: var(--bosluk-4);
+}
+
+.tablo th {
+  text-align: left;
+  font-weight: 400;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+  padding: var(--bosluk-1) var(--bosluk-3) var(--bosluk-2) 0;
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.tablo td {
+  vertical-align: top;
+  padding: var(--bosluk-2) var(--bosluk-3) var(--bosluk-2) 0;
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.sag {
+  text-align: right;
+}
+
+.tablo th.sag,
+.tablo td.sag {
+  text-align: right;
+}
+
+.ad {
+  font-weight: 600;
+  color: var(--yazi);
+}
+
+.atif {
+  margin-top: 2px;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.secili {
+  background: var(--zemin-ikincil);
+}
+
+.secili td,
+.secili dt {
+  font-weight: 600;
+}
+
+.tablo a,
+.yontemListe a {
+  color: var(--yazi);
+}
+
+.tablo a:focus-visible {
+  outline: none;
+  box-shadow: var(--odak-halkasi);
+  border-radius: var(--yaricap-kontrol);
+}
+
+.yontemListe {
+  margin: 0;
+  font-size: var(--boyut-sm);
+}
+
+.yontemListe > div {
+  padding: var(--bosluk-2) 0;
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.yontemListe dt {
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.yontemListe dd {
+  margin: 0;
+  max-width: 90ch;
+}

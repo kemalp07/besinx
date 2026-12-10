@@ -1,7 +1,7 @@
 import stiller from './UstCubuk.module.css';
 
 interface UstCubukProps {
-  readonly aktifBolum: 'veritabani' | 'diyet';
+  readonly aktifBolum: 'veritabani' | 'diyet' | 'kaynaklar';
 }
 
 export function UstCubuk({ aktifBolum }: UstCubukProps) {
@@ -27,6 +27,16 @@ export function UstCubuk({ aktifBolum }: UstCubukProps) {
           aria-current={aktifBolum === 'diyet' ? 'page' : undefined}
         >
           Diyet
+        </a>
+        <span className={stiller.nokta} aria-hidden="true">
+          ·
+        </span>
+        <a
+          href="#/kaynaklar"
+          className={`${stiller.baglanti} ${aktifBolum === 'kaynaklar' ? stiller.aktif : ''}`}
+          aria-current={aktifBolum === 'kaynaklar' ? 'page' : undefined}
+        >
+          Kaynaklar
         </a>
       </div>
     </nav>
