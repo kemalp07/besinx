@@ -2,7 +2,7 @@
 
 Bu dosya `veri/yemekler/denetim.py` tarafından üretilir; elle düzenleme. Ayrıntılı karne: `veri/yemekler/cikti/denetim_raporu.csv`, hesaba girmeyen kaynak satırları: `veri/yemekler/cikti/hesaba_girmeyen_satirlar.csv`.
 
-**158 yemek:** 58 uygun · 54 dikkat · 46 sorunlu
+**158 yemek:** 61 uygun · 57 dikkat · 40 sorunlu
 
 ## Ölçütler
 
@@ -33,11 +33,10 @@ Sınıf:
 
 Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Merdol, *Toplu Beslenme Yapılan Kurumlar İçin Standart Yemek Tarifeleri*) açık erişimde değil; bu denetim dış kaynaktan değer almaz, yalnız kaynak belgelerin kendisine ve resmî kcal beyanlarına dayanır.
 
-## Sorunlu (46)
+## Sorunlu (40)
 
 | Yemek | Durum | Kaynak | kcal | Bulgular |
 |---|---|---|---|---|
-| Peynirli tepsi böreği | taslak | 2 | 262.6 | K2 2 bağımsız kaynak · K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 262.6 kcal) · K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi) · K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ; Yufka (phyllo hamuru) · K7 taslak: adet→g çevrimi yok (eşlenmemiş): YUFKA |
 | Sakızlı muhallebi | taslak | 1 | 266.9 | K2 1 bağımsız kaynak · K4 hesaba girmeyen 1 satır: alanya_univ_2024: DAMLA SAKIZI 0.1diger (eslesmemis) · K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Sakızlı muhallebi (hazır ürünle), tek kaynak |
 | Baklava | taslak | 1 | 635.6 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Baklava (hazır ürünle), tek kaynak |
 | Baklava (hazır ürünle) | taslak | 1 | 0.0 | K2 1 bağımsız kaynak · K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) |
@@ -67,24 +66,19 @@ Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Me
 | Etli yaprak sarması | zayif | 2 | 362.1 | K2 2 bağımsız kaynak · K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YAPRAK(SALAMURA) 8adet (birim_cevrilemedi) |
 | Fırın makarna | hazir | 5 | 428.3 | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PEYNİR KAŞAR TAZE 10g (onay_bekliyor) |
 | Hamburger köfte | zayif | 2 | 219.0 | K2 2 bağımsız kaynak · K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: HAMBURGER KÖFTE 90-100diger (birim_cevrilemedi) |
-| Ispanaklı tepsi böreği | zayif | 2 | 408.1 | K2 2 bağımsız kaynak · K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi) |
-| Kabak dolması | zayif | 2 | 331.5 | K2 2 bağımsız kaynak · K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YOĞURT DÖKME 75diger (birim_cevrilemedi) |
 | Karışık kızartma | hazir | 4 | 655.5 | K4 hesaba girmeyen 1 satır: omu_hastane_2021: Taze Sebze Bitkisel Sıvıyağ Domates Yoğurt 2004050100g (eslesmemis) |
 | Krem şokella | zayif | 2 | 325.2 | K2 2 bağımsız kaynak · K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 306.5; 279.2 kcal) · K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PRALİN 5g (onay_bekliyor) |
-| Kuru köfte | hazir | 5 | 289.5 | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PATATES (ELMA DİLİM VEYA BATONNET) 50diger (birim_cevrilemedi) |
 | Köylü çorbası | hazir | 3 | 210.9 | K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA 0.02273diger (birim_cevrilemedi) |
 | Sebzeli pirinç pilavı | zayif | 2 | 272.8 | K2 2 bağımsız kaynak · K4 hesaba girmeyen 1 satır: ogu_yemek_2019: GARNİTÜR 30g (eslesmemis) |
-| Sigara böreği | hazir | 5 | 782.9 | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi) |
 | Soslu makarna | hazir | 4 | 250.9 | K5 beyan farkı (100 g): meb_dhgm_2025 %+40 |
 | Supangle | hazir | 3 | 235.0 | K4 hesaba girmeyen 1 satır: alanya_univ_2024: PANDİSPANYA 10g (eslesmemis) |
 | Tahin helvası | hazir | 4 | 515.9 | K4 hesaba girmeyen 1 satır: mersin_univ_hastane_2026: TAHİN HELVA (PAKET) 1adet (birim_cevrilemedi) |
 | Tavuk sote | hazir | 4 | 325.8 | K5 beyan farkı (100 g): meb_dhgm_2025 %+37 |
 | Tavuksuyu çorbası | zayif | 2 | 157.1 | K2 2 bağımsız kaynak · K4 hesaba girmeyen 1 satır: alanya_univ_2024: YUMURTA 0.125diger (birim_cevrilemedi) |
-| Tulumba tatlısı | hazir | 3 | 700.6 | K4 hesaba girmeyen 1 satır: alanya_univ_2024: KARPUZ 200g (onay_bekliyor) |
-| İzmir köfte | hazir | 6 | 304.5 | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: SIVI YAĞ AYÇİÇEK 10diger (birim_cevrilemedi) |
-| Şekerpare | hazir | 4 | 440.0 | K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA SARISI FINDIK 0.06diger (onay_bekliyor) |
+| Tulumba tatlısı | hazir | 3 | 701.3 | K4 hesaba girmeyen 1 satır: alanya_univ_2024: KARPUZ 200g (onay_bekliyor) |
+| Şekerpare | hazir | 4 | 441.1 | K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA SARISI FINDIK 0.06diger (onay_bekliyor) |
 
-## Dikkat (54)
+## Dikkat (57)
 
 | Yemek | Durum | Kaynak | kcal | Bulgular |
 |---|---|---|---|---|
@@ -92,7 +86,7 @@ Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Me
 | Ayran | zayif | 2 | 79.2 | K2 2 bağımsız kaynak |
 | Beğendili kebabı | zayif | 2 | 330.8 | K2 2 bağımsız kaynak |
 | Buhara pilavı | zayif | 2 | 332.2 | K2 2 bağımsız kaynak |
-| Domates salatası | zayif | 2 | 96.2 | K2 2 bağımsız kaynak |
+| Domates salatası | zayif | 2 | 83.0 | K2 2 bağımsız kaynak |
 | Domatesli bulgur pilavı | zayif | 2 | 291.7 | K2 2 bağımsız kaynak |
 | Ekşili köfte | zayif | 2 | 285.2 | K2 2 bağımsız kaynak |
 | Elbasan tava | zayif | 2 | 354.7 | K2 2 bağımsız kaynak |
@@ -104,12 +98,14 @@ Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Me
 | Havuç salatası | zayif | 2 | 114.4 | K2 2 bağımsız kaynak |
 | Havuç tarator | zayif | 2 | 243.0 | K2 2 bağımsız kaynak |
 | Ispanaklı kol böreği | zayif | 2 | 502.9 | K2 2 bağımsız kaynak |
-| Karışık salata | zayif | 2 | 77.5 | K2 2 bağımsız kaynak |
+| Ispanaklı tepsi böreği | zayif | 2 | 380.7 | K2 2 bağımsız kaynak |
+| Kabak dolması | zayif | 2 | 378.0 | K2 2 bağımsız kaynak |
+| Karışık salata | zayif | 2 | 78.3 | K2 2 bağımsız kaynak |
 | Karışık turşu | zayif | 2 | 51.6 | K2 2 bağımsız kaynak |
 | Keşkül | zayif | 2 | 337.1 | K2 2 bağımsız kaynak |
 | Kiraz | zayif | 2 | 140.0 | K2 2 bağımsız kaynak |
 | Kâğıt kebabı | zayif | 2 | 297.5 | K2 2 bağımsız kaynak |
-| Kısır | zayif | 2 | 162.0 | K2 2 bağımsız kaynak |
+| Kısır | zayif | 2 | 162.8 | K2 2 bağımsız kaynak |
 | Kıymalı bezelye | zayif | 2 | 434.2 | K2 2 bağımsız kaynak · K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 396.2 kcal) · K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ; Havuç, çiğ; Patates, soyulmuş, çiğ |
 | Kıymalı kol böreği | zayif | 2 | 549.9 | K2 2 bağımsız kaynak |
 | Kıymalı ıspanak | zayif | 2 | 252.4 | K2 2 bağımsız kaynak · K6 yalnız çocuk kaynağından: Pirinç, beyaz, cilalı, çiğ |
@@ -122,6 +118,7 @@ Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Me
 | Patates kızartması | zayif | 2 | 327.0 | K2 2 bağımsız kaynak |
 | Patatesli kol böreği | zayif | 2 | 491.0 | K2 2 bağımsız kaynak |
 | Peynirli kol böreği | zayif | 2 | 719.1 | K2 2 bağımsız kaynak |
+| Peynirli tepsi böreği | zayif | 2 | 358.0 | K2 2 bağımsız kaynak · K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ |
 | Piliç topkapı | zayif | 2 | 423.2 | K2 2 bağımsız kaynak |
 | Romen çorbası | zayif | 2 | 184.5 | K2 2 bağımsız kaynak |
 | Salçalı köfte | zayif | 2 | 406.6 | K2 2 bağımsız kaynak |
@@ -143,6 +140,6 @@ Not: Türk yemeklerinin porsiyon başı enerjisi için asıl akademik kaynak (Me
 | Şeftali kompostosu | zayif | 2 | 203.4 | K2 2 bağımsız kaynak |
 | Şehriyeli bulgur pilavı | zayif | 2 | 272.6 | K2 2 bağımsız kaynak |
 
-## Uygun (58)
+## Uygun (61)
 
-Ankara tava, Ayva kompostosu, Aşure, Bahçıvan kebabı, Bulgur pilavı, Cacık, Düğün çorbası, Elma kompostosu, Etli biber dolması, Etli kabak dolması, Etli kuru fasulye, Etli nohut, Etli taze fasulye, Ezogelin çorbası, Fırın köfte, Fırın sütlaç, Fırın tavuk, Kabak tatlısı, Kadınbudu köfte, Kalburabastı, Karnıyarık, Kayısı hoşafı, Kayısı kompostosu, Kremalı mantar çorbası, Kıymalı makarna, Kıymalı yumurta, Mercimek çorbası, Mercimekli bulgur pilavı, Mevsim salata, Nohutlu pirinç pilavı, Orman kebabı, Patates salatası, Patlıcan kebabı, Patlıcan musakka, Peynirli makarna, Pirinç pilavı, Piyaz, Revani, Sebze çorbası, Sütlaç, Talaş böreği, Tas kebabı, Tavuk haşlama, Terbiyeli köfte, Vişne kompostosu, Yayla çorbası, Zeytinyağlı pırasa, Zeytinyağlı taze fasulye, Çoban kavurma, Çoban salata, Üzüm hoşafı, İnegöl köfte, İrmik helvası, İslim kebabı, İslim köfte, İç pilavı, Şehriyeli güveç, Şehriyeli pirinç pilavı
+Ankara tava, Ayva kompostosu, Aşure, Bahçıvan kebabı, Bulgur pilavı, Cacık, Düğün çorbası, Elma kompostosu, Etli biber dolması, Etli kabak dolması, Etli kuru fasulye, Etli nohut, Etli taze fasulye, Ezogelin çorbası, Fırın köfte, Fırın sütlaç, Fırın tavuk, Kabak tatlısı, Kadınbudu köfte, Kalburabastı, Karnıyarık, Kayısı hoşafı, Kayısı kompostosu, Kremalı mantar çorbası, Kuru köfte, Kıymalı makarna, Kıymalı yumurta, Mercimek çorbası, Mercimekli bulgur pilavı, Mevsim salata, Nohutlu pirinç pilavı, Orman kebabı, Patates salatası, Patlıcan kebabı, Patlıcan musakka, Peynirli makarna, Pirinç pilavı, Piyaz, Revani, Sebze çorbası, Sigara böreği, Sütlaç, Talaş böreği, Tas kebabı, Tavuk haşlama, Terbiyeli köfte, Vişne kompostosu, Yayla çorbası, Zeytinyağlı pırasa, Zeytinyağlı taze fasulye, Çoban kavurma, Çoban salata, Üzüm hoşafı, İnegöl köfte, İrmik helvası, İslim kebabı, İslim köfte, İzmir köfte, İç pilavı, Şehriyeli güveç, Şehriyeli pirinç pilavı

@@ -1,5 +1,4 @@
 ﻿sinif,yemek,durum,kaynak_sayisi,standart_kcal,K1_aralik,K2_kaynak,K3_kcal,K4_eksik_satir,K5_beyan,K6_cocuk,K7_durum,sorun_puani,bulgular
-sorunlu,Peynirli tepsi böreği,taslak,2,262.6,✓,✗,açıklandı,✗,✓,✗,✗,4,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 262.6 kcal) | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi) | K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ; Yufka (phyllo hamuru) | K7 taslak: adet→g çevrimi yok (eşlenmemiş): YUFKA"
 sorunlu,Sakızlı muhallebi,taslak,1,266.9,✓,✗,✓,✗,✓,✓,✗,4,"K2 1 bağımsız kaynak | K4 hesaba girmeyen 1 satır: alanya_univ_2024: DAMLA SAKIZI 0.1diger (eslesmemis) | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Sakızlı muhallebi (hazır ürünle), tek kaynak"
 sorunlu,Baklava,taslak,1,635.6,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Baklava (hazır ürünle), tek kaynak"
 sorunlu,Baklava (hazır ürünle),taslak,1,0.0,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)"
@@ -29,27 +28,22 @@ sorunlu,Etli kış türlüsü,zayif,2,214.1,✓,✗,açıklandı,✓,✗,✗,✓
 sorunlu,Etli yaprak sarması,zayif,2,362.1,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YAPRAK(SALAMURA) 8adet (birim_cevrilemedi)
 sorunlu,Fırın makarna,hazir,5,428.3,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PEYNİR KAŞAR TAZE 10g (onay_bekliyor)
 sorunlu,Hamburger köfte,zayif,2,219.0,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: HAMBURGER KÖFTE 90-100diger (birim_cevrilemedi)
-sorunlu,Ispanaklı tepsi böreği,zayif,2,408.1,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi)
-sorunlu,Kabak dolması,zayif,2,331.5,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YOĞURT DÖKME 75diger (birim_cevrilemedi)
 sorunlu,Karışık kızartma,hazir,4,655.5,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: omu_hastane_2021: Taze Sebze Bitkisel Sıvıyağ Domates Yoğurt 2004050100g (eslesmemis)
 sorunlu,Krem şokella,zayif,2,325.2,✓,✗,açıklandı,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 306.5; 279.2 kcal) | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PRALİN 5g (onay_bekliyor)
-sorunlu,Kuru köfte,hazir,5,289.5,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PATATES (ELMA DİLİM VEYA BATONNET) 50diger (birim_cevrilemedi)
 sorunlu,Köylü çorbası,hazir,3,210.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA 0.02273diger (birim_cevrilemedi)
 sorunlu,Sebzeli pirinç pilavı,zayif,2,272.8,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: GARNİTÜR 30g (eslesmemis)
-sorunlu,Sigara böreği,hazir,5,782.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi)
 sorunlu,Soslu makarna,hazir,4,250.9,✓,✓,✓,✓,✗,✓,✓,1,K5 beyan farkı (100 g): meb_dhgm_2025 %+40
 sorunlu,Supangle,hazir,3,235.0,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: PANDİSPANYA 10g (eslesmemis)
 sorunlu,Tahin helvası,hazir,4,515.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: mersin_univ_hastane_2026: TAHİN HELVA (PAKET) 1adet (birim_cevrilemedi)
 sorunlu,Tavuk sote,hazir,4,325.8,✓,✓,✓,✓,✗,✓,✓,1,K5 beyan farkı (100 g): meb_dhgm_2025 %+37
 sorunlu,Tavuksuyu çorbası,zayif,2,157.1,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: alanya_univ_2024: YUMURTA 0.125diger (birim_cevrilemedi)
-sorunlu,Tulumba tatlısı,hazir,3,700.6,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: KARPUZ 200g (onay_bekliyor)
-sorunlu,İzmir köfte,hazir,6,304.5,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: SIVI YAĞ AYÇİÇEK 10diger (birim_cevrilemedi)
-sorunlu,Şekerpare,hazir,4,440.0,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA SARISI FINDIK 0.06diger (onay_bekliyor)
+sorunlu,Tulumba tatlısı,hazir,3,701.3,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: KARPUZ 200g (onay_bekliyor)
+sorunlu,Şekerpare,hazir,4,441.1,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA SARISI FINDIK 0.06diger (onay_bekliyor)
 dikkat,Armut,zayif,2,116.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Ayran,zayif,2,79.2,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Beğendili kebabı,zayif,2,330.8,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Buhara pilavı,zayif,2,332.2,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
-dikkat,Domates salatası,zayif,2,96.2,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Domates salatası,zayif,2,83.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Domatesli bulgur pilavı,zayif,2,291.7,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Ekşili köfte,zayif,2,285.2,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Elbasan tava,zayif,2,354.7,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
@@ -61,12 +55,14 @@ dikkat,Hasanpaşa köfte,zayif,2,312.1,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağı
 dikkat,Havuç salatası,zayif,2,114.4,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Havuç tarator,zayif,2,243.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Ispanaklı kol böreği,zayif,2,502.9,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
-dikkat,Karışık salata,zayif,2,77.5,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Ispanaklı tepsi böreği,zayif,2,380.7,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Kabak dolması,zayif,2,378.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Karışık salata,zayif,2,78.3,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Karışık turşu,zayif,2,51.6,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Keşkül,zayif,2,337.1,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kiraz,zayif,2,140.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kâğıt kebabı,zayif,2,297.5,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
-dikkat,Kısır,zayif,2,162.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Kısır,zayif,2,162.8,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kıymalı bezelye,zayif,2,434.2,✓,✗,açıklandı,✓,✓,✗,✓,0,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 396.2 kcal) | K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ; Havuç, çiğ; Patates, soyulmuş, çiğ"
 dikkat,Kıymalı kol böreği,zayif,2,549.9,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kıymalı ıspanak,zayif,2,252.4,✓,✗,✓,✓,✓,✗,✓,0,"K2 2 bağımsız kaynak | K6 yalnız çocuk kaynağından: Pirinç, beyaz, cilalı, çiğ"
@@ -79,6 +75,7 @@ dikkat,Naneli yoğurt çorbası,zayif,2,151.1,✓,✗,açıklandı,✓,✓,✓,�
 dikkat,Patates kızartması,zayif,2,327.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Patatesli kol böreği,zayif,2,491.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Peynirli kol böreği,zayif,2,719.1,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Peynirli tepsi böreği,zayif,2,358.0,✓,✗,✓,✓,✓,✗,✓,0,"K2 2 bağımsız kaynak | K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ"
 dikkat,Piliç topkapı,zayif,2,423.2,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Romen çorbası,zayif,2,184.5,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Salçalı köfte,zayif,2,406.6,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
@@ -123,6 +120,7 @@ uygun,Karnıyarık,hazir,4,370.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kayısı hoşafı,hazir,3,203.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kayısı kompostosu,hazir,4,205.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kremalı mantar çorbası,hazir,3,112.1,✓,✓,✓,✓,✓,✓,✓,0,
+uygun,Kuru köfte,hazir,5,289.5,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kıymalı makarna,hazir,3,416.9,✓,✓,açıklandı,✓,✓,✓,✓,0,K3 açıklandı: standart kıyma %20 yağlı kabul edildi (416.9 kcal); kaynak reçeteler daha yağsız et yazıyor (mersin_univ_hastane_2026:374.3; uludag_glutensiz_2024:352.8 kcal)
 uygun,Kıymalı yumurta,hazir,3,289.0,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Mercimek çorbası,hazir,5,149.9,✓,✓,✓,✓,✓,✓,✓,0,
@@ -138,6 +136,7 @@ uygun,Pirinç pilavı,hazir,4,380.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Piyaz,hazir,4,270.5,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Revani,hazir,5,387.7,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Sebze çorbası,hazir,5,112.5,✓,✓,✓,✓,✓,✓,✓,0,
+uygun,Sigara böreği,hazir,5,643.7,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Sütlaç,hazir,4,231.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Talaş böreği,hazir,3,532.8,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Tas kebabı,hazir,5,293.9,✓,✓,✓,✓,✓,✓,✓,0,
@@ -154,6 +153,7 @@ uygun,İnegöl köfte,hazir,3,349.8,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,İrmik helvası,hazir,4,593.3,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,İslim kebabı,hazir,3,242.4,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,İslim köfte,hazir,3,382.0,✓,✓,✓,✓,✓,✓,✓,0,
+uygun,İzmir köfte,hazir,6,304.5,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,İç pilavı,hazir,3,290.6,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Şehriyeli güveç,hazir,3,401.1,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Şehriyeli pirinç pilavı,hazir,4,335.2,✓,✓,✓,✓,✓,✓,✓,0,

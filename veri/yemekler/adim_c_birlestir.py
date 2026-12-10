@@ -34,6 +34,7 @@ ADET_GRAM_JSON = KOK / "config" / "adet_gram.json"
 KESIN_KIZARTMA_JSON = KOK / "config" / "kesin_kizartma.json"
 KOPYA_GRUPLARI_JSON = KOK / "config" / "kopya_gruplari.json"
 BELGE_BIRIM_JSON = KOK / "config" / "belge_birim_varsayilan.json"
+SATIR_DUZELTME_JSON = KOK / "config" / "belge_satir_duzeltme.json"
 CIKTI_DIR = KOK / "cikti"
 C1_HARIC_JSON = CIKTI_DIR / "c1_haric_yemekler.json"
 CIKTI_JSON = KOK / "yemekler_kurum.json"
@@ -476,6 +477,11 @@ def main():
     adet_tablo = json.loads(ADET_GRAM_JSON.read_text(encoding="utf-8")) if ADET_GRAM_JSON.exists() else {}
     kesin_kizartma_cfg = json.loads(KESIN_KIZARTMA_JSON.read_text(encoding="utf-8")) if KESIN_KIZARTMA_JSON.exists() else {}
     kopya_harita = kopya_grubu_haritasi()
+    # PDF'e bakılarak doğrulanmış birim yazım hataları: (belge, sayfa, yemek, malzeme, miktar) -> birim
+    satir_duzeltme: dict[tuple, str] = {}
+    if SATIR_DUZELTME_JSON.exists():
+        for o in json.loads(SATIR_DUZELTME_JSON.read_text(encoding="utf-8"))["duzeltmeler"]:
+            satir_duzeltme[(o["belge"], o["sayfa"], o["yemek_adi"], o["malzeme"], o["miktar"])] = o["birim"]
     belge_birim = (
         json.loads(BELGE_BIRIM_JSON.read_text(encoding="utf-8")).get("belgeler", {})
         if BELGE_BIRIM_JSON.exists() else {}
@@ -515,7 +521,10 @@ def main():
                 },
             )
             birim = r.birim
-            if (
+            duz = satir_duzeltme.get((belge, int(r.sayfa) if r.sayfa.isdigit() else 0, r.yemek_adi, r.malzeme, r.miktar))
+            if duz:
+                birim = duz  # config/belge_satir_duzeltme.json
+            elif (
                 birim.strip().lower() == "diger"
                 and "birim_belirtilmemis" in r[not_sutunu]
                 and belge in belge_birim

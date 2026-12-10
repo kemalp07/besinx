@@ -217,3 +217,18 @@ def test_kiyma_yuzde_20_belirtilir():
         kiyma = any(m["besin_id"] == "USDA_SR:174036" for m in y["malzemeler"])
         yazili = any(u.startswith("kıyma %20 yağlı kabul edildi") for u in y["uyarilar"])
         assert kiyma == yazili, y["ad"]
+
+
+def test_satir_duzeltmeleri_belgede_var():
+    """config/belge_satir_duzeltme.json'daki her satır şartname CSV'sinde birebir bulunmalı (bayat kayıt olmasın)."""
+    import pandas as pd
+    yol = Path(__file__).parent / "config" / "belge_satir_duzeltme.json"
+    cfg = json.loads(yol.read_text(encoding="utf-8"))
+    sart = Path(__file__).parent.parent / "tarifler" / "sartnameler" / "cikti"
+    for belge in {o["belge"] for o in cfg["duzeltmeler"]}:
+        df = pd.read_csv(sart / f"{belge}.csv", dtype=str, keep_default_na=False)
+        satirlar = {(int(r.sayfa), r.yemek_adi, r.malzeme, r.miktar) for r in df.itertuples(index=False)}
+        for o in cfg["duzeltmeler"]:
+            if o["belge"] == belge:
+                assert (o["sayfa"], o["yemek_adi"], o["malzeme"], o["miktar"]) in satirlar, o
+                assert o["gerekce"] in cfg["gerekceler"], o

@@ -1,0 +1,382 @@
+{
+  "aciklama": "Şartname birim sütunundaki açık yazım hataları. Her satır PDF'e bakılarak doğrulandı (OGÜ 2019 PDF, Kemal'in yüklediği kopya, 10.12.2026). Miktar değiştirilmez, yalnız birim.",
+  "gerekceler": {
+    "yufka": "Belgede 'ADET 75/70' yazıyor; porsiyona 75 yaprak yufka olamaz. Aynı belge yufka kebabında 'BÖREKLİK YUFKA Gr 70' yazıyor: birim sütunu hatalı, miktar gramdır.",
+    "domates": "Belgede 'ADET 30' yazıyor; aynı sayfada çoban salatada 'DOMATES Gr 35'. Miktar gramdır.",
+    "yumurta": "Belgede 'Gr 0.2–0.5' yazıyor; 0,3 g yumurta anlamsız. Aynı belge başka yerde 'YUMURTA ADET 0.3' yazıyor: miktar adettir.",
+    "de": "Belgede birim 'De' (demet) yazıyor ama malzeme demetle ölçülmez / miktar demet olamayacak kadar büyük; aynı belgede aynı malzeme 'Gr' ile geçiyor. Miktar gramdır.",
+    "bos": "Belgede birim boş; belgenin kuralı 'malzemeleri çiğ olarak cins ve en az miktarlarını gösterir' ve aynı malzeme diğer yemeklerde 'Gr' ile geçiyor. Miktar gramdır."
+  },
+  "duzeltmeler": [
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 17,
+      "yemek_adi": "İZMİR KÖFTE",
+      "malzeme": "SIVI YAĞ AYÇİÇEK",
+      "miktar": "10",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 18,
+      "yemek_adi": "KURU KÖFTE",
+      "malzeme": "PATATES (ELMA DİLİM VEYA BATONNET)",
+      "miktar": "50",
+      "birim_belgede": "(boş)",
+      "birim": "g",
+      "gerekce": "bos"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 20,
+      "yemek_adi": "BİBER DOLMA",
+      "malzeme": "YOĞURT DÖKME",
+      "miktar": "75",
+      "birim_belgede": "(boş)",
+      "birim": "g",
+      "gerekce": "bos"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 20,
+      "yemek_adi": "BAMYA YEMEĞİ",
+      "malzeme": "DOMATES",
+      "miktar": "8",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 21,
+      "yemek_adi": "TAZE FASULYE",
+      "malzeme": "SIVI YAĞ AYÇİÇEK",
+      "miktar": "6",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 21,
+      "yemek_adi": "KABAK DOLMA",
+      "malzeme": "YOĞURT DÖKME",
+      "miktar": "75",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 26,
+      "yemek_adi": "PİLİÇ PANE",
+      "malzeme": "YUMURTA",
+      "miktar": "0.2",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 28,
+      "yemek_adi": "BALIK TAVA",
+      "malzeme": "YUMURTA",
+      "miktar": "0.2",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 29,
+      "yemek_adi": "FASÜLYE PİYAZI",
+      "malzeme": "SİRKE",
+      "miktar": "5",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 30,
+      "yemek_adi": "Z.Y.İMAM BAYILDI",
+      "malzeme": "DOMATES",
+      "miktar": "40",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 34,
+      "yemek_adi": "FIRIN MAKARNA",
+      "malzeme": "YUMURTA",
+      "miktar": "0.5",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "ISPANAKLI MİLFÖY BÖREK",
+      "malzeme": "MİLFÖY HAMURU",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "ISPANAKLI MİLFÖY BÖREK",
+      "malzeme": "YUMURTA",
+      "miktar": "0.5",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "ISPANAKLI TEPSİ BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "ISPANAKLI TEPSİ BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "KIYMALI TEPSİ BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "KIYMALI TEPSİ BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "PATATESLİ TEPSİ BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "PATATESLİ TEPSİ BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "PEYNİRLİ MİLFÖY BÖREK",
+      "malzeme": "MİLFÖY",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "PEYNİRLİ MİLFÖY BÖREK",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "PEYNİRLİ MUSKA BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 35,
+      "yemek_adi": "PEYNİRLİ MUSKA BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "PEYNİRLİ TEPSİ BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "PEYNİRLİ TEPSİ BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "SEBZELİ MUSKA BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "SİGARA BÖREĞİ",
+      "malzeme": "YUFKA",
+      "miktar": "75",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "SİGARA BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "SU BÖREĞİ",
+      "malzeme": "YUFKA BÖREKLİK",
+      "miktar": "70",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "yufka"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "SU BÖREĞİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 36,
+      "yemek_adi": "DOMATES SALATASI",
+      "malzeme": "DOMATES",
+      "miktar": "30",
+      "birim_belgede": "ADET",
+      "birim": "g",
+      "gerekce": "domates"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 37,
+      "yemek_adi": "KARIŞIK SALATA",
+      "malzeme": "SOĞAN YEŞİL",
+      "miktar": "3",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 38,
+      "yemek_adi": "KISIR",
+      "malzeme": "SOĞAN YEŞİL",
+      "miktar": "3",
+      "birim_belgede": "De",
+      "birim": "g",
+      "gerekce": "de"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 40,
+      "yemek_adi": "REVANİ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.5",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 40,
+      "yemek_adi": "SÜTLAÇ",
+      "malzeme": "YUMURTA",
+      "miktar": "0.3",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 40,
+      "yemek_adi": "ŞEKERPARE",
+      "malzeme": "YUMURTA",
+      "miktar": "0.2",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    },
+    {
+      "belge": "ogu_yemek_2019",
+      "sayfa": 40,
+      "yemek_adi": "TULUMBA TATLISI",
+      "malzeme": "YUMURTA",
+      "miktar": "0.5",
+      "birim_belgede": "Gr",
+      "birim": "adet",
+      "gerekce": "yumurta"
+    }
+  ]
+}

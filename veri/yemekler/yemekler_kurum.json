@@ -1443,7 +1443,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 179.2,
+        "cig_g": 119.2,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -1451,10 +1451,10 @@
         {
           "besin_id": "BLS_4_0:G561100",
           "ad": "Domates, çiğ",
-          "g_porsiyon": 150.0,
+          "g_porsiyon": 90.0,
           "sinif": "sebze",
           "aralik": [
-            150.0,
+            30.0,
             150.0
           ]
         },
@@ -1522,7 +1522,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): DOMATES, LİMON"
+        "adet→g çevrimi yok (eşlenmemiş): LİMON"
       ]
     },
     {
@@ -4401,8 +4401,8 @@
           "g_porsiyon": 12.5,
           "sinif": "yumurta",
           "aralik": [
-            0.5,
-            12.5
+            12.5,
+            25.0
           ]
         },
         {
@@ -5270,21 +5270,11 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 224.4,
+        "cig_g": 219.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
       "malzemeler": [
-        {
-          "besin_id": "USDA_SR:172791",
-          "ad": "Yufka (phyllo hamuru)",
-          "g_porsiyon": 100.0,
-          "sinif": "tahil",
-          "aralik": [
-            100.0,
-            100.0
-          ]
-        },
         {
           "besin_id": "BLS_4_0:G211100",
           "ad": "Ispanak, çiğ",
@@ -5296,12 +5286,32 @@
           ]
         },
         {
+          "besin_id": "USDA_SR:172791",
+          "ad": "Yufka (phyllo hamuru)",
+          "g_porsiyon": 87.5,
+          "sinif": "tahil",
+          "aralik": [
+            75.0,
+            100.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
           "g_porsiyon": 15.0,
           "sinif": "sut_urunu",
           "aralik": [
             15.0,
+            15.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:E111100",
+          "ad": "Tavuk yumurtası, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "yumurta",
+          "aralik": [
+            5.0,
             15.0
           ]
         },
@@ -5323,16 +5333,6 @@
           "aralik": [
             7.0,
             10.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:E111100",
-          "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 2.6,
-          "sinif": "yumurta",
-          "aralik": [
-            0.3,
-            5.0
           ]
         },
         {
@@ -5358,8 +5358,7 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): YUFKA"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -5383,7 +5382,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 367.8,
+        "cig_g": 442.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -5406,6 +5405,16 @@
           "aralik": [
             80.0,
             80.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:M141200",
+          "ad": "Yoğurt, az yağlı, %1,5-%1,8 yağlı",
+          "g_porsiyon": 75.0,
+          "sinif": "sut_urunu",
+          "aralik": [
+            75.0,
+            75.0
           ]
         },
         {
@@ -6306,7 +6315,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 102.7,
+        "cig_g": 105.7,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -6389,6 +6398,16 @@
           "aralik": [
             3.0,
             9.2
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G482100",
+          "ad": "Taze soğan, çiğ",
+          "g_porsiyon": 3.0,
+          "sinif": "sebze",
+          "aralik": [
+            3.0,
+            3.0
           ]
         },
         {
@@ -7391,7 +7410,7 @@
         },
         {
           "ad": "Patates, soyulmuş, çiğ",
-          "kac_kaynakta": 1
+          "kac_kaynakta": 2
         }
       ],
       "uyarilar": [
@@ -7700,7 +7719,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 65.4,
+        "cig_g": 68.4,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -7753,6 +7772,16 @@
           "aralik": [
             5.0,
             10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G482100",
+          "ad": "Taze soğan, çiğ",
+          "g_porsiyon": 3.0,
+          "sinif": "sebze",
+          "aralik": [
+            3.0,
+            3.0
           ]
         },
         {
@@ -10941,7 +10970,7 @@
       "ad": "Peynirli tepsi böreği",
       "kategori": "08",
       "varyant": "kurum",
-      "durum": "taslak",
+      "durum": "zayif",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -10958,7 +10987,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 95.5,
+        "cig_g": 137.7,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -10966,11 +10995,21 @@
         {
           "besin_id": "USDA_SR:172791",
           "ad": "Yufka (phyllo hamuru)",
-          "g_porsiyon": 50.0,
+          "g_porsiyon": 75.0,
           "sinif": "tahil",
           "aralik": [
-            50.0,
-            50.0
+            75.0,
+            75.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:E111100",
+          "ad": "Tavuk yumurtası, çiğ",
+          "g_porsiyon": 15.0,
+          "sinif": "yumurta",
+          "aralik": [
+            15.0,
+            15.0
           ]
         },
         {
@@ -11004,6 +11043,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 7.5,
+          "sinif": "sebze",
+          "aralik": [
+            7.5,
+            7.5
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:Q320000",
           "ad": "Ayçiçek yağı",
           "g_porsiyon": 7.0,
@@ -11011,26 +11060,6 @@
           "aralik": [
             7.0,
             7.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:G250100",
-          "ad": "Maydanoz yaprağı, çiğ",
-          "g_porsiyon": 5.0,
-          "sinif": "sebze",
-          "aralik": [
-            5.0,
-            5.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:E111100",
-          "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 0.3,
-          "sinif": "yumurta",
-          "aralik": [
-            0.3,
-            0.3
           ]
         },
         {
@@ -11056,8 +11085,7 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): YUFKA"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -11489,7 +11517,7 @@
           "g_porsiyon": 18.5,
           "sinif": "yumurta",
           "aralik": [
-            0.5,
+            9.0,
             25.0
           ]
         },
@@ -12474,7 +12502,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 190.4,
+        "cig_g": 163.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -12482,7 +12510,7 @@
         {
           "besin_id": "USDA_SR:172791",
           "ad": "Yufka (phyllo hamuru)",
-          "g_porsiyon": 100.0,
+          "g_porsiyon": 87.5,
           "sinif": "tahil",
           "aralik": [
             75.0,
@@ -12494,7 +12522,7 @@
         {
           "besin_id": "BLS_4_0:M052000",
           "ad": "İnek sütü salamura peynir, en az %45 yağ KM'de",
-          "g_porsiyon": 45.0,
+          "g_porsiyon": 40.0,
           "sinif": "sut_urunu",
           "aralik": [
             15.0,
@@ -12504,7 +12532,7 @@
         {
           "besin_id": "BLS_4_0:Q320000",
           "ad": "Ayçiçek yağı",
-          "g_porsiyon": 40.0,
+          "g_porsiyon": 30.0,
           "sinif": "yag",
           "aralik": [
             7.0,
@@ -12514,11 +12542,11 @@
         {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 5.4,
+          "g_porsiyon": 6.2,
           "sinif": "yumurta",
           "aralik": [
-            0.3,
-            6.2
+            2.5,
+            15.0
           ]
         }
       ],
@@ -12534,7 +12562,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): MAYDANOZ, YUFKA"
+        "adet→g çevrimi yok (eşlenmemiş): MAYDANOZ"
       ]
     },
     {
@@ -14388,7 +14416,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 140.0,
+        "cig_g": 140.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -14428,11 +14456,11 @@
         {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 7.0,
+          "g_porsiyon": 7.5,
           "sinif": "yumurta",
           "aralik": [
-            0.5,
-            7.5
+            5.0,
+            25.0
           ]
         },
         {
@@ -17887,7 +17915,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 109.9,
+        "cig_g": 110.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -17925,11 +17953,11 @@
         {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 4.8,
+          "g_porsiyon": 5.6,
           "sinif": "yumurta",
           "aralik": [
-            0.2,
-            6.2
+            4.5,
+            10.0
           ]
         },
         {
