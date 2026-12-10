@@ -20,6 +20,7 @@ interface SagPanelProps {
   readonly gunUyarilari: readonly Uyari[];
   readonly kurallar: Kurallar;
   readonly kaynaklar: readonly KaynakKodu[];
+  readonly vurguluGrup?: GrupKodu | null;
   readonly onGrupTikla?: (grup: GrupKodu) => void;
 }
 
@@ -42,6 +43,7 @@ export function SagPanel({
   gunUyarilari,
   kurallar,
   kaynaklar,
+  vurguluGrup = null,
   onGrupTikla,
 }: SagPanelProps) {
   const [tumDegerlerAcik, setTumDegerlerAcik] = useState(false);
@@ -70,6 +72,7 @@ export function SagPanel({
         paylar={grupPaylari}
         toplamKcal={toplam.enerji_kcal.deger}
         hedefKcal={kurallar.hedefKcal}
+        vurguluGrup={vurguluGrup}
         onGrupTikla={onGrupTikla}
       />
 

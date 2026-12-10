@@ -81,25 +81,11 @@ export function App() {
 
   const aramaGirdiRef = useRef<HTMLInputElement | null>(null);
   const geriAlZamanlayiciRef = useRef<number | null>(null);
-  const vurguZamanlayiciRef = useRef<number | null>(null);
 
+  // Tabaktan bir gruba tıklayınca o grubun satırları listede vurgulanır.
+  // Vurgu kalıcıdır: aynı gruba yeniden tıklayınca ya da Esc'e basınca kalkar.
   const grupVurgula = useCallback((grup: GrupKodu) => {
-    if (vurguZamanlayiciRef.current !== null) {
-      window.clearTimeout(vurguZamanlayiciRef.current);
-    }
-    setVurguluGrup(grup);
-    vurguZamanlayiciRef.current = window.setTimeout(() => {
-      setVurguluGrup(null);
-      vurguZamanlayiciRef.current = null;
-    }, 2000);
-  }, []);
-
-  useEffect(() => {
-    return () => {
-      if (vurguZamanlayiciRef.current !== null) {
-        window.clearTimeout(vurguZamanlayiciRef.current);
-      }
-    };
+    setVurguluGrup((mevcut) => (mevcut === grup ? null : grup));
   }, []);
 
   useEffect(() => {
@@ -169,6 +155,8 @@ export function App() {
       if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'z' && !e.shiftKey && !girdiIcinde) {
         e.preventDefault();
         sonIslemiGeriAl();
+      } else if (e.key === 'Escape' && !girdiIcinde) {
+        setVurguluGrup(null);
       }
     }
     window.addEventListener('keydown', tusDinle);
@@ -218,6 +206,14 @@ export function App() {
 
     return { toplam: t, makrolar: m, paylar: p, uyarilar: u, kaynaklar };
   }, [veri, gun, etkinKurallar]);
+
+  // Vurgulu grubun günde hiç besini kalmadıysa vurguyu kaldır.
+  useEffect(() => {
+    if (vurguluGrup === null || !gunOzeti) return;
+    if (!gunOzeti.paylar.some((pay) => pay.grup === vurguluGrup)) {
+      setVurguluGrup(null);
+    }
+  }, [gunOzeti, vurguluGrup]);
 
   function kuralDegistir(anahtar: 'hedefKcal' | 'sodyumUst' | 'sevmez' | `not:${string}`) {
     setKuralEtkinlik((onceki) => {
@@ -561,6 +557,7 @@ export function App() {
             gunUyarilari={gunOzeti.uyarilar}
             kurallar={etkinKurallar}
             kaynaklar={gunOzeti.kaynaklar}
+            vurguluGrup={vurguluGrup}
             onGrupTikla={grupVurgula}
           />
         </div>
