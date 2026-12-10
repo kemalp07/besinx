@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { toplam, yemekKalemleriCoz } from '../hesap';
 import type { Besin, BesinHaritasi, GrupKodu, PisirmeYontemi, Yemek } from '../hesap/tipler';
 import {
@@ -11,7 +11,8 @@ import {
   turkceNormalize,
   yemekAra,
 } from '../veri/arama';
-import { besinDegerBicimle, miktarAyristir } from '../veri/miktar';
+import { besinDegerBicimle, miktarAyristir, miktarGosterimMetni } from '../veri/miktar';
+import { besinOlculeri, olcuSozluguOlustur, type OlcuVerisi } from '../veri/olculer';
 import { GRUP_ADLARI, GrupIsareti } from './GrupIsareti';
 import { HizliBakisPaneli } from './HizliBakisPaneli';
 import { YemekHizliBakisPaneli } from './YemekHizliBakisPaneli';
@@ -21,6 +22,7 @@ interface VeritabaniListeProps {
   readonly besinler: readonly Besin[];
   readonly yemekler: readonly Yemek[];
   readonly besinHaritasi: BesinHaritasi;
+  readonly olcuVerisi?: OlcuVerisi;
   readonly onDiyeteEkle: (besin: Besin, gram: number) => void;
   readonly onDiyeteYemekEkle: (
     yemek: Yemek,
@@ -50,6 +52,7 @@ export function VeritabaniListe({
   besinler,
   yemekler,
   besinHaritasi,
+  olcuVerisi,
   onDiyeteEkle,
   onDiyeteYemekEkle,
 }: VeritabaniListeProps) {
@@ -63,9 +66,21 @@ export function VeritabaniListe({
   const [sayfa, setSayfa] = useState(1);
 
   const [acikBesinId, setAcikBesinId] = useState<string | null>(null);
+  const acikOlculer = useMemo(
+    () => (acikBesinId && olcuVerisi ? besinOlculeri(acikBesinId, olcuVerisi) : []),
+    [acikBesinId, olcuVerisi],
+  );
+  const acikOlcuSozlugu = useMemo(() => olcuSozluguOlustur(acikOlculer), [acikOlculer]);
   const [miktarGirdi, setMiktarGirdi] = useState('100 g');
   const [gecerliGram, setGecerliGram] = useState(100);
   const [gecersizGirdi, setGecersizGirdi] = useState(false);
+  const gecerliGramRef = useRef(gecerliGram);
+  gecerliGramRef.current = gecerliGram;
+  // Başka besine geçince ölçü adı ("1 su bardağı") o besine ait değildir: grama çevir.
+  useEffect(() => {
+    setMiktarGirdi((m) => (miktarAyristir(m) ? m : miktarGosterimMetni(gecerliGramRef.current)));
+    setGecersizGirdi(false);
+  }, [acikBesinId]);
 
   const aramaRef = useRef<HTMLInputElement | null>(null);
 
@@ -221,7 +236,7 @@ export function VeritabaniListe({
 
   function miktarDegistir(yeniGirdi: string) {
     setMiktarGirdi(yeniGirdi);
-    const cozulmus = miktarAyristir(yeniGirdi);
+    const cozulmus = miktarAyristir(yeniGirdi, acikOlcuSozlugu);
     if (cozulmus) {
       setGecerliGram(cozulmus.gram);
       setGecersizGirdi(false);
@@ -561,6 +576,7 @@ export function VeritabaniListe({
                 <HizliBakisPaneli
                   besin={besin}
                   miktarGirdi={miktarGirdi}
+                  olculer={acikOlculer}
                   gecerliGram={gecerliGram}
                   gecersizGirdi={gecersizGirdi}
                   onMiktarGirdiDegistir={miktarDegistir}

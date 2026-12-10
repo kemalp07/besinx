@@ -7,6 +7,7 @@ import type {
   YemekVerisi,
 } from '../hesap/tipler';
 import { BOS_KAYNAK_VERISI, type KaynakVerisi } from './kaynaklar';
+import { BOS_OLCU_VERISI, type OlcuVerisi } from './olculer';
 
 export interface YukluBesinVerisi {
   veri: BesinVerisi;
@@ -14,6 +15,7 @@ export interface YukluBesinVerisi {
   yemekler: readonly Yemek[];
   yemekHaritasi: YemekHaritasi;
   kaynaklar: KaynakVerisi;
+  olculer: OlcuVerisi;
 }
 
 let onbellek: Promise<YukluBesinVerisi> | null = null;
@@ -35,13 +37,14 @@ export function yemekHaritasiOlustur(yemekler: readonly Yemek[]): YemekHaritasi 
 }
 
 /**
- * public/besinler.json, public/yemekler.json ve public/kaynaklar.json dosyalarını açılışta bir kez yükler.
- * Yemek ve kaynak dosyası yoksa boş listeyle devam edilir.
+ * public/besinler.json, public/yemekler.json, public/kaynaklar.json ve public/olculer.json dosyalarını açılışta bir kez yükler.
+ * Yemek, kaynak ve ölçü dosyası yoksa boş listeyle devam edilir.
  */
 export function besinVerisiniYukle(
   url = '/besinler.json',
   yemekUrl = '/yemekler.json',
   kaynakUrl = '/kaynaklar.json',
+  olcuUrl = '/olculer.json',
 ): Promise<YukluBesinVerisi> {
   if (!onbellek) {
     onbellek = Promise.all([
@@ -57,12 +60,16 @@ export function besinVerisiniYukle(
       fetch(kaynakUrl)
         .then((yanit) => (yanit.ok ? (yanit.json() as Promise<KaynakVerisi>) : BOS_KAYNAK_VERISI))
         .catch(() => BOS_KAYNAK_VERISI),
-    ]).then(([veri, yemekVerisi, kaynaklar]) => ({
+      fetch(olcuUrl)
+        .then((yanit) => (yanit.ok ? (yanit.json() as Promise<OlcuVerisi>) : BOS_OLCU_VERISI))
+        .catch(() => BOS_OLCU_VERISI),
+    ]).then(([veri, yemekVerisi, kaynaklar, olculer]) => ({
       veri,
       harita: besinHaritasiOlustur(veri.besinler),
       yemekler: yemekVerisi.yemekler ?? [],
       yemekHaritasi: yemekHaritasiOlustur(yemekVerisi.yemekler ?? []),
       kaynaklar,
+      olculer: olculer?.olculer ? olculer : BOS_OLCU_VERISI,
     }));
   }
   return onbellek;

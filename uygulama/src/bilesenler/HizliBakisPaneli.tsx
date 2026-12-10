@@ -5,12 +5,14 @@ import {
   degerOlcekle,
   miktarUrlMetni,
 } from '../veri/miktar';
+import { type EvOlcusu, olcuGramMetni } from '../veri/olculer';
 import { besinRotaHash } from '../veri/yonlendirme';
 import stiller from './HizliBakisPaneli.module.css';
 
 interface HizliBakisPaneliProps {
   readonly besin: Besin;
   readonly miktarGirdi: string;
+  readonly olculer?: readonly EvOlcusu[];
   readonly gecerliGram: number;
   readonly gecersizGirdi: boolean;
   readonly onMiktarGirdiDegistir: (yeniGirdi: string) => void;
@@ -42,6 +44,7 @@ const OGE_INDEKS = new Map<OgeKodu, number>(OGE_KODLARI.map((k, i) => [k, i]));
 export function HizliBakisPaneli({
   besin,
   miktarGirdi,
+  olculer = [],
   gecerliGram,
   gecersizGirdi,
   onMiktarGirdiDegistir,
@@ -96,6 +99,22 @@ export function HizliBakisPaneli({
         />
         {gecersizGirdi && (
           <span className={stiller.miktarIpucu}>örn. 150 g, 1 kg, 500 mg</span>
+        )}
+        {olculer.length > 0 && (
+          <div className={stiller.olcuListe} aria-label="Ev ölçüleri">
+            {olculer.slice(0, 5).map((o) => (
+              <button
+                key={o.ad}
+                type="button"
+                className={stiller.olcuDugme}
+                title={o.kaynak}
+                aria-pressed={miktarGirdi === o.ad}
+                onClick={() => onMiktarGirdiDegistir(o.ad)}
+              >
+                {o.ad} <span className={stiller.olcuGram}>{olcuGramMetni(o.g)} g</span>
+              </button>
+            ))}
+          </div>
         )}
       </div>
 

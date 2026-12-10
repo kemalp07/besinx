@@ -13,6 +13,7 @@ import {
   type Yemek,
 } from './hesap';
 import { besinVerisiniYukle, type YukluBesinVerisi } from './veri/besinVerisi';
+import { besinOlculeri } from './veri/olculer';
 import { ORNEK_DANISAN, ORNEK_KURALLAR, ornekGunOlustur } from './veri/ornekGun';
 import { rotaCoz, type Rota } from './veri/yonlendirme';
 import { BesinArama } from './bilesenler/BesinArama';
@@ -476,6 +477,7 @@ export function App() {
               besin={seciliBesin}
               tumBesinler={veri.veri.besinler}
               miktarParam={rota.miktarParam}
+              olculer={besinOlculeri(seciliBesin.id, veri.olculer)}
               onDiyeteEkle={veritabanindanDiyeteEkle}
             />
           ) : (
@@ -504,6 +506,7 @@ export function App() {
             besinler={veri.veri.besinler}
             yemekler={veri.yemekler}
             besinHaritasi={veri.harita}
+            olcuVerisi={veri.olculer}
             onDiyeteEkle={veritabanindanDiyeteEkle}
             onDiyeteYemekEkle={veritabanindanDiyeteYemekEkle}
           />
@@ -540,6 +543,7 @@ export function App() {
           besinHaritasi={veri.harita}
           yemekHaritasi={veri.yemekHaritasi}
           tumBesinler={veri.veri.besinler}
+          olcuVerisi={veri.olculer}
           sevmez={etkinKurallar.sevmez ?? []}
           acikSatirAnahtari={acikSatirAnahtari}
           odaklanSatirAnahtari={odaklanSatirAnahtari}

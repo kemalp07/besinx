@@ -14,6 +14,7 @@ import {
   miktarGosterimMetni,
   miktarUrlMetni,
 } from '../veri/miktar';
+import { type EvOlcusu, olcuGramMetni, olcuSozluguOlustur } from '../veri/olculer';
 import { besinRotaHash } from '../veri/yonlendirme';
 import { GRUP_ADLARI, GrupIsareti } from './GrupIsareti';
 import stiller from './BesinSayfasi.module.css';
@@ -22,6 +23,7 @@ interface BesinSayfasiProps {
   readonly besin: Besin;
   readonly tumBesinler: readonly Besin[];
   readonly miktarParam?: string;
+  readonly olculer?: readonly EvOlcusu[];
   readonly onDiyeteEkle: (besin: Besin, gram: number) => void;
 }
 
@@ -98,8 +100,10 @@ export function BesinSayfasi({
   besin,
   tumBesinler,
   miktarParam,
+  olculer = [],
   onDiyeteEkle,
 }: BesinSayfasiProps) {
+  const olcuSozlugu = useMemo(() => olcuSozluguOlustur(olculer), [olculer]);
   const baslangic = useMemo(() => {
     if (miktarParam) {
       const cozulmus = miktarAyristir(miktarParam);
@@ -138,7 +142,7 @@ export function BesinSayfasi({
 
   function miktarDegistir(yeniGirdi: string) {
     setMiktarGirdi(yeniGirdi);
-    const cozulmus = miktarAyristir(yeniGirdi);
+    const cozulmus = miktarAyristir(yeniGirdi, olcuSozlugu);
     if (cozulmus) {
       setGecerliGram(cozulmus.gram);
       setGecersizGirdi(false);
@@ -209,7 +213,42 @@ export function BesinSayfasi({
             />
           </div>
           {gecersizGirdi && (
-            <span className={stiller.miktarIpucu}>örn. 150 g, 1 kg, 500 mg</span>
+            <span className={stiller.miktarIpucu}>
+              {olculer.length > 0 ? 'örn. 150 g, 2 ' + olculer[0].ad.replace(/^1 /, '') : 'örn. 150 g, 1 kg, 500 mg'}
+            </span>
+          )}
+          {olculer.length > 0 && (
+            <div className={stiller.olcuSatiri} aria-label="Ev ölçüleri">
+              {olculer.map((o) => (
+                <button
+                  key={o.ad}
+                  type="button"
+                  className={stiller.olcuDugme}
+                  title={o.kaynak}
+                  aria-pressed={miktarGirdi === o.ad}
+                  onClick={() => miktarDegistir(o.ad)}
+                >
+                  {o.ad} <span className={stiller.olcuGram}>{olcuGramMetni(o.g)} g</span>
+                </button>
+              ))}
+            </div>
+          )}
+          {olculer.length > 0 && (
+            <details className={stiller.olcuKaynak}>
+              <summary>Ölçüler nereden geliyor?</summary>
+              <p>
+                Bardak ve kaşık ölçüleri yoğunluktan hesaplanır: su bardağı 200 ml, çay bardağı 100 ml,
+                yemek kaşığı 15 ml, tatlı kaşığı 10 ml, çay kaşığı 5 ml. Adet ve dilim ağırlıkları olduğu
+                gibi alınır. Gram, yenilebilir kısımdır. Değerler yaklaşıktır.
+              </p>
+              <ul>
+                {olculer.map((o) => (
+                  <li key={o.ad}>
+                    <strong>{o.ad}:</strong> {o.kaynak}
+                  </li>
+                ))}
+              </ul>
+            </details>
           )}
         </div>
 

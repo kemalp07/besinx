@@ -64,4 +64,5 @@ TÜRKOMP verisi izinsiz (kazınmış) kullanılmaz. Eksikler:
 - **Alınmayanlar:** oz/lb, "serving", paket/kutu/kavanoz, cubic inch ve 0,03–2,0 g/ml dışında yoğunluk. Bilinmeyen nitelikler (ör. bir hazırlanış şekli) atlanır ve `cikti/olcu_raporu.csv`'ye yazılır.
 - **BLS:** BLS'nin kendi ölçü tablosu yok. 152 çekirdek BLS besinine, `bls_usda_olcu_eslesme.json`'daki elle kontrol edilmiş eşleşmeyle benzer USDA besininin ölçüsü ödünç verilir. Kaynak metni "benzer USDA besininden (...)" diye başlar. Türü farklı balıklar ve "adet"i belirsiz çikolatalar bilerek eşlenmedi.
 - **Çalıştırma:** `python olculer/olcu_aktar.py` → `veri/web/olculer.json`. Test: `pytest olculer`.
+- **Uygulamada:** besin sayfasında ölçü düğmeleri ve "Ölçüler nereden geliyor?" açıklaması; veritabanı hızlı bakışta ve diyet satırında tek tıkla ölçü. Miktar kutusuna "2 su bardağı" yazılabilir. Dosya yoksa uygulama ölçüsüz çalışır.
 - **Eksik:** USDA Foundation besinlerinin porsiyon dosyası (`food_portion.csv`, Foundation sürümü) henüz yok.

@@ -341,3 +341,49 @@
     grid-template-columns: 1fr;
   }
 }
+
+.olcuSatiri {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--bosluk-1);
+  max-width: 64ch;
+  margin-top: var(--bosluk-1);
+}
+
+.olcuDugme {
+  padding: 2px var(--bosluk-2);
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  background: var(--zemin);
+  font-size: var(--boyut-xs);
+  cursor: pointer;
+}
+
+.olcuDugme:hover {
+  border-color: var(--yazi-ikincil);
+}
+
+.olcuDugme[aria-pressed='true'] {
+  border-color: var(--yazi);
+  background: var(--zemin-ikincil);
+}
+
+.olcuGram {
+  color: var(--yazi-ikincil);
+  font-variant-numeric: tabular-nums;
+}
+
+.olcuKaynak {
+  max-width: 64ch;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.olcuKaynak summary {
+  cursor: pointer;
+}
+
+.olcuKaynak ul {
+  margin: var(--bosluk-1) 0 0;
+  padding-left: var(--bosluk-4);
+}

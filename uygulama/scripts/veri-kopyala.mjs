@@ -35,6 +35,14 @@ if (existsSync(kaynakListeKaynak)) {
   console.log(`Kopyalandı: ${kaynakListeKaynak} -> ${kaynakListeHedef}`);
 }
 
+// 1d. olculer.json
+const olcuKaynak = resolve(projeKoku, 'veri', 'web', 'olculer.json');
+const olcuHedef = resolve(uygulamaKoku, 'public', 'olculer.json');
+if (existsSync(olcuKaynak)) {
+  copyFileSync(olcuKaynak, olcuHedef);
+  console.log(`Kopyalandı: ${olcuKaynak} -> ${olcuHedef}`);
+}
+
 // 2. İkonlar (isaret/ ve cizim/ SVG'leri)
 for (const klasor of ['isaret', 'cizim']) {
   const ikonKaynak = resolve(projeKoku, 'tasarim', 'ikonlar', klasor);

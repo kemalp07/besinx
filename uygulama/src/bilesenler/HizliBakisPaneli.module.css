@@ -145,3 +145,31 @@
     justify-content: flex-start;
   }
 }
+
+.olcuListe {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  margin-top: var(--bosluk-2);
+}
+
+.olcuDugme {
+  padding: 1px 0;
+  border: none;
+  background: none;
+  font-size: var(--boyut-xs);
+  text-align: left;
+  cursor: pointer;
+}
+
+.olcuDugme:hover,
+.olcuDugme[aria-pressed='true'] {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.olcuGram {
+  color: var(--yazi-ikincil);
+  font-variant-numeric: tabular-nums;
+}
