@@ -1,0 +1,40 @@
+{
+  "_aciklama": "Türk mutfak ölçülerinin hacmi (ml). Kemal'in tartısı bozuk (10.12.2026); değerler kaynaktan. Tartım ya da daha iyi kaynak gelince yalnız 'ml' değişir, bütün ölçüler yeniden üretilir (python olculer/olcu_aktar.py).",
+  "olculer": [
+    {
+      "kod": "su_bardagi",
+      "ad": "su bardağı",
+      "ml": 200,
+      "guven": "yuksek",
+      "kaynak": "Paşabahçe mutfak ölçü tablosu: standart su bardağı yaklaşık 200 ml (bardağı üreten firma); yemek.com bardak ölçüleri de 200 ml."
+    },
+    {
+      "kod": "cay_bardagi",
+      "ad": "çay bardağı",
+      "ml": 100,
+      "guven": "orta",
+      "kaynak": "yemek.com bardak ölçüleri: 1 çay bardağı 100 ml."
+    },
+    {
+      "kod": "yemek_kasigi",
+      "ad": "yemek kaşığı",
+      "ml": 15,
+      "guven": "orta",
+      "kaynak": "yemek.com mutfak ölçü birimleri: 1 yemek kaşığı 15 ml; uluslararası ölçü kaşığı da 15 ml. Bir kaynak (Daily Sabah) 10 ml diyor."
+    },
+    {
+      "kod": "tatli_kasigi",
+      "ad": "tatlı kaşığı",
+      "ml": 10,
+      "guven": "dusuk",
+      "kaynak": "Kaynaklar çelişiyor (5–10 ml); yemek kaşığı ile çay kaşığı arası 10 ml alındı. Yaklaşık."
+    },
+    {
+      "kod": "cay_kasigi",
+      "ad": "çay kaşığı",
+      "ml": 5,
+      "guven": "orta",
+      "kaynak": "yemek.com mutfak ölçü birimleri: 1 çay kaşığı 5 ml; uluslararası ölçü kaşığı da 5 ml."
+    }
+  ]
+}

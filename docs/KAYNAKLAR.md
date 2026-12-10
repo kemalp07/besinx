@@ -30,6 +30,8 @@ Kopya grupları aynı şablondan türeyen belgelerdir; bir yemekte tek kaynak sa
 
 ## Yöntem kaynakları
 
+- **Ev ölçüleri (bardak, kaşık, adet, dilim):** U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (2018), food_portion.csv. CC0. Kullanım: USDA'nın cup/tbsp/tsp gramından yoğunluk (g/ml) çıkarılır, Türk ölçüsünün hacmiyle çarpılır; adet, dilim, diş gibi doğal birimler olduğu gibi alınır. BLS çekirdek besinlerine elle kontrol edilmiş benzer USDA besininden ödünç verilir.
+- **Türk mutfak ölçülerinin hacmi:** Paşabahçe mutfak ölçü tablosu (su bardağı ~200 ml); yemek.com mutfak ölçü birimleri (çay bardağı 100 ml, yemek kaşığı 15 ml, çay kaşığı 5 ml). Tatlı kaşığı 10 ml yaklaşık. Kullanım: veri/olculer/turk_olculeri.json; tartım gelince yalnız ml değişir.
 - **Kızartmada yağ emilimi:** Bognár, A. (2002). Tables on weight yield of food and retention factors of food constituents for the calculation of nutrient composition of cooked foods (dishes). BFE-R-02-03, Bundesforschungsanstalt für Ernährung, Karlsruhe. Kullanım: Kızartma seçildiğinde emilim tahmini (tablo 10–13, 21, 23, 31); her zaman 'tahmini' etiketiyle gösterilir.
 - **Yumurta adedinin grama çevrilmesi:** Türk Gıda Kodeksi Yumurta Tebliği (Tebliğ No: 2014/55), M boy 53–63 g; FAO besin tablosu kabuk atığı %11. Kullanım: 1 yumurta = 50 g yenen kısım (Kemal onayı, 10.12.2026).
 - **Yumurta sarısı adedinin grama çevrilmesi:** USDA FoodData Central SR Legacy 172184, 'Egg, yolk, raw, fresh', porsiyon: 1 large = 17 g. Kullanım: 1 yumurta sarısı = 17 g (Kemal onayı, 10.12.2026).

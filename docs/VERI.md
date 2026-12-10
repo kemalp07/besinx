@@ -56,3 +56,12 @@ TÜRKOMP verisi izinsiz (kazınmış) kullanılmaz. Eksikler:
 1. Bileşik ürünler (simit, sucuk, lokum, bisküvi, kek, biber salçası, leblebi…) → standart reçete + BLS/USDA malzemeleriyle tarif hesabı.
 2. Tek besinler (kızılcık, iğde, alıç, kabak çiçeği, ebegümeci, turp otu, mürdümük…) → hakemli makalelerdeki analiz değerleri, kaynak gösterilerek; çoğu başka adla BLS/USDA'da olabilir, önce ad eşlemesi denenir.
 3. TÜRKOMP'a ücretsiz/eğitim amaçlı kullanım izni için resmi başvuru (isteğe bağlı).
+
+## Ev ölçüleri (`veri/olculer/`)
+
+- **Kaynak:** USDA SR Legacy `food_portion.csv` (CC0), `ham/` klasöründe.
+- **Yöntem:** USDA'nın "1 cup = X g" gibi satırlarından yoğunluk (g/ml) çıkarılır, Türk ölçüsünün hacmiyle çarpılır. Türk ölçüleri `turk_olculeri.json`'da: su bardağı 200 ml, çay bardağı 100, yemek kaşığı 15, tatlı kaşığı 10 (düşük güven), çay kaşığı 5. Adet, dilim, diş, demet gibi doğal birimler olduğu gibi alınır.
+- **Alınmayanlar:** oz/lb, "serving", paket/kutu/kavanoz, cubic inch ve 0,03–2,0 g/ml dışında yoğunluk. Bilinmeyen nitelikler (ör. bir hazırlanış şekli) atlanır ve `cikti/olcu_raporu.csv`'ye yazılır.
+- **BLS:** BLS'nin kendi ölçü tablosu yok. 152 çekirdek BLS besinine, `bls_usda_olcu_eslesme.json`'daki elle kontrol edilmiş eşleşmeyle benzer USDA besininin ölçüsü ödünç verilir. Kaynak metni "benzer USDA besininden (...)" diye başlar. Türü farklı balıklar ve "adet"i belirsiz çikolatalar bilerek eşlenmedi.
+- **Çalıştırma:** `python olculer/olcu_aktar.py` → `veri/web/olculer.json`. Test: `pytest olculer`.
+- **Eksik:** USDA Foundation besinlerinin porsiyon dosyası (`food_portion.csv`, Foundation sürümü) henüz yok.

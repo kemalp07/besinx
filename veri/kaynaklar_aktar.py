@@ -63,6 +63,22 @@ BILESIM_TABLOLARI = [
 # Hesap yöntemlerinin dayanakları (docs/KIZARTMA.md, veri/yemekler/config/adet_gram.json)
 YONTEM_KAYNAKLARI = [
     {
+        "kod": "usda_sr_food_portion",
+        "konu": "Ev ölçüleri (bardak, kaşık, adet, dilim)",
+        "atif": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, "
+                "SR Legacy (2018), food_portion.csv. CC0.",
+        "kullanim": "USDA'nın cup/tbsp/tsp gramından yoğunluk (g/ml) çıkarılır, Türk ölçüsünün hacmiyle "
+                    "çarpılır; adet, dilim, diş gibi doğal birimler olduğu gibi alınır. BLS çekirdek "
+                    "besinlerine elle kontrol edilmiş benzer USDA besininden ödünç verilir.",
+    },
+    {
+        "kod": "turk_olcu_hacimleri",
+        "konu": "Türk mutfak ölçülerinin hacmi",
+        "atif": "Paşabahçe mutfak ölçü tablosu (su bardağı ~200 ml); yemek.com mutfak ölçü birimleri "
+                "(çay bardağı 100 ml, yemek kaşığı 15 ml, çay kaşığı 5 ml). Tatlı kaşığı 10 ml yaklaşık.",
+        "kullanim": "veri/olculer/turk_olculeri.json; tartım gelince yalnız ml değişir.",
+    },
+    {
         "kod": "bognar_2002",
         "konu": "Kızartmada yağ emilimi",
         "atif": "Bognár, A. (2002). Tables on weight yield of food and retention factors of food "

@@ -1,0 +1,922 @@
+{
+ "aciklama": "BLS çekirdek besinlerine ölçü ödünç vermek için elle kontrol edilmiş BLS → USDA SR eşleşmeleri. Ölçü, aynı ya da çok benzer USDA besininden alınır ve kaynağı öyle yazılır. Türü farklı balıklar ve 'adet'i belirsiz çikolatalar bilerek eklenmedi.",
+ "kontrol": "Claude, 10.12.2026; Kemal onayı bekliyor",
+ "eslesmeler": [
+  {
+   "bls_id": "BLS_4_0:G553100",
+   "bls_ad": "Acı biber, yeşil, çiğ",
+   "usda_id": "USDA_SR:170497",
+   "usda_ad": "Peppers, hot chili, green, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:R133000",
+   "bls_ad": "Acı hardal",
+   "usda_id": "USDA_SR:172234",
+   "usda_ad": "Mustard, prepared, yellow"
+  },
+  {
+   "bls_id": "BLS_4_0:T422100",
+   "bls_ad": "Alabalık, çiğ",
+   "usda_id": "USDA_SR:173717",
+   "usda_ad": "Fish, trout, rainbow, farmed, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F501100",
+   "bls_ad": "Ananas, çiğ",
+   "usda_id": "USDA_SR:169124",
+   "usda_ad": "Pineapple, raw, all varieties"
+  },
+  {
+   "bls_id": "BLS_4_0:H250600",
+   "bls_ad": "Antep fıstığı, yağsız kavrulmuş",
+   "usda_id": "USDA_SR:170185",
+   "usda_ad": "Nuts, pistachio nuts, dry roasted, without salt added"
+  },
+  {
+   "bls_id": "BLS_4_0:F130100",
+   "bls_ad": "Armut, çiğ",
+   "usda_id": "USDA_SR:169118",
+   "usda_ad": "Pears, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F502100",
+   "bls_ad": "Avokado, çiğ",
+   "usda_id": "USDA_SR:171705",
+   "usda_ad": "Avocados, raw, all commercial varieties"
+  },
+  {
+   "bls_id": "BLS_4_0:H430100",
+   "bls_ad": "Ay çekirdeği",
+   "usda_id": "USDA_SR:170562",
+   "usda_ad": "Seeds, sunflower seed kernels, dried"
+  },
+  {
+   "bls_id": "BLS_4_0:M2S8300",
+   "bls_ad": "Ayran, yoğurt içeceği, tuzlu",
+   "usda_id": "USDA_SR:170874",
+   "usda_ad": "Milk, buttermilk, fluid, cultured, lowfat",
+   "not": "yoğunluk için; ayran ile ayran (buttermilk) yoğunluğu yakın"
+  },
+  {
+   "bls_id": "BLS_4_0:Q320000",
+   "bls_ad": "Ayçiçek yağı",
+   "usda_id": "USDA_SR:171017",
+   "usda_ad": "Oil, sunflower, linoleic (less than 60%)"
+  },
+  {
+   "bls_id": "BLS_4_0:H210100",
+   "bls_ad": "Badem, tatlı",
+   "usda_id": "USDA_SR:170567",
+   "usda_ad": "Nuts, almonds"
+  },
+  {
+   "bls_id": "BLS_4_0:H750100",
+   "bls_ad": "Bakla, kuru",
+   "usda_id": "USDA_SR:175205",
+   "usda_ad": "Broadbeans (fava beans), mature seeds, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G530100",
+   "bls_ad": "Bamya, çiğ",
+   "usda_id": "USDA_SR:169260",
+   "usda_ad": "Okra, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G342100",
+   "bls_ad": "Beyaz lahana, çiğ",
+   "usda_id": "USDA_SR:169975",
+   "usda_ad": "Cabbage, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:S111000",
+   "bls_ad": "Beyaz şeker (rafine şeker)",
+   "usda_id": "USDA_SR:169655",
+   "usda_ad": "Sugars, granulated"
+  },
+  {
+   "bls_id": "BLS_4_0:G760200",
+   "bls_ad": "Bezelye, dondurulmuş",
+   "usda_id": "USDA_SR:170016",
+   "usda_ad": "Peas, green, frozen, unprepared (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:N720100",
+   "bls_ad": "Bitki çayı (demleme)",
+   "usda_id": "USDA_SR:173232",
+   "usda_ad": "Beverages, tea, herb, other than chamomile, brewed"
+  },
+  {
+   "bls_id": "BLS_4_0:G312100",
+   "bls_ad": "Brokoli, çiğ",
+   "usda_id": "USDA_SR:170379",
+   "usda_ad": "Broccoli, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:C119132",
+   "bls_ad": "Bulgur (durum buğdayı), haşlanmış",
+   "usda_id": "USDA_SR:170287",
+   "usda_ad": "Bulgur, cooked"
+  },
+  {
+   "bls_id": "BLS_4_0:C119100",
+   "bls_ad": "Bulgur (durum buğdayı), çiğ",
+   "usda_id": "USDA_SR:170688",
+   "usda_ad": "Bulgur, dry"
+  },
+  {
+   "bls_id": "BLS_4_0:B311000",
+   "bls_ad": "Buğday ekmeği/beyaz ekmek",
+   "usda_id": "USDA_SR:174924",
+   "usda_ad": "Bread, white, commercially prepared (includes soft bread crumbs)"
+  },
+  {
+   "bls_id": "BLS_4_0:C214200",
+   "bls_ad": "Buğday unu, tip 550",
+   "usda_id": "USDA_SR:168894",
+   "usda_ad": "Wheat flour, white, all-purpose, enriched, bleached"
+  },
+  {
+   "bls_id": "BLS_4_0:H702100",
+   "bls_ad": "Börülce, kuru",
+   "usda_id": "USDA_SR:173758",
+   "usda_ad": "Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H120100",
+   "bls_ad": "Ceviz",
+   "usda_id": "USDA_SR:170187",
+   "usda_ad": "Nuts, walnuts, english"
+  },
+  {
+   "bls_id": "BLS_4_0:G543100",
+   "bls_ad": "Dolmalık biber, kırmızı, çiğ",
+   "usda_id": "USDA_SR:170108",
+   "usda_ad": "Peppers, sweet, red, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G541100",
+   "bls_ad": "Dolmalık biber, yeşil, çiğ",
+   "usda_id": "USDA_SR:170427",
+   "usda_ad": "Peppers, sweet, green, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:R141100",
+   "bls_ad": "Domates ketçabı",
+   "usda_id": "USDA_SR:168556",
+   "usda_ad": "Catsup"
+  },
+  {
+   "bls_id": "BLS_4_0:R160000",
+   "bls_ad": "Domates salçası",
+   "usda_id": "USDA_SR:170459",
+   "usda_ad": "Tomato products, canned, paste, without salt added (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:G560900",
+   "bls_ad": "Domates, konserve",
+   "usda_id": "USDA_SR:170051",
+   "usda_ad": "Tomatoes, red, ripe, canned, packed in tomato juice"
+  },
+  {
+   "bls_id": "BLS_4_0:G561100",
+   "bls_ad": "Domates, çiğ",
+   "usda_id": "USDA_SR:170457",
+   "usda_ad": "Tomatoes, red, ripe, raw, year round average"
+  },
+  {
+   "bls_id": "BLS_4_0:F331100",
+   "bls_ad": "Dut, çiğ",
+   "usda_id": "USDA_SR:169913",
+   "usda_ad": "Mulberries, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F110600",
+   "bls_ad": "Elma suyu",
+   "usda_id": "USDA_SR:173933",
+   "usda_ad": "Apple juice, canned or bottled, unsweetened, without added ascorbic acid"
+  },
+  {
+   "bls_id": "BLS_4_0:F110100",
+   "bls_ad": "Elma, çiğ",
+   "usda_id": "USDA_SR:171688",
+   "usda_ad": "Apples, raw, with skin (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:G410100",
+   "bls_ad": "Enginar, çiğ",
+   "usda_id": "USDA_SR:169205",
+   "usda_ad": "Artichokes, (globe or french), raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F220400",
+   "bls_ad": "Erik, kurutulmuş",
+   "usda_id": "USDA_SR:168162",
+   "usda_ad": "Plums, dried (prunes), uncooked"
+  },
+  {
+   "bls_id": "BLS_4_0:F220100",
+   "bls_ad": "Erik, çiğ",
+   "usda_id": "USDA_SR:169949",
+   "usda_ad": "Plums, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:S112000",
+   "bls_ad": "Esmer şeker (kandis/ham şeker)",
+   "usda_id": "USDA_SR:168833",
+   "usda_ad": "Sugars, brown"
+  },
+  {
+   "bls_id": "BLS_4_0:H130100",
+   "bls_ad": "Fındık",
+   "usda_id": "USDA_SR:170581",
+   "usda_ad": "Nuts, hazelnuts or filberts"
+  },
+  {
+   "bls_id": "BLS_4_0:Q140000",
+   "bls_ad": "Fındık yağı",
+   "usda_id": "USDA_SR:171427",
+   "usda_ad": "Oil, hazelnut"
+  },
+  {
+   "bls_id": "BLS_4_0:H880200",
+   "bls_ad": "Fıstık ezmesi",
+   "usda_id": "USDA_SR:172470",
+   "usda_ad": "Peanut butter, smooth style, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:F604100",
+   "bls_ad": "Greyfurt, çiğ",
+   "usda_id": "USDA_SR:174673",
+   "usda_ad": "Grapefruit, raw, pink and red, all areas"
+  },
+  {
+   "bls_id": "BLS_4_0:G103100",
+   "bls_ad": "Göbek marul, çiğ",
+   "usda_id": "USDA_SR:169248",
+   "usda_ad": "Lettuce, iceberg (includes crisphead types), raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G620100",
+   "bls_ad": "Havuç, çiğ",
+   "usda_id": "USDA_SR:170393",
+   "usda_ad": "Carrots, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H960000",
+   "bls_ad": "Humus/nohut ezmesi",
+   "usda_id": "USDA_SR:174289",
+   "usda_ad": "Hummus, commercial"
+  },
+  {
+   "bls_id": "BLS_4_0:F504400",
+   "bls_ad": "Hurma, kurutulmuş",
+   "usda_id": "USDA_SR:171726",
+   "usda_ad": "Dates, deglet noor"
+  },
+  {
+   "bls_id": "BLS_4_0:G211100",
+   "bls_ad": "Ispanak, çiğ",
+   "usda_id": "USDA_SR:168462",
+   "usda_ad": "Spinach, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H310100",
+   "bls_ad": "Kabak çekirdeği",
+   "usda_id": "USDA_SR:170556",
+   "usda_ad": "Seeds, pumpkin and squash seed kernels, dried"
+  },
+  {
+   "bls_id": "BLS_4_0:G582100",
+   "bls_ad": "Kabak, çiğ",
+   "usda_id": "USDA_SR:169291",
+   "usda_ad": "Squash, summer, zucchini, includes skin, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:R258100",
+   "bls_ad": "Karabiber, kurutulmuş",
+   "usda_id": "USDA_SR:170931",
+   "usda_ad": "Spices, pepper, black"
+  },
+  {
+   "bls_id": "BLS_4_0:C322000",
+   "bls_ad": "Karabuğday, çiğ",
+   "usda_id": "USDA_SR:170286",
+   "usda_ad": "Buckwheat"
+  },
+  {
+   "bls_id": "BLS_4_0:G311100",
+   "bls_ad": "Karnabahar, çiğ",
+   "usda_id": "USDA_SR:169986",
+   "usda_ad": "Cauliflower, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F535100",
+   "bls_ad": "Karpuz, çiğ",
+   "usda_id": "USDA_SR:167765",
+   "usda_ad": "Watermelon, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F532100",
+   "bls_ad": "Kavun/Cantaloupe, çiğ",
+   "usda_id": "USDA_SR:169092",
+   "usda_ad": "Melons, cantaloupe, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F201400",
+   "bls_ad": "Kayısı, kurutulmuş",
+   "usda_id": "USDA_SR:173941",
+   "usda_ad": "Apricots, dried, sulfured, uncooked"
+  },
+  {
+   "bls_id": "BLS_4_0:F201100",
+   "bls_ad": "Kayısı, çiğ",
+   "usda_id": "USDA_SR:171697",
+   "usda_ad": "Apricots, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:M130300",
+   "bls_ad": "Kefir, en az %3,5 yağlı",
+   "usda_id": "USDA_SR:170874",
+   "usda_ad": "Milk, buttermilk, fluid, cultured, lowfat",
+   "not": "yoğunluk için; kefir yoğunluğu ayrana yakın"
+  },
+  {
+   "bls_id": "BLS_4_0:G660100",
+   "bls_ad": "Kereviz kökü, çiğ",
+   "usda_id": "USDA_SR:170400",
+   "usda_ad": "Celeriac, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H410100",
+   "bls_ad": "Keten tohumu",
+   "usda_id": "USDA_SR:169414",
+   "usda_ad": "Seeds, flaxseed"
+  },
+  {
+   "bls_id": "BLS_4_0:C118000",
+   "bls_ad": "Kinoa, beyaz, çiğ",
+   "usda_id": "USDA_SR:168874",
+   "usda_ad": "Quinoa, uncooked"
+  },
+  {
+   "bls_id": "BLS_4_0:F514100",
+   "bls_ad": "Kivi, çiğ",
+   "usda_id": "USDA_SR:168153",
+   "usda_ad": "Kiwifruit, green, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:N330000",
+   "bls_ad": "Kola, kafeinli",
+   "usda_id": "USDA_SR:174852",
+   "usda_ad": "Beverages, carbonated, cola, regular"
+  },
+  {
+   "bls_id": "BLS_4_0:H739400",
+   "bls_ad": "Kuru fasulye",
+   "usda_id": "USDA_SR:173745",
+   "usda_ad": "Beans, navy, mature seeds, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H740132",
+   "bls_ad": "Kuru fasulye, haşlanmış",
+   "usda_id": "USDA_SR:173746",
+   "usda_ad": "Beans, navy, mature seeds, cooked, boiled, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:F840100",
+   "bls_ad": "Kuru üzüm/sultaniye (üzüm, kurutulmuş)",
+   "usda_id": "USDA_SR:168165",
+   "usda_ad": "Raisins, dark, seedless (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:C119200",
+   "bls_ad": "Kuskus (durum buğdayı), çiğ",
+   "usda_id": "USDA_SR:169699",
+   "usda_ad": "Couscous, dry"
+  },
+  {
+   "bls_id": "BLS_4_0:K701100",
+   "bls_ad": "Kültür mantarı, çiğ",
+   "usda_id": "USDA_SR:169251",
+   "usda_ad": "Mushrooms, white, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G341100",
+   "bls_ad": "Kırmızı lahana, çiğ",
+   "usda_id": "USDA_SR:169977",
+   "usda_ad": "Cabbage, red, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H730000",
+   "bls_ad": "Kırmızı mercimek, kuru",
+   "usda_id": "USDA_SR:174284",
+   "usda_ad": "Lentils, pink or red, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H730032",
+   "bls_ad": "Kırmızı mercimek, kuru, haşlanmış",
+   "usda_id": "USDA_SR:172421",
+   "usda_ad": "Lentils, mature seeds, cooked, boiled, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:F601600",
+   "bls_ad": "Limon suyu",
+   "usda_id": "USDA_SR:167747",
+   "usda_ad": "Lemon juice, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F601100",
+   "bls_ad": "Limon, çiğ",
+   "usda_id": "USDA_SR:167746",
+   "usda_ad": "Lemons, raw, without peel"
+  },
+  {
+   "bls_id": "BLS_4_0:F606100",
+   "bls_ad": "Mandalina, çiğ",
+   "usda_id": "USDA_SR:169105",
+   "usda_ad": "Tangerines, (mandarin oranges), raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G250100",
+   "bls_ad": "Maydanoz yaprağı, çiğ",
+   "usda_id": "USDA_SR:170416",
+   "usda_ad": "Parsley, fresh"
+  },
+  {
+   "bls_id": "BLS_4_0:Q991000",
+   "bls_ad": "Mayonez (hazır ürün)",
+   "usda_id": "USDA_SR:171009",
+   "usda_ad": "Salad dressing, mayonnaise, regular"
+  },
+  {
+   "bls_id": "BLS_4_0:H770100",
+   "bls_ad": "Maş fasulyesi, kuru",
+   "usda_id": "USDA_SR:174256",
+   "usda_ad": "Mung beans, mature seeds, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H725100",
+   "bls_ad": "Mercimek, kuru",
+   "usda_id": "USDA_SR:172420",
+   "usda_ad": "Lentils, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H730132",
+   "bls_ad": "Mercimek, kuru, haşlanmış",
+   "usda_id": "USDA_SR:172421",
+   "usda_ad": "Lentils, mature seeds, cooked, boiled, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:T792100",
+   "bls_ad": "Midye, çiğ",
+   "usda_id": "USDA_SR:174216",
+   "usda_ad": "Mollusks, mussel, blue, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:M032100",
+   "bls_ad": "Mozzarella, en az %45 yağ KM'de",
+   "usda_id": "USDA_SR:170845",
+   "usda_ad": "Cheese, mozzarella, whole milk"
+  },
+  {
+   "bls_id": "BLS_4_0:F503100",
+   "bls_ad": "Muz, çiğ",
+   "usda_id": "USDA_SR:173944",
+   "usda_ad": "Bananas, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:C446000",
+   "bls_ad": "Mısır nişastası",
+   "usda_id": "USDA_SR:169698",
+   "usda_ad": "Cornstarch"
+  },
+  {
+   "bls_id": "BLS_4_0:C443000",
+   "bls_ad": "Mısır unu",
+   "usda_id": "USDA_SR:170290",
+   "usda_ad": "Corn flour, whole-grain, yellow"
+  },
+  {
+   "bls_id": "BLS_4_0:Q260000",
+   "bls_ad": "Mısır özü yağı",
+   "usda_id": "USDA_SR:171029",
+   "usda_ad": "Oil, corn, industrial and retail, all purpose salad or cooking"
+  },
+  {
+   "bls_id": "BLS_4_0:C341032",
+   "bls_ad": "Mısır, haşlanmış",
+   "usda_id": "USDA_SR:169999",
+   "usda_ad": "Corn, sweet, yellow, cooked, boiled, drained, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:G770400",
+   "bls_ad": "Nohut, kuru",
+   "usda_id": "USDA_SR:173756",
+   "usda_ad": "Chickpeas (garbanzo beans, bengal gram), mature seeds, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G770432",
+   "bls_ad": "Nohut, kuru, haşlanmış",
+   "usda_id": "USDA_SR:173757",
+   "usda_ad": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:G613100",
+   "bls_ad": "Pancar, çiğ",
+   "usda_id": "USDA_SR:169145",
+   "usda_ad": "Beets, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:M306400",
+   "bls_ad": "Parmesan peyniri, en az %30 yağ KM'de",
+   "usda_id": "USDA_SR:171247",
+   "usda_ad": "Cheese, parmesan, grated"
+  },
+  {
+   "bls_id": "BLS_4_0:K110132",
+   "bls_ad": "Patates, soyulmuş, haşlanmış",
+   "usda_id": "USDA_SR:170440",
+   "usda_ad": "Potatoes, boiled, cooked without skin, flesh, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:K110100",
+   "bls_ad": "Patates, soyulmuş, çiğ",
+   "usda_id": "USDA_SR:170026",
+   "usda_ad": "Potatoes, flesh and skin, raw",
+   "not": "USDA kabuklu patates; adet ağırlığı kabukla"
+  },
+  {
+   "bls_id": "BLS_4_0:G510100",
+   "bls_ad": "Patlıcan, çiğ",
+   "usda_id": "USDA_SR:169228",
+   "usda_ad": "Eggplant, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G230100",
+   "bls_ad": "Pazı, çiğ",
+   "usda_id": "USDA_SR:169991",
+   "usda_ad": "Chard, swiss, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:C453000",
+   "bls_ad": "Pirinç unu",
+   "usda_id": "USDA_SR:169714",
+   "usda_ad": "Rice flour, white, unenriched"
+  },
+  {
+   "bls_id": "BLS_4_0:C352000",
+   "bls_ad": "Pirinç, beyaz, cilalı, çiğ",
+   "usda_id": "USDA_SR:168877",
+   "usda_ad": "Rice, white, long-grain, regular, raw, enriched"
+  },
+  {
+   "bls_id": "BLS_4_0:C352032",
+   "bls_ad": "Pirinç, beyaz, haşlanmış",
+   "usda_id": "USDA_SR:168878",
+   "usda_ad": "Rice, white, long-grain, regular, enriched, cooked"
+  },
+  {
+   "bls_id": "BLS_4_0:F603100",
+   "bls_ad": "Portakal, çiğ",
+   "usda_id": "USDA_SR:169097",
+   "usda_ad": "Oranges, raw, all commercial varieties"
+  },
+  {
+   "bls_id": "BLS_4_0:G470100",
+   "bls_ad": "Pırasa, çiğ",
+   "usda_id": "USDA_SR:169246",
+   "usda_ad": "Leeks, (bulb and lower leaf-portion), raw"
+  },
+  {
+   "bls_id": "BLS_4_0:S132000",
+   "bls_ad": "Reçel, ekstra kalite",
+   "usda_id": "USDA_SR:169641",
+   "usda_ad": "Jams and preserves"
+  },
+  {
+   "bls_id": "BLS_4_0:G130100",
+   "bls_ad": "Roka, çiğ",
+   "usda_id": "USDA_SR:169387",
+   "usda_ad": "Arugula, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:Q683000",
+   "bls_ad": "Sade yağ",
+   "usda_id": "USDA_SR:173412",
+   "usda_ad": "Butter oil, anhydrous"
+  },
+  {
+   "bls_id": "BLS_4_0:G890702",
+   "bls_ad": "Salatalık turşusu, laktik asit fermente, süzülmüş",
+   "usda_id": "USDA_SR:168558",
+   "usda_ad": "Pickles, cucumber, dill or kosher dill"
+  },
+  {
+   "bls_id": "BLS_4_0:G520100",
+   "bls_ad": "Salatalık, çiğ",
+   "usda_id": "USDA_SR:168409",
+   "usda_ad": "Cucumber, with peel, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G220100",
+   "bls_ad": "Sap kereviz, çiğ",
+   "usda_id": "USDA_SR:169988",
+   "usda_ad": "Celery, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G490100",
+   "bls_ad": "Sarımsak, çiğ",
+   "usda_id": "USDA_SR:169230",
+   "usda_ad": "Garlic, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G460100",
+   "bls_ad": "Semizotu, çiğ",
+   "usda_id": "USDA_SR:169274",
+   "usda_ad": "Purslane, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:C219300",
+   "bls_ad": "Sert buğday irmiği",
+   "usda_id": "USDA_SR:169715",
+   "usda_ad": "Semolina, enriched"
+  },
+  {
+   "bls_id": "BLS_4_0:H520800",
+   "bls_ad": "Siyah zeytin, salamura, süzülmüş",
+   "usda_id": "USDA_SR:169094",
+   "usda_ad": "Olives, ripe, canned (small-extra large)"
+  },
+  {
+   "bls_id": "BLS_4_0:N630000",
+   "bls_ad": "Siyah çay, demlenmiş",
+   "usda_id": "USDA_SR:173227",
+   "usda_ad": "Beverages, tea, black, brewed, prepared with tap water"
+  },
+  {
+   "bls_id": "BLS_4_0:R111000",
+   "bls_ad": "Sofra tuzu",
+   "usda_id": "USDA_SR:173468",
+   "usda_ad": "Salt, table"
+  },
+  {
+   "bls_id": "BLS_4_0:T410100",
+   "bls_ad": "Somon, çiğ",
+   "usda_id": "USDA_SR:175167",
+   "usda_ad": "Fish, salmon, Atlantic, farmed, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:R143000",
+   "bls_ad": "Soya sosu",
+   "usda_id": "USDA_SR:174277",
+   "usda_ad": "Soy sauce made from soy and wheat (shoyu)"
+  },
+  {
+   "bls_id": "BLS_4_0:G480100",
+   "bls_ad": "Soğan, çiğ",
+   "usda_id": "USDA_SR:170000",
+   "usda_ad": "Onions, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:H420100",
+   "bls_ad": "Susam",
+   "usda_id": "USDA_SR:170150",
+   "usda_ad": "Seeds, sesame seeds, whole, dried"
+  },
+  {
+   "bls_id": "BLS_4_0:M113200",
+   "bls_ad": "Süt, az yağlı, %1,5 yağlı, UHT",
+   "usda_id": "USDA_SR:171267",
+   "usda_ad": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+  },
+  {
+   "bls_id": "BLS_4_0:M1A5200",
+   "bls_ad": "Süt, az yağlı, %1,5 yağlı, laktozsuz, UHT",
+   "usda_id": "USDA_SR:171267",
+   "usda_ad": "Milk, reduced fat, fluid, 2% milkfat, with added vitamin A and vitamin D"
+  },
+  {
+   "bls_id": "BLS_4_0:M113100",
+   "bls_ad": "Süt, yağsız, en fazla %0,5 yağlı, UHT",
+   "usda_id": "USDA_SR:171269",
+   "usda_ad": "Milk, nonfat, fluid, with added vitamin A and vitamin D (fat free or skim)"
+  },
+  {
+   "bls_id": "BLS_4_0:B111000",
+   "bls_ad": "Tam buğday ekmeği",
+   "usda_id": "USDA_SR:172688",
+   "usda_ad": "Bread, whole-wheat, commercially prepared"
+  },
+  {
+   "bls_id": "BLS_4_0:E510000",
+   "bls_ad": "Tam buğday unlu yumurtasız makarna, çiğ",
+   "usda_id": "USDA_SR:169738",
+   "usda_ad": "Pasta, whole-wheat, dry (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:C211000",
+   "bls_ad": "Tam buğday unu",
+   "usda_id": "USDA_SR:168893",
+   "usda_ad": "Wheat flour, whole-grain (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:M113300",
+   "bls_ad": "Tam yağlı süt, %3,5 yağlı, UHT",
+   "usda_id": "USDA_SR:171265",
+   "usda_ad": "Milk, whole, 3.25% milkfat, with added vitamin D"
+  },
+  {
+   "bls_id": "BLS_4_0:K420100",
+   "bls_ad": "Tatlı patates, çiğ",
+   "usda_id": "USDA_SR:168482",
+   "usda_ad": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)"
+  },
+  {
+   "bls_id": "BLS_4_0:V4A5100",
+   "bls_ad": "Tavuk but, derili, çiğ",
+   "usda_id": "USDA_SR:172385",
+   "usda_ad": "Chicken, broilers or fryers, thigh, meat and skin, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:V417100",
+   "bls_ad": "Tavuk kanat, derili, çiğ",
+   "usda_id": "USDA_SR:172390",
+   "usda_ad": "Chicken, broilers or fryers, wing, meat and skin, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:E113100",
+   "bls_ad": "Tavuk yumurtası akı, çiğ",
+   "usda_id": "USDA_SR:172183",
+   "usda_ad": "Egg, white, raw, fresh"
+  },
+  {
+   "bls_id": "BLS_4_0:E112100",
+   "bls_ad": "Tavuk yumurtası sarısı, çiğ",
+   "usda_id": "USDA_SR:172184",
+   "usda_ad": "Egg, yolk, raw, fresh"
+  },
+  {
+   "bls_id": "BLS_4_0:E111132",
+   "bls_ad": "Tavuk yumurtası, haşlanmış",
+   "usda_id": "USDA_SR:173424",
+   "usda_ad": "Egg, whole, cooked, hard-boiled"
+  },
+  {
+   "bls_id": "BLS_4_0:E111100",
+   "bls_ad": "Tavuk yumurtası, çiğ",
+   "usda_id": "USDA_SR:171287",
+   "usda_ad": "Egg, whole, raw, fresh"
+  },
+  {
+   "bls_id": "BLS_4_0:G482100",
+   "bls_ad": "Taze soğan, çiğ",
+   "usda_id": "USDA_SR:170005",
+   "usda_ad": "Onions, spring or scallions (includes tops and bulb), raw"
+  },
+  {
+   "bls_id": "BLS_4_0:G280100",
+   "bls_ad": "Tere, çiğ",
+   "usda_id": "USDA_SR:168407",
+   "usda_ad": "Cress, garden, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:Q611000",
+   "bls_ad": "Tereyağı, hafif ekşitilmiş",
+   "usda_id": "USDA_SR:173430",
+   "usda_ad": "Butter, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:G680100",
+   "bls_ad": "Turp, çiğ",
+   "usda_id": "USDA_SR:169276",
+   "usda_ad": "Radishes, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:T107100",
+   "bls_ad": "Uskumru, çiğ",
+   "usda_id": "USDA_SR:175119",
+   "usda_ad": "Fish, mackerel, Atlantic, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:M884000",
+   "bls_ad": "Yağsız süt tozu",
+   "usda_id": "USDA_SR:170877",
+   "usda_ad": "Milk, dry, nonfat, regular, without added vitamin A and vitamin D"
+  },
+  {
+   "bls_id": "BLS_4_0:H110600",
+   "bls_ad": "Yer fıstığı, kavrulmuş",
+   "usda_id": "USDA_SR:173806",
+   "usda_ad": "Peanuts, all types, dry-roasted, without salt"
+  },
+  {
+   "bls_id": "BLS_4_0:H510802",
+   "bls_ad": "Yeşil zeytin, salamura, süzülmüş",
+   "usda_id": "USDA_SR:169096",
+   "usda_ad": "Olives, pickled, canned or bottled, green"
+  },
+  {
+   "bls_id": "BLS_4_0:M141200",
+   "bls_ad": "Yoğurt, az yağlı, %1,5-%1,8 yağlı",
+   "usda_id": "USDA_SR:170886",
+   "usda_ad": "Yogurt, plain, low fat"
+  },
+  {
+   "bls_id": "BLS_4_0:B231000",
+   "bls_ad": "Yulaf ekmeği",
+   "usda_id": "USDA_SR:172678",
+   "usda_ad": "Bread, oatmeal"
+  },
+  {
+   "bls_id": "BLS_4_0:E432000",
+   "bls_ad": "Yumurtalı makarna, çiğ",
+   "usda_id": "USDA_SR:169731",
+   "usda_ad": "Noodles, egg, dry, enriched"
+  },
+  {
+   "bls_id": "BLS_4_0:E401032",
+   "bls_ad": "Yumurtasız makarna, haşlanmış",
+   "usda_id": "USDA_SR:169737",
+   "usda_ad": "Pasta, cooked, enriched, without added salt"
+  },
+  {
+   "bls_id": "BLS_4_0:E401000",
+   "bls_ad": "Yumurtasız makarna, çiğ",
+   "usda_id": "USDA_SR:169736",
+   "usda_ad": "Pasta, dry, enriched"
+  },
+  {
+   "bls_id": "BLS_4_0:Q120000",
+   "bls_ad": "Zeytinyağı",
+   "usda_id": "USDA_SR:171413",
+   "usda_ad": "Oil, olive, salad or cooking"
+  },
+  {
+   "bls_id": "BLS_4_0:B221000",
+   "bls_ad": "Çavdar ekmeği",
+   "usda_id": "USDA_SR:172684",
+   "usda_ad": "Bread, rye"
+  },
+  {
+   "bls_id": "BLS_4_0:F301100",
+   "bls_ad": "Çilek, çiğ",
+   "usda_id": "USDA_SR:167762",
+   "usda_ad": "Strawberries, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:S121000",
+   "bls_ad": "Çiçek balı",
+   "usda_id": "USDA_SR:169640",
+   "usda_ad": "Honey"
+  },
+  {
+   "bls_id": "BLS_4_0:M173800",
+   "bls_ad": "Çırpma kreması, en az %30 yağlı",
+   "usda_id": "USDA_SR:170859",
+   "usda_ad": "Cream, fluid, heavy whipping"
+  },
+  {
+   "bls_id": "BLS_4_0:R122000",
+   "bls_ad": "Üzüm sirkesi",
+   "usda_id": "USDA_SR:172237",
+   "usda_ad": "Vinegar, distilled"
+  },
+  {
+   "bls_id": "BLS_4_0:F310100",
+   "bls_ad": "Üzüm, çiğ",
+   "usda_id": "USDA_SR:174683",
+   "usda_ad": "Grapes, red or green (European type, such as Thompson seedless), raw"
+  },
+  {
+   "bls_id": "BLS_4_0:F505400",
+   "bls_ad": "İncir, kurutulmuş",
+   "usda_id": "USDA_SR:174665",
+   "usda_ad": "Figs, dried, uncooked"
+  },
+  {
+   "bls_id": "BLS_4_0:F505100",
+   "bls_ad": "İncir, çiğ",
+   "usda_id": "USDA_SR:173021",
+   "usda_ad": "Figs, raw"
+  },
+  {
+   "bls_id": "BLS_4_0:M052000",
+   "bls_ad": "İnek sütü salamura peynir, en az %45 yağ KM'de",
+   "usda_id": "USDA_SR:173420",
+   "usda_ad": "Cheese, feta",
+   "not": "beyaz peynir için feta yoğunluğu"
+  },
+  {
+   "bls_id": "BLS_4_0:N110000",
+   "bls_ad": "İçme suyu",
+   "usda_id": "USDA_SR:173647",
+   "usda_ad": "Beverages, water, tap, drinking"
+  },
+  {
+   "bls_id": "BLS_4_0:F203100",
+   "bls_ad": "Şeftali, çiğ",
+   "usda_id": "USDA_SR:169928",
+   "usda_ad": "Peaches, yellow, raw"
+  }
+ ]
+}
