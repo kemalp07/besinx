@@ -413,7 +413,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 106.5,
+        "cig_g": 151.8,
         "pismis_g": 175.0,
         "pismis_kaynak": "ogu_yemek_2019 (Komposto/Hoşaf 150-200 g)"
       },
@@ -421,7 +421,7 @@
         {
           "besin_id": "BLS_4_0:N110000",
           "ad": "İçme suyu",
-          "g_porsiyon": 35.0,
+          "g_porsiyon": 70.0,
           "sinif": "sivi",
           "aralik": [
             0.1,
@@ -441,7 +441,7 @@
         {
           "besin_id": "BLS_4_0:C111000",
           "ad": "Buğday, tam tane, çiğ",
-          "g_porsiyon": 10.0,
+          "g_porsiyon": 8.8,
           "sinif": "tahil",
           "aralik": [
             5.0,
@@ -451,7 +451,7 @@
         {
           "besin_id": "BLS_4_0:C446000",
           "ad": "Mısır nişastası",
-          "g_porsiyon": 4.8,
+          "g_porsiyon": 5.6,
           "sinif": "un",
           "aralik": [
             2.5,
@@ -459,9 +459,19 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F505400",
+          "ad": "İncir, kurutulmuş",
+          "g_porsiyon": 5.5,
+          "sinif": "meyve",
+          "aralik": [
+            4.0,
+            8.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:F201400",
           "ad": "Kayısı, kurutulmuş",
-          "g_porsiyon": 4.0,
+          "g_porsiyon": 5.0,
           "sinif": "meyve",
           "aralik": [
             2.5,
@@ -469,29 +479,9 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:H739400",
-          "ad": "Kuru fasulye",
-          "g_porsiyon": 4.0,
-          "sinif": "baklagil",
-          "aralik": [
-            3.0,
-            6.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:G770400",
-          "ad": "Nohut, kuru",
-          "g_porsiyon": 4.0,
-          "sinif": "baklagil",
-          "aralik": [
-            3.0,
-            6.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:F840100",
           "ad": "Kuru üzüm/sultaniye (üzüm, kurutulmuş)",
-          "g_porsiyon": 3.2,
+          "g_porsiyon": 4.0,
           "sinif": "meyve",
           "aralik": [
             2.5,
@@ -499,19 +489,9 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:F840300",
-          "ad": "Kuş üzümü (kurutulmuş üzüm)",
-          "g_porsiyon": 2.0,
-          "sinif": "meyve",
-          "aralik": [
-            1.0,
-            3.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:H120100",
           "ad": "Ceviz",
-          "g_porsiyon": 2.0,
+          "g_porsiyon": 4.0,
           "sinif": "kuruyemis",
           "aralik": [
             2.0,
@@ -521,7 +501,7 @@
         {
           "besin_id": "BLS_4_0:H130100",
           "ad": "Fındık",
-          "g_porsiyon": 2.0,
+          "g_porsiyon": 4.0,
           "sinif": "kuruyemis",
           "aralik": [
             2.0,
@@ -529,9 +509,39 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:H739400",
+          "ad": "Kuru fasulye",
+          "g_porsiyon": 3.5,
+          "sinif": "baklagil",
+          "aralik": [
+            3.0,
+            6.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G770400",
+          "ad": "Nohut, kuru",
+          "g_porsiyon": 3.5,
+          "sinif": "baklagil",
+          "aralik": [
+            3.0,
+            6.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F840300",
+          "ad": "Kuş üzümü (kurutulmuş üzüm)",
+          "g_porsiyon": 2.5,
+          "sinif": "meyve",
+          "aralik": [
+            1.0,
+            3.0
+          ]
+        },
+        {
           "besin_id": "USDA_SR:171320",
           "ad": "Baharat, tarçın, öğütülmüş",
-          "g_porsiyon": 0.5,
+          "g_porsiyon": 0.4,
           "sinif": "baharat",
           "aralik": [
             0.1,
@@ -549,35 +559,23 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Nar, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
+          "ad": "Kivi, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Badem, tatlı",
           "kac_kaynakta": 1
         },
         {
-          "ad": "FISTIK İÇİ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "İNCİR (KURU)",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "İNCİR KURU",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "KİVİ",
+          "ad": "Antep fıstığı",
           "kac_kaynakta": 1
         },
         {
           "ad": "Kuru Fasulye Nohut Aşurelik Buğday Kuru Meyve Fındık veya Ceviz İçi Şeker Nişasta Tarçın",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "NAR",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "ÜZÜM (KURU)",
           "kac_kaynakta": 1
         }
       ],
@@ -610,7 +608,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 299.2,
+        "cig_g": 309.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -696,6 +694,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G710100",
+          "ad": "Yeşil fasulye, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G480100",
           "ad": "Soğan, çiğ",
           "g_porsiyon": 7.5,
@@ -742,19 +750,11 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Yeşil fasulye, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Yeşil fasulye, dondurulmuş",
           "kac_kaynakta": 1
         },
         {
           "ad": "Bezelye, dondurulmuş",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "TAZE FASAULYE",
           "kac_kaynakta": 1
         }
       ],
@@ -767,7 +767,7 @@
       "ad": "Baklava",
       "kategori": "02",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -862,6 +862,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)"
       ]
     },
@@ -1460,8 +1461,8 @@
           ]
         },
         {
-          "besin_id": "",
-          "ad": "SİYAH ZEYTİN",
+          "besin_id": "BLS_4_0:H520800",
+          "ad": "Siyah zeytin, salamura, süzülmüş",
           "g_porsiyon": 5.0,
           "sinif": "diger",
           "aralik": [
@@ -1493,7 +1494,6 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: SİYAH ZEYTİN",
         "adet→g çevrimi yok (eşlenmemiş): DOMATES, LİMON"
       ]
     },
@@ -1847,11 +1847,7 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "ET SUYU DANA",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Baharat, kırmızı toz biber",
+          "ad": "Et suyu bulyon, et suyu, çorba, küp bulyon, toz",
           "kac_kaynakta": 1
         },
         {
@@ -2306,7 +2302,7 @@
       "ad": "Et döner",
       "kategori": "13",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -2441,6 +2437,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: ET DÖNER (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: ET DÖNER"
       ]
     },
@@ -2908,7 +2905,7 @@
           "sinif": "baharat",
           "aralik": [
             0.1,
-            1.0
+            1.5
           ]
         },
         {
@@ -3174,14 +3171,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "DEFNE YAPRAĞI",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Sigtr Eti",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Baharat, kırmızı toz biber",
           "kac_kaynakta": 1
         },
@@ -3221,7 +3210,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 370.0,
+        "cig_g": 330.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -3254,16 +3243,6 @@
           "aralik": [
             50.0,
             50.0
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "Slglr eti",
-          "g_porsiyon": 40.0,
-          "sinif": "diger",
-          "aralik": [
-            40.0,
-            40.0
           ]
         },
         {
@@ -3349,8 +3328,7 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: Slglr eti"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -3461,14 +3439,6 @@
         },
         {
           "ad": "Havuç, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "DEFNE YAPRAĞI",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Sigrr Eti",
           "kac_kaynakta": 1
         },
         {
@@ -3597,10 +3567,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Slglr Eti",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Baharat, kırmızı toz biber",
           "kac_kaynakta": 1
         }
@@ -3634,7 +3600,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 353.5,
+        "cig_g": 366.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -3642,7 +3608,7 @@
         {
           "besin_id": "BLS_4_0:U482100",
           "ad": "Dana but, çiğ",
-          "g_porsiyon": 62.5,
+          "g_porsiyon": 75.0,
           "sinif": "kirmizi_et",
           "aralik": [
             50.0,
@@ -3752,10 +3718,6 @@
       ],
       "opsiyonel": [
         {
-          "ad": "DANA ETİ (KEMİKSİ-ÇİĞ)",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "TÜRLÜ (DONDURULMUŞ)",
           "kac_kaynakta": 1
         },
@@ -3765,7 +3727,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "1/3 kaynak hazır ürün kullanıyor (TÜRLÜ (DONDURULMUŞ)); değer sıfırdan tarif veren kaynaklardan"
       ]
     },
     {
@@ -4382,7 +4345,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 201.8,
+        "cig_g": 227.8,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
       },
@@ -4390,17 +4353,17 @@
         {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
-          "g_porsiyon": 135.0,
+          "g_porsiyon": 160.0,
           "sinif": "sut_urunu",
           "aralik": [
             110.0,
-            160.0
+            200.0
           ]
         },
         {
           "besin_id": "BLS_4_0:S111000",
           "ad": "Beyaz şeker (rafine şeker)",
-          "g_porsiyon": 40.8,
+          "g_porsiyon": 40.4,
           "sinif": "seker",
           "aralik": [
             21.0,
@@ -4408,19 +4371,9 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:C446000",
-          "ad": "Mısır nişastası",
-          "g_porsiyon": 10.0,
-          "sinif": "un",
-          "aralik": [
-            5.0,
-            10.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 10.0,
+          "g_porsiyon": 12.9,
           "sinif": "yumurta",
           "aralik": [
             5.0,
@@ -4428,9 +4381,19 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:C446000",
+          "ad": "Mısır nişastası",
+          "g_porsiyon": 8.0,
+          "sinif": "un",
+          "aralik": [
+            5.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:C352000",
           "ad": "Pirinç, beyaz, cilalı, çiğ",
-          "g_porsiyon": 6.0,
+          "g_porsiyon": 6.5,
           "sinif": "tahil",
           "aralik": [
             5.0,
@@ -4440,13 +4403,17 @@
       ],
       "opsiyonel": [
         {
+          "ad": "Tavuk yumurtası sarısı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Baharat, tarçın, öğütülmüş",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): VANİLYA TOZ, YUMURTA SARISI"
+        "adet→g çevrimi yok (eşlenmemiş): VANİLYA TOZ"
       ]
     },
     {
@@ -5616,7 +5583,7 @@
       "ad": "Kakaolu puding",
       "kategori": "11",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -5701,6 +5668,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: KAKAOLU PUDİNG (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: KAKAOLU PUDİNG"
       ]
     },
@@ -5817,6 +5785,10 @@
       ],
       "opsiyonel": [
         {
+          "ad": "Tavuk yumurtası sarısı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Antep fıstığı, yağsız kavrulmuş",
           "kac_kaynakta": 1
         },
@@ -5831,7 +5803,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): KARBONAT, YUMURTA SARISI"
+        "adet→g çevrimi yok (eşlenmemiş): KARBONAT"
       ]
     },
     {
@@ -6011,7 +5983,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 312.5,
+        "cig_g": 365.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -6063,6 +6035,18 @@
           "kizartma_tipi": "diger"
         },
         {
+          "besin_id": "BLS_4_0:G620100",
+          "ad": "Havuç, çiğ",
+          "g_porsiyon": 52.5,
+          "sinif": "sebze",
+          "aralik": [
+            30.0,
+            75.0
+          ],
+          "kizartilan": true,
+          "kizartma_tipi": "diger"
+        },
+        {
           "besin_id": "BLS_4_0:K110100",
           "ad": "Patates, soyulmuş, çiğ",
           "g_porsiyon": 50.0,
@@ -6093,11 +6077,11 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Sarımsak, çiğ",
+          "ad": "Karnabahar, dondurulmuş",
           "kac_kaynakta": 1
         },
         {
-          "ad": "Havuç, çiğ",
+          "ad": "Sarımsak, çiğ",
           "kac_kaynakta": 1
         },
         {
@@ -6106,10 +6090,6 @@
         },
         {
           "ad": "Yoğurt, süzme, sade, tam yağlı sütlü",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "KARNIBAHAR (DONDURULMUŞ)",
           "kac_kaynakta": 1
         },
         {
@@ -6293,7 +6273,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 240.0,
+        "cig_g": 120.0,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -6301,21 +6281,11 @@
         {
           "besin_id": "BLS_4_0:G880602",
           "ad": "Karışık turşu, süzülmüş",
-          "g_porsiyon": 150.0,
-          "sinif": "sebze",
-          "aralik": [
-            150.0,
-            150.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:G890702",
-          "ad": "Salatalık turşusu, laktik asit fermente, süzülmüş",
-          "g_porsiyon": 90.0,
+          "g_porsiyon": 120.0,
           "sinif": "sebze",
           "aralik": [
             90.0,
-            90.0
+            150.0
           ]
         }
       ],
@@ -6445,7 +6415,7 @@
       "ad": "Kemalpaşa tatlısı",
       "kategori": "12",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -6530,6 +6500,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: KEMALPAŞA TATLISI, KEMALPAŞA HAZIR (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: KEMALPAŞA TATLISI",
         "eşlenmemiş malzeme: KEMALPAŞA HAZIR"
       ]
@@ -6539,7 +6510,7 @@
       "ad": "Keşkül",
       "kategori": "11",
       "varyant": "kurum",
-      "durum": "hazir",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 4,
@@ -6605,6 +6576,10 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Tavuk yumurtası sarısı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Fındık",
           "kac_kaynakta": 1
         },
@@ -6627,7 +6602,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): YUMURTA SARISI"
+        "ana ürün verisi yok: KEŞKÜL, KEŞKÜL HAZIR (2/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
       ]
     },
     {
@@ -6693,7 +6668,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 182.8,
+        "cig_g": 177.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -6711,21 +6686,11 @@
         {
           "besin_id": "BLS_4_0:S570000",
           "ad": "Bitter çikolata",
-          "g_porsiyon": 26.8,
+          "g_porsiyon": 31.8,
           "sinif": "seker",
           "aralik": [
-            20.5,
+            30.5,
             33.0
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "TOZ KAKAO",
-          "g_porsiyon": 10.0,
-          "sinif": "diger",
-          "aralik": [
-            10.0,
-            10.0
           ]
         },
         {
@@ -6762,7 +6727,6 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: TOZ KAKAO",
         "eşlenmemiş malzeme: PRALİN"
       ]
     },
@@ -6886,7 +6850,7 @@
       "ad": "Kremalı tavuk çorbası",
       "kategori": "01",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -6991,6 +6955,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: KREMALI TAVUK ÇORBA (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: KREMALI TAVUK ÇORBA"
       ]
     },
@@ -7854,8 +7819,8 @@
       },
       "malzemeler": [
         {
-          "besin_id": "BLS_4_0:U482100",
-          "ad": "Dana but, çiğ",
+          "besin_id": "USDA_SR:174036",
+          "ad": "Dana kıyma, %20 yağlı, çiğ",
           "g_porsiyon": 50.0,
           "sinif": "kirmizi_et",
           "aralik": [
@@ -7915,10 +7880,6 @@
         },
         {
           "ad": "Acı biber, yeşil, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Kemiksiz dana eti(kıyma)",
           "kac_kaynakta": 1
         },
         {
@@ -8082,7 +8043,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 322.3,
+        "cig_g": 297.3,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -8115,16 +8076,6 @@
           "aralik": [
             50.0,
             50.0
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "Kemiksiz sigir eti (kiyma)",
-          "g_porsiyon": 25.0,
-          "sinif": "diger",
-          "aralik": [
-            25.0,
-            25.0
           ]
         },
         {
@@ -8190,8 +8141,7 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: Kemiksiz sigir eti (kiyma)"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -8199,7 +8149,7 @@
       "ad": "Lokma tatlısı",
       "kategori": "12",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "kizartma",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -8316,6 +8266,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: LOKMA TATLISI (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: LOKMA TATLISI"
       ]
     },
@@ -8630,7 +8581,7 @@
       "ad": "Mantı",
       "kategori": "08",
       "varyant": "kurum",
-      "durum": "hazir",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 3,
@@ -8729,7 +8680,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: MANTI (DONDURULMUŞ), MANTI ETLİ HAZIR, Mantı (hazır) (3/3 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
       ]
     },
     {
@@ -9225,7 +9177,7 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "ZEYTİN SİYAH",
+          "ad": "Siyah zeytin, salamura, süzülmüş",
           "kac_kaynakta": 1
         }
       ],
@@ -9381,7 +9333,7 @@
       "ad": "Meyve suyu",
       "kategori": "14",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -9426,6 +9378,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: Meyve (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: Meyve"
       ]
     },
@@ -9918,20 +9871,20 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:Q120000",
-          "ad": "Zeytinyağı",
-          "g_porsiyon": 15.0,
-          "sinif": "yag",
-          "aralik": [
-            4.0,
-            20.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:G480100",
           "ad": "Soğan, çiğ",
           "g_porsiyon": 10.0,
           "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:H510802",
+          "ad": "Yeşil zeytin, salamura, süzülmüş",
+          "g_porsiyon": 10.0,
+          "sinif": "diger",
           "aralik": [
             10.0,
             10.0
@@ -9944,6 +9897,16 @@
           "sinif": "sebze",
           "aralik": [
             3.0,
+            15.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q120000",
+          "ad": "Zeytinyağı",
+          "g_porsiyon": 5.0,
+          "sinif": "yag",
+          "aralik": [
+            4.0,
             15.0
           ]
         },
@@ -9979,6 +9942,10 @@
         },
         {
           "ad": "Domates, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
+          "ad": "Siyah zeytin, salamura, süzülmüş",
           "kac_kaynakta": 1
         }
       ],
@@ -10761,29 +10728,19 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 387.2,
+        "cig_g": 267.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
       "malzemeler": [
         {
-          "besin_id": "",
-          "ad": "PİLİÇ BİFTEK",
-          "g_porsiyon": 130.0,
-          "sinif": "diger",
-          "aralik": [
-            130.0,
-            130.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:V4A6100",
-          "ad": "Tavuk göğsü, derisiz, çiğ",
-          "g_porsiyon": 110.0,
+          "besin_id": "BLS_4_0:V413000",
+          "ad": "Tavuk eti, derisiz, çiğ",
+          "g_porsiyon": 120.0,
           "sinif": "tavuk",
           "aralik": [
             110.0,
-            110.0
+            130.0
           ]
         },
         {
@@ -10899,8 +10856,7 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: PİLİÇ BİFTEK"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -11013,7 +10969,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 113.5,
+        "cig_g": 117.0,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -11049,16 +11005,6 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:Q120000",
-          "ad": "Zeytinyağı",
-          "g_porsiyon": 12.5,
-          "sinif": "yag",
-          "aralik": [
-            7.0,
-            15.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:G480100",
           "ad": "Soğan, çiğ",
           "g_porsiyon": 10.0,
@@ -11069,10 +11015,30 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:H510802",
+          "ad": "Yeşil zeytin, salamura, süzülmüş",
+          "g_porsiyon": 10.0,
+          "sinif": "diger",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G553100",
           "ad": "Acı biber, yeşil, çiğ",
           "g_porsiyon": 7.5,
           "sinif": "sebze",
+          "aralik": [
+            5.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q120000",
+          "ad": "Zeytinyağı",
+          "g_porsiyon": 6.0,
+          "sinif": "yag",
           "aralik": [
             5.0,
             10.0
@@ -11276,7 +11242,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 315.8,
+        "cig_g": 293.3,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
@@ -11292,16 +11258,6 @@
           ]
         },
         {
-          "besin_id": "",
-          "ad": "DANA KIYMA",
-          "g_porsiyon": 40.0,
-          "sinif": "diger",
-          "aralik": [
-            40.0,
-            40.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:M141200",
           "ad": "Yoğurt, az yağlı, %1,5-%1,8 yağlı",
           "g_porsiyon": 30.0,
@@ -11309,6 +11265,16 @@
           "aralik": [
             30.0,
             30.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:U452100",
+          "ad": "Dana döş, çiğ",
+          "g_porsiyon": 22.5,
+          "sinif": "kirmizi_et",
+          "aralik": [
+            5.0,
+            40.0
           ]
         },
         {
@@ -11362,16 +11328,6 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:U452100",
-          "ad": "Dana döş, çiğ",
-          "g_porsiyon": 5.0,
-          "sinif": "kirmizi_et",
-          "aralik": [
-            5.0,
-            5.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
           "g_porsiyon": 4.0,
@@ -11415,7 +11371,6 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: DANA KIYMA",
         "adet→g çevrimi yok (eşlenmemiş): LİMON"
       ]
     },
@@ -11424,7 +11379,7 @@
       "ad": "Sakızlı muhallebi",
       "kategori": "11",
       "varyant": "kurum",
-      "durum": "zayif",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 2,
@@ -11499,6 +11454,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: SAKIZLI MUHALLEBİ (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: SAKIZLI MUHALLEBİ"
       ]
     },
@@ -11787,7 +11743,7 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "LAHANA",
+          "ad": "Lahana, çiğ",
           "kac_kaynakta": 1
         },
         {
@@ -11829,7 +11785,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 373.5,
+        "cig_g": 286.6,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -11837,21 +11793,11 @@
         {
           "besin_id": "BLS_4_0:U482100",
           "ad": "Dana but, çiğ",
-          "g_porsiyon": 110.0,
+          "g_porsiyon": 105.0,
           "sinif": "kirmizi_et",
           "aralik": [
-            110.0,
-            110.0
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "DANA ETİ(KEMİKSİZ)",
-          "g_porsiyon": 100.0,
-          "sinif": "diger",
-          "aralik": [
             100.0,
-            100.0
+            110.0
           ]
         },
         {
@@ -11867,7 +11813,7 @@
         {
           "besin_id": "BLS_4_0:K110100",
           "ad": "Patates, soyulmuş, çiğ",
-          "g_porsiyon": 25.0,
+          "g_porsiyon": 42.5,
           "sinif": "sebze",
           "aralik": [
             25.0,
@@ -11957,7 +11903,7 @@
         {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 2.5,
+          "g_porsiyon": 2.9,
           "sinif": "yumurta",
           "aralik": [
             2.5,
@@ -11967,7 +11913,7 @@
         {
           "besin_id": "BLS_4_0:R258100",
           "ad": "Karabiber, kurutulmuş",
-          "g_porsiyon": 0.5,
+          "g_porsiyon": 0.8,
           "sinif": "baharat",
           "aralik": [
             0.5,
@@ -11997,8 +11943,7 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: DANA ETİ(KEMİKSİZ)"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -12194,10 +12139,6 @@
         {
           "ad": "Peynir altı suyu, tatlı, kurutulmuş",
           "kac_kaynakta": 1
-        },
-        {
-          "ad": "Çökelek",
-          "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
@@ -12337,7 +12278,7 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "DANA KIYMA",
+          "ad": "Dana kıyma, %20 yağlı, çiğ",
           "kac_kaynakta": 1
         }
       ],
@@ -12447,7 +12388,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "1/4 kaynak hazır ürün kullanıyor (SUPANGLE TOZU); değer sıfırdan tarif veren kaynaklardan"
       ]
     },
     {
@@ -12532,13 +12474,16 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Tavuk yumurtası sarısı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Baharat, tarçın, öğütülmüş",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): YUMURTA SARISI"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -12951,7 +12896,7 @@
       "ad": "Tarhana çorbası",
       "kategori": "01",
       "varyant": "kurum",
-      "durum": "hazir",
+      "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
       "kaynak_sayisi": 4,
@@ -13064,7 +13009,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "ana ürün verisi yok: TARHANA, TARHANA ÇORBA, TARHANA HAZIR (4/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
       ]
     },
     {
@@ -13842,11 +13788,11 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Yoğurt, az yağlı, %1,5-%1,8 yağlı",
+          "ad": "Yoğurt (koyu kıvamlı), en az %10 yağlı",
           "kac_kaynakta": 1
         },
         {
-          "ad": "YOĞURT(SÜZME)",
+          "ad": "Yoğurt, az yağlı, %1,5-%1,8 yağlı",
           "kac_kaynakta": 1
         },
         {
@@ -13880,7 +13826,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 148.6,
+        "cig_g": 148.3,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
@@ -13948,11 +13894,11 @@
         {
           "besin_id": "BLS_4_0:R258100",
           "ad": "Karabiber, kurutulmuş",
-          "g_porsiyon": 1.3,
+          "g_porsiyon": 1.6,
           "sinif": "baharat",
           "aralik": [
             0.6,
-            2.0
+            2.5
           ]
         },
         {
@@ -13964,22 +13910,11 @@
             0.1,
             1.0
           ]
-        },
-        {
-          "besin_id": "",
-          "ad": "ET SUY",
-          "g_porsiyon": 0.5,
-          "sinif": "diger",
-          "aralik": [
-            0.5,
-            0.5
-          ]
         }
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: ET SUY"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -14109,6 +14044,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "1/4 kaynak hazır ürün kullanıyor (TULUMBA TATLISI); değer sıfırdan tarif veren kaynaklardan",
         "adet→g çevrimi yok (eşlenmemiş): LİMON"
       ]
     },
@@ -14212,7 +14148,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "1/3 kaynak hazır ürün kullanıyor (TUTMAÇ ÇORBA); değer sıfırdan tarif veren kaynaklardan"
       ]
     },
     {
@@ -15653,11 +15590,11 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Havuç, çiğ",
+          "ad": "Mısır, dondurulmuş",
           "kac_kaynakta": 1
         },
         {
-          "ad": "MISIR (DONDURULMUŞ)",
+          "ad": "Havuç, çiğ",
           "kac_kaynakta": 1
         }
       ],
@@ -15687,7 +15624,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 125.6,
+        "cig_g": 125.5,
         "pismis_g": 175.0,
         "pismis_kaynak": "ogu_yemek_2019 (Pilav/Makarna 170-180 g)"
       },
@@ -15768,7 +15705,7 @@
           "g_porsiyon": 0.7,
           "sinif": "baharat",
           "aralik": [
-            0.3,
+            0.4,
             1.0
           ]
         },
@@ -15780,16 +15717,6 @@
           "aralik": [
             0.2,
             0.2
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "YENİBAHAR",
-          "g_porsiyon": 0.1,
-          "sinif": "diger",
-          "aralik": [
-            0.1,
-            0.1
           ]
         },
         {
@@ -15806,8 +15733,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: KARABİBER TUZ",
-        "eşlenmemiş malzeme: YENİBAHAR"
+        "eşlenmemiş malzeme: KARABİBER TUZ"
       ]
     },
     {
@@ -15840,7 +15766,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 87.5,
+        "cig_g": 60.0,
         "pismis_g": 175.0,
         "pismis_kaynak": "ogu_yemek_2019 (Komposto/Hoşaf 150-200 g)"
       },
@@ -15858,28 +15784,17 @@
         {
           "besin_id": "BLS_4_0:F840100",
           "ad": "Kuru üzüm/sultaniye (üzüm, kurutulmuş)",
-          "g_porsiyon": 30.0,
+          "g_porsiyon": 20.0,
           "sinif": "meyve",
           "aralik": [
-            30.0,
-            30.0
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "ÜZÜM (KURU)",
-          "g_porsiyon": 17.5,
-          "sinif": "diger",
-          "aralik": [
             15.0,
-            20.0
+            30.0
           ]
         }
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: ÜZÜM (KURU)"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -16041,7 +15956,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 189.5,
+        "cig_g": 198.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -16079,6 +15994,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:R421200",
+          "ad": "Amonyum karbonat, hamur kabartma tozu (E 503)",
+          "g_porsiyon": 9.0,
+          "sinif": "baharat",
+          "aralik": [
+            8.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 2.0,
@@ -16100,14 +16025,6 @@
         },
         {
           "ad": "Yarı sert peynir, en az %45 yağ KM'de",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "KETÇAP",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Karabiber, kurutulmuş",
           "kac_kaynakta": 1
         },
         {
@@ -16148,7 +16065,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 121.0,
+        "cig_g": 148.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -16171,6 +16088,16 @@
           "aralik": [
             40.0,
             60.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:M113300",
+          "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
+          "g_porsiyon": 27.5,
+          "sinif": "sut_urunu",
+          "aralik": [
+            15.0,
+            40.0
           ]
         },
         {
@@ -16205,10 +16132,6 @@
         }
       ],
       "opsiyonel": [
-        {
-          "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
-          "kac_kaynakta": 1
-        },
         {
           "ad": "KREM ŞANTİ",
           "kac_kaynakta": 1
@@ -16787,7 +16710,7 @@
           "sinif": "baharat",
           "aralik": [
             0.1,
-            1.0
+            2.0
           ]
         }
       ],
@@ -16801,15 +16724,11 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Tavuk ciğeri, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Dereotu, taze",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "PİLİÇ CİĞER",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "YENİBAHAR",
           "kac_kaynakta": 1
         }
       ],
@@ -17371,7 +17290,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 102.8,
+        "cig_g": 104.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -17379,7 +17298,7 @@
         {
           "besin_id": "BLS_4_0:S111000",
           "ad": "Beyaz şeker (rafine şeker)",
-          "g_porsiyon": 49.6,
+          "g_porsiyon": 51.6,
           "sinif": "seker",
           "aralik": [
             9.3,
@@ -17469,11 +17388,11 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Ayran, yoğurt içeceği, tuzlu",
+          "ad": "Antep fıstığı",
           "kac_kaynakta": 1
         },
         {
-          "ad": "FISTIK",
+          "ad": "Ayran, yoğurt içeceği, tuzlu",
           "kac_kaynakta": 1
         },
         {
@@ -17489,16 +17408,13 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "ŞEKER PUDRA",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Şekerpare",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "1/5 kaynak hazır ürün kullanıyor (Şekerpare); değer sıfırdan tarif veren kaynaklardan"
       ]
     }
   ]

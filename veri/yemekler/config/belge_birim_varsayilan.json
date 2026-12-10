@@ -1,0 +1,9 @@
+{
+  "_aciklama": "Belgenin kendi kuralı, birimi yazılmamış miktarların birimini açıkça söylüyorsa o birim kullanılır. Kural yalnız 'birim_belirtilmemis' notlu satırlara uygulanır. Kuralı olmayan belgelerde birimsiz sayı asla gram sayılmaz.",
+  "belgeler": {
+    "mersin_univ_hastane_2026": {
+      "birim": "g",
+      "dayanak": "mersin_univ_hastane_2026_kurallar.txt: 'Gramaj listesinde verilen miktarlar çiğ malzeme miktarıdır.'"
+    }
+  }
+}
