@@ -172,7 +172,9 @@ def test_kopya_grubu_tek_kaynak_sayilir():
     for y in veri["yemekler"]:
         gruplar = {k.get("kopya_grubu", k["belge"]) for k in y["kaynaklar"]}
         assert y["kaynak_sayisi"] == len(gruplar), y["ad"]
-        assert y["kaynak_sayisi"] >= 2, y["ad"]
+        if y["kaynak_sayisi"] < 2:
+            # yalnız hazır ürün ayrımından doğan yarılar tek kaynaklı olabilir; hep taslak
+            assert "tek kaynak" in y["uyarilar"] and y["durum"] == "taslak", y["ad"]
 
 
 def test_kcal_tutarlilik_raporu_ve_orani():
@@ -188,3 +190,30 @@ def test_kcal_tutarlilik_raporu_ve_orani():
     assert tutarli_oran >= 90.0, (
         f"Kcal tutarlılığı %{tutarli_oran:.1f} ({len(tutarsizlar)}/{toplam_yemek} tutarsız)"
     )
+
+
+def test_hazir_urun_ayri_yemek():
+    """Hazır ürün kullanan kaynaklar ayrı yemekte; sıfırdan tarif verenin değerine karışmaz."""
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    yemekler = {y["ad"]: y for y in json.loads(CIKTI_JSON.read_text(encoding="utf-8"))["yemekler"]}
+    # Keşkül: iki kaynak sıfırdan, iki kaynak hazır -> iki ayrı yemek, ortak belge yok
+    s, h = yemekler["Keşkül"], yemekler["Keşkül (hazır ürünle)"]
+    assert {k["belge"] for k in s["kaynaklar"]}.isdisjoint({k["belge"] for k in h["kaynaklar"]})
+    assert s["durum"] != "taslak" and not any("ana ürün verisi yok" in u for u in s["uyarilar"])
+    assert "hazır ürün kullanan kaynaklar ayrı yemekte: Keşkül (hazır ürünle)" in s["uyarilar"]
+    # Tarhana: sıfırdan tarif veren kaynak yok -> yalnız hazır ürünlü yemek, taslak
+    assert "Tarhana çorbası" not in yemekler
+    for ad, y in yemekler.items():
+        if ad.endswith("(hazır ürünle)"):
+            assert y["durum"] == "taslak", ad
+            assert any("hazır ürünü içermiyor" in u for u in y["uyarilar"]), ad
+
+
+def test_kiyma_yuzde_20_belirtilir():
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    for y in json.loads(CIKTI_JSON.read_text(encoding="utf-8"))["yemekler"]:
+        kiyma = any(m["besin_id"] == "USDA_SR:174036" for m in y["malzemeler"])
+        yazili = any(u.startswith("kıyma %20 yağlı kabul edildi") for u in y["uyarilar"])
+        assert kiyma == yazili, y["ad"]

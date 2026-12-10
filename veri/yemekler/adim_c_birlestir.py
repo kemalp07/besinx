@@ -419,6 +419,25 @@ def ad_ana_sozcukleri(standart_ad: str) -> set[str]:
     }
 
 
+# Hazır ürün kullanan kaynaklar ayrı bir yemek olarak çıkar (Kemal kararı, 10.12.2026):
+# "Tarhana çorbası" yalnız sıfırdan tarif veren kaynaklardan, "Tarhana çorbası (hazır ürünle)"
+# hazır ürün kullanan kaynaklardan; ikisi birbirinin değerini etkilemez.
+HAZIR_EK = " (hazır ürünle)"
+
+# Kıyma sınıf temsilcisi: %20 yağlı dana kıyma (Kemal kararı, 10.12.2026). Yemekte açıkça yazılır.
+KIYMA_YAGLI_ID = "USDA_SR:174036"
+KIYMA_UYARI = "kıyma %20 yağlı kabul edildi (USDA SR 174036, dana kıyma 80/20)"
+
+
+def hazir_urun_kullaniyor(standart_ad: str, rec: dict) -> bool:
+    """Reçetede, yemeğin adındaki ürün (tarhana, mantı...) karşılıksız hazır ürün olarak geçiyor mu."""
+    soz = ad_ana_sozcukleri(standart_ad)
+    return any(
+        not k["besin_id"] and soz & set(re.split(r"[^a-z0-9]+", norm(k["malzeme_ham"])))
+        for k in rec["kalemler"]
+    )
+
+
 def kopya_grubu_haritasi() -> dict[str, str]:
     """belge -> kopya grubu adı. Grupta olmayan belge kendi adını grup olarak alır."""
     if not KOPYA_GRUPLARI_JSON.exists():
@@ -531,6 +550,34 @@ def main():
         if belge not in grp["belge_receteleri"] or len(rec["kalemler"]) > len(grp["belge_receteleri"][belge]["kalemler"]):
             grp["belge_receteleri"][belge] = rec
 
+    # Hazır ürün / sıfırdan tarif ayrımı
+    recete_yemek_adi: dict[tuple[str, str], str] = {}
+    for st_ad in list(standart_gruplar):
+        grp = standart_gruplar[st_ad]
+        if len({kopya_harita.get(b, b) for b in grp["belge_receteleri"]}) < 2:
+            continue  # tek kaynaklı yemek zaten listeye girmiyor; bölünmez
+        hazir = {b: r for b, r in grp["belge_receteleri"].items() if hazir_urun_kullaniyor(st_ad, r)}
+        if not hazir:
+            continue
+        sifirdan = {b: r for b, r in grp["belge_receteleri"].items() if b not in hazir}
+        if all(r["bolum"] == "cocuk" for r in hazir.values()):
+            # yalnız çocuk belgesi hazır ürün kullanıyor: ayrı yemek açılmaz, bu reçete hesaptan çıkar
+            grp["belge_receteleri"] = sifirdan
+            continue
+        h_ad = st_ad + HAZIR_EK
+        standart_gruplar[h_ad] = {
+            **grp, "standart_ad": h_ad, "belge_receteleri": hazir, "temel_ad": st_ad, "esi": st_ad,
+        }
+        for r in hazir.values():
+            recete_yemek_adi[(r["belge"], r["kaynak_ad"])] = h_ad
+        if sifirdan:
+            grp["belge_receteleri"] = sifirdan
+            grp["esi"] = h_ad
+            grp["bolundu"] = True
+        else:
+            del standart_gruplar[st_ad]
+        standart_gruplar[h_ad]["bolundu"] = True
+
     yemekler_cikti = []
     hesaba_girmeyen: list[dict] = []
     yemek_olcumleri: list[dict] = []
@@ -547,12 +594,13 @@ def main():
 
     for st_ad in sorted(standart_gruplar.keys()):
         grp = standart_gruplar[st_ad]
+        temel_ad = grp.get("temel_ad", st_ad)  # ad kurallarında "(hazır ürünle)" eki yok sayılır
         receteler = list(grp["belge_receteleri"].values())
         # Kopya grubu: aynı şablondan türeyen belgeler tek kaynak sayılır
         rec_gruplari = [kopya_harita.get(r["belge"], r["belge"]) for r in receteler]
         grup_uye_say = Counter(rec_gruplari)
         kaynak_sayisi = len(grup_uye_say)
-        if kaynak_sayisi < 2:
+        if kaynak_sayisi < 2 and not grp.get("bolundu"):
             if kesin_kizartma_mi(norm(st_ad), kesin_kizartma_cfg):
                 tek_kaynak_kizartmalar.append((st_ad, receteler[0]["belge"]))
             continue
@@ -563,7 +611,7 @@ def main():
             (0.5 if r["belge"] == "omu_hastane_2021" else 1.0) / grup_uye_say[g]
             for r, g in zip(receteler, rec_gruplari)
         ]
-        zorunlu_gruplar = zorunlu_gruplari_bul(st_ad, anahtar_gruplar)
+        zorunlu_gruplar = zorunlu_gruplari_bul(temel_ad, anahtar_gruplar)
 
         # Her kalem için birleştirme anahtarı:
         # - SINIF_TOPLAMI_SINIFLARI -> ("sinif", sinif)
@@ -921,7 +969,7 @@ def main():
 
         # Ana ürün verisi yok: yemeğin adındaki ürün (tarhana, mantı, keşkül, döner...) kaynakta
         # hazır ürün olarak geçiyor ama eşlenemiyor ya da grama çevrilemiyorsa sessizce düşmesin.
-        ad_sozcukleri = ad_ana_sozcukleri(st_ad)
+        ad_sozcukleri = ad_ana_sozcukleri(temel_ad)
         hazir_urun_gruplari: set[str] = set()
         hazir_urun_adlari: list[str] = []
         for rec, grp_ad in zip(receteler, rec_gruplari):
@@ -945,6 +993,14 @@ def main():
         uyarilar = ["pişirme kayıpları hesaba katılmadı"]
         if ana_malzeme_eksik:
             uyarilar.append("ana malzeme eksik")
+        if temel_ad != st_ad:
+            uyarilar.append(
+                "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor"
+            )
+        elif grp.get("esi"):
+            uyarilar.append(f"hazır ürün kullanan kaynaklar ayrı yemekte: {grp['esi']}")
+        if kaynak_sayisi < 2:
+            uyarilar.append("tek kaynak")
         if hazir_urun_gruplari:
             n_h = len(hazir_urun_gruplari)
             if ana_urun_verisi_yok:
@@ -1016,11 +1072,14 @@ def main():
                 adet_onay_uyari_eklendi = True
             malzemeler_cikti.append(oge)
 
+        if any(m["besin_id"] == KIYMA_YAGLI_ID for m in malzemeler_cikti):
+            uyarilar.append(KIYMA_UYARI)
+
         if adet_eslenmedi_adlar:
             uyarilar.append(f"adet→g çevrimi yok (eşlenmemiş): {', '.join(adet_eslenmedi_adlar[:4])}")
 
         # C10b: Kesin kızartma (pisirme_tipi) ve daraltılmış kizartma_secilebilir (12 yemek)
-        st_norm = norm(st_ad)
+        st_norm = norm(temel_ad)
         kesin_kizartma = kesin_kizartma_mi(st_norm, kesin_kizartma_cfg)
         secilebilir_kurallar = secilebilir_harita.get(st_norm)
         pisirme_tipi = "kizartma" if kesin_kizartma else "normal"
@@ -1048,7 +1107,7 @@ def main():
         tepsi_boregi_kucuk = st_norm == "peynirli tepsi boregi" and porsiyon_cig_g < 100.0
 
         # C9: Kızartma sebebiyle taslak bırakma kuralı kaldırıldı
-        if ana_malzeme_eksik or tepsi_boregi_kucuk or ana_urun_verisi_yok:
+        if ana_malzeme_eksik or tepsi_boregi_kucuk or ana_urun_verisi_yok or kaynak_sayisi < 2:
             durum = "taslak"
         elif kaynak_sayisi >= 3:
             durum = "hazir"
@@ -1167,7 +1226,7 @@ def main():
         fark_belge = ((belge_kcal - beyan_kcal) / beyan_kcal * 100.0) if beyan_kcal > 0 else 0.0
         belge_100g = (belge_kcal / belge_g * 100.0) if belge_g > 0 else None
 
-        st_ad = r["standart_ad"].strip()
+        st_ad = recete_yemek_adi.get(anahtar, r["standart_ad"].strip())
         st_100g = standart_kcal_100g_harita.get(st_ad)
         fark_100g = (
             ((belge_100g - st_100g) / st_100g * 100.0)

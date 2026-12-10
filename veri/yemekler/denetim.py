@@ -15,6 +15,7 @@ Girdi (adim_c_birlestir.py çıktıları):
                    en yükseğinin %110'u arasında. Dışındaysa, her kaynağın yazmadığı malzemeler
                    standart miktarla tamamlanıp yeniden bakılır; fark yalnız kaynağın eksik
                    yazımından geliyorsa "açıklandı" (ör. Alanya etli kuru fasulyede yağ ve salça yok).
+                   Kıyma %20 yağlı kabulünden gelen fark da "açıklandı" sayılır ve yazılır.
   K4 Eksik satır : yetişkin kaynaklarda hesaba girmeyen (eşlenmemiş / birimi çevrilemeyen)
                    enerjisi önemli satır yok. Önemsiz sayılanlar: tuz, su, baharat, taze ot,
                    limon, 100 g'da 60 kcal'dan az besinler ve en fazla 3 g'lık satırlar.
@@ -131,7 +132,15 @@ def main() -> None:
             bulgular.append(f"K2 {y['kaynak_sayisi']} bağımsız kaynak")
 
         k3_durum = o.get("kcal_tutarli", "evet")
-        k3 = k3_durum in ("evet", "aciklandi")
+        kiyma_kabulu = any(u.startswith("kıyma %20 yağlı") for u in y["uyarilar"])
+        if k3_durum == "hayir" and kiyma_kabulu:
+            k3_durum = "kiyma"
+        k3 = k3_durum in ("evet", "aciklandi", "kiyma")
+        if k3_durum == "kiyma":
+            bulgular.append(
+                f"K3 açıklandı: standart kıyma %20 yağlı kabul edildi ({o.get('standart_kcal')} kcal); "
+                f"kaynak reçeteler daha yağsız et yazıyor ({o.get('yetiskin_kaynak_kcallari')} kcal)"
+            )
         if k3_durum == "aciklandi":
             bulgular.append(
                 f"K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca {o.get('tamamlanmis_kaynak_kcallari')} kcal)"

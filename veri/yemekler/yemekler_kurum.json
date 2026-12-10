@@ -770,34 +770,20 @@
       "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 2,
+      "kaynak_sayisi": 1,
       "kaynaklar": [
         {
           "belge": "ogu_yemek_2019",
           "sayfa": 39
-        },
-        {
-          "belge": "uludag_glutensiz_2024",
-          "sayfa": 40
         }
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 253.2,
+        "cig_g": 143.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
       "malzemeler": [
-        {
-          "besin_id": "",
-          "ad": "BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)",
-          "g_porsiyon": 110.0,
-          "sinif": "diger",
-          "aralik": [
-            110.0,
-            110.0
-          ]
-        },
         {
           "besin_id": "BLS_4_0:S111000",
           "ad": "Beyaz şeker (rafine şeker)",
@@ -862,7 +848,49 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Baklava (hazır ürünle)",
+        "tek kaynak"
+      ]
+    },
+    {
+      "id": "baklava-hazir-urunle-kurum",
+      "ad": "Baklava (hazır ürünle)",
+      "kategori": "02",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "uludag_glutensiz_2024",
+          "sayfa": 40
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 110.0,
+        "pismis_g": null,
+        "pismis_kaynak": ""
+      },
+      "malzemeler": [
+        {
+          "besin_id": "",
+          "ad": "BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)",
+          "g_porsiyon": 110.0,
+          "sinif": "diger",
+          "aralik": [
+            110.0,
+            110.0
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)"
       ]
     },
@@ -2298,8 +2326,8 @@
       ]
     },
     {
-      "id": "et-doner-kurum",
-      "ad": "Et döner",
+      "id": "et-doner-hazir-urunle-kurum",
+      "ad": "Et döner (hazır ürünle)",
       "kategori": "13",
       "varyant": "kurum",
       "durum": "taslak",
@@ -2437,6 +2465,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
         "ana ürün verisi yok: ET DÖNER (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: ET DÖNER"
       ]
@@ -3580,15 +3609,11 @@
       "ad": "Etli türlü",
       "kategori": "03",
       "varyant": "kurum",
-      "durum": "hazir",
+      "durum": "zayif",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 3,
+      "kaynak_sayisi": 2,
       "kaynaklar": [
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 68
-        },
         {
           "belge": "omu_sks_2020",
           "sayfa": 15
@@ -3611,7 +3636,7 @@
           "g_porsiyon": 75.0,
           "sinif": "kirmizi_et",
           "aralik": [
-            50.0,
+            75.0,
             75.0
           ]
         },
@@ -3631,7 +3656,7 @@
           "g_porsiyon": 40.0,
           "sinif": "sebze",
           "aralik": [
-            10.0,
+            40.0,
             40.0
           ]
         },
@@ -3661,7 +3686,7 @@
           "g_porsiyon": 40.0,
           "sinif": "sebze",
           "aralik": [
-            20.0,
+            40.0,
             40.0
           ]
         },
@@ -3671,7 +3696,7 @@
           "g_porsiyon": 40.0,
           "sinif": "yag",
           "aralik": [
-            5.0,
+            40.0,
             40.0
           ]
         },
@@ -3691,7 +3716,7 @@
           "g_porsiyon": 15.0,
           "sinif": "sebze",
           "aralik": [
-            5.0,
+            15.0,
             15.0
           ]
         },
@@ -3702,7 +3727,7 @@
           "sinif": "salca",
           "aralik": [
             5.0,
-            10.0
+            5.0
           ]
         },
         {
@@ -3716,19 +3741,132 @@
           ]
         }
       ],
-      "opsiyonel": [
-        {
-          "ad": "TÜRLÜ (DONDURULMUŞ)",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Baharat, kırmızı toz biber",
-          "kac_kaynakta": 1
-        }
-      ],
+      "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "1/3 kaynak hazır ürün kullanıyor (TÜRLÜ (DONDURULMUŞ)); değer sıfırdan tarif veren kaynaklardan"
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Etli türlü (hazır ürünle)"
+      ]
+    },
+    {
+      "id": "etli-turlu-hazir-urunle-kurum",
+      "ad": "Etli türlü (hazır ürünle)",
+      "kategori": "03",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 68
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 201.7,
+        "pismis_g": null,
+        "pismis_kaynak": ""
+      },
+      "malzemeler": [
+        {
+          "besin_id": "",
+          "ad": "TÜRLÜ (DONDURULMUŞ)",
+          "g_porsiyon": 100.0,
+          "sinif": "diger",
+          "aralik": [
+            100.0,
+            100.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:U482100",
+          "ad": "Dana but, çiğ",
+          "g_porsiyon": 50.0,
+          "sinif": "kirmizi_et",
+          "aralik": [
+            50.0,
+            50.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:K110100",
+          "ad": "Patates, soyulmuş, çiğ",
+          "g_porsiyon": 20.0,
+          "sinif": "sebze",
+          "aralik": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G561100",
+          "ad": "Domates, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:R160000",
+          "ad": "Domates salçası",
+          "g_porsiyon": 10.0,
+          "sinif": "salca",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G480100",
+          "ad": "Soğan, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            5.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q260000",
+          "ad": "Mısır özü yağı",
+          "g_porsiyon": 5.0,
+          "sinif": "yag",
+          "aralik": [
+            5.0,
+            5.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:R111000",
+          "ad": "Sofra tuzu",
+          "g_porsiyon": 1.0,
+          "sinif": "tuz",
+          "aralik": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "besin_id": "USDA_SR:171329",
+          "ad": "Baharat, kırmızı toz biber",
+          "g_porsiyon": 0.7,
+          "sinif": "baharat",
+          "aralik": [
+            0.7,
+            0.7
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: TÜRLÜ (DONDURULMUŞ) (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "eşlenmemiş malzeme: TÜRLÜ (DONDURULMUŞ)"
       ]
     },
     {
@@ -5586,20 +5724,16 @@
       "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 2,
+      "kaynak_sayisi": 1,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 32
-        },
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 75
         }
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 275.2,
+        "cig_g": 254.7,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
       },
@@ -5607,10 +5741,10 @@
         {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
-          "g_porsiyon": 190.0,
+          "g_porsiyon": 200.0,
           "sinif": "sut_urunu",
           "aralik": [
-            180.0,
+            200.0,
             200.0
           ]
         },
@@ -5622,16 +5756,6 @@
           "aralik": [
             40.2,
             40.2
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "KAKAOLU PUDİNG",
-          "g_porsiyon": 30.0,
-          "sinif": "diger",
-          "aralik": [
-            30.0,
-            30.0
           ]
         },
         {
@@ -5653,6 +5777,56 @@
             2.0,
             2.0
           ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Kakaolu puding (hazır ürünle)",
+        "tek kaynak"
+      ]
+    },
+    {
+      "id": "kakaolu-puding-hazir-urunle-kurum",
+      "ad": "Kakaolu puding (hazır ürünle)",
+      "kategori": "11",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 75
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 210.5,
+        "pismis_g": 150.0,
+        "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
+      },
+      "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:M113300",
+          "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
+          "g_porsiyon": 180.0,
+          "sinif": "sut_urunu",
+          "aralik": [
+            180.0,
+            180.0
+          ]
+        },
+        {
+          "besin_id": "",
+          "ad": "KAKAOLU PUDİNG",
+          "g_porsiyon": 30.0,
+          "sinif": "diger",
+          "aralik": [
+            30.0,
+            30.0
+          ]
         },
         {
           "besin_id": "BLS_4_0:H250600",
@@ -5668,7 +5842,9 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: KAKAOLU PUDİNG (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: KAKAOLU PUDİNG (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: KAKAOLU PUDİNG"
       ]
     },
@@ -6411,8 +6587,8 @@
       ]
     },
     {
-      "id": "kemalpasa-tatlisi-kurum",
-      "ad": "Kemalpaşa tatlısı",
+      "id": "kemalpasa-tatlisi-hazir-urunle-kurum",
+      "ad": "Kemalpaşa tatlısı (hazır ürünle)",
       "kategori": "12",
       "varyant": "kurum",
       "durum": "taslak",
@@ -6500,6 +6676,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
         "ana ürün verisi yok: KEMALPAŞA TATLISI, KEMALPAŞA HAZIR (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: KEMALPAŞA TATLISI",
         "eşlenmemiş malzeme: KEMALPAŞA HAZIR"
@@ -6510,22 +6687,14 @@
       "ad": "Keşkül",
       "kategori": "11",
       "varyant": "kurum",
-      "durum": "taslak",
+      "durum": "zayif",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 4,
+      "kaynak_sayisi": 2,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 32
-        },
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 78
-        },
-        {
-          "belge": "ogu_yemek_2019",
-          "sayfa": 39
         },
         {
           "belge": "uludag_glutensiz_2024",
@@ -6534,7 +6703,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 195.4,
+        "cig_g": 220.1,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
       },
@@ -6542,67 +6711,165 @@
         {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
-          "g_porsiyon": 150.0,
+          "g_porsiyon": 160.0,
           "sinif": "sut_urunu",
           "aralik": [
-            110.0,
+            120.0,
             200.0
           ]
         },
         {
           "besin_id": "BLS_4_0:S111000",
           "ad": "Beyaz şeker (rafine şeker)",
-          "g_porsiyon": 37.9,
+          "g_porsiyon": 39.0,
           "sinif": "seker",
           "aralik": [
             27.6,
-            60.0
+            50.5
           ]
         },
         {
           "besin_id": "BLS_4_0:C446000",
           "ad": "Mısır nişastası",
-          "g_porsiyon": 7.5,
+          "g_porsiyon": 8.0,
           "sinif": "un",
           "aralik": [
             6.0,
             10.0
           ]
-        }
-      ],
-      "opsiyonel": [
+        },
         {
+          "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "kac_kaynakta": 1
+          "g_porsiyon": 5.0,
+          "sinif": "yumurta",
+          "aralik": [
+            5.0,
+            5.0
+          ]
         },
         {
-          "ad": "Tavuk yumurtası sarısı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
+          "besin_id": "BLS_4_0:H130100",
           "ad": "Fındık",
-          "kac_kaynakta": 1
+          "g_porsiyon": 5.0,
+          "sinif": "kuruyemis",
+          "aralik": [
+            5.0,
+            5.0
+          ]
         },
         {
+          "besin_id": "BLS_4_0:E112100",
+          "ad": "Tavuk yumurtası sarısı, çiğ",
+          "g_porsiyon": 2.0,
+          "sinif": "yumurta",
+          "aralik": [
+            2.0,
+            2.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:H150400",
           "ad": "Hindistancevizi eti, rendelenmiş, kurutulmuş",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Antep fıstığı, yağsız kavrulmuş",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "KEŞKÜL",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "KEŞKÜL HAZIR",
-          "kac_kaynakta": 1
+          "g_porsiyon": 1.0,
+          "sinif": "kuruyemis",
+          "aralik": [
+            1.0,
+            1.0
+          ]
         }
       ],
+      "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: KEŞKÜL, KEŞKÜL HAZIR (2/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Keşkül (hazır ürünle)",
+        "adet→g çevrimi onay bekliyor"
+      ]
+    },
+    {
+      "id": "keskul-hazir-urunle-kurum",
+      "ad": "Keşkül (hazır ürünle)",
+      "kategori": "11",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 2,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 78
+        },
+        {
+          "belge": "ogu_yemek_2019",
+          "sayfa": 39
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 261.0,
+        "pismis_g": 150.0,
+        "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
+      },
+      "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:M113300",
+          "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
+          "g_porsiyon": 145.0,
+          "sinif": "sut_urunu",
+          "aralik": [
+            110.0,
+            180.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:S111000",
+          "ad": "Beyaz şeker (rafine şeker)",
+          "g_porsiyon": 60.0,
+          "sinif": "seker",
+          "aralik": [
+            60.0,
+            60.0
+          ]
+        },
+        {
+          "besin_id": "",
+          "ad": "KEŞKÜL",
+          "g_porsiyon": 30.0,
+          "sinif": "diger",
+          "aralik": [
+            30.0,
+            30.0
+          ]
+        },
+        {
+          "besin_id": "",
+          "ad": "KEŞKÜL HAZIR",
+          "g_porsiyon": 25.0,
+          "sinif": "diger",
+          "aralik": [
+            25.0,
+            25.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:H250600",
+          "ad": "Antep fıstığı, yağsız kavrulmuş",
+          "g_porsiyon": 1.0,
+          "sinif": "kuruyemis",
+          "aralik": [
+            1.0,
+            1.0
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "ana ürün verisi yok: KEŞKÜL, KEŞKÜL HAZIR (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "eşlenmemiş malzeme: KEŞKÜL",
+        "eşlenmemiş malzeme: KEŞKÜL HAZIR"
       ]
     },
     {
@@ -6853,12 +7120,8 @@
       "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 2,
+      "kaynak_sayisi": 1,
       "kaynaklar": [
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 80
-        },
         {
           "belge": "ogu_yemek_2019",
           "sayfa": 9
@@ -6866,21 +7129,11 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 46.1,
+        "cig_g": 29.6,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
       "malzemeler": [
-        {
-          "besin_id": "",
-          "ad": "KREMALI TAVUK ÇORBA",
-          "g_porsiyon": 15.0,
-          "sinif": "diger",
-          "aralik": [
-            15.0,
-            15.0
-          ]
-        },
         {
           "besin_id": "USDA_FOUNDATION:2646171",
           "ad": "Tavuk, but, kemiksiz, derisiz, çiğ",
@@ -6902,16 +7155,6 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:Q320000",
-          "ad": "Ayçiçek yağı",
-          "g_porsiyon": 6.5,
-          "sinif": "yag",
-          "aralik": [
-            5.0,
-            8.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:C214200",
           "ad": "Buğday unu, tip 550",
           "g_porsiyon": 6.0,
@@ -6919,6 +7162,16 @@
           "aralik": [
             6.0,
             6.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q320000",
+          "ad": "Ayçiçek yağı",
+          "g_porsiyon": 5.0,
+          "sinif": "yag",
+          "aralik": [
+            5.0,
+            5.0
           ]
         },
         {
@@ -6955,7 +7208,59 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: KREMALI TAVUK ÇORBA (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Kremalı tavuk çorbası (hazır ürünle)",
+        "tek kaynak"
+      ]
+    },
+    {
+      "id": "kremali-tavuk-corbasi-hazir-urunle-kurum",
+      "ad": "Kremalı tavuk çorbası (hazır ürünle)",
+      "kategori": "01",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 80
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 23.0,
+        "pismis_g": 165.0,
+        "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
+      },
+      "malzemeler": [
+        {
+          "besin_id": "",
+          "ad": "KREMALI TAVUK ÇORBA",
+          "g_porsiyon": 15.0,
+          "sinif": "diger",
+          "aralik": [
+            15.0,
+            15.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q611000",
+          "ad": "Tereyağı, hafif ekşitilmiş",
+          "g_porsiyon": 8.0,
+          "sinif": "yag",
+          "aralik": [
+            8.0,
+            8.0
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: KREMALI TAVUK ÇORBA (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: KREMALI TAVUK ÇORBA"
       ]
     },
@@ -7888,7 +8193,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "kıyma %20 yağlı kabul edildi (USDA SR 174036, dana kıyma 80/20)"
       ]
     },
     {
@@ -8152,12 +8458,80 @@
       "durum": "taslak",
       "pisirme_tipi": "kizartma",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 2,
+      "kaynak_sayisi": 1,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 33
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 77.1,
+        "pismis_g": null,
+        "pismis_kaynak": ""
+      },
+      "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:C214200",
+          "ad": "Buğday unu, tip 550",
+          "g_porsiyon": 50.0,
+          "sinif": "un",
+          "aralik": [
+            50.0,
+            50.0
+          ],
+          "kizartilan": true,
+          "kizartma_tipi": "hamur"
         },
+        {
+          "besin_id": "BLS_4_0:Q320000",
+          "ad": "Ayçiçek yağı",
+          "g_porsiyon": 20.0,
+          "sinif": "yag",
+          "aralik": [
+            20.0,
+            20.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:E111100",
+          "ad": "Tavuk yumurtası, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "yumurta",
+          "aralik": [
+            5.0,
+            5.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:R459000",
+          "ad": "Maya, taze, preslenmiş",
+          "g_porsiyon": 2.1,
+          "sinif": "baharat",
+          "aralik": [
+            2.1,
+            2.1
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Lokma tatlısı (hazır ürünle)",
+        "tek kaynak"
+      ]
+    },
+    {
+      "id": "lokma-tatlisi-hazir-urunle-kurum",
+      "ad": "Lokma tatlısı (hazır ürünle)",
+      "kategori": "12",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "kizartma",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
         {
           "belge": "uludag_glutensiz_2024",
           "sayfa": 39
@@ -8165,7 +8539,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 337.6,
+        "cig_g": 342.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -8201,45 +8575,35 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:Q320000",
+          "ad": "Ayçiçek yağı",
+          "g_porsiyon": 40.0,
+          "sinif": "yag",
+          "aralik": [
+            40.0,
+            40.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:C214200",
           "ad": "Buğday unu, tip 550",
-          "g_porsiyon": 40.0,
+          "g_porsiyon": 30.0,
           "sinif": "un",
           "aralik": [
             30.0,
-            50.0
+            30.0
           ],
           "kizartilan": true,
           "kizartma_tipi": "hamur"
         },
         {
-          "besin_id": "BLS_4_0:Q320000",
-          "ad": "Ayçiçek yağı",
-          "g_porsiyon": 30.0,
-          "sinif": "yag",
-          "aralik": [
-            20.0,
-            40.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 11.5,
+          "g_porsiyon": 18.0,
           "sinif": "yumurta",
           "aralik": [
-            5.0,
+            18.0,
             18.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:R459000",
-          "ad": "Maya, taze, preslenmiş",
-          "g_porsiyon": 2.1,
-          "sinif": "baharat",
-          "aralik": [
-            2.1,
-            2.1
           ]
         },
         {
@@ -8266,7 +8630,9 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: LOKMA TATLISI (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: LOKMA TATLISI (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: LOKMA TATLISI"
       ]
     },
@@ -8577,8 +8943,8 @@
       ]
     },
     {
-      "id": "manti-kurum",
-      "ad": "Mantı",
+      "id": "manti-hazir-urunle-kurum",
+      "ad": "Mantı (hazır ürünle)",
       "kategori": "08",
       "varyant": "kurum",
       "durum": "taslak",
@@ -8681,6 +9047,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
         "ana ürün verisi yok: MANTI (DONDURULMUŞ), MANTI ETLİ HAZIR, Mantı (hazır) (3/3 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
       ]
     },
@@ -9336,12 +9703,8 @@
       "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 2,
+      "kaynak_sayisi": 1,
       "kaynaklar": [
-        {
-          "belge": "omu_hastane_2021",
-          "sayfa": 39
-        },
         {
           "belge": "uludag_glutensiz_2024",
           "sayfa": 37
@@ -9349,21 +9712,11 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 500.0,
+        "cig_g": 200.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
       "malzemeler": [
-        {
-          "besin_id": "",
-          "ad": "Meyve",
-          "g_porsiyon": 300.0,
-          "sinif": "diger",
-          "aralik": [
-            300.0,
-            300.0
-          ]
-        },
         {
           "besin_id": "BLS_4_0:F110600",
           "ad": "Elma suyu",
@@ -9378,8 +9731,8 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: Meyve (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
-        "eşlenmemiş malzeme: Meyve"
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Meyve suyu (hazır ürünle)",
+        "tek kaynak"
       ]
     },
     {
@@ -11382,20 +11735,16 @@
       "durum": "taslak",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 2,
+      "kaynak_sayisi": 1,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 33
-        },
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 89
         }
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 220.5,
+        "cig_g": 175.0,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
       },
@@ -11403,21 +11752,11 @@
         {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
-          "g_porsiyon": 135.0,
+          "g_porsiyon": 125.0,
           "sinif": "sut_urunu",
           "aralik": [
             125.0,
-            145.0
-          ]
-        },
-        {
-          "besin_id": "",
-          "ad": "SAKIZLI MUHALLEBİ",
-          "g_porsiyon": 35.0,
-          "sinif": "diger",
-          "aralik": [
-            35.0,
-            35.0
+            125.0
           ]
         },
         {
@@ -11439,6 +11778,56 @@
             20.0,
             20.0
           ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Sakızlı muhallebi (hazır ürünle)",
+        "tek kaynak"
+      ]
+    },
+    {
+      "id": "sakizli-muhallebi-hazir-urunle-kurum",
+      "ad": "Sakızlı muhallebi (hazır ürünle)",
+      "kategori": "11",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 89
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 180.5,
+        "pismis_g": 150.0,
+        "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
+      },
+      "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:M113300",
+          "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
+          "g_porsiyon": 145.0,
+          "sinif": "sut_urunu",
+          "aralik": [
+            145.0,
+            145.0
+          ]
+        },
+        {
+          "besin_id": "",
+          "ad": "SAKIZLI MUHALLEBİ",
+          "g_porsiyon": 35.0,
+          "sinif": "diger",
+          "aralik": [
+            35.0,
+            35.0
+          ]
         },
         {
           "besin_id": "BLS_4_0:H250600",
@@ -11454,7 +11843,9 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "ana ürün verisi yok: SAKIZLI MUHALLEBİ (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: SAKIZLI MUHALLEBİ (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: SAKIZLI MUHALLEBİ"
       ]
     },
@@ -12294,15 +12685,11 @@
       "durum": "hazir",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 4,
+      "kaynak_sayisi": 3,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 33
-        },
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 92
         },
         {
           "belge": "ogu_yemek_2019",
@@ -12315,7 +12702,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 178.1,
+        "cig_g": 152.6,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
       },
@@ -12323,11 +12710,11 @@
         {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
-          "g_porsiyon": 130.0,
+          "g_porsiyon": 110.0,
           "sinif": "sut_urunu",
           "aralik": [
             100.0,
-            180.0
+            150.0
           ]
         },
         {
@@ -12349,16 +12736,6 @@
             6.0,
             8.0
           ]
-        },
-        {
-          "besin_id": "BLS_4_0:Q320000",
-          "ad": "Ayçiçek yağı",
-          "g_porsiyon": 5.5,
-          "sinif": "yag",
-          "aralik": [
-            3.0,
-            8.0
-          ]
         }
       ],
       "opsiyonel": [
@@ -12371,10 +12748,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Antep fıstığı, yağsız kavrulmuş",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "PANDİSPANYA",
           "kac_kaynakta": 1
         },
@@ -12383,13 +12756,85 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "SUPANGLE TOZU",
+          "ad": "Ayçiçek yağı",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "1/4 kaynak hazır ürün kullanıyor (SUPANGLE TOZU); değer sıfırdan tarif veren kaynaklardan"
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Supangle (hazır ürünle)"
+      ]
+    },
+    {
+      "id": "supangle-hazir-urunle-kurum",
+      "ad": "Supangle (hazır ürünle)",
+      "kategori": "11",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 92
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 218.5,
+        "pismis_g": 150.0,
+        "pismis_kaynak": "ogu_yemek_2019 (Sütlü tatlılar 150 g)"
+      },
+      "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:M113300",
+          "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
+          "g_porsiyon": 180.0,
+          "sinif": "sut_urunu",
+          "aralik": [
+            180.0,
+            180.0
+          ]
+        },
+        {
+          "besin_id": "",
+          "ad": "SUPANGLE TOZU",
+          "g_porsiyon": 30.0,
+          "sinif": "diger",
+          "aralik": [
+            30.0,
+            30.0
+          ]
+        },
+        {
+          "besin_id": "USDA_SR:173585",
+          "ad": "Margarin, standart, %80 yağlı, kalıp, tuzsuz",
+          "g_porsiyon": 8.0,
+          "sinif": "yag",
+          "aralik": [
+            8.0,
+            8.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:H250600",
+          "ad": "Antep fıstığı, yağsız kavrulmuş",
+          "g_porsiyon": 0.5,
+          "sinif": "kuruyemis",
+          "aralik": [
+            0.5,
+            0.5
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: SUPANGLE TOZU (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "eşlenmemiş malzeme: SUPANGLE TOZU"
       ]
     },
     {
@@ -12892,8 +13337,8 @@
       ]
     },
     {
-      "id": "tarhana-corbasi-kurum",
-      "ad": "Tarhana çorbası",
+      "id": "tarhana-corbasi-hazir-urunle-kurum",
+      "ad": "Tarhana çorbası (hazır ürünle)",
       "kategori": "01",
       "varyant": "kurum",
       "durum": "taslak",
@@ -13010,6 +13455,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
         "ana ürün verisi yok: TARHANA, TARHANA ÇORBA, TARHANA HAZIR (4/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
       ]
     },
@@ -13925,7 +14371,7 @@
       "durum": "hazir",
       "pisirme_tipi": "kizartma",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 4,
+      "kaynak_sayisi": 3,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
@@ -13938,15 +14384,11 @@
         {
           "belge": "ogu_yemek_2019",
           "sayfa": 40
-        },
-        {
-          "belge": "uludag_glutensiz_2024",
-          "sayfa": 40
         }
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 115.7,
+        "cig_g": 140.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -13954,7 +14396,7 @@
         {
           "besin_id": "BLS_4_0:S111000",
           "ad": "Beyaz şeker (rafine şeker)",
-          "g_porsiyon": 65.0,
+          "g_porsiyon": 70.0,
           "sinif": "seker",
           "aralik": [
             50.0,
@@ -13964,17 +14406,17 @@
         {
           "besin_id": "BLS_4_0:Q320000",
           "ad": "Ayçiçek yağı",
-          "g_porsiyon": 22.7,
+          "g_porsiyon": 34.9,
           "sinif": "yag",
           "aralik": [
-            1.0,
+            10.0,
             50.0
           ]
         },
         {
           "besin_id": "BLS_4_0:C214200",
           "ad": "Buğday unu, tip 550",
-          "g_porsiyon": 21.1,
+          "g_porsiyon": 27.9,
           "sinif": "un",
           "aralik": [
             15.0,
@@ -13986,11 +14428,11 @@
         {
           "besin_id": "BLS_4_0:E111100",
           "ad": "Tavuk yumurtası, çiğ",
-          "g_porsiyon": 6.7,
+          "g_porsiyon": 7.0,
           "sinif": "yumurta",
           "aralik": [
             0.5,
-            9.0
+            7.5
           ]
         },
         {
@@ -14022,29 +14464,128 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "TULUMBA TATLISI",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Kabartma tozu",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "İçme suyu",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Sofra tuzu",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Ayçiçek yağı",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "1/4 kaynak hazır ürün kullanıyor (TULUMBA TATLISI); değer sıfırdan tarif veren kaynaklardan",
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Tulumba tatlısı (hazır ürünle)",
+        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+      ]
+    },
+    {
+      "id": "tulumba-tatlisi-hazir-urunle-kurum",
+      "ad": "Tulumba tatlısı (hazır ürünle)",
+      "kategori": "12",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "kizartma",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "uludag_glutensiz_2024",
+          "sayfa": 40
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 259.6,
+        "pismis_g": null,
+        "pismis_kaynak": ""
+      },
+      "malzemeler": [
+        {
+          "besin_id": "",
+          "ad": "TULUMBA TATLISI",
+          "g_porsiyon": 110.0,
+          "sinif": "diger",
+          "aralik": [
+            110.0,
+            110.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:S111000",
+          "ad": "Beyaz şeker (rafine şeker)",
+          "g_porsiyon": 60.0,
+          "sinif": "seker",
+          "aralik": [
+            60.0,
+            60.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:N110000",
+          "ad": "İçme suyu",
+          "g_porsiyon": 52.5,
+          "sinif": "sivi",
+          "aralik": [
+            52.5,
+            52.5
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:C214200",
+          "ad": "Buğday unu, tip 550",
+          "g_porsiyon": 15.0,
+          "sinif": "un",
+          "aralik": [
+            15.0,
+            15.0
+          ],
+          "kizartilan": true,
+          "kizartma_tipi": "hamur"
+        },
+        {
+          "besin_id": "BLS_4_0:Q320000",
+          "ad": "Ayçiçek yağı",
+          "g_porsiyon": 12.0,
+          "sinif": "yag_kizartma",
+          "aralik": [
+            12.0,
+            12.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:E111100",
+          "ad": "Tavuk yumurtası, çiğ",
+          "g_porsiyon": 9.0,
+          "sinif": "yumurta",
+          "aralik": [
+            9.0,
+            9.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q320000",
+          "ad": "Ayçiçek yağı",
+          "g_porsiyon": 1.0,
+          "sinif": "yag",
+          "aralik": [
+            1.0,
+            1.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:R111000",
+          "ad": "Sofra tuzu",
+          "g_porsiyon": 0.1,
+          "sinif": "tuz",
+          "aralik": [
+            0.1,
+            0.1
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: TULUMBA TATLISI (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "eşlenmemiş malzeme: TULUMBA TATLISI",
         "adet→g çevrimi yok (eşlenmemiş): LİMON"
       ]
     },
@@ -14053,18 +14594,14 @@
       "ad": "Tutmaç çorbası",
       "kategori": "01",
       "varyant": "kurum",
-      "durum": "hazir",
+      "durum": "zayif",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 3,
+      "kaynak_sayisi": 2,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 12
-        },
-        {
-          "belge": "mersin_univ_hastane_2026",
-          "sayfa": 97
         },
         {
           "belge": "uludag_glutensiz_2024",
@@ -14073,11 +14610,21 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 47.5,
+        "cig_g": 250.2,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
       "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:N110000",
+          "ad": "İçme suyu",
+          "g_porsiyon": 200.0,
+          "sinif": "sivi",
+          "aralik": [
+            200.0,
+            200.0
+          ]
+        },
         {
           "besin_id": "BLS_4_0:M141200",
           "ad": "Yoğurt, az yağlı, %1,5-%1,8 yağlı",
@@ -14101,7 +14648,7 @@
         {
           "besin_id": "BLS_4_0:Q320000",
           "ad": "Ayçiçek yağı",
-          "g_porsiyon": 8.0,
+          "g_porsiyon": 8.5,
           "sinif": "yag",
           "aralik": [
             7.0,
@@ -14127,29 +14674,84 @@
             5.0,
             6.0
           ]
-        }
-      ],
-      "opsiyonel": [
-        {
-          "ad": "Bahçe nanesi, taze",
-          "kac_kaynakta": 1
         },
         {
-          "ad": "TUTMAÇ ÇORBA",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "İçme suyu",
-          "kac_kaynakta": 1
-        },
-        {
+          "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
-          "kac_kaynakta": 1
+          "g_porsiyon": 1.1,
+          "sinif": "tuz",
+          "aralik": [
+            1.1,
+            1.1
+          ]
+        },
+        {
+          "besin_id": "USDA_SR:173475",
+          "ad": "Bahçe nanesi, taze",
+          "g_porsiyon": 1.0,
+          "sinif": "sebze",
+          "aralik": [
+            1.0,
+            1.0
+          ]
         }
       ],
+      "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "1/3 kaynak hazır ürün kullanıyor (TUTMAÇ ÇORBA); değer sıfırdan tarif veren kaynaklardan"
+        "hazır ürün kullanan kaynaklar ayrı yemekte: Tutmaç çorbası (hazır ürünle)"
+      ]
+    },
+    {
+      "id": "tutmac-corbasi-hazir-urunle-kurum",
+      "ad": "Tutmaç çorbası (hazır ürünle)",
+      "kategori": "01",
+      "varyant": "kurum",
+      "durum": "taslak",
+      "pisirme_tipi": "normal",
+      "kizartma_secilebilir": false,
+      "kaynak_sayisi": 1,
+      "kaynaklar": [
+        {
+          "belge": "mersin_univ_hastane_2026",
+          "sayfa": 97
+        }
+      ],
+      "porsiyon": {
+        "ad": "1 porsiyon",
+        "cig_g": 33.0,
+        "pismis_g": 165.0,
+        "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
+      },
+      "malzemeler": [
+        {
+          "besin_id": "",
+          "ad": "TUTMAÇ ÇORBA",
+          "g_porsiyon": 25.0,
+          "sinif": "diger",
+          "aralik": [
+            25.0,
+            25.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:Q611000",
+          "ad": "Tereyağı, hafif ekşitilmiş",
+          "g_porsiyon": 8.0,
+          "sinif": "yag",
+          "aralik": [
+            8.0,
+            8.0
+          ]
+        }
+      ],
+      "opsiyonel": [],
+      "uyarilar": [
+        "pişirme kayıpları hesaba katılmadı",
+        "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor",
+        "tek kaynak",
+        "ana ürün verisi yok: TUTMAÇ ÇORBA (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
+        "eşlenmemiş malzeme: TUTMAÇ ÇORBA"
       ]
     },
     {
@@ -17264,16 +17866,11 @@
       "durum": "hazir",
       "pisirme_tipi": "normal",
       "kizartma_secilebilir": false,
-      "kaynak_sayisi": 5,
+      "kaynak_sayisi": 4,
       "kaynaklar": [
         {
           "belge": "alanya_univ_2024",
           "sayfa": 34
-        },
-        {
-          "belge": "meb_dhgm_2025",
-          "sayfa": 19,
-          "kopya_grubu": "meb"
         },
         {
           "belge": "mersin_univ_hastane_2026",
@@ -17290,7 +17887,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 104.8,
+        "cig_g": 109.9,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -17336,6 +17933,26 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:C219300",
+          "ad": "Sert buğday irmiği",
+          "g_porsiyon": 4.0,
+          "sinif": "un",
+          "aralik": [
+            3.0,
+            5.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 1.1,
+          "sinif": "meyve",
+          "aralik": [
+            0.1,
+            2.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R421100",
           "ad": "Kabartma tozu",
           "g_porsiyon": 1.0,
@@ -17348,73 +17965,16 @@
       ],
       "opsiyonel": [
         {
-          "ad": "Sert buğday irmiği",
-          "kac_kaynakta": 2
-        },
-        {
-          "ad": "Elma, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Şeftali, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Tatlı kiraz, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Erik, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Limon, çiğ",
-          "kac_kaynakta": 2
-        },
-        {
-          "ad": "Portakal, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Ceviz",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Fındık",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Hindistancevizi eti, rendelenmiş, kurutulmuş",
           "kac_kaynakta": 1
         },
         {
           "ad": "Antep fıstığı",
           "kac_kaynakta": 1
-        },
-        {
-          "ad": "Ayran, yoğurt içeceği, tuzlu",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Karpuz",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Meyve Suları",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Muz",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Şekerpare",
-          "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "1/5 kaynak hazır ürün kullanıyor (Şekerpare); değer sıfırdan tarif veren kaynaklardan"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     }
   ]

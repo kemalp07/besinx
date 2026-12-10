@@ -1,20 +1,28 @@
 ﻿sinif,yemek,durum,kaynak_sayisi,standart_kcal,K1_aralik,K2_kaynak,K3_kcal,K4_eksik_satir,K5_beyan,K6_cocuk,K7_durum,sorun_puani,bulgular
 sorunlu,Peynirli tepsi böreği,taslak,2,262.6,✓,✗,açıklandı,✗,✓,✗,✗,4,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 262.6 kcal) | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi) | K6 yalnız çocuk kaynağından: Maydanoz yaprağı, çiğ; Yufka (phyllo hamuru) | K7 taslak: adet→g çevrimi yok (eşlenmemiş): YUFKA"
-sorunlu,Baklava,taslak,2,635.6,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)"
-sorunlu,Et döner,taslak,2,402.6,✓,✗,açıklandı,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 447.6; 357.6 kcal) | K7 taslak: ana ürün verisi yok: ET DÖNER (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: ET DÖNER"
-sorunlu,Kakaolu puding,taslak,2,338.6,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: ana ürün verisi yok: KAKAOLU PUDİNG (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KAKAOLU PUDİNG"
-sorunlu,Kemalpaşa tatlısı,taslak,2,295.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: ana ürün verisi yok: KEMALPAŞA TATLISI, KEMALPAŞA HAZIR (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KEMALPAŞA TATLISI, eşlenmemiş malzeme: KEMALPAŞA HAZIR"
-sorunlu,Keşkül,taslak,4,270.6,✓,✓,✓,✓,✓,✓,✗,3,"K7 taslak: ana ürün verisi yok: KEŞKÜL, KEŞKÜL HAZIR (2/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
-sorunlu,Kremalı tavuk çorbası,taslak,2,118.3,✓,✗,açıklandı,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 118.3; 104.8 kcal) | K7 taslak: ana ürün verisi yok: KREMALI TAVUK ÇORBA (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KREMALI TAVUK ÇORBA"
-sorunlu,Lokma tatlısı,taslak,2,635.7,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: ana ürün verisi yok: LOKMA TATLISI (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: LOKMA TATLISI"
-sorunlu,Mantı,taslak,3,116.4,✓,✓,✓,✓,✓,✓,✗,3,"K7 taslak: ana ürün verisi yok: MANTI (DONDURULMUŞ), MANTI ETLİ HAZIR, Mantı (hazır) (3/3 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
-sorunlu,Meyve suyu,taslak,2,88.0,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: ana ürün verisi yok: Meyve (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: Meyve"
-sorunlu,Sakızlı muhallebi,taslak,2,276.1,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: ana ürün verisi yok: SAKIZLI MUHALLEBİ (1/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: SAKIZLI MUHALLEBİ"
-sorunlu,Tarhana çorbası,taslak,4,63.8,✓,✓,✓,✓,✓,✓,✗,3,"K7 taslak: ana ürün verisi yok: TARHANA, TARHANA ÇORBA, TARHANA HAZIR (4/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
+sorunlu,Sakızlı muhallebi,taslak,1,266.9,✓,✗,✓,✗,✓,✓,✗,4,"K2 1 bağımsız kaynak | K4 hesaba girmeyen 1 satır: alanya_univ_2024: DAMLA SAKIZI 0.1diger (eslesmemis) | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Sakızlı muhallebi (hazır ürünle), tek kaynak"
+sorunlu,Baklava,taslak,1,635.6,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Baklava (hazır ürünle), tek kaynak"
+sorunlu,Baklava (hazır ürünle),taslak,1,0.0,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU) (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU)"
+sorunlu,Et döner (hazır ürünle),taslak,2,402.6,✓,✗,açıklandı,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 447.6; 357.6 kcal) | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: ET DÖNER (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: ET DÖNER"
+sorunlu,Etli türlü (hazır ürünle),taslak,1,120.1,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: TÜRLÜ (DONDURULMUŞ) (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: TÜRLÜ (DONDURULMUŞ)"
+sorunlu,Kakaolu puding,taslak,1,341.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Kakaolu puding (hazır ürünle), tek kaynak"
+sorunlu,Kakaolu puding (hazır ürünle),taslak,1,114.6,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: KAKAOLU PUDİNG (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KAKAOLU PUDİNG"
+sorunlu,Kemalpaşa tatlısı (hazır ürünle),taslak,2,295.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: KEMALPAŞA TATLISI, KEMALPAŞA HAZIR (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KEMALPAŞA TATLISI, eşlenmemiş malzeme: KEMALPAŞA HAZIR"
+sorunlu,Keşkül (hazır ürünle),taslak,2,335.9,✓,✗,✓,✓,✓,✓,✗,3,"K2 2 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: KEŞKÜL, KEŞKÜL HAZIR (2/2 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KEŞKÜL, eşlenmemiş malzeme: KEŞKÜL HAZIR"
+sorunlu,Kremalı tavuk çorbası,taslak,1,104.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Kremalı tavuk çorbası (hazır ürünle), tek kaynak"
+sorunlu,Kremalı tavuk çorbası (hazır ürünle),taslak,1,59.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: KREMALI TAVUK ÇORBA (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: KREMALI TAVUK ÇORBA"
+sorunlu,Lokma tatlısı,taslak,1,363.9,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Lokma tatlısı (hazır ürünle), tek kaynak"
+sorunlu,Lokma tatlısı (hazır ürünle),taslak,1,696.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: LOKMA TATLISI (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: LOKMA TATLISI"
+sorunlu,Mantı (hazır ürünle),taslak,3,116.4,✓,✓,✓,✓,✓,✓,✗,3,"K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: MANTI (DONDURULMUŞ), MANTI ETLİ HAZIR, Mantı (hazır) (3/3 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
+sorunlu,Meyve suyu,taslak,1,88.0,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün kullanan kaynaklar ayrı yemekte: Meyve suyu (hazır ürünle), tek kaynak"
+sorunlu,Sakızlı muhallebi (hazır ürünle),taslak,1,92.9,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: SAKIZLI MUHALLEBİ (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: SAKIZLI MUHALLEBİ"
+sorunlu,Supangle (hazır ürünle),taslak,1,172.0,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: SUPANGLE TOZU (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: SUPANGLE TOZU"
+sorunlu,Tarhana çorbası (hazır ürünle),taslak,4,63.8,✓,✓,✓,✓,✓,✓,✗,3,"K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, ana ürün verisi yok: TARHANA, TARHANA ÇORBA, TARHANA HAZIR (4/4 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
+sorunlu,Tulumba tatlısı (hazır ürünle),taslak,1,421.5,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: TULUMBA TATLISI (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: TULUMBA TATLISI, adet→g çevrimi yok (eşlenmemiş): LİMON"
+sorunlu,Tutmaç çorbası (hazır ürünle),taslak,1,59.8,✓,✗,✓,✓,✓,✓,✗,3,"K2 1 bağımsız kaynak | K7 taslak: hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor, tek kaynak, ana ürün verisi yok: TUTMAÇ ÇORBA (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok), eşlenmemiş malzeme: TUTMAÇ ÇORBA"
 sorunlu,Şehriye çorbası,hazir,4,137.8,✓,✓,✓,✗,✓,✓,✓,3,K4 hesaba girmeyen 3 satır: alanya_univ_2024: SALÇA 10diger (birim_cevrilemedi); alanya_univ_2024: SIVIYAĞ 10diger (birim_cevrilemedi); alanya_univ_2024: YUMURTA 0.125diger (birim_cevrilemedi)
 sorunlu,Ayva tatlısı,hazir,3,372.9,✓,✓,✓,✗,✓,✓,✓,2,K4 hesaba girmeyen 2 satır: omu_hastane_2021: Taze Meyve 200g (eslesmemis); uludag_glutensiz_2024: KREM ŞANTİ 20g (eslesmemis)
-sorunlu,Kıymalı makarna,hazir,3,416.9,✓,✓,✗,✓,✓,✓,✓,2,K3 kcal 416.9 / kaynaklar mersin_univ_hastane_2026:374.3; uludag_glutensiz_2024:352.8
-sorunlu,Tutmaç çorbası,hazir,3,153.5,✓,✓,✓,✗,✓,✓,✓,2,K4 hesaba girmeyen 2 satır: alanya_univ_2024: YUMURTA 0.125diger (birim_cevrilemedi); uludag_glutensiz_2024: YUMURTA 0.1diger (birim_cevrilemedi)
+sorunlu,Tutmaç çorbası,zayif,2,158.4,✓,✗,✓,✗,✓,✓,✓,2,K2 2 bağımsız kaynak | K4 hesaba girmeyen 2 satır: alanya_univ_2024: YUMURTA 0.125diger (birim_cevrilemedi); uludag_glutensiz_2024: YUMURTA 0.1diger (birim_cevrilemedi)
 sorunlu,Domates çorbası,hazir,3,209.0,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: PEYNİR KAŞAR TAZE 5g (onay_bekliyor)
 sorunlu,Et sote,hazir,5,195.8,✓,✓,✓,✓,✗,✓,✓,1,K5 beyan farkı (100 g): meb_dhgm_2025 %+48
 sorunlu,Etli kış türlüsü,zayif,2,214.1,✓,✗,açıklandı,✓,✗,✗,✓,1,"K2 2 bağımsız kaynak | K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 214.1 kcal) | K5 beyan farkı (100 g): meb_dhgm_2025 %+67, reyhanli_meb_2019 %+98 | K6 yalnız çocuk kaynağından: Pırasa, çiğ; Patlıcan, çiğ; Kabak, çiğ"
@@ -30,13 +38,13 @@ sorunlu,Köylü çorbası,hazir,3,210.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba 
 sorunlu,Sebzeli pirinç pilavı,zayif,2,272.8,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: ogu_yemek_2019: GARNİTÜR 30g (eslesmemis)
 sorunlu,Sigara böreği,hazir,5,782.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: YUFKA 75adet (birim_cevrilemedi)
 sorunlu,Soslu makarna,hazir,4,250.9,✓,✓,✓,✓,✗,✓,✓,1,K5 beyan farkı (100 g): meb_dhgm_2025 %+40
-sorunlu,Supangle,hazir,4,296.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: PANDİSPANYA 10g (eslesmemis)
+sorunlu,Supangle,hazir,3,235.0,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: PANDİSPANYA 10g (eslesmemis)
 sorunlu,Tahin helvası,hazir,4,515.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: mersin_univ_hastane_2026: TAHİN HELVA (PAKET) 1adet (birim_cevrilemedi)
 sorunlu,Tavuk sote,hazir,4,325.8,✓,✓,✓,✓,✗,✓,✓,1,K5 beyan farkı (100 g): meb_dhgm_2025 %+37
 sorunlu,Tavuksuyu çorbası,zayif,2,157.1,✓,✗,✓,✗,✓,✓,✓,1,K2 2 bağımsız kaynak | K4 hesaba girmeyen 1 satır: alanya_univ_2024: YUMURTA 0.125diger (birim_cevrilemedi)
-sorunlu,Tulumba tatlısı,hazir,4,546.9,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: KARPUZ 200g (onay_bekliyor)
+sorunlu,Tulumba tatlısı,hazir,3,700.6,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: alanya_univ_2024: KARPUZ 200g (onay_bekliyor)
 sorunlu,İzmir köfte,hazir,6,304.5,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: ogu_yemek_2019: SIVI YAĞ AYÇİÇEK 10diger (birim_cevrilemedi)
-sorunlu,Şekerpare,hazir,5,425.5,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA SARISI FINDIK 0.06diger (onay_bekliyor)
+sorunlu,Şekerpare,hazir,4,440.0,✓,✓,✓,✗,✓,✓,✓,1,K4 hesaba girmeyen 1 satır: uludag_glutensiz_2024: YUMURTA SARISI FINDIK 0.06diger (onay_bekliyor)
 dikkat,Armut,zayif,2,116.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Ayran,zayif,2,79.2,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Beğendili kebabı,zayif,2,330.8,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
@@ -48,12 +56,14 @@ dikkat,Elbasan tava,zayif,2,354.7,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız
 dikkat,Erik kompostosu,zayif,2,194.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Etli bamya,zayif,2,170.7,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Etli bezelye,zayif,2,303.3,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Etli türlü,zayif,2,515.6,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Hasanpaşa köfte,zayif,2,312.1,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Havuç salatası,zayif,2,114.4,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Havuç tarator,zayif,2,243.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Ispanaklı kol böreği,zayif,2,502.9,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Karışık salata,zayif,2,77.5,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Karışık turşu,zayif,2,51.6,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
+dikkat,Keşkül,zayif,2,337.1,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kiraz,zayif,2,140.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kâğıt kebabı,zayif,2,297.5,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
 dikkat,Kısır,zayif,2,162.0,✓,✗,✓,✓,✓,✓,✓,0,K2 2 bağımsız kaynak
@@ -102,7 +112,6 @@ uygun,Etli kabak dolması,hazir,3,252.6,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Etli kuru fasulye,hazir,3,304.9,✓,✓,açıklandı,✓,✓,✓,✓,0,K3 açıklandı: kaynak reçeteleri eksik yazılmış (tamamlanınca 352.3; 268.3 kcal)
 uygun,Etli nohut,hazir,3,269.3,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Etli taze fasulye,hazir,4,148.6,✓,✓,✓,✓,✓,✓,✓,0,
-uygun,Etli türlü,hazir,3,515.6,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Ezogelin çorbası,hazir,4,221.8,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Fırın köfte,hazir,3,216.9,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Fırın sütlaç,hazir,3,328.9,✓,✓,✓,✓,✓,✓,✓,0,
@@ -114,6 +123,7 @@ uygun,Karnıyarık,hazir,4,370.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kayısı hoşafı,hazir,3,203.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kayısı kompostosu,hazir,4,205.2,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Kremalı mantar çorbası,hazir,3,112.1,✓,✓,✓,✓,✓,✓,✓,0,
+uygun,Kıymalı makarna,hazir,3,416.9,✓,✓,açıklandı,✓,✓,✓,✓,0,K3 açıklandı: standart kıyma %20 yağlı kabul edildi (416.9 kcal); kaynak reçeteler daha yağsız et yazıyor (mersin_univ_hastane_2026:374.3; uludag_glutensiz_2024:352.8 kcal)
 uygun,Kıymalı yumurta,hazir,3,289.0,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Mercimek çorbası,hazir,5,149.9,✓,✓,✓,✓,✓,✓,✓,0,
 uygun,Mercimekli bulgur pilavı,hazir,3,266.5,✓,✓,✓,✓,✓,✓,✓,0,

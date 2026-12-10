@@ -4,7 +4,7 @@ Ayva tatlısı,omu_hastane_2021,normal,38,Taze Meyve,200,g,,eslesmemis
 Ayva tatlısı,uludag_glutensiz_2024,normal,39,KREM ŞANTİ,20,g,,eslesmemis
 Aşure,omu_hastane_2021,normal,38,Kuru Fasulye Nohut Aşurelik Buğday Kuru Meyve Fındık veya Ceviz İçi Şeker Nişasta Tarçın,1010152056050.2,g,,eslesmemis
 Bahçıvan kebabı,ogu_yemek_2019,normal,12,MAYDANOZ,0.2,diger,BLS_4_0:G250100,birim_cevrilemedi
-Baklava,uludag_glutensiz_2024,normal,40,BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU),110,g,,eslesmemis
+Baklava (hazır ürünle),uludag_glutensiz_2024,normal,40,BAKLAVA (KÖYLÜ-DÜRÜM-KAKAOLU),110,g,,eslesmemis
 Buhara pilavı,uludag_glutensiz_2024,normal,29,DEREOTU,0.06667,diger,USDA_SR:172233,birim_cevrilemedi
 Bulgur pilavı,omu_sks_2020,normal,10,Maydanoz,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
 Bulgur pilavı,uludag_glutensiz_2024,normal,29,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
@@ -18,8 +18,8 @@ Ekşili köfte,ogu_yemek_2019,normal,16,MAYDANOZ,0.02,diger,BLS_4_0:G250100,biri
 Ekşili köfte,uludag_glutensiz_2024,normal,13,LİMON,0.125,adet,BLS_4_0:F601100,birim_cevrilemedi
 Ekşili köfte,uludag_glutensiz_2024,normal,13,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
 Elbasan tava,mersin_univ_hastane_2026,normal,63,MAYDANOZ,0.06,diger,BLS_4_0:G250100,birim_cevrilemedi
-Et döner,ogu_yemek_2019,normal,13,ET DÖNER,110,g,,eslesmemis
-Et döner,uludag_glutensiz_2024,normal,11,ET DÖNER,130,g,,eslesmemis
+Et döner (hazır ürünle),ogu_yemek_2019,normal,13,ET DÖNER,110,g,,eslesmemis
+Et döner (hazır ürünle),uludag_glutensiz_2024,normal,11,ET DÖNER,130,g,,eslesmemis
 Etli bamya,uludag_glutensiz_2024,normal,23,LİMON,0.1,adet,BLS_4_0:F601100,birim_cevrilemedi
 Etli biber dolması,alanya_univ_2024,normal,16,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
 Etli biber dolması,mersin_univ_hastane_2026,normal,65,MAYDANOZ,0.01,diger,BLS_4_0:G250100,birim_cevrilemedi
@@ -33,7 +33,7 @@ Etli kabak dolması,uludag_glutensiz_2024,normal,21,DEREOTU,0.05,diger,USDA_SR:1
 Etli kabak dolması,uludag_glutensiz_2024,normal,21,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
 Etli kabak dolması,uludag_glutensiz_2024,normal,21,NANE (TAZE),0.05,diger,USDA_SR:173475,birim_cevrilemedi
 Etli kuru fasulye,alanya_univ_2024,normal,17,KURU SOĞAN,,diger,BLS_4_0:G480100,birim_cevrilemedi
-Etli türlü,mersin_univ_hastane_2026,normal,68,TÜRLÜ (DONDURULMUŞ),100,g,,onay_bekliyor
+Etli türlü (hazır ürünle),mersin_univ_hastane_2026,normal,68,TÜRLÜ (DONDURULMUŞ),100,g,,onay_bekliyor
 Etli yaprak sarması,mersin_univ_hastane_2026,normal,68,MAYDANOZ,0.06,diger,BLS_4_0:G250100,birim_cevrilemedi
 Etli yaprak sarması,uludag_glutensiz_2024,normal,21,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
 Etli yaprak sarması,uludag_glutensiz_2024,normal,21,YAPRAK(SALAMURA),8,adet,USDA_SR:169393,birim_cevrilemedi
@@ -56,7 +56,7 @@ Kabak dolması,ogu_yemek_2019,normal,21,DERE OTU,0.02,diger,USDA_SR:172233,birim
 Kabak dolması,ogu_yemek_2019,normal,21,MAYDANOZ,0.02,diger,BLS_4_0:G250100,birim_cevrilemedi
 Kabak dolması,ogu_yemek_2019,normal,21,YOĞURT DÖKME,75,diger,BLS_4_0:M141200,birim_cevrilemedi
 Kadınbudu köfte,ogu_yemek_2019,normal,17,MAYDANOZ,0.02,diger,BLS_4_0:G250100,birim_cevrilemedi
-Kakaolu puding,mersin_univ_hastane_2026,normal,75,KAKAOLU PUDİNG,30,g,,eslesmemis
+Kakaolu puding (hazır ürünle),mersin_univ_hastane_2026,normal,75,KAKAOLU PUDİNG,30,g,,eslesmemis
 Kalburabastı,alanya_univ_2024,normal,32,KARBONAT,1,adet,BLS_4_0:R421200,birim_cevrilemedi
 Karnıyarık,alanya_univ_2024,normal,21,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
 Karnıyarık,mersin_univ_hastane_2026,normal,77,MAYDANOZ,0.02,diger,BLS_4_0:G250100,birim_cevrilemedi
@@ -68,15 +68,15 @@ Karışık salata,ogu_yemek_2019,normal,37,MAYDANOZ,0.1,diger,BLS_4_0:G250100,bi
 Karışık salata,ogu_yemek_2019,normal,37,SOĞAN YEŞİL,3,diger,BLS_4_0:G482100,birim_cevrilemedi
 Karışık salata,uludag_glutensiz_2024,normal,36,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
 Karışık salata,uludag_glutensiz_2024,normal,36,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
-Kemalpaşa tatlısı,alanya_univ_2024,normal,32,KEMALPAŞA TATLISI,30,g,,eslesmemis
-Kemalpaşa tatlısı,ogu_yemek_2019,normal,39,KEMALPAŞA HAZIR,3,g,,eslesmemis
-Keşkül,mersin_univ_hastane_2026,normal,78,KEŞKÜL,30,g,,eslesmemis
-Keşkül,ogu_yemek_2019,normal,39,KEŞKÜL HAZIR,25,g,,eslesmemis
+Kemalpaşa tatlısı (hazır ürünle),alanya_univ_2024,normal,32,KEMALPAŞA TATLISI,30,g,,eslesmemis
+Kemalpaşa tatlısı (hazır ürünle),ogu_yemek_2019,normal,39,KEMALPAŞA HAZIR,3,g,,eslesmemis
+Keşkül (hazır ürünle),mersin_univ_hastane_2026,normal,78,KEŞKÜL,30,g,,eslesmemis
+Keşkül (hazır ürünle),ogu_yemek_2019,normal,39,KEŞKÜL HAZIR,25,g,,eslesmemis
 Krem şokella,ogu_yemek_2019,normal,39,PRALİN,5,g,,onay_bekliyor
 Kremalı mantar çorbası,ogu_yemek_2019,normal,9,DEREOTU,0.1,diger,USDA_SR:172233,birim_cevrilemedi
 Kremalı mantar çorbası,uludag_glutensiz_2024,normal,26,KARABİBER TUZ,1,diger,,eslesmemis
-Kremalı tavuk çorbası,mersin_univ_hastane_2026,normal,80,KREMALI TAVUK ÇORBA,15,g,,eslesmemis
 Kremalı tavuk çorbası,ogu_yemek_2019,normal,9,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
+Kremalı tavuk çorbası (hazır ürünle),mersin_univ_hastane_2026,normal,80,KREMALI TAVUK ÇORBA,15,g,,eslesmemis
 Kuru köfte,alanya_univ_2024,normal,21,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
 Kuru köfte,mersin_univ_hastane_2026,normal,81,MAYDANOZ,0.03,diger,BLS_4_0:G250100,birim_cevrilemedi
 Kuru köfte,ogu_yemek_2019,normal,18,MAYDANOZ,0.02,diger,BLS_4_0:G250100,birim_cevrilemedi
@@ -88,10 +88,10 @@ Kısır,ogu_yemek_2019,normal,37,SOĞAN YEŞİL,3,diger,BLS_4_0:G482100,birim_ce
 Kıymalı kol böreği,alanya_univ_2024,normal,21,MAYDANOZ,0.1,adet,BLS_4_0:G250100,birim_cevrilemedi
 Kıymalı kol böreği,mersin_univ_hastane_2026,normal,79,MAYDANOZ,0.02,diger,BLS_4_0:G250100,birim_cevrilemedi
 Kıymalı yumurta,mersin_univ_hastane_2026,normal,80,MAYDANOZ,0.03,diger,BLS_4_0:G250100,birim_cevrilemedi
-Lokma tatlısı,uludag_glutensiz_2024,normal,39,LOKMA TATLISI,110,g,,eslesmemis
-Mantı,mersin_univ_hastane_2026,normal,82,MANTI (DONDURULMUŞ),100,g,,onay_bekliyor
-Mantı,ogu_yemek_2019,normal,34,MANTI ETLİ HAZIR,70,g,,eslesmemis
-Mantı,omu_sks_2020,normal,9,Mantı (hazır),70,g,,eslesmemis
+Lokma tatlısı (hazır ürünle),uludag_glutensiz_2024,normal,39,LOKMA TATLISI,110,g,,eslesmemis
+Mantı (hazır ürünle),mersin_univ_hastane_2026,normal,82,MANTI (DONDURULMUŞ),100,g,,onay_bekliyor
+Mantı (hazır ürünle),ogu_yemek_2019,normal,34,MANTI ETLİ HAZIR,70,g,,eslesmemis
+Mantı (hazır ürünle),omu_sks_2020,normal,9,Mantı (hazır),70,g,,eslesmemis
 Mengen pilavı,uludag_glutensiz_2024,normal,30,DEREOTU,0.1,diger,USDA_SR:172233,birim_cevrilemedi
 Mercimek çorbası,uludag_glutensiz_2024,normal,25,LİMON,,diger,BLS_4_0:F601100,birim_cevrilemedi
 Mevsim salata,alanya_univ_2024,normal,30,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
@@ -104,7 +104,6 @@ Mevsim salata,omu_sks_2020,normal,16,Maydanoz,0.01,diger,BLS_4_0:G250100,birim_c
 Mevsim salata,uludag_glutensiz_2024,normal,37,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
 Mevsim salata,uludag_glutensiz_2024,normal,37,MARUL(KIVIRCIK),0.25,adet,BLS_4_0:G103100,birim_cevrilemedi
 Mevsim salata,uludag_glutensiz_2024,normal,37,MAYDANOZ,0.01,diger,BLS_4_0:G250100,birim_cevrilemedi
-Meyve suyu,omu_hastane_2021,normal,39,Meyve,300,g,,eslesmemis
 Patates salatası,mersin_univ_hastane_2026,normal,84,MAYDANOZ,0.03,diger,BLS_4_0:G250100,birim_cevrilemedi
 Patates salatası,omu_sks_2020,normal,13,Limon,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
 Patates salatası,omu_sks_2020,normal,13,Maydanoz,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
@@ -136,7 +135,7 @@ Revani,mersin_univ_hastane_2026,normal,89,KREM ŞANTİ,0.5,g,,eslesmemis
 Romen çorbası,ogu_yemek_2019,normal,9,DERE OTU,0.1,diger,USDA_SR:172233,birim_cevrilemedi
 Romen çorbası,uludag_glutensiz_2024,normal,27,LİMON,0.1,adet,BLS_4_0:F601100,birim_cevrilemedi
 Sakızlı muhallebi,alanya_univ_2024,normal,33,DAMLA SAKIZI,0.1,diger,,eslesmemis
-Sakızlı muhallebi,mersin_univ_hastane_2026,normal,89,SAKIZLI MUHALLEBİ,35,g,,eslesmemis
+Sakızlı muhallebi (hazır ürünle),mersin_univ_hastane_2026,normal,89,SAKIZLI MUHALLEBİ,35,g,,eslesmemis
 Salçalı köfte,mersin_univ_hastane_2026,normal,89,MAYDANOZ,0.03,diger,BLS_4_0:G250100,birim_cevrilemedi
 Sebze çorbası,alanya_univ_2024,normal,10,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
 Sebze çorbası,omu_sks_2020,normal,10,Limon,0.1,adet,BLS_4_0:F601100,birim_cevrilemedi
@@ -150,16 +149,16 @@ Sigara böreği,mersin_univ_hastane_2026,normal,91,MAYDANOZ,0.05,diger,BLS_4_0:G
 Sigara böreği,ogu_yemek_2019,normal,36,YUFKA,75,adet,USDA_SR:172791,birim_cevrilemedi
 Sigara böreği,uludag_glutensiz_2024,normal,32,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
 Supangle,alanya_univ_2024,normal,33,PANDİSPANYA,10,g,,eslesmemis
-Supangle,mersin_univ_hastane_2026,normal,92,SUPANGLE TOZU,30,g,,eslesmemis
 Supangle,ogu_yemek_2019,normal,40,PRALİN,3,g,,onay_bekliyor
+Supangle (hazır ürünle),mersin_univ_hastane_2026,normal,92,SUPANGLE TOZU,30,g,,eslesmemis
 Sütlü domates çorbası,uludag_glutensiz_2024,normal,26,KURU NANE,,diger,USDA_SR:172239,birim_cevrilemedi
 Tahin helvası,mersin_univ_hastane_2026,normal,94,TAHİN HELVA (PAKET),1,adet,USDA_SR:167996,birim_cevrilemedi
 Talaş böreği,alanya_univ_2024,normal,23,MAYDANOZ,0.1,adet,BLS_4_0:G250100,birim_cevrilemedi
 Talaş böreği,uludag_glutensiz_2024,normal,32,MAYDANOZ,0.1,diger,BLS_4_0:G250100,birim_cevrilemedi
-Tarhana çorbası,alanya_univ_2024,normal,11,TARHANA,20,g,,eslesmemis
-Tarhana çorbası,mersin_univ_hastane_2026,normal,94,TARHANA ÇORBA,12,g,,onay_bekliyor
-Tarhana çorbası,ogu_yemek_2019,normal,10,TARHANA HAZIR,18,g,,eslesmemis
-Tarhana çorbası,uludag_glutensiz_2024,normal,28,TARHANA (TOZ),30,g,,eslesmemis
+Tarhana çorbası (hazır ürünle),alanya_univ_2024,normal,11,TARHANA,20,g,,eslesmemis
+Tarhana çorbası (hazır ürünle),mersin_univ_hastane_2026,normal,94,TARHANA ÇORBA,12,g,,onay_bekliyor
+Tarhana çorbası (hazır ürünle),ogu_yemek_2019,normal,10,TARHANA HAZIR,18,g,,eslesmemis
+Tarhana çorbası (hazır ürünle),uludag_glutensiz_2024,normal,28,TARHANA (TOZ),30,g,,eslesmemis
 Tas kebabı,ogu_yemek_2019,normal,15,MAYDANOZ,0.2,diger,BLS_4_0:G250100,birim_cevrilemedi
 Tavuk haşlama,ogu_yemek_2019,normal,27,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
 Tavuk haşlama,ogu_yemek_2019,normal,27,MAYDANOZ,0.02,diger,BLS_4_0:G250100,birim_cevrilemedi
@@ -175,11 +174,11 @@ Terbiyeli köfte,uludag_glutensiz_2024,normal,14,LİMON,0.125,adet,BLS_4_0:F6011
 Terbiyeli köfte,uludag_glutensiz_2024,normal,14,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
 Tulumba tatlısı,alanya_univ_2024,normal,34,KARPUZ,200,g,,onay_bekliyor
 Tulumba tatlısı,alanya_univ_2024,normal,34,LİMON,0.1,adet,BLS_4_0:F601100,birim_cevrilemedi
-Tulumba tatlısı,uludag_glutensiz_2024,normal,40,LİMON,0.01,adet,BLS_4_0:F601100,birim_cevrilemedi
-Tulumba tatlısı,uludag_glutensiz_2024,normal,40,TULUMBA TATLISI,110,g,,eslesmemis
+Tulumba tatlısı (hazır ürünle),uludag_glutensiz_2024,normal,40,LİMON,0.01,adet,BLS_4_0:F601100,birim_cevrilemedi
+Tulumba tatlısı (hazır ürünle),uludag_glutensiz_2024,normal,40,TULUMBA TATLISI,110,g,,eslesmemis
 Tutmaç çorbası,alanya_univ_2024,normal,12,YUMURTA,0.125,diger,BLS_4_0:E111100,birim_cevrilemedi
-Tutmaç çorbası,mersin_univ_hastane_2026,normal,97,TUTMAÇ ÇORBA,25,g,,onay_bekliyor
 Tutmaç çorbası,uludag_glutensiz_2024,normal,27,YUMURTA,0.1,diger,BLS_4_0:E111100,birim_cevrilemedi
+Tutmaç çorbası (hazır ürünle),mersin_univ_hastane_2026,normal,97,TUTMAÇ ÇORBA,25,g,,onay_bekliyor
 Zeytinyağlı barbunya,uludag_glutensiz_2024,normal,34,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
 Zeytinyağlı barbunya,uludag_glutensiz_2024,normal,34,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
 Zeytinyağlı fasulye pilaki,uludag_glutensiz_2024,normal,33,LİMON,0.25,adet,BLS_4_0:F601100,birim_cevrilemedi
@@ -215,10 +214,5 @@ Zeytinyağlı pırasa,uludag_glutensiz_2024,normal,33,LİMON,0.25,adet,BLS_4_0:F
 Şehriye çorbası,ogu_yemek_2019,normal,8,MAYDANOZ,0.2,diger,BLS_4_0:G250100,birim_cevrilemedi
 Şehriye çorbası,uludag_glutensiz_2024,normal,25,LİMON,0.125,adet,BLS_4_0:F601100,birim_cevrilemedi
 Şehriye çorbası,uludag_glutensiz_2024,normal,25,MAYDANOZ,0.05,diger,BLS_4_0:G250100,birim_cevrilemedi
-Şekerpare,meb_dhgm_2025,cocuk,19,Karpuz,150,g,,onay_bekliyor
-Şekerpare,meb_dhgm_2025,cocuk,19,Mandalina,100,diger,BLS_4_0:F606100,birim_cevrilemedi
-Şekerpare,meb_dhgm_2025,cocuk,19,Meyve Suları,200,g,,onay_bekliyor
-Şekerpare,meb_dhgm_2025,cocuk,19,Muz,100,g,,onay_bekliyor
-Şekerpare,meb_dhgm_2025,cocuk,19,Şekerpare,50,g,,eslesmemis
 Şekerpare,uludag_glutensiz_2024,normal,39,YUMURTA SARISI FINDIK,0.06,diger,,onay_bekliyor
 Şekerpare,uludag_glutensiz_2024,normal,39,ŞERBETİ İÇİN; SU TOZ ŞEKER,50,diger,,eslesmemis

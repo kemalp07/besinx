@@ -20,10 +20,10 @@ Lisans notu (iç): BLS 4.0'ın yeniden dağıtımı için Max Rubner-Institut'ta
 | `uludag_glutensiz_2024` | Bursa Uludağ Üniversitesi SKS | Bursa | 2024 | yetişkin | — | 101 | [belge](https://uludag.edu.tr/dosyalar/saglikkultur/glutensiz_menu_teknik_sartname_v1.pdf) |
 | `ogu_yemek_2019` | Eskişehir Osmangazi Üniversitesi | Eskişehir | 2019 | yetişkin | — | 92 | [belge](https://ogu.edu.tr/files/duyuru/a4706877-aa2c-41a8-86da-10cdbc8896e0/YEMEKTEKNIKSARTNAME2019.pdf) |
 | `alanya_univ_2024` | Alanya Üniversitesi | Antalya | 2024 | yetişkin | — | 79 | [belge](https://3fcampus.alanyahep.edu.tr/uploads/cms/webadmin.ahep/6781_5.pdf) |
-| `meb_dhgm_2025` | Millî Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü | Türkiye geneli | 2026 | çocuk/ergen (yalnız oran için) | meb | 29 | [belge](https://dhgm.meb.gov.tr/meb_iys_dosyalar/2026_01/20142153_20252026yemekhizmetalimitekniksartname_guncel.pdf) |
+| `meb_dhgm_2025` | Millî Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü | Türkiye geneli | 2026 | çocuk/ergen (yalnız oran için) | meb | 28 | [belge](https://dhgm.meb.gov.tr/meb_iys_dosyalar/2026_01/20142153_20252026yemekhizmetalimitekniksartname_guncel.pdf) |
 | `omu_sks_2020` | Ondokuz Mayıs Üniversitesi SKS | Samsun | 2020 | yetişkin | — | 26 | [belge](https://portal.omu.edu.tr/upload/ihale/10010800/2020/06/files/YEMEKHIZMETIALIMITEKNIKSARTNAME.pdf) |
 | `reyhanli_meb_2019` | Reyhanlı İlçe Millî Eğitim Müdürlüğü | Hatay | 2019 | çocuk/ergen (yalnız oran için) | meb | 9 | [belge](https://reyhanli.meb.gov.tr/meb_iys_dosyalar/2019_01/30104731_5-ORTAYYRETYM_VE_YMAM_HATYP_ORTAOKULU_YYRENCYLERYNE_YYLE_YEMEYY_DAYITIMI_YYY_TEKNYK_YARTNAMESY.pdf) |
-| `omu_hastane_2021` | Ondokuz Mayıs Üniversitesi Hastanesi | Samsun | 2021 | yetişkin | — | 8 | [belge](https://portal.omu.edu.tr/upload/ihale/10011200/2021/07/files/yakla%C5%9F%C4%B1k%20maliyet%20istemi.pdf) |
+| `omu_hastane_2021` | Ondokuz Mayıs Üniversitesi Hastanesi | Samsun | 2021 | yetişkin | — | 7 | [belge](https://portal.omu.edu.tr/upload/ihale/10011200/2021/07/files/yakla%C5%9F%C4%B1k%20maliyet%20istemi.pdf) |
 
 Kopya grupları aynı şablondan türeyen belgelerdir; bir yemekte tek kaynak sayılır.
 - **meb:** Reyhanlı İlçe MEB şartnamesi MEB şablonunu kullanıyor; ortak 8 yemeğin 2'sinde miktarlar birebir aynı, diğerlerinde aynı kcal beyanı ve neredeyse aynı reçete (ör. Etli kuru fasulye 296 kcal, 20 g et / 50 g fasulye / 15 g soğan / 3 g salça / 10 g yağ). Karar: Kemal, 10 Aralık 2026.
