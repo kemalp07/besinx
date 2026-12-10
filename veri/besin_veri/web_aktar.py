@@ -5,6 +5,7 @@ Girdi: cikti/temel_besinler_tr.csv varsa onu (Türkçe adlı), yoksa cikti/temel
 Kullanım: python web_aktar.py
 """
 import json
+import re
 from pathlib import Path
 
 import pandas as pd
@@ -40,6 +41,7 @@ def main():
 
     rows = []
     enerjisiz = 0
+    eksi_kh = 0
     for r in d[~d["gizli"]].itertuples(index=False):
         if pd.isna(r.enerji_kcal):
             enerjisiz += 1
@@ -52,14 +54,32 @@ def main():
             "koken": metin(r.veri_kokeni), "kh_yontem": metin(r.karbonhidrat_yontemi),
             "d": [None if pd.isna(getattr(r, k)) else round(float(getattr(r, k)), 3) for k in ogeler],
         }
+        # Farktan hesaplanan karbonhidrat ölçüm hatası yüzünden hafif eksiye düşebiliyor (USDA Foundation,
+        # -0,06 ile -0,48 g). Eksi besin ögesi olamaz; besin tablolarında yerleşik uygulama 0 yazmaktır.
+        kh = ogeler.index("karbonhidrat_g")
+        if kayit["d"][kh] is not None and kayit["d"][kh] < 0:
+            kayit["d"][kh] = 0.0
+            kayit["kh_yontem"] = (kayit["kh_yontem"] + "; farktan eksi çıktı, 0 yazıldı").lstrip("; ")
+            eksi_kh += 1
         if kayit_id in cekirdek_ids:
             kayit["cekirdek"] = True
         rows.append(kayit)
+    # Kaynak verisinin kendi iç tutarsızlıkları (besin_denetim.py): değer değişmez, besine not düşülür
+    from besin_denetim import denetle
+    tutarsiz = 0
+    rows_by_id = {x["id"]: x for x in rows}
+    for s in denetle(ogeler, rows):
+        if s["sinif"] == "sorun":
+            parcalar = [re.sub(r"^[A-Z]: ", "", b.strip()) for b in s["bulgular"].split(" | ")]
+            rows_by_id[s["id"]]["tutarsizlik"] = "; ".join(parcalar)
+            tutarsiz += 1
     out = {"girdi": girdi.name, "ogeler": ogeler, "birim": "100 g yenilebilir kısım", "besinler": rows}
     hedef = KOK.parent / "web" / "besinler.json"
     hedef.parent.mkdir(exist_ok=True)
     hedef.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Enerji değeri boş olduğu için çıkarılan kayıt: {enerjisiz}")
+    print(f"Kaynak verisinde tutarsızlık notu: {tutarsiz}")
+    print(f"Eksi karbonhidrat 0 yazıldı: {eksi_kh}")
     print(f"Çekirdek (onay='evet') kayıt: {len(cekirdek_ids)}")
     print(f"{len(rows)} besin -> {hedef}  (Türkçe adı olan: {sum(1 for x in rows if x['ad_tr'])})")
 

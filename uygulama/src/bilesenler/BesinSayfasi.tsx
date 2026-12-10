@@ -177,6 +177,11 @@ export function BesinSayfasi({
               </>
             )}
           </div>
+          {besin.tutarsizlik && (
+            <p className={stiller.tutarsizlik}>
+              Kaynak verisinde tutarsızlık: {besin.tutarsizlik}. Değerler kaynaktaki gibi gösteriliyor.
+            </p>
+          )}
         </div>
 
         <img

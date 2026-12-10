@@ -33,6 +33,12 @@
 - **K vitamini:** yalnızca K1.
 - **Eser ve ölçüm sınırı altı (BLS: TR, <LOD, <LOQ):** 0. **Ölçülmemiş:** boş. Boş, sıfır değildir; arayüzde "veri yok".
 
+## Besin denetimi
+`veri/besin_veri/besin_denetim.py` 9.076 besini tek tek kontrol eder (enerji-makro tutarlılığı, bileşim toplamı,
+yağ asidi ve şeker alt toplamları, aralık, eksi değer, ad). Değer değiştirmez. Sonuç: `docs/BESIN_DENETIMI.md`.
+Kaynağın kendi iç tutarsızlığı olan besinlere `besinler.json`'da `tutarsizlik` notu yazılır, besin sayfasında görünür.
+Tek düzeltme: USDA'da farktan hesaplanıp eksiye düşen karbonhidrat (8 besin, en çok -0,48 g) 0 yazılır.
+
 ## Aynı besin birden fazla kaynakta
 İkisi de tutulur. Arayüzde öncelik: TÜRKOMP (eklenince) > BLS > USDA Foundation > USDA SR. Kullanıcı satırdan kaynağı değiştirebilir.
 

@@ -65,6 +65,8 @@ export interface Besin {
   readonly kh_yontem: string;
   /** kontrol_listesi.csv'de onay="evet" olan kayıtlar */
   readonly cekirdek?: boolean;
+  /** Kaynak verisinin kendi iç tutarsızlığı (veri/besin_veri/besin_denetim.py); değer kaynaktaki gibi kalır */
+  readonly tutarsizlik?: string;
   /** 100 g yenilebilir kısım başına 29 öge değeri; ölçülmemiş değerler null */
   readonly d: readonly (number | null)[];
 }

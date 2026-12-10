@@ -322,6 +322,13 @@
   flex-shrink: 0;
 }
 
+.tutarsizlik {
+  margin: var(--bosluk-2) 0 0;
+  font-size: var(--boyut-xs);
+  color: var(--uyari);
+  max-width: 64ch;
+}
+
 .dipnot {
   font-size: var(--boyut-xs);
   color: var(--yazi-ikincil);
