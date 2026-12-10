@@ -7,6 +7,8 @@ interface TabakGrafigiProps {
   readonly paylar: readonly GrupEnerjiPayi[];
   readonly toplamKcal: number;
   readonly hedefKcal?: number;
+  /** Listede satırları vurgulanan grup; tabak listesinde de seçili görünür. */
+  readonly vurguluGrup?: GrupKodu | null;
   readonly onGrupTikla?: (grup: GrupKodu) => void;
 }
 
@@ -55,7 +57,13 @@ function halkaDilimiYolu(
   ].join(' ');
 }
 
-export function TabakGrafigi({ paylar, toplamKcal, hedefKcal, onGrupTikla }: TabakGrafigiProps) {
+export function TabakGrafigi({
+  paylar,
+  toplamKcal,
+  hedefKcal,
+  vurguluGrup = null,
+  onGrupTikla,
+}: TabakGrafigiProps) {
   const cx = 110;
   const cy = 110;
   const disR = 104;
@@ -140,27 +148,41 @@ export function TabakGrafigi({ paylar, toplamKcal, hedefKcal, onGrupTikla }: Tab
 
       {paylar.length > 0 && (
         <ul className={stiller.grupListe} aria-label="Besin gruplarına göre enerji dağılımı">
-          {paylar.map((pay) => (
-            <li key={pay.grup} className={stiller.grupOge}>
-              <button
-                type="button"
-                className={stiller.grupSatir}
-                onClick={() => onGrupTikla?.(pay.grup)}
-                title={`${GRUP_ADLARI[pay.grup]} satırlarını listede vurgula`}
-              >
-                <span className={stiller.grupSol}>
-                  <GrupIsareti grup={pay.grup} bicim="ikon" dekoratif />
-                  <span className={stiller.grupAd}>{GRUP_ADLARI[pay.grup]}</span>
-                </span>
-                <span className={stiller.grupSag}>
-                  <span>{sayiBicimle(pay.kcal, 0)} kcal</span>
-                  <span className={stiller.grupYuzde}>%{sayiBicimle(pay.yuzde, 0)}</span>
-                </span>
-              </button>
-            </li>
-          ))}
+          {paylar.map((pay) => {
+            const secili = vurguluGrup === pay.grup;
+            return (
+              <li key={pay.grup} className={stiller.grupOge}>
+                <button
+                  type="button"
+                  className={`${stiller.grupSatir} ${secili ? stiller.grupSatirSecili : ''}`}
+                  aria-pressed={secili}
+                  onClick={() => onGrupTikla?.(pay.grup)}
+                  title={
+                    secili
+                      ? 'Vurguyu kaldır (Esc)'
+                      : `${GRUP_ADLARI[pay.grup]} satırlarını listede vurgula`
+                  }
+                >
+                  <span className={stiller.grupSol}>
+                    <GrupIsareti grup={pay.grup} bicim="ikon" dekoratif />
+                    <span className={stiller.grupAd}>{GRUP_ADLARI[pay.grup]}</span>
+                  </span>
+                  <span className={stiller.grupSag}>
+                    <span>{sayiBicimle(pay.kcal, 0)} kcal</span>
+                    <span className={stiller.grupYuzde}>%{sayiBicimle(pay.yuzde, 0)}</span>
+                  </span>
+                </button>
+              </li>
+            );
+          })}
         </ul>
       )}
+
+      <p className={stiller.ekranOkuyucu} role="status" aria-live="polite">
+        {vurguluGrup
+          ? `${GRUP_ADLARI[vurguluGrup]} satırları listede vurgulandı. Kaldırmak için tekrar seç ya da Esc'e bas.`
+          : ''}
+      </p>
     </div>
   );
 }
