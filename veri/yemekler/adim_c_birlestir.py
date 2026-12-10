@@ -196,8 +196,9 @@ def gram_coz(
             carpan = 1.0
         return v * carpan * yenilebilir_oran, False, False
 
-    if b == "adet":
-        bilgi = (adet_tablo or {}).get("besin_id_ile", {}).get(besin_id)
+    if b in ("adet", "demet"):
+        tablo = "besin_id_ile" if b == "adet" else "demet_besin_id_ile"
+        bilgi = (adet_tablo or {}).get(tablo, {}).get(besin_id)
         if bilgi and bilgi.get("gram"):
             gram = v * float(bilgi["gram"]) * yenilebilir_oran
             return gram, bool(bilgi.get("onaysiz", False)), False
@@ -425,6 +426,9 @@ def ad_ana_sozcukleri(standart_ad: str) -> set[str]:
 # hazır ürün kullanan kaynaklardan; ikisi birbirinin değerini etkilemez.
 HAZIR_EK = " (hazır ürünle)"
 
+# Şartnamelerde demet birimi farklı kısaltmalarla yazılıyor (çıkarımda 'not' sütununa birim:<x>)
+DEMET_NOT = re.compile(r"birim:(de|demet|dm|dmt)(;|$)")
+
 # Kıyma sınıf temsilcisi: %20 yağlı dana kıyma (Kemal kararı, 10.12.2026). Yemekte açıkça yazılır.
 KIYMA_YAGLI_ID = "USDA_SR:174036"
 KIYMA_UYARI = "kıyma %20 yağlı kabul edildi (USDA SR 174036, dana kıyma 80/20)"
@@ -521,6 +525,8 @@ def main():
                 },
             )
             birim = r.birim
+            if birim.strip().lower() == "diger" and DEMET_NOT.search(r[not_sutunu]):
+                birim = "demet"  # belgede demet: de / demet / dm / dmt
             duz = satir_duzeltme.get((belge, int(r.sayfa) if r.sayfa.isdigit() else 0, r.yemek_adi, r.malzeme, r.miktar))
             if duz:
                 birim = duz  # config/belge_satir_duzeltme.json
@@ -1077,7 +1083,7 @@ def main():
                     uyarilar.append("kadayıf ≈ yufka hamuru (yaklaşık)")
                     kadayif_uyari_eklendi = True
             if ka in kova_adet_onaysiz and not adet_onay_uyari_eklendi:
-                uyarilar.append("adet→g çevrimi onay bekliyor")
+                uyarilar.append("adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)")
                 adet_onay_uyari_eklendi = True
             malzemeler_cikti.append(oge)
 

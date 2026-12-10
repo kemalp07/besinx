@@ -232,3 +232,16 @@ def test_satir_duzeltmeleri_belgede_var():
             if o["belge"] == belge:
                 assert (o["sayfa"], o["yemek_adi"], o["malzeme"], o["miktar"]) in satirlar, o
                 assert o["gerekce"] in cfg["gerekceler"], o
+
+
+def test_demet_birimi_grama_cevrilir():
+    """Şartnamelerdeki demet yazımları (de/demet/dm/dmt) maydanozda tabloyla grama çevrilir; dereotu tartım bekler."""
+    from adim_c_birlestir import DEMET_NOT, gram_coz
+    for n in ("birim:de", "birim:demet", "birim:dm;kesir:1/20", "birim:dmt"):
+        assert DEMET_NOT.search(n), n
+    assert not DEMET_NOT.search("birim:det")  # OGÜ limon satırı: 'det' demet değil
+    tablo = json.loads((Path(__file__).parent / "config" / "adet_gram.json").read_text(encoding="utf-8"))
+    g, onaysiz, _ = gram_coz("0.05", "demet", "BLS_4_0:G250100", "MAYDANOZ", "sebze", tablo)
+    assert g == pytest.approx(5.0) and onaysiz
+    g, _, eslenmedi = gram_coz("0.1", "demet", "USDA_SR:172233", "DEREOTU", "sebze", tablo)
+    assert g is None and eslenmedi

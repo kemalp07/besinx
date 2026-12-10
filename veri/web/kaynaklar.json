@@ -137,6 +137,18 @@
    "konu": "Yumurta sarısı adedinin grama çevrilmesi",
    "atif": "USDA FoodData Central SR Legacy 172184, 'Egg, yolk, raw, fresh', porsiyon: 1 large = 17 g.",
    "kullanim": "1 yumurta sarısı = 17 g (onay bekliyor)."
+  },
+  {
+   "kod": "usda_sr_167746",
+   "konu": "Limon adedinin grama çevrilmesi",
+   "atif": "USDA FoodData Central SR Legacy 167746, 'Lemons, raw, without peel', porsiyon: 1 fruit (2-1/8\" dia) = 58 g.",
+   "kullanim": "1 limon = 58 g yenen kısım (onay bekliyor)."
+  },
+  {
+   "kod": "gop_sartname_2019",
+   "konu": "Maydanoz demetinin grama çevrilmesi",
+   "atif": "Tokat Gaziosmanpaşa Üniversitesi kamu ihale şartnamesi (2019): 'Her maydanoz demetinin ağırlığı yaklaşık 100 gram olmalıdır' (birim ağırlık 100–180 g; TS 1816'ya atıf).",
+   "kullanim": "1 demet maydanoz = 100 g (onay bekliyor; dereotu demeti için kaynak yok, tartım bekliyor)."
   }
  ]
 }

@@ -750,6 +750,10 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Yeşil fasulye, dondurulmuş",
           "kac_kaynakta": 1
         },
@@ -1175,7 +1179,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet→g çevrimi yok (eşlenmemiş): DEREOTU"
       ]
     },
     {
@@ -1293,6 +1298,10 @@
         }
       ],
       "opsiyonel": [
+        {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 2
+        },
         {
           "ad": "Acı biber, yeşil, çiğ",
           "kac_kaynakta": 2
@@ -1419,7 +1428,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet→g çevrimi yok (eşlenmemiş): DEREOTU"
       ]
     },
     {
@@ -1443,7 +1453,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 119.2,
+        "cig_g": 133.2,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -1456,6 +1466,16 @@
           "aralik": [
             30.0,
             150.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 13.1,
+          "sinif": "meyve",
+          "aralik": [
+            11.6,
+            14.5
           ]
         },
         {
@@ -1499,6 +1519,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 1.1,
+          "sinif": "sebze",
+          "aralik": [
+            0.1,
+            2.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 0.6,
@@ -1507,22 +1537,12 @@
             0.1,
             1.0
           ]
-        },
-        {
-          "besin_id": "BLS_4_0:G250100",
-          "ad": "Maydanoz yaprağı, çiğ",
-          "g_porsiyon": 0.1,
-          "sinif": "sebze",
-          "aralik": [
-            0.1,
-            0.1
-          ]
         }
       ],
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -1908,7 +1928,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 220.2,
+        "cig_g": 227.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -2014,6 +2034,26 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 3.8,
+          "sinif": "meyve",
+          "aralik": [
+            0.2,
+            7.2
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 3.5,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:C214200",
           "ad": "Buğday unu, tip 550",
           "g_porsiyon": 3.0,
@@ -2042,22 +2082,12 @@
             0.1,
             1.0
           ]
-        },
-        {
-          "besin_id": "BLS_4_0:F601100",
-          "ad": "Limon, çiğ",
-          "g_porsiyon": 0.2,
-          "sinif": "meyve",
-          "aralik": [
-            0.2,
-            0.2
-          ]
         }
       ],
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -2081,7 +2111,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 231.6,
+        "cig_g": 237.6,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -2177,6 +2207,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 6.0,
+          "sinif": "sebze",
+          "aralik": [
+            6.0,
+            6.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 2.0,
@@ -2209,7 +2249,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -2623,7 +2664,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 222.0,
+        "cig_g": 227.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -2679,6 +2720,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 5.8,
+          "sinif": "meyve",
+          "aralik": [
+            5.8,
+            5.8
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 2.0,
@@ -2692,7 +2743,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -2842,7 +2893,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 322.0,
+        "cig_g": 327.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -2908,6 +2959,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            1.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 5.0,
@@ -2955,7 +3016,9 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): NANE (TAZE), DEREOTU"
       ]
     },
     {
@@ -2983,7 +3046,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 396.5,
+        "cig_g": 401.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -3049,6 +3112,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            1.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 5.0,
@@ -3096,7 +3169,9 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): NANE (TAZE), DEREOTU"
       ]
     },
     {
@@ -3890,7 +3965,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 292.2,
+        "cig_g": 297.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -3976,6 +4051,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.5,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            6.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G553100",
           "ad": "Acı biber, yeşil, çiğ",
           "g_porsiyon": 5.0,
@@ -4029,6 +4114,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
         "adet→g çevrimi yok (eşlenmemiş): YAPRAK(SALAMURA)"
       ]
     },
@@ -4072,7 +4158,7 @@
           "g_porsiyon": 30.0,
           "sinif": "meyve",
           "aralik": [
-            30.0,
+            14.5,
             30.0
           ]
         },
@@ -4177,7 +4263,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -4205,7 +4291,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 225.0,
+        "cig_g": 235.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -4238,6 +4324,16 @@
           "aralik": [
             15.0,
             30.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            0.0,
+            20.0
           ]
         },
         {
@@ -4311,10 +4407,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Acı biber, yeşil, çiğ",
           "kac_kaynakta": 1
         },
@@ -4324,7 +4416,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -4439,7 +4532,7 @@
       "opsiyonel": [
         {
           "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
+          "kac_kaynakta": 2
         },
         {
           "ad": "İnek sütü salamura peynir, en az %45 yağ KM'de",
@@ -4727,7 +4820,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 205.4,
+        "cig_g": 225.4,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -4752,6 +4845,16 @@
           "aralik": [
             40.0,
             40.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 20.0,
+          "sinif": "sebze",
+          "aralik": [
+            20.0,
+            20.0
           ]
         },
         {
@@ -4837,7 +4940,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -4861,7 +4965,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 258.6,
+        "cig_g": 264.6,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -4947,6 +5051,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 6.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 4.0,
@@ -4979,7 +5093,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -5003,7 +5118,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 147.1,
+        "cig_g": 170.1,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -5016,6 +5131,26 @@
           "aralik": [
             30.0,
             250.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 13.1,
+          "sinif": "meyve",
+          "aralik": [
+            11.6,
+            14.5
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
           ]
         },
         {
@@ -5042,7 +5177,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -5148,7 +5283,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 270.3,
+        "cig_g": 280.3,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -5214,6 +5349,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G480100",
           "ad": "Soğan, çiğ",
           "g_porsiyon": 10.0,
@@ -5246,7 +5391,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -5382,7 +5528,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 442.8,
+        "cig_g": 444.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -5478,6 +5624,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            2.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G490100",
           "ad": "Sarımsak, çiğ",
           "g_porsiyon": 1.0,
@@ -5510,7 +5666,9 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): DERE OTU"
       ]
     },
     {
@@ -5613,7 +5771,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 198.5,
+        "cig_g": 200.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -5701,6 +5859,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            2.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 1.0,
@@ -5713,16 +5881,13 @@
       ],
       "opsiyonel": [
         {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Patates, soyulmuş, çiğ",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -6021,7 +6186,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 319.8,
+        "cig_g": 321.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -6099,6 +6264,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G490100",
           "ad": "Sarımsak, çiğ",
           "g_porsiyon": 1.0,
@@ -6136,7 +6311,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -6262,6 +6438,10 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Karnabahar, dondurulmuş",
           "kac_kaynakta": 1
         },
@@ -6315,7 +6495,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 105.7,
+        "cig_g": 128.8,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -6351,6 +6531,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 13.1,
+          "sinif": "meyve",
+          "aralik": [
+            11.6,
+            14.5
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G341100",
           "ad": "Kırmızı lahana, çiğ",
           "g_porsiyon": 11.5,
@@ -6363,6 +6553,16 @@
         {
           "besin_id": "BLS_4_0:G107100",
           "ad": "Kıvırcık marul/Romaine marul, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
           "g_porsiyon": 10.0,
           "sinif": "sebze",
           "aralik": [
@@ -6444,7 +6644,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -6802,7 +7002,7 @@
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
         "hazır ürün kullanan kaynaklar ayrı yemekte: Keşkül (hazır ürünle)",
-        "adet→g çevrimi onay bekliyor"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -7128,7 +7328,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet→g çevrimi yok (eşlenmemiş): DEREOTU"
       ]
     },
     {
@@ -7148,11 +7349,21 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 29.6,
+        "cig_g": 39.6,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
       "malzemeler": [
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
         {
           "besin_id": "USDA_FOUNDATION:2646171",
           "ad": "Tavuk, but, kemiksiz, derisiz, çiğ",
@@ -7228,7 +7439,8 @@
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
         "hazır ürün kullanan kaynaklar ayrı yemekte: Kremalı tavuk çorbası (hazır ürünle)",
-        "tek kaynak"
+        "tek kaynak",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -7317,7 +7529,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 150.0,
+        "cig_g": 154.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -7375,6 +7587,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 4.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 1.5,
@@ -7414,7 +7636,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -7719,7 +7942,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 68.4,
+        "cig_g": 78.4,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -7747,6 +7970,16 @@
         {
           "besin_id": "BLS_4_0:G103100",
           "ad": "Göbek marul, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
           "g_porsiyon": 10.0,
           "sinif": "sebze",
           "aralik": [
@@ -7827,7 +8060,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -7989,7 +8223,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 247.0,
+        "cig_g": 249.0,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -8095,6 +8329,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            2.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 1.0,
@@ -8118,6 +8362,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
         "adet→g çevrimi yok (eşlenmemiş): MAYDANOZ"
       ]
     },
@@ -8338,6 +8583,10 @@
         }
       ],
       "opsiyonel": [
+        {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
         {
           "ad": "Sarımsak, çiğ",
           "kac_kaynakta": 1
@@ -9219,7 +9468,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet→g çevrimi yok (eşlenmemiş): DEREOTU"
       ]
     },
     {
@@ -9495,7 +9745,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 166.0,
+        "cig_g": 186.0,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -9528,6 +9778,26 @@
           "aralik": [
             50.0,
             100.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 14.5,
+          "sinif": "meyve",
+          "aralik": [
+            14.5,
+            14.5
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.5,
+          "sinif": "sebze",
+          "aralik": [
+            1.0,
+            12.5
           ]
         },
         {
@@ -9579,7 +9849,8 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON, Marul (kıvırcık), Limon, MARUL(KIVIRCIK)"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): Marul (kıvırcık), MARUL(KIVIRCIK)"
       ]
     },
     {
@@ -10227,7 +10498,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 211.1,
+        "cig_g": 214.5,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -10245,7 +10516,7 @@
         {
           "besin_id": "BLS_4_0:F601100",
           "ad": "Limon, çiğ",
-          "g_porsiyon": 15.1,
+          "g_porsiyon": 14.5,
           "sinif": "meyve",
           "aralik": [
             0.2,
@@ -10293,6 +10564,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 4.0,
+          "sinif": "sebze",
+          "aralik": [
+            0.1,
+            5.0
+          ]
+        },
+        {
           "besin_id": "USDA_SR:171329",
           "ad": "Baharat, kırmızı toz biber",
           "g_porsiyon": 1.0,
@@ -10319,10 +10600,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Domates, çiğ",
           "kac_kaynakta": 1
         },
@@ -10333,7 +10610,8 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): Limon, LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): Taze soğan, TAZE SOĞAN"
       ]
     },
     {
@@ -10357,7 +10635,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 220.3,
+        "cig_g": 226.3,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -10423,6 +10701,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 6.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:H420100",
           "ad": "Susam",
           "g_porsiyon": 4.0,
@@ -10465,7 +10753,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -10595,6 +10884,10 @@
           "kac_kaynakta": 1
         },
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 2
+        },
+        {
           "ad": "Sarımsak, çiğ",
           "kac_kaynakta": 2
         },
@@ -10636,7 +10929,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 370.8,
+        "cig_g": 373.7,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -10714,6 +11007,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.9,
+          "sinif": "sebze",
+          "aralik": [
+            0.2,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R258100",
           "ad": "Karabiber, kurutulmuş",
           "g_porsiyon": 1.3,
@@ -10740,16 +11043,13 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Sarımsak, çiğ",
           "kac_kaynakta": 1
         }
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
         "adet→g çevrimi yok (eşlenmemiş): MAYDANOZ"
       ]
     },
@@ -10774,7 +11074,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 241.1,
+        "cig_g": 247.1,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -10840,6 +11140,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 6.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:H420100",
           "ad": "Susam",
           "g_porsiyon": 4.0,
@@ -10872,7 +11182,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -10953,6 +11264,10 @@
       ],
       "opsiyonel": [
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Peynir altı suyu, tatlı, kurutulmuş",
           "kac_kaynakta": 1
         },
@@ -10987,7 +11302,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 137.7,
+        "cig_g": 140.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -11023,6 +11338,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            10.0,
+            10.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:M113300",
           "ad": "Tam yağlı süt, %3,5 yağlı, UHT",
           "g_porsiyon": 10.0,
@@ -11040,16 +11365,6 @@
           "aralik": [
             8.0,
             8.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:G250100",
-          "ad": "Maydanoz yaprağı, çiğ",
-          "g_porsiyon": 7.5,
-          "sinif": "sebze",
-          "aralik": [
-            7.5,
-            7.5
           ]
         },
         {
@@ -11085,7 +11400,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -11237,7 +11553,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet→g çevrimi yok (eşlenmemiş): DERE OTU"
       ]
     },
     {
@@ -11350,7 +11667,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 117.0,
+        "cig_g": 139.0,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -11373,6 +11690,16 @@
           "aralik": [
             20.0,
             20.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 14.5,
+          "sinif": "meyve",
+          "aralik": [
+            0.2,
+            14.5
           ]
         },
         {
@@ -11402,6 +11729,16 @@
           "sinif": "diger",
           "aralik": [
             10.0,
+            10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 7.5,
+          "sinif": "sebze",
+          "aralik": [
+            0.2,
             10.0
           ]
         },
@@ -11438,14 +11775,6 @@
       ],
       "opsiyonel": [
         {
-          "ad": "Limon, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Domates, çiğ",
           "kac_kaynakta": 1
         },
@@ -11460,7 +11789,8 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): Limon, LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): Taze soğan, TAZE SOĞAN"
       ]
     },
     {
@@ -11623,7 +11953,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 293.3,
+        "cig_g": 299.1,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
@@ -11676,6 +12006,16 @@
           "aralik": [
             5.0,
             10.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 5.8,
+          "sinif": "meyve",
+          "aralik": [
+            5.8,
+            5.8
           ]
         },
         {
@@ -11752,7 +12092,8 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
+        "adet→g çevrimi yok (eşlenmemiş): DERE OTU"
       ]
     },
     {
@@ -11898,7 +12239,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 308.4,
+        "cig_g": 311.4,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -11986,6 +12327,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 3.0,
+          "sinif": "sebze",
+          "aralik": [
+            3.0,
+            3.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 1.5,
@@ -12018,7 +12369,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -12130,6 +12482,10 @@
           "kac_kaynakta": 2
         },
         {
+          "ad": "Limon, çiğ",
+          "kac_kaynakta": 2
+        },
+        {
           "ad": "Ispanak, çiğ",
           "kac_kaynakta": 1
         },
@@ -12179,8 +12535,7 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON, Limon"
+        "pişirme kayıpları hesaba katılmadı"
       ]
     },
     {
@@ -12204,7 +12559,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 286.6,
+        "cig_g": 289.1,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -12330,6 +12685,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.5,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            3.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R258100",
           "ad": "Karabiber, kurutulmuş",
           "g_porsiyon": 0.8,
@@ -12362,7 +12727,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -12502,7 +12868,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 163.8,
+        "cig_g": 168.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -12548,13 +12914,19 @@
             2.5,
             15.0
           ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            0.1,
+            5.0
+          ]
         }
       ],
       "opsiyonel": [
-        {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 2
-        },
         {
           "ad": "Peynir altı suyu, tatlı, kurutulmuş",
           "kac_kaynakta": 1
@@ -12562,6 +12934,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)",
         "adet→g çevrimi yok (eşlenmemiş): MAYDANOZ"
       ]
     },
@@ -13347,6 +13720,10 @@
       ],
       "opsiyonel": [
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Havuç, çiğ",
           "kac_kaynakta": 1
         },
@@ -13613,6 +13990,10 @@
           "kac_kaynakta": 2
         },
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Havuç, çiğ",
           "kac_kaynakta": 1
         },
@@ -13650,7 +14031,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 369.0,
+        "cig_g": 382.6,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -13686,6 +14067,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 10.2,
+          "sinif": "meyve",
+          "aralik": [
+            5.8,
+            14.5
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:G480100",
           "ad": "Soğan, çiğ",
           "g_porsiyon": 10.0,
@@ -13703,6 +14094,16 @@
           "aralik": [
             5.0,
             53.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 3.5,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            5.0
           ]
         },
         {
@@ -13742,7 +14143,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON, Limon"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -13912,7 +14313,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 308.5,
+        "cig_g": 313.5,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
@@ -13988,6 +14389,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 1.4,
@@ -14010,7 +14421,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -14034,7 +14446,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 182.0,
+        "cig_g": 187.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -14091,6 +14503,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 5.8,
+          "sinif": "meyve",
+          "aralik": [
+            5.8,
+            5.8
+          ]
+        },
+        {
           "besin_id": "USDA_SR:169406",
           "ad": "Susam ezmesi, tahin, kavrulmamış çekirdekten",
           "g_porsiyon": 5.0,
@@ -14105,7 +14527,7 @@
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
         "kadayıf ≈ yufka hamuru (yaklaşık)",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -14138,7 +14560,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 181.3,
+        "cig_g": 187.4,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -14194,6 +14616,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 6.0,
+          "sinif": "meyve",
+          "aralik": [
+            5.0,
+            7.2
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:C214200",
           "ad": "Buğday unu, tip 550",
           "g_porsiyon": 5.7,
@@ -14204,13 +14636,13 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:F601100",
-          "ad": "Limon, çiğ",
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
           "g_porsiyon": 5.0,
-          "sinif": "meyve",
+          "sinif": "sebze",
           "aralik": [
-            5.0,
-            5.0
+            3.0,
+            10.0
           ]
         },
         {
@@ -14250,10 +14682,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Havuç, çiğ",
           "kac_kaynakta": 1
         },
@@ -14276,7 +14704,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -14416,7 +14844,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 140.5,
+        "cig_g": 140.6,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -14466,11 +14894,11 @@
         {
           "besin_id": "BLS_4_0:F601100",
           "ad": "Limon, çiğ",
-          "g_porsiyon": 0.2,
+          "g_porsiyon": 0.4,
           "sinif": "meyve",
           "aralik": [
             0.1,
-            0.4
+            5.8
           ]
         }
       ],
@@ -14499,7 +14927,7 @@
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
         "hazır ürün kullanan kaynaklar ayrı yemekte: Tulumba tatlısı (hazır ürünle)",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -14519,7 +14947,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 259.6,
+        "cig_g": 260.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -14597,6 +15025,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 0.6,
+          "sinif": "meyve",
+          "aralik": [
+            0.6,
+            0.6
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 0.1,
@@ -14614,7 +15052,7 @@
         "tek kaynak",
         "ana ürün verisi yok: TULUMBA TATLISI (1/1 kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)",
         "eşlenmemiş malzeme: TULUMBA TATLISI",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -15097,7 +15535,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 128.0,
+        "cig_g": 130.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -15113,16 +15551,6 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:F601100",
-          "ad": "Limon, çiğ",
-          "g_porsiyon": 20.0,
-          "sinif": "meyve",
-          "aralik": [
-            20.0,
-            20.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:K110100",
           "ad": "Patates, soyulmuş, çiğ",
           "g_porsiyon": 20.0,
@@ -15130,6 +15558,16 @@
           "aralik": [
             10.0,
             30.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 17.2,
+          "sinif": "meyve",
+          "aralik": [
+            14.5,
+            20.0
           ]
         },
         {
@@ -15173,6 +15611,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 3.0,
@@ -15196,7 +15644,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -15220,7 +15668,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 150.0,
+        "cig_g": 149.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -15233,16 +15681,6 @@
           "aralik": [
             50.0,
             50.0
-          ]
-        },
-        {
-          "besin_id": "BLS_4_0:F601100",
-          "ad": "Limon, çiğ",
-          "g_porsiyon": 20.0,
-          "sinif": "meyve",
-          "aralik": [
-            20.0,
-            20.0
           ]
         },
         {
@@ -15263,6 +15701,16 @@
           "aralik": [
             15.0,
             15.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 14.5,
+          "sinif": "meyve",
+          "aralik": [
+            14.5,
+            20.0
           ]
         },
         {
@@ -15306,6 +15754,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 5.0,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 5.0,
@@ -15339,7 +15797,7 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -15368,7 +15826,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 200.0,
+        "cig_g": 217.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -15391,6 +15849,16 @@
           "aralik": [
             25.0,
             25.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 17.2,
+          "sinif": "meyve",
+          "aralik": [
+            14.5,
+            20.0
           ]
         },
         {
@@ -15426,10 +15894,6 @@
       ],
       "opsiyonel": [
         {
-          "ad": "Limon, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Domates salçası",
           "kac_kaynakta": 1
         },
@@ -15444,7 +15908,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -15564,7 +16028,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 310.8,
+        "cig_g": 322.2,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -15650,6 +16114,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 11.5,
+          "sinif": "sebze",
+          "aralik": [
+            3.0,
+            20.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 8.5,
@@ -15702,7 +16176,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -15726,7 +16201,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 338.2,
+        "cig_g": 347.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -15814,6 +16289,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 9.2,
+          "sinif": "sebze",
+          "aralik": [
+            6.0,
+            12.5
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 8.5,
@@ -15886,7 +16371,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -16096,6 +16582,10 @@
       ],
       "opsiyonel": [
         {
+          "ad": "Maydanoz yaprağı, çiğ",
+          "kac_kaynakta": 1
+        },
+        {
           "ad": "Baharat, kekik, kurutulmuş",
           "kac_kaynakta": 1
         }
@@ -16134,7 +16624,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 203.5,
+        "cig_g": 210.9,
         "pismis_g": 150.0,
         "pismis_kaynak": "ogu_yemek_2019 (Salata/Cacık 150 g)"
       },
@@ -16160,16 +16650,6 @@
           ]
         },
         {
-          "besin_id": "BLS_4_0:F601100",
-          "ad": "Limon, çiğ",
-          "g_porsiyon": 20.0,
-          "sinif": "meyve",
-          "aralik": [
-            20.0,
-            20.0
-          ]
-        },
-        {
           "besin_id": "BLS_4_0:G553100",
           "ad": "Acı biber, yeşil, çiğ",
           "g_porsiyon": 20.0,
@@ -16177,6 +16657,26 @@
           "aralik": [
             3.0,
             25.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 17.4,
+          "sinif": "meyve",
+          "aralik": [
+            14.5,
+            20.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 10.0,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            10.0
           ]
         },
         {
@@ -16216,10 +16716,6 @@
           "kac_kaynakta": 1
         },
         {
-          "ad": "Maydanoz yaprağı, çiğ",
-          "kac_kaynakta": 1
-        },
-        {
           "ad": "Mısır, dondurulmuş",
           "kac_kaynakta": 1
         },
@@ -16230,7 +16726,7 @@
       ],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -16363,7 +16859,8 @@
       "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "eşlenmemiş malzeme: KARABİBER TUZ"
+        "eşlenmemiş malzeme: KARABİBER TUZ",
+        "adet→g çevrimi yok (eşlenmemiş): DEREOTU"
       ]
     },
     {
@@ -16448,7 +16945,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 293.3,
+        "cig_g": 308.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -16506,6 +17003,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 15.5,
+          "sinif": "sebze",
+          "aralik": [
+            6.0,
+            25.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R160000",
           "ad": "Domates salçası",
           "g_porsiyon": 5.0,
@@ -16558,7 +17065,8 @@
       ],
       "opsiyonel": [],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -16937,7 +17445,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 285.1,
+        "cig_g": 287.5,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -17025,6 +17533,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 2.4,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R111000",
           "ad": "Sofra tuzu",
           "g_porsiyon": 0.6,
@@ -17056,7 +17574,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -17097,7 +17616,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 262.8,
+        "cig_g": 266.8,
         "pismis_g": null,
         "pismis_kaynak": ""
       },
@@ -17197,6 +17716,16 @@
           ]
         },
         {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 4.0,
+          "sinif": "sebze",
+          "aralik": [
+            2.0,
+            5.0
+          ]
+        },
+        {
           "besin_id": "BLS_4_0:R258100",
           "ad": "Karabiber, kurutulmuş",
           "g_porsiyon": 1.8,
@@ -17240,7 +17769,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
@@ -17363,7 +17893,8 @@
         }
       ],
       "uyarilar": [
-        "pişirme kayıpları hesaba katılmadı"
+        "pişirme kayıpları hesaba katılmadı",
+        "adet→g çevrimi yok (eşlenmemiş): DEREOTU"
       ]
     },
     {
@@ -17489,7 +18020,7 @@
       ],
       "porsiyon": {
         "ad": "1 porsiyon",
-        "cig_g": 144.2,
+        "cig_g": 175.3,
         "pismis_g": 165.0,
         "pismis_kaynak": "ogu_yemek_2019 (Çorbalar 150-180 g)"
       },
@@ -17502,6 +18033,26 @@
           "aralik": [
             0.5,
             200.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:F601100",
+          "ad": "Limon, çiğ",
+          "g_porsiyon": 18.6,
+          "sinif": "meyve",
+          "aralik": [
+            7.2,
+            30.0
+          ]
+        },
+        {
+          "besin_id": "BLS_4_0:G250100",
+          "ad": "Maydanoz yaprağı, çiğ",
+          "g_porsiyon": 12.5,
+          "sinif": "sebze",
+          "aralik": [
+            5.0,
+            20.0
           ]
         },
         {
@@ -17585,15 +18136,10 @@
           ]
         }
       ],
-      "opsiyonel": [
-        {
-          "ad": "Limon, çiğ",
-          "kac_kaynakta": 1
-        }
-      ],
+      "opsiyonel": [],
       "uyarilar": [
         "pişirme kayıpları hesaba katılmadı",
-        "adet→g çevrimi yok (eşlenmemiş): LİMON"
+        "adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)"
       ]
     },
     {
