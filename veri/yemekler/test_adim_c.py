@@ -145,7 +145,34 @@ def test_d1_malzemelerin_en_az_yuzde_95i_kendi_araliginda():
                 icinde += 1
     assert toplam > 0
     oran = (icinde / toplam) * 100.0
-    assert oran >= 95.0, f"Yalnızca %{oran:.1f} ({icinde}/{toplam}) kendi aralığında (hedef >= %95)"
+    assert oran >= 99.0, f"Yalnızca %{oran:.1f} ({icinde}/{toplam}) kendi aralığında (hedef >= %99)"
+
+
+def test_cocuk_orani_yetiskin_degerini_ezemez():
+    """Yetişkin kaynağı olan malzeme, yetişkin aralığının dışına çıkamaz (Kemal, 10.12.2026).
+
+    Etli kuru fasulye: yetişkin (Alanya, Mersin) 40-50 g et, 12 g salça, 5 g soğan;
+    çocuk (MEB) oranı 0,4 et / 0,06 salça / 0,3 soğan. Eskiden salça 2,9 g, soğan 14,2 g çıkıyordu.
+    """
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    veri = json.loads(CIKTI_JSON.read_text(encoding="utf-8"))
+    y = next(y for y in veri["yemekler"] if y["ad"] == "Etli kuru fasulye")
+    g = {m["ad"]: m["g_porsiyon"] for m in y["malzemeler"]}
+    assert 40.0 <= g["Dana but, çiğ"] <= 50.0
+    assert g["Domates salçası"] == 12.0
+    assert g["Soğan, çiğ"] == 5.0
+
+
+def test_kopya_grubu_tek_kaynak_sayilir():
+    """MEB 2025 + Reyhanlı 2019 aynı şablon: bir yemekte ikisi de olsa kaynak sayısına bir kez girer."""
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    veri = json.loads(CIKTI_JSON.read_text(encoding="utf-8"))
+    for y in veri["yemekler"]:
+        gruplar = {k.get("kopya_grubu", k["belge"]) for k in y["kaynaklar"]}
+        assert y["kaynak_sayisi"] == len(gruplar), y["ad"]
+        assert y["kaynak_sayisi"] >= 2, y["ad"]
 
 
 def test_kcal_tutarlilik_raporu_ve_orani():
