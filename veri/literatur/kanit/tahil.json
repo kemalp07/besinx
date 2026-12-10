@@ -2407,5 +2407,5 @@
    "aranan_yerler": "WebSearch (TR/EN): 'Ramazan pidesi kimyasal bileşim', 'pide market samples composition'; bulunanlar: Pekmez 2019 TURJAF (Gaziantep pidesi ununu analiz ediyor, pide verisi Ticaret Borsası'ndan alıntı - kullanılmadı), Karaduman ve ark. 2024 EFSE (pide/lavaş/bazlama UNLARI, ürün değil), PAÜ tez PDF'leri açılamadı. Uygun hakemli pide ürün analizi bulunamadı."
   }
  ],
- "genel_not": "TÜRKOMP ve TÜRKOMP alıntılı tablolar kullanılmadı. Her sayı iki ayrı WebFetch okumasıyla teyit edildi (bazlama/yufka Na ve Table 5 üç okuma). 'ornek_alt' alanı: makale tek tek örnek veriyor ve ortalama vermiyorsa hangi örnek olduğu. Ortalama ben hesaplamadım. Mineral birimleri makaledeki gibi (mg/kg ise çevrilmedi; o ögelerde oge adı '_mg' soneksiz yazıldı ki mg/100 g ile karışmasın)."
+ "genel_not": "TÜRKOMP ve TÜRKOMP alıntılı tablolar kullanılmadı. Her sayı iki ayrı web okuması okumasıyla teyit edildi (bazlama/yufka Na ve Table 5 üç okuma). 'ornek_alt' alanı: makale tek tek örnek veriyor ve ortalama vermiyorsa hangi örnek olduğu. Ortalama ben hesaplamadım. Mineral birimleri makaledeki gibi (mg/kg ise çevrilmedi; o ögelerde oge adı '_mg' soneksiz yazıldı ki mg/100 g ile karışmasın)."
 }

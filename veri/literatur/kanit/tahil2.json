@@ -1,0 +1,881 @@
+{
+ "besinler": [
+  {
+   "anahtar": "kuskus_turk",
+   "ad_tr": "Türk kuskusu, kuru, çiğ (geleneksel formül: bulgur + buğday unu + inek sütü; laboratuvar kontrol örneği, Konya)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Tekmile Cankurtaran Kömürcü",
+      "yil": 2025,
+      "baslik": "Use of different protein and antioxidant sources in couscous production to improve chemical and functional properties",
+      "dergi": "Food Science and Technology International",
+      "cilt_sayi_sayfa": "32(4):400-410",
+      "doi": "10.1177/10820132241307416",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13144642/"
+     },
+     "lisans": "CC BY-NC 4.0 (© The Author(s) 2025)",
+     "lisans_kaynagi": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13144642/",
+     "ornek": "Laboratuvarda geleneksel yöntemle (Çelik ve ark. 2004 modifiye) yapılmış kontrol kuskus ('Trational cosucous' satırı); 8,4 g bulgur (T. durum) + 30,0 g buğday unu + 12,9 g inek sütü, el ile 3-5 mm tane, 25 °C'de 3-4 gün kurutma; hammaddeler Konya yerel pazarından. Tek formülasyon, ölçümlerin ortalaması ± SS. Çiğ (pişirilmemiş) kuru ürün.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 8.83,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (muhtemelen yaş/as is)",
+       "tablo": "Table 3 (bezelye unu bloğundaki kontrol satırı)",
+       "okuma1": 8.83,
+       "okuma2": 8.83,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.08,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.08,
+       "okuma2": 1.08,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.54,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 12.54,
+       "okuma2": 12.54,
+       "not": "N faktörü belirtilmemiş; AACC 46-30"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.31,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.31,
+       "okuma2": 1.31,
+       "not": "AACC 30-25"
+      },
+      {
+       "oge": "fitik_asit_mg",
+       "deger": 384.79,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 384.79,
+       "okuma2": 384.79,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 53.78,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (yöntem: 0,3 g 'dry sample' yakıldı)",
+       "tablo": "Table 5",
+       "okuma1": 53.78,
+       "okuma2": 53.78,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 1.77,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 5",
+       "okuma1": 1.77,
+       "okuma2": 1.77,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 24.12,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 5",
+       "okuma1": 24.12,
+       "okuma2": 24.12,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 254.84,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 5",
+       "okuma1": 254.84,
+       "okuma2": 254.84,
+       "not": ""
+      },
+      {
+       "oge": "manganez_mg",
+       "deger": 0.75,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 5",
+       "okuma1": 0.75,
+       "okuma2": 0.75,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 1.18,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 5",
+       "okuma1": 1.18,
+       "okuma2": 1.18,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [
+      "Ham tam metinde Table 3 ve Table 5'te ikinci bir kontrol satırı (maş fasulyesi bloğu: nem 8,77, kül 1,03, protein 12,46, yağ 1,31; Ca 54,21, Fe 1,82, Mg 24,00, K 253,54, Mn 0,72, Zn 1,11) var; web okuması okuması sayfada yalnız tek blok gördü. İki okumada doğrulanmadığı için ALINMADI."
+     ],
+     "karbonhidrat_yontemi": "makalede karbonhidrat verilmemiş",
+     "not": "Okuma1 = PubMed/PMC tam metninin ham metni (tam metin aracı; model özeti değil, tablo doğrudan okundu); okuma2 = web okuması (PMC sayfası, soru istemi). Deneysel çalışmanın yalnız katkısız kontrol örneği alındı. Türkiye'deki geleneksel kuskus (bulgur + un + süt) formülasyonu."
+    }
+   ]
+  },
+  {
+   "anahtar": "tarhana_beysehir",
+   "ad_tr": "Tarhana, kuru, Beyşehir (Konya) geleneksel, dövme/yarma buğday + süzme yoğurt, güneşte kurutulmuş (kontrol örneği)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Şüheda Atar, Bahri Özsisli",
+      "yil": 2022,
+      "baslik": "Determination of Some Characteristics of Traditional Beyşehir Tarhana Production with Poppy Seed Substitution (Haşhaş tohumu ikameli geleneksel Beyşehir tarhanası)",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology (TURJAF)",
+      "cilt_sayi_sayfa": "10(7):1293-1299",
+      "doi": "10.24925/turjaf.v10i7.1293-1299.5140",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/5140/2547/39988"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/download/5140/2547/39988 (makale PDF'indeki lisans ifadesi)",
+     "ornek": "Beyşehir'de geleneksel yöntemle üretilmiş tarhananın 'Kontrol' örneği (haşhaşsız): buğday yarması (dövme) 1000 g, süzme yoğurt 500 g, tuz 25 g, tereyağ 6 g; elle şekillendirilip hasır üzerinde güneşte kurutulmuş. Tek üretim partisi; analizler 3 tekrar × 2 paralel ortalaması. Örnekleme yılı belirtilmemiş.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 7.9,
+       "birim": "g/100 g",
+       "baz": "yaş (as is) — makalede açıkça belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 7.9,
+       "okuma2": 7.9,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.7,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 2.7,
+       "okuma2": 2.7,
+       "not": ""
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 1.7,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 1.7,
+       "okuma2": 1.7,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 16.9,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 16.9,
+       "okuma2": 16.9,
+       "not": ""
+      },
+      {
+       "oge": "yag_g",
+       "deger": 12.0,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 12.0,
+       "okuma2": 12.0,
+       "not": "Tarifte yalnız 6 g tereyağı var; yüksek yağ yoğurt + tereyağından; değer makalede yazdığı gibi alındı"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 61.9,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 61.9,
+       "okuma2": 61.9,
+       "not": ""
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 423.1,
+       "birim": "kcal/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3",
+       "okuma1": 423.1,
+       "okuma2": 423.1,
+       "not": "Tablo başlığında birim '(%)' yazılı, metin ve ikinci okuma kcal/100 g diyor; Atwater faktörleri (FAO 2002) ile hesaplanmış"
+      },
+      {
+       "oge": "pH",
+       "deger": 4.9,
+       "birim": "",
+       "baz": "",
+       "tablo": "Tablo 3",
+       "okuma1": 4.9,
+       "okuma2": 4.9,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "farktan: 100 - (nem + kül + protein + yağ); lif ayrıca ölçülmemiş, dolayısıyla karbonhidrata dahil",
+     "not": "İki web okuması okuması (tablo yeniden yazımı + soru) tüm sayılarda aynı. Konya ili yöresel tarhana. Deneysel (haşhaş ikameli) örnekler alınmadı."
+    }
+   ]
+  },
+  {
+   "anahtar": "tarhana_denizli_kontrol",
+   "ad_tr": "Tarhana, kuru, geleneksel formül (buğday unu + inek yoğurdu + domates, kırmızı biber, soğan, nane; Denizli piyasası hammaddeleri; laboratuvar kontrol örneği CT0)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Ali Göncü",
+      "yil": 2024,
+      "baslik": "The effect of using sour cherry (Prunus cerasus L.) puree in tarhana formulations on nutritional value and functional properties of tarhana",
+      "dergi": "Food Science & Nutrition",
+      "cilt_sayi_sayfa": "12(8):5412-5425",
+      "doi": "10.1002/fsn3.4191",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317678/"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11317678/",
+     "ornek": "Laboratuvarda üretilmiş kontrol tarhana CT0 (vişnesiz): un %50,80, yoğurt %23,40, domates püresi %11,70, kırmızı biber püresi %7,80, soğan püresi %3,10, kuru nane %1,60, tuz %1,60; 30 °C'de 5 gün fermantasyon, oda koşullarında (geleneksel) kurutma. Tek formülasyon, ölçüm ortalaması ± SS.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 9.19,
+       "birim": "g/100 g",
+       "baz": "yaş (as is) [nem]",
+       "tablo": "Table 3",
+       "okuma1": 9.19,
+       "okuma2": 9.19,
+       "not": "Tablo dipnotu sonuçların kuru madde bazında olduğunu söylüyor; nem satırı için bu ifade anlamsız, nem olduğu gibi alındı"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 14.84,
+       "birim": "g/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 3",
+       "okuma1": 14.84,
+       "okuma2": 14.84,
+       "not": ""
+      },
+      {
+       "oge": "yag_g",
+       "deger": 3.26,
+       "birim": "g/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 3",
+       "okuma1": 3.26,
+       "okuma2": 3.26,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.28,
+       "birim": "g/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 3",
+       "okuma1": 1.28,
+       "okuma2": 1.28,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 0.2,
+       "birim": "% (g/100 g)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 0.2,
+       "okuma2": 0.2,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 0.33,
+       "birim": "% (g/100 g)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 0.33,
+       "okuma2": 0.33,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 0.15,
+       "birim": "% (g/100 g)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 0.15,
+       "okuma2": 0.15,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 0.07,
+       "birim": "% (g/100 g)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 0.07,
+       "okuma2": 0.07,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 35.21,
+       "birim": "ppm (mg/kg)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 35.21,
+       "okuma2": 35.21,
+       "not": ""
+      },
+      {
+       "oge": "bakir_mg",
+       "deger": 2.41,
+       "birim": "ppm (mg/kg)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 2.41,
+       "okuma2": 2.41,
+       "not": ""
+      },
+      {
+       "oge": "manganez_mg",
+       "deger": 9.58,
+       "birim": "ppm (mg/kg)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 9.58,
+       "okuma2": 9.58,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 11.19,
+       "birim": "ppm (mg/kg)",
+       "baz": "kuru madde",
+       "tablo": "Table 6",
+       "okuma1": 11.19,
+       "okuma2": 11.19,
+       "not": ""
+      },
+      {
+       "oge": "C16_0_palmitik",
+       "deger": 12.63,
+       "birim": "% (makalede 'Fatty acid (%)'; toplam YA % olduğu varsayılır)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 12.63,
+       "okuma2": 12.63,
+       "not": ""
+      },
+      {
+       "oge": "C16_1_palmitoleik",
+       "deger": 20.37,
+       "birim": "% (Fatty acid %)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 20.37,
+       "okuma2": 20.37,
+       "not": "Tahıl-yoğurt ürünü için olağandışı yüksek; makalede yazdığı gibi"
+      },
+      {
+       "oge": "C17_1_heptadesenoik",
+       "deger": 1.89,
+       "birim": "% (Fatty acid %)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 1.89,
+       "okuma2": 1.89,
+       "not": ""
+      },
+      {
+       "oge": "C18_0_stearik",
+       "deger": 4.31,
+       "birim": "% (Fatty acid %)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 4.31,
+       "okuma2": 4.31,
+       "not": ""
+      },
+      {
+       "oge": "C18_1_oleik",
+       "deger": 39.12,
+       "birim": "% (Fatty acid %)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 39.12,
+       "okuma2": 39.12,
+       "not": ""
+      },
+      {
+       "oge": "C18_2_linoleik",
+       "deger": 12.43,
+       "birim": "% (Fatty acid %)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 12.43,
+       "okuma2": 12.43,
+       "not": ""
+      },
+      {
+       "oge": "C18_3_linolenik",
+       "deger": 14.04,
+       "birim": "% (Fatty acid %)",
+       "baz": "yağ",
+       "tablo": "Table 5",
+       "okuma1": 14.04,
+       "okuma2": 14.04,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "makalede karbonhidrat verilmemiş",
+     "not": "Okuma1 = PubMed/PMC ham tam metni; okuma2 = web okuması (PMC sayfası). Protein/yağ/kül ve mineraller KURU MADDE bazında; çevrilmedi. Yöre: hammaddeler Denizli'den, makale bir yöre tarhanası olarak adlandırmıyor. Yağ asitlerinin toplamı %104,8 (makaledeki değerler; hesap yalnız kontrol amaçlı)."
+    }
+   ]
+  },
+  {
+   "anahtar": "eriste_yumurtali_ev_tipi",
+   "ad_tr": "Erişte, yumurtalı, kuru, çiğ (ev tipi formül: un 100, bütün yumurta 30, tuz 0,5; laboratuvar kontrol örneği)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kübra Aktaş, Nermin Bilgiçli, Hacer Levent",
+      "yil": 2015,
+      "baslik": "Influence of wheat germ and β-glucan on some chemical and sensory properties of Turkish noodle",
+      "dergi": "Journal of Food Science and Technology",
+      "cilt_sayi_sayfa": "52(9):6055-6060",
+      "doi": "10.1007/s13197-014-1677-z",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4554671/"
+     },
+     "lisans": "telif: © Association of Food Scientists & Technologists (India) 2014; ayrı açık lisans yok (PMC Copyright Notice)",
+     "lisans_kaynagi": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4554671/",
+     "ornek": "Laboratuvarda yapılmış kontrol erişte (%0 rüşeym, %0 β-glukan): buğday unu 100, bütün yumurta 30, tuz 0,5 (un: piyasadan, kül %0,50, protein %12,06 km bazında); 50 g parçalar, açılıp kesildi, 55 °C'de kurutuldu (hedef nem ≤%10). Tek formülasyon, ölçüm ortalaması ± SS.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 8.66,
+       "birim": "g/100 g",
+       "baz": "yaş (as is) [nem]",
+       "tablo": "Table 3",
+       "okuma1": 8.66,
+       "okuma2": 8.66,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.26,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.26,
+       "okuma2": 1.26,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 15.84,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 15.84,
+       "okuma2": 15.84,
+       "not": "N dönüşüm faktörü belirtilmemiş; AACC (1990) standart yöntemler"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 3.7,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 3.7,
+       "okuma2": 3.7,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 36.75,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 4",
+       "okuma1": 36.75,
+       "okuma2": 36.75,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 1.95,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 4",
+       "okuma1": 1.95,
+       "okuma2": 1.95,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 207.45,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 4",
+       "okuma1": 207.45,
+       "okuma2": 207.45,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 37.83,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 4",
+       "okuma1": 37.83,
+       "okuma2": 37.83,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 152.93,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 4",
+       "okuma1": 152.93,
+       "okuma2": 152.93,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 1.08,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 4",
+       "okuma1": 1.08,
+       "okuma2": 1.08,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "makalede karbonhidrat verilmemiş",
+     "not": "İki web okuması okuması aynı. Noodle tablolarında baz yazmıyor; yalnız hammadde tablosu (Table 2) kuru madde bazında. Piyasa ortalaması değil, ev tipi tarifin laboratuvar kontrolü. Önceki turdaki İzmir piyasa eriştesi kaydından (ortalama yok) farklı kaynak."
+    }
+   ]
+  },
+  {
+   "anahtar": "misir_ekmegi_kontrol",
+   "ad_tr": "Mısır ekmeği, %100 mısır unu, mayalı, glutensiz (ksantan gamlı), fırında pişmiş — laboratuvar kontrol örneği (geleneksel Karadeniz mısır ekmeği DEĞİL)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Fatma Demircioğlu, Ayşe Neslihan Dündar, Oya Irmak Şahin, Furkan Türker Sarıcaoğlu",
+      "yil": 2025,
+      "baslik": "Chlorella vulgaris ilavesinin ekmek kalite kriterleri üzerine etkisi (The effect of Chlorella vulgaris addition on bread quality criteria)",
+      "dergi": "GIDA (The Journal of Food)",
+      "cilt_sayi_sayfa": "50(3):342-360",
+      "doi": "10.15237/gida.GD24115",
+      "url": "https://dergipark.org.tr/en/download/article-file/4434968"
+     },
+     "lisans": "CC BY-NC 4.0 (dergi düzeyinde; GIDA dergisinin DergiPark makale sayfasında 'licensed under CC BY-NC 4.0' ifadesi okundu — bu makalenin kendi sayfası değil, aynı derginin başka makalesinin sayfası). PDF'te lisans ifadesi yok.",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/gida/article/327974",
+     "ornek": "Kontrol ekmek (%0 C. vulgaris): mısır unu 100 g, glutensiz kuru maya 3 g, tuz 2 g, ksantan gam 1,5 g, su 107,5 ml; 35 °C 90 dk fermantasyon, 180 °C 40 dk fırın. Hammaddeler marketten. Tek formülasyon, n=3 ortalama ± SS.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 42.81,
+       "birim": "g/100 g",
+       "baz": "yaş (as is) [nem]",
+       "tablo": "Çizelge 3",
+       "okuma1": 42.81,
+       "okuma2": 42.81,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.13,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 1.13,
+       "okuma2": 1.13,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.63,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 4.63,
+       "okuma2": 4.63,
+       "not": ""
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.39,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 1.39,
+       "okuma2": 1.39,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 166.93,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 166.93,
+       "okuma2": 166.93,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 713.12,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 713.12,
+       "okuma2": 713.12,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 44.15,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 44.15,
+       "okuma2": 44.15,
+       "not": ""
+      },
+      {
+       "oge": "manganez_mg",
+       "deger": 0.94,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 0.94,
+       "okuma2": 0.94,
+       "not": "SS ±7,42 (ortalamadan büyük) makalede böyle"
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 17.94,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 17.94,
+       "okuma2": 17.94,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 7.96,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 7.96,
+       "okuma2": 7.96,
+       "not": "SS ±7,66 makalede böyle"
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 536.37,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş",
+       "tablo": "Çizelge 3",
+       "okuma1": 536.37,
+       "okuma2": 536.37,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "makalede karbonhidrat verilmemiş",
+     "not": "İki web okuması okuması aynı. Dikkat: Karadeniz'in geleneksel mısır ekmeği (genelde mayasız, mısır unu + su/yoğurt, bazen buğday unu karışık) değil; glutensiz laboratuvar ekmeği. Mineral SS'leri bazı satırlarda olağandışı büyük."
+    }
+   ]
+  },
+  {
+   "anahtar": "koy_ekmegi_kurtun_arakoy",
+   "ad_tr": "Köy ekmeği, Kürtün-Araköy ekmeği (Gümüşhane, coğrafi işaretli; piyasa)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Büşra Çimen, Fırat Yılmaz",
+      "yil": 2025,
+      "baslik": "A comparative analysis of microbial, chemical composition, and quality parameters in Kürtün-Araköy and Gümüşhane breads",
+      "dergi": "Gümüşhane Üniversitesi Fen Bilimleri Dergisi (GUFBD)",
+      "cilt_sayi_sayfa": "15(2):533-544",
+      "doi": "10.17714/gumusfenbil.1617222",
+      "url": "https://dergipark.org.tr/en/download/article-file/4509457"
+     },
+     "lisans": "belirtilmemiş (PDF'te lisans ifadesi yok; makale sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/4509457",
+     "ornek": "15 Kürtün-Araköy ekmeği, Gümüşhane ili piyasasından; örnekleme yılı belirtilmemiş; değerler 15 örneğin 'Mean' satırı.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 56.89,
+       "birim": "g/100 g",
+       "baz": "yaş ürün (kuru madde oranı)",
+       "tablo": "Table 3 (Mean)",
+       "okuma1": 56.89,
+       "okuma2": 56.89,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.92,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3 (Mean)",
+       "okuma1": 1.92,
+       "okuma2": 1.92,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 10.95,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3 (Mean)",
+       "okuma1": 10.95,
+       "okuma2": 10.95,
+       "not": "N faktörü belirtilmemiş (Kjeldahl)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "verilmemiş",
+     "not": "KISMİ: yağ ölçülmemiş, tam bileşim değil (veritabanı ölçütünü karşılamaz). İki web okuması okuması aynı. Nem makalede verilmemiş, yalnız kuru madde."
+    }
+   ]
+  },
+  {
+   "anahtar": "gumushane_ekmegi",
+   "ad_tr": "Gümüşhane ekmeği (coğrafi işaretli köy tipi ekmek; piyasa)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Büşra Çimen, Fırat Yılmaz",
+      "yil": 2025,
+      "baslik": "A comparative analysis of microbial, chemical composition, and quality parameters in Kürtün-Araköy and Gümüşhane breads",
+      "dergi": "Gümüşhane Üniversitesi Fen Bilimleri Dergisi (GUFBD)",
+      "cilt_sayi_sayfa": "15(2):533-544",
+      "doi": "10.17714/gumusfenbil.1617222",
+      "url": "https://dergipark.org.tr/en/download/article-file/4509457"
+     },
+     "lisans": "belirtilmemiş (PDF'te lisans ifadesi yok; makale sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/4509457",
+     "ornek": "15 Gümüşhane ekmeği, Gümüşhane ili piyasasından; örnekleme yılı belirtilmemiş; değerler 15 örneğin 'Mean' satırı.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 61.21,
+       "birim": "g/100 g",
+       "baz": "yaş ürün (kuru madde oranı)",
+       "tablo": "Table 3 (Mean)",
+       "okuma1": 61.21,
+       "okuma2": 61.21,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.73,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3 (Mean)",
+       "okuma1": 1.73,
+       "okuma2": 1.73,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 9.84,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3 (Mean)",
+       "okuma1": 9.84,
+       "okuma2": 9.84,
+       "not": "N faktörü belirtilmemiş (Kjeldahl)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "verilmemiş",
+     "not": "KISMİ: yağ ölçülmemiş, tam bileşim değil (veritabanı ölçütünü karşılamaz). İki web okuması okuması aynı. Nem makalede verilmemiş, yalnız kuru madde."
+    }
+   ]
+  }
+ ],
+ "bulunamayanlar": [
+  {
+   "anahtar": "bulgur_pilavlik_koftelik",
+   "aranan_yerler": "WebSearch (TR/EN) + DergiPark PDF'leri: Kemahlıoğlu & Demirağ 2010 Akademik Gıda 8(4):29-34 (İzmir piyasası 16 bulgur; yalnız nem/kül/protein, kuru madde bazlı, ortalama YOK, yağ YOK); Can ve ark. 2014 İstanbul Aydın Üniv. Dergisi 23:7-11 (Mardin fabrika pilavlık/köftelik; nem/kül/protein, yağ YOK); Çetinkaya-Turkey & Gülbaz 2022 EJFA 34(11) (Kars kavılca bulguru, 40 örnek; yalnız kuru madde/nem/kül, nem satırı tutarsız, protein/yağ YOK); Özkaya ve ark. 1993 (laboratuvar bulguru, yağ yok); PubMed (pea-based bulgur, Fe'li su bulguru: buğday bulguru tam bileşimi açık erişimde yok). Yağ içeren piyasa bulguru analizi bulunamadı."
+  },
+  {
+   "anahtar": "bulgur_pilavi_pismis",
+   "aranan_yerler": "PubMed/PMC12591963 (AI ile bulgur pilavı optimizasyonu): bileşim tablosu yok."
+  },
+  {
+   "anahtar": "dovme_bugday / keskeklik_bugday / firik",
+   "aranan_yerler": "Dövme/keşkek için kaynak bulunamadı (önceki turda da). Firik önceki turda (Çarşanba 2017) toplandı; bu turda tekrar aranmadı."
+  },
+  {
+   "anahtar": "yufka / bazlama (nemli tam bileşim)",
+   "aranan_yerler": "PubMed/PMC: Bazlama PMC10814883 (Foods 2024), PMC11817709 (Foods 2025), PMC13205531 (Foods 2026) — kontrol bazlamada nem/yağ/kül tablosu yok (yalnız mineral, β-glukan, GI); yufka hamuru PMC10881336 ve PMC10916557 — nem/tuz/kül/protein var, yağ yok, raf ömrü denemesi. Uygun kaynak yok."
+  },
+  {
+   "anahtar": "mantı_hamuru / kayseri_mantisi",
+   "aranan_yerler": "Gökmen ve ark. 2016 CSJ 37(3) (HMF; bileşim yok); Güler Dal ve ark. 2020 PAJES 26(7) (kurutma kinetiği; bileşim yok); Aktaş-Akyıldız 2023 An Acad Bras Cienc (lif/GI odaklı, okunmadı); PMC12839719 (Özbek mantısı, patatesli — Türk değil, alınmadı); Gökmen & Kaya 2024 Food Science and Quality Management 123:45-49 (IISTE yayıncısı; hakem süreci şüpheli, tam metin okunmadı). Uygun kaynak yok."
+  },
+  {
+   "anahtar": "icli_kofte_hamuru",
+   "aranan_yerler": "WebSearch 'dondurulmuş içli köfte piyasa ... bileşim'; açılan DergiPark PDF'leri başka ürünlerdi (hamburger, balık köftesi, karides, Tokat köfte/döner). Bulunamadı."
+  },
+  {
+   "anahtar": "tarhana (Uşak, Beypazarı, Ödemiş, Erzincan, Çorum)",
+   "aranan_yerler": "WebSearch; Coşkun 2003 Gıda ve Yem Bil.-Tek. 3 (derleme, Siyamoğlu 1961'den alıntı, birincil değil, tabloda 'kuru madde %10,2' hatası — alınmadı); Çoban 2022 HMKÜ yüksek lisans tezi (vegan tarhana; kontrol K1 Tablo 4.1 ve 4.2 kendi içinde tutarsız — alınmadı); Cingöz & Erdoğan 2025 (önceki turda var). Bu yörelerin piyasa ortalaması bulunamadı; yerine Beyşehir (Konya) ve Denizli-formül kontrol tarhanası eklendi."
+  },
+  {
+   "anahtar": "pide_ramazan / simit / lavas / acma / pogaca / gozleme / katmer / kete / corek",
+   "aranan_yerler": "PubMed (simit, pide, gözleme, poğaça, keşkek başlık araması — çoğu isim çakışması); PMC13719269 (domates tozlu simit: proksimat tablosu yok). WebSearch bütçesi tükendiği için DergiPark'ta ayrıca aranamadı."
+  },
+  {
+   "anahtar": "trabzon_koy_ekmegi / kepekli_ekmek / gendime / hamursuz / cizlama",
+   "aranan_yerler": "Kürtün-Araköy ve Gümüşhane ekmeği bulundu ama yağ yok (kısmi kayıt olarak eklendi). Cızlama ekmeği (Erdem & Gökmen 2022 EJOSAT 38:218-228): nem/kül yalnız grafikte, tablo değeri yok — alınmadı. Gendime, hamursuz, kepekli Türk ekmeği için kaynak bulunamadı."
+  },
+  {
+   "anahtar": "misir_ekmegi_karadeniz (geleneksel)",
+   "aranan_yerler": "Yalnız glutensiz laboratuvar mısır ekmeği (Demircioğlu 2025) bulundu ve eklendi; geleneksel Karadeniz mısır ekmeği analizi bulunamadı."
+  }
+ ],
+ "genel_not": "Bu turda WebSearch kotası (oturumdaki tüm ajanlarla ortak 200 arama) yaklaşık 8 aramadan sonra doldu; sonrasında yalnız önceki arama sonuçlarındaki URL'ler ve PubMed araçları kullanılabildi. Toplam ~40 web okuması çağrısı yapıldı. Tüm değerler makalede yazdığı gibidir; kuru madde bazlı olanlar çevrilmedi."
+}

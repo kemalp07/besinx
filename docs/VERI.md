@@ -6,7 +6,7 @@
 | USDA FoodData Central, SR Legacy (2018) | ~7.800 besin | Kamuya açık, CC0. Kaynak gösterilmesi rica ediliyor | Klasik ABD besin tablosu |
 | USDA FoodData Central, Foundation Foods (29.10.2026) | 498 besin | CC0 | Laboratuvar analizli, en kaliteli |
 | BLS 4.0, Max Rubner-Institut (Aralık 2025) | 7.140 besin | Ücretsiz, "lisans engeli olmadan"; uygulama ve yazılım geliştirme kullanım alanı olarak sayılıyor | **Ham Excel dağıtılmaz** (yeniden dağıtım şartı belirsiz). Yayın öncesi enstitüden yazılı teyit alınacak. Atıf: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0, DOI: 10.25826/Data20251217-134202-0 |
-| Türk literatürü (`TR_LITERATUR`) | 19 geleneksel Türk besini, hakemli makalelerdeki laboratuvar analizi | Makaleye göre değişir: CC BY, CC BY-NC ya da belirtilmemiş | Her besin tek makaleye dayanır, künyesi besin sayfasında. Ayrıntı ve lisans listesi: `docs/LITERATUR.md` |
+| Türk literatürü (`TR_LITERATUR`) | 69 geleneksel Türk besini (peynir, et ve balık, tahıl, tatlı, kuruyemiş, baklagil, ayran), hakemli makale ve tezlerdeki laboratuvar analizi | Makaleye göre değişir: CC BY, CC BY-NC ya da belirtilmemiş | Her besin tek makaleye dayanır, künyesi besin sayfasında. Ayrıntı ve lisans listesi: `docs/LITERATUR.md` |
 | TÜRKOMP | 580 besin, Türkiye'de analiz | Ticari kullanım firma üyeliğiyle | **Henüz eklenmedi**; üyelik şartları öğrenilecek |
 
 ## Veri hattı

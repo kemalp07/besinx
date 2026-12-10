@@ -1773,7 +1773,7 @@
           ],
           "uyusmazlik": [],
           "karbonhidrat_yontemi": "",
-          "not": "Erzurum değil Bayburt civili. WebFetch, PDF metin çıkarımında Çizelge 1 sütun başlıklarının karışık göründüğünü, yağ/kül eşleşmesinin orijinal tabloda kontrol edilmesini önerdi; iki okumada aynı eşleşme çıktı ama doğrulanması önerilir. Mineraller yalnız min-max (kuru ağırlık, mg/kg) verilmiş, ortalama yok; alınmadı."
+          "not": "Erzurum değil Bayburt civili. web okuması, PDF metin çıkarımında Çizelge 1 sütun başlıklarının karışık göründüğünü, yağ/kül eşleşmesinin orijinal tabloda kontrol edilmesini önerdi; iki okumada aynı eşleşme çıktı ama doğrulanması önerilir. Mineraller yalnız min-max (kuru ağırlık, mg/kg) verilmiş, ortalama yok; alınmadı."
         }
       ]
     },

@@ -1,0 +1,1466 @@
+{
+  "besinler": [
+    {
+      "anahtar": "sucuk_afyon",
+      "ad_tr": "Sucuk, Afyon (piyasa, çiğ/fermente)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Şevik R, Yeşilırmak H, Akarca G, Aşçıoğlu Ç, Denizkara AJ",
+            "yil": 2024,
+            "baslik": "Quality Features of Afyon Fermented Sausage (Sucuk) and Standards Compliance",
+            "dergi": "Kocatepe Veterinary Journal",
+            "cilt_sayi_sayfa": "17(2):150-161",
+            "doi": "10.30607/kvj.1435818",
+            "url": "https://dergipark.org.tr/tr/download/article-file/3723715"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans/telif satırı yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/3723715",
+          "ornek": "30 örnek, Afyonkarahisar bölgesinde 30 farklı sucuk işletmesinden satış noktalarından alınmış; iki üretim tarihi (2 tekrar); ortalama ± SS; toplama yılı belirtilmemiş",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 55.013,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (olduğu gibi)",
+              "tablo": "Table 1",
+              "okuma1": 55.013,
+              "okuma2": 55.013,
+              "not": "AOAC 990.20; nem ayrıca verilmemiş"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 14.99,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (olduğu gibi)",
+              "tablo": "metin (Bulgular)",
+              "okuma1": 14.99,
+              "okuma2": 14.99,
+              "not": "BELGE İÇİ TUTARSIZLIK: Table 2 protein ortalama hücresinde kuru madde değeri (55.013±5.13) tekrar basılmış (dizgi hatası); 14,99 metinden ('mean protein contents of 30 samples ... 8.31%, 19.42% and 14.99%'). Kjeldahl, N x 6,25"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 29.37,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (olduğu gibi)",
+              "tablo": "Table 2",
+              "okuma1": 29.37,
+              "okuma2": 29.37,
+              "not": "Soxhlet, hekzan"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 3.22,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (olduğu gibi)",
+              "tablo": "Table 1",
+              "okuma1": 3.22,
+              "okuma2": 3.22,
+              "not": "550 °C"
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 2.64,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (olduğu gibi)",
+              "tablo": "Table 2",
+              "okuma1": 2.64,
+              "okuma2": 2.64,
+              "not": "Mohr titrasyonu"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "İki okuma tüm sayılarda aynı. Protein değeri tablodan değil metinden alındı (yukarıdaki not)."
+        }
+      ]
+    },
+    {
+      "anahtar": "istavrit_cig",
+      "ad_tr": "İstavrit (Trachurus trachurus), Doğu Karadeniz, çiğ kas",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Boran G, Karaçam H",
+            "yil": 2011,
+            "baslik": "Seasonal Changes in Proximate Composition of Some Fish Species from the Black Sea",
+            "dergi": "Turkish Journal of Fisheries and Aquatic Sciences",
+            "cilt_sayi_sayfa": "11(1):01-05",
+            "doi": "10.4194/trjfas.2011.0101",
+            "url": "https://www.trjfas.org/pdf.php?id=657"
+          },
+          "lisans": "belirtilmemiş (PDF'de yalnız '© Published by Central Fisheries Research Institute (CFRI) Trabzon, Turkey in cooperation with JICA'; DergiPark arşiv sayfasında lisans yok)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/trjfas-ayrildi/issue/13274/160354",
+          "ornek": "Trabzon yerel balık pazarı (Doğu Karadeniz avı), Ekim-Mart arası 6 ay, ayda 12-15 birey; değerler 6 aylık 'Average' satırı (yıllık değil, av sezonu ortalaması); yıl belirtilmemiş. Tür: Trachurus trachurus",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 72.5,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 1",
+              "okuma1": 72.5,
+              "okuma2": 72.5,
+              "not": "tabloda 'Water'"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 14.78,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 1",
+              "okuma1": 14.78,
+              "okuma2": 14.78,
+              "not": "Kjeldahl, N x 6,25"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 10.51,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 1",
+              "okuma1": 10.51,
+              "okuma2": 10.51,
+              "not": "Soxhlet, n-hekzan"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.8,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 1",
+              "okuma1": 1.8,
+              "okuma2": 1.8,
+              "not": "tabloda 'Mineral'; 550 °C, 3 saat"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Average satırında standart hata verilmemiş; aylık değerler geniş aralıkta (mevsimsel)."
+        }
+      ]
+    },
+    {
+      "anahtar": "tirsi_cig",
+      "ad_tr": "Tirsi (Alosa fallax), Doğu Karadeniz, çiğ (listede yoktu, aynı makaleden ek)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Boran G, Karaçam H",
+            "yil": 2011,
+            "baslik": "Seasonal Changes in Proximate Composition of Some Fish Species from the Black Sea",
+            "dergi": "Turkish Journal of Fisheries and Aquatic Sciences",
+            "cilt_sayi_sayfa": "11(1):01-05",
+            "doi": "10.4194/trjfas.2011.0101",
+            "url": "https://www.trjfas.org/pdf.php?id=657"
+          },
+          "lisans": "belirtilmemiş (PDF'de yalnız '© Published by Central Fisheries Research Institute (CFRI) Trabzon, Turkey in cooperation with JICA'; DergiPark arşiv sayfasında lisans yok)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/trjfas-ayrildi/issue/13274/160354",
+          "ornek": "Trabzon yerel balık pazarı (Doğu Karadeniz avı), Ekim-Mart arası 6 ay, ayda 4-5 birey; değerler 6 aylık 'Average' satırı (yıllık değil, av sezonu ortalaması); yıl belirtilmemiş. Tür: Alosa fallax",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 61.52,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 2",
+              "okuma1": 61.52,
+              "okuma2": 61.52,
+              "not": "tabloda 'Water'"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 16.43,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 2",
+              "okuma1": 16.43,
+              "okuma2": 16.43,
+              "not": "Kjeldahl, N x 6,25"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 19.7,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 2",
+              "okuma1": 19.7,
+              "okuma2": 19.7,
+              "not": "Soxhlet, n-hekzan"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.98,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 2",
+              "okuma1": 1.98,
+              "okuma2": 1.98,
+              "not": "tabloda 'Mineral'; 550 °C, 3 saat"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Average satırında standart hata verilmemiş; aylık değerler geniş aralıkta (mevsimsel)."
+        }
+      ]
+    },
+    {
+      "anahtar": "zargana_cig",
+      "ad_tr": "Zargana (Belone belone), Doğu Karadeniz, çiğ (listede yoktu, aynı makaleden ek)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Boran G, Karaçam H",
+            "yil": 2011,
+            "baslik": "Seasonal Changes in Proximate Composition of Some Fish Species from the Black Sea",
+            "dergi": "Turkish Journal of Fisheries and Aquatic Sciences",
+            "cilt_sayi_sayfa": "11(1):01-05",
+            "doi": "10.4194/trjfas.2011.0101",
+            "url": "https://www.trjfas.org/pdf.php?id=657"
+          },
+          "lisans": "belirtilmemiş (PDF'de yalnız '© Published by Central Fisheries Research Institute (CFRI) Trabzon, Turkey in cooperation with JICA'; DergiPark arşiv sayfasında lisans yok)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/trjfas-ayrildi/issue/13274/160354",
+          "ornek": "Trabzon yerel balık pazarı (Doğu Karadeniz avı), Ekim-Mart arası 6 ay, ayda 12-15 birey; değerler 6 aylık 'Average' satırı (yıllık değil, av sezonu ortalaması); yıl belirtilmemiş. Tür: Belone belone",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 75.98,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 3",
+              "okuma1": 75.98,
+              "okuma2": 75.98,
+              "not": "tabloda 'Water'"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 16.89,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 3",
+              "okuma1": 16.89,
+              "okuma2": 16.89,
+              "not": "Kjeldahl, N x 6,25"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 5.04,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 3",
+              "okuma1": 5.04,
+              "okuma2": 5.04,
+              "not": "Soxhlet, n-hekzan"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.73,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 3",
+              "okuma1": 1.73,
+              "okuma2": 1.73,
+              "not": "tabloda 'Mineral'; 550 °C, 3 saat"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Average satırında standart hata verilmemiş; aylık değerler geniş aralıkta (mevsimsel)."
+        }
+      ]
+    },
+    {
+      "anahtar": "altinbas_kefal_cig",
+      "ad_tr": "Altınbaş kefal (Mugil auratus = Liza aurata), Doğu Karadeniz, çiğ (inci kefali DEĞİL; aynı makaleden ek)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Boran G, Karaçam H",
+            "yil": 2011,
+            "baslik": "Seasonal Changes in Proximate Composition of Some Fish Species from the Black Sea",
+            "dergi": "Turkish Journal of Fisheries and Aquatic Sciences",
+            "cilt_sayi_sayfa": "11(1):01-05",
+            "doi": "10.4194/trjfas.2011.0101",
+            "url": "https://www.trjfas.org/pdf.php?id=657"
+          },
+          "lisans": "belirtilmemiş (PDF'de yalnız '© Published by Central Fisheries Research Institute (CFRI) Trabzon, Turkey in cooperation with JICA'; DergiPark arşiv sayfasında lisans yok)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/trjfas-ayrildi/issue/13274/160354",
+          "ornek": "Trabzon yerel balık pazarı (Doğu Karadeniz avı), Ekim-Mart arası 6 ay, ayda 4-5 birey; değerler 6 aylık 'Average' satırı (yıllık değil, av sezonu ortalaması); yıl belirtilmemiş. Tür: Mugil auratus",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 76.67,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 4",
+              "okuma1": 76.67,
+              "okuma2": 76.67,
+              "not": "tabloda 'Water'"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 16.19,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 4",
+              "okuma1": 16.19,
+              "okuma2": 16.19,
+              "not": "Kjeldahl, N x 6,25"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 4.78,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 4",
+              "okuma1": 4.78,
+              "okuma2": 4.78,
+              "not": "Soxhlet, n-hekzan"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.9,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (makale özetinde 'fresh weight basis' deniyor)",
+              "tablo": "Table 4",
+              "okuma1": 1.9,
+              "okuma2": 1.9,
+              "not": "tabloda 'Mineral'; 550 °C, 3 saat"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Average satırında standart hata verilmemiş; aylık değerler geniş aralıkta (mevsimsel)."
+        }
+      ]
+    },
+    {
+      "anahtar": "lufer_cig",
+      "ad_tr": "Lüfer (Pomatomus saltatrix), Orta Karadeniz (Samsun), çiğ sırt kası",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Samsun S",
+            "yil": 2017,
+            "baslik": "Orta Karadeniz'de Avlanan Lüfer (Pomatamus saltatrix L., 1766) Balığının Et Verimi ve Kimyasal Kompozisyonu",
+            "dergi": "Süleyman Demirel Üniversitesi Eğirdir Su Ürünleri Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "13(2):110-118",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/359747"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/359747",
+          "ornek": "96 balık (53 dişi, 43 erkek), Samsun açıkları orta su trolü, Aralık 2004-Şubat 2005; sırt kası homojenize; 3 paralel; ortalama ± (SH olduğu düşünülüyor)",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 67.2,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık",
+              "tablo": "metin + Şekil 2",
+              "okuma1": 67.2,
+              "okuma2": 67.2,
+              "not": "105 °C etüv"
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 32.8,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık",
+              "tablo": "metin",
+              "okuma1": 32.8,
+              "okuma2": 32.8,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 16.39,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık",
+              "tablo": "metin + Şekil 2",
+              "okuma1": 16.39,
+              "okuma2": 16.39,
+              "not": "Kjeldahl; faktör yazmıyor"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 13.37,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık",
+              "tablo": "metin + Şekil 2",
+              "okuma1": 13.37,
+              "okuma2": 13.37,
+              "not": "Soxhlet"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.02,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık",
+              "tablo": "metin + Şekil 2",
+              "okuma1": 1.02,
+              "okuma2": 1.02,
+              "not": "550 °C, 6 saat"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Değerler tablo değil metin/şekilden. Kış avı."
+        }
+      ]
+    },
+    {
+      "anahtar": "hamsi_cig",
+      "ad_tr": "Hamsi (Engraulis encrasicolus), Karadeniz, çiğ",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kocatepe D, Turan H, Taşkaya G, Kaya Y, Erden R, Erdoğdu F",
+            "yil": 2011,
+            "baslik": "Effects of Cooking Methods on the Proximate Composition of Black Sea Anchovy (Engraulis encrasicolus, Linnaeus 1758)",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "36(2):71-75",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/78568"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0 yazıyor, bu makaleye uygulanıp uygulanmadığı doğrulanmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop yerel balık pazarı, 24 Kasım 2009, ~10 kg hamsi (birey sayısı yok); baş ve iç organlar alınmış, yıkanmış, homojenize; analizler 3 tekrar, ortalama ± SH. Bu kayıt: çiğ (Raw).",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 62.86,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 62.86,
+              "okuma2": 62.86,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 22.71,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 22.71,
+              "okuma2": 22.71,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 10.64,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 10.64,
+              "okuma2": 10.64,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.48,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 1.48,
+              "okuma2": 1.48,
+              "not": ""
+            },
+            {
+              "oge": "karbonhidrat_g",
+              "deger": 2.31,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 2.31,
+              "okuma2": 2.31,
+              "not": ""
+            },
+            {
+              "oge": "enerji_kcal",
+              "deger": 195.88,
+              "birim": "kcal/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 195.88,
+              "okuma2": 195.88,
+              "not": "tabloda birim yalnız 'kcal'"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "makalede hesap yöntemi belirtilmemiş (değerler farktan hesaba uyumlu görünüyor, doğrulanmadı); lif ayrıca verilmemiş",
+          "not": "Tabloda sütun sırası Moisture, Crude Fat, Crude Protein, Ash; değerler sütun başlıklarına göre ikinci okumada ayrıca kontrol edildi."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Çorapcı B",
+            "yil": 2018,
+            "baslik": "Ön işlemsiz donmuş depolanan (-22±1 ºC) hamsi (Engraulis encrasicolus, Linnaeus 1758) ve palamut (Sarda sarda, Bloch 1793) balıklarının duyusal, besinsel, kimyasal ve mikrobiyolojik özellikleri",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "43(6):1075-1090",
+            "doi": "10.15237/gida.GD18068",
+            "url": "https://dergipark.org.tr/en/download/article-file/594304"
+          },
+          "lisans": "belirtilmemiş (PDF'de yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop, Karadeniz, Ocak 2015 avı; taze (0. gün, dondurmadan önce) hamsi; 2 tekrar x 2 paralel, ortalama ± SH; birey sayısı yok; fileto/bütün belirtilmemiş",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 72.56,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 72.56,
+              "okuma2": 72.56,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 17.15,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 17.15,
+              "okuma2": 17.15,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 9.28,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 9.28,
+              "okuma2": 9.28,
+              "not": "Bligh & Dyer"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 0.95,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 0.95,
+              "okuma2": 0.95,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Nem ve kül '%', protein ve yağ 'g/100g' olarak verilmiş."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Koral S",
+            "yil": 2016,
+            "baslik": "Farklı Tuzlama ve Depolama Tekniklerinin Hamsi (Engraulis encrasicolus) Balığının Besin Değerine Etkileri",
+            "dergi": "Tarım Bilimleri Araştırma Dergisi (TABAD)",
+            "cilt_sayi_sayfa": "9(1):29-36",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/413219"
+          },
+          "lisans": "belirtilmemiş (PDF'de yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/413219",
+          "ornek": "Rize balık hali, 2 kasa (22-24 kg); taze hamsi başlangıç değeri; baş ve iç organları temizlenmiş; n=2-3",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 33.6,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş",
+              "tablo": "metin (Bulgular)",
+              "okuma1": 33.6,
+              "okuma2": 33.6,
+              "not": "AOAC 985.14, 105 °C 24 saat; nem ayrıca verilmemiş"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 18.02,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş",
+              "tablo": "metin",
+              "okuma1": 18.02,
+              "okuma2": 18.02,
+              "not": "Kjeldahl, faktör yazmıyor"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 11.7,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş",
+              "tablo": "metin",
+              "okuma1": 11.7,
+              "okuma2": 11.7,
+              "not": "petrol eteri ekstraksiyonu"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.17,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş",
+              "tablo": "metin",
+              "okuma1": 1.17,
+              "okuma2": 1.17,
+              "not": "550 °C 12 saat"
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 0.58,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş",
+              "tablo": "metin",
+              "okuma1": 0.58,
+              "okuma2": 0.58,
+              "not": "Mohr"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "BELGE İÇİ: İngilizce özette kuru madde '3.60%' yazıyor (dizgi hatası); Türkçe özet ve metin %33,60. Makalede tablo yok."
+        }
+      ]
+    },
+    {
+      "anahtar": "hamsi_tava",
+      "ad_tr": "Hamsi, tavada kızartılmış (ayçiçek yağı, 185 °C 10 dk; un kaplama belirtilmemiş)",
+      "durum": "pismis",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kocatepe D, Turan H, Taşkaya G, Kaya Y, Erden R, Erdoğdu F",
+            "yil": 2011,
+            "baslik": "Effects of Cooking Methods on the Proximate Composition of Black Sea Anchovy (Engraulis encrasicolus, Linnaeus 1758)",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "36(2):71-75",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/78568"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0 yazıyor, bu makaleye uygulanıp uygulanmadığı doğrulanmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop yerel balık pazarı, 24 Kasım 2009, ~10 kg hamsi (birey sayısı yok); baş ve iç organlar alınmış, yıkanmış, homojenize; analizler 3 tekrar, ortalama ± SH. Bu kayıt: Fried — ayçiçek yağında tavada 185 °C, 10 dk.",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 49.55,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 49.55,
+              "okuma2": 49.55,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 24.44,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 24.44,
+              "okuma2": 24.44,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 23.3,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 23.3,
+              "okuma2": 23.3,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 2.02,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 2.02,
+              "okuma2": 2.02,
+              "not": ""
+            },
+            {
+              "oge": "karbonhidrat_g",
+              "deger": 0.68,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 0.68,
+              "okuma2": 0.68,
+              "not": ""
+            },
+            {
+              "oge": "enerji_kcal",
+              "deger": 310.25,
+              "birim": "kcal/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 310.25,
+              "okuma2": 310.25,
+              "not": "tabloda birim yalnız 'kcal'"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "makalede hesap yöntemi belirtilmemiş (değerler farktan hesaba uyumlu görünüyor, doğrulanmadı); lif ayrıca verilmemiş",
+          "not": "Tabloda sütun sırası Moisture, Crude Fat, Crude Protein, Ash; değerler sütun başlıklarına göre ikinci okumada ayrıca kontrol edildi."
+        }
+      ]
+    },
+    {
+      "anahtar": "hamsi_izgara",
+      "ad_tr": "Hamsi, ızgara (180 °C 30 dk)",
+      "durum": "pismis",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kocatepe D, Turan H, Taşkaya G, Kaya Y, Erden R, Erdoğdu F",
+            "yil": 2011,
+            "baslik": "Effects of Cooking Methods on the Proximate Composition of Black Sea Anchovy (Engraulis encrasicolus, Linnaeus 1758)",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "36(2):71-75",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/78568"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0 yazıyor, bu makaleye uygulanıp uygulanmadığı doğrulanmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop yerel balık pazarı, 24 Kasım 2009, ~10 kg hamsi (birey sayısı yok); baş ve iç organlar alınmış, yıkanmış, homojenize; analizler 3 tekrar, ortalama ± SH. Bu kayıt: Grilled — 180 °C, 30 dk; yağ/un belirtilmemiş.",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 54.63,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 54.63,
+              "okuma2": 54.63,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 25.55,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 25.55,
+              "okuma2": 25.55,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 17.51,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 17.51,
+              "okuma2": 17.51,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.97,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 1.97,
+              "okuma2": 1.97,
+              "not": ""
+            },
+            {
+              "oge": "karbonhidrat_g",
+              "deger": 0.33,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 0.33,
+              "okuma2": 0.33,
+              "not": ""
+            },
+            {
+              "oge": "enerji_kcal",
+              "deger": 261.13,
+              "birim": "kcal/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 261.13,
+              "okuma2": 261.13,
+              "not": "tabloda birim yalnız 'kcal'"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "makalede hesap yöntemi belirtilmemiş (değerler farktan hesaba uyumlu görünüyor, doğrulanmadı); lif ayrıca verilmemiş",
+          "not": "Tabloda sütun sırası Moisture, Crude Fat, Crude Protein, Ash; değerler sütun başlıklarına göre ikinci okumada ayrıca kontrol edildi."
+        }
+      ]
+    },
+    {
+      "anahtar": "hamsi_firin",
+      "ad_tr": "Hamsi, fırında (170 °C 35 dk)",
+      "durum": "pismis",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kocatepe D, Turan H, Taşkaya G, Kaya Y, Erden R, Erdoğdu F",
+            "yil": 2011,
+            "baslik": "Effects of Cooking Methods on the Proximate Composition of Black Sea Anchovy (Engraulis encrasicolus, Linnaeus 1758)",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "36(2):71-75",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/78568"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0 yazıyor, bu makaleye uygulanıp uygulanmadığı doğrulanmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop yerel balık pazarı, 24 Kasım 2009, ~10 kg hamsi (birey sayısı yok); baş ve iç organlar alınmış, yıkanmış, homojenize; analizler 3 tekrar, ortalama ± SH. Bu kayıt: Baked — 170 °C, 35 dk; yağ/un belirtilmemiş.",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 52.83,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 52.83,
+              "okuma2": 52.83,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 22.58,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 22.58,
+              "okuma2": 22.58,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 20.54,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 20.54,
+              "okuma2": 20.54,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.32,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 1.32,
+              "okuma2": 1.32,
+              "not": ""
+            },
+            {
+              "oge": "karbonhidrat_g",
+              "deger": 2.73,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 2.73,
+              "okuma2": 2.73,
+              "not": ""
+            },
+            {
+              "oge": "enerji_kcal",
+              "deger": 286.12,
+              "birim": "kcal/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 286.12,
+              "okuma2": 286.12,
+              "not": "tabloda birim yalnız 'kcal'"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "makalede hesap yöntemi belirtilmemiş (değerler farktan hesaba uyumlu görünüyor, doğrulanmadı); lif ayrıca verilmemiş",
+          "not": "Tabloda sütun sırası Moisture, Crude Fat, Crude Protein, Ash; değerler sütun başlıklarına göre ikinci okumada ayrıca kontrol edildi."
+        }
+      ]
+    },
+    {
+      "anahtar": "hamsi_mikrodalga",
+      "ad_tr": "Hamsi, mikrodalgada pişmiş (10 dk)",
+      "durum": "pismis",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kocatepe D, Turan H, Taşkaya G, Kaya Y, Erden R, Erdoğdu F",
+            "yil": 2011,
+            "baslik": "Effects of Cooking Methods on the Proximate Composition of Black Sea Anchovy (Engraulis encrasicolus, Linnaeus 1758)",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "36(2):71-75",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/78568"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0 yazıyor, bu makaleye uygulanıp uygulanmadığı doğrulanmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop yerel balık pazarı, 24 Kasım 2009, ~10 kg hamsi (birey sayısı yok); baş ve iç organlar alınmış, yıkanmış, homojenize; analizler 3 tekrar, ortalama ± SH. Bu kayıt: Microwave cooked — 2450 MHz, 10 dk.",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 52.5,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 52.5,
+              "okuma2": 52.5,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 22.63,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 22.63,
+              "okuma2": 22.63,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 22.34,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 22.34,
+              "okuma2": 22.34,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.82,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 1.82,
+              "okuma2": 1.82,
+              "not": ""
+            },
+            {
+              "oge": "karbonhidrat_g",
+              "deger": 0.72,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 0.72,
+              "okuma2": 0.72,
+              "not": ""
+            },
+            {
+              "oge": "enerji_kcal",
+              "deger": 294.43,
+              "birim": "kcal/100 g",
+              "baz": "belirtilmemiş (yaş/olduğu gibi olduğu düşünülüyor)",
+              "tablo": "Table 1",
+              "okuma1": 294.43,
+              "okuma2": 294.43,
+              "not": "tabloda birim yalnız 'kcal'"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "makalede hesap yöntemi belirtilmemiş (değerler farktan hesaba uyumlu görünüyor, doğrulanmadı); lif ayrıca verilmemiş",
+          "not": "Tabloda sütun sırası Moisture, Crude Fat, Crude Protein, Ash; değerler sütun başlıklarına göre ikinci okumada ayrıca kontrol edildi."
+        }
+      ]
+    },
+    {
+      "anahtar": "palamut_cig",
+      "ad_tr": "Palamut (Sarda sarda), Karadeniz (Sinop), taze/çiğ",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Çorapcı B",
+            "yil": 2018,
+            "baslik": "Ön işlemsiz donmuş depolanan (-22±1 ºC) hamsi (Engraulis encrasicolus, Linnaeus 1758) ve palamut (Sarda sarda, Bloch 1793) balıklarının duyusal, besinsel, kimyasal ve mikrobiyolojik özellikleri",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "43(6):1075-1090",
+            "doi": "10.15237/gida.GD18068",
+            "url": "https://dergipark.org.tr/en/download/article-file/594304"
+          },
+          "lisans": "belirtilmemiş (PDF'de yok; bu makalenin sayfası okunmadı. Aynı derginin 2019 makale sayfasında CC BY-NC 4.0)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/464190",
+          "ornek": "Sinop, Karadeniz, Ocak 2015 avı; taze (0. gün) palamut; 2 tekrar x 2 paralel, ortalama ± SH; birey sayısı yok; fileto/bütün belirtilmemiş",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 73.01,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 73.01,
+              "okuma2": 73.01,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 19.08,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 19.08,
+              "okuma2": 19.08,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 6.88,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 6.88,
+              "okuma2": 6.88,
+              "not": "Bligh & Dyer"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 1.02,
+              "birim": "g/100 g",
+              "baz": "belirtilmemiş (yaş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 1.02,
+              "okuma2": 1.02,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Tek av tarihi."
+        }
+      ]
+    },
+    {
+      "anahtar": "alabalik_karadeniz_kultur_cig",
+      "ad_tr": "Gökkuşağı alabalığı (Oncorhynchus mykiss), Karadeniz ağ kafes, iri boy (~1,5 kg), çiğ fileto",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kaya Öztürk D",
+            "yil": 2022,
+            "baslik": "Nutrient quality of cultured fish species in the Black Sea: Evaluation of fatty acids, amino acids and fillet colors",
+            "dergi": "Marine Science and Technology Bulletin",
+            "cilt_sayi_sayfa": "11(4):501-514",
+            "doi": "10.33714/masteb.1195335",
+            "url": "https://dergipark.org.tr/en/download/article-file/2734094"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/2734094",
+          "ornek": "Kültür balığı, Karadeniz (Sinop/Samsun/Trabzon tesisleri, 2020), deniz ağ kafes; ortalama ağırlık 1556.36 g; derisiz, kılçıksız fileto, analize kadar derin dondurucuda; 3 tekrar, ortalama ± SH; tür başına birey sayısı ek tabloda (okunmadı). Tür: Oncorhynchus mykiss (large rainbow trout)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 35.94,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 35.94,
+              "okuma2": 35.94,
+              "not": "nem ayrıca verilmemiş; kuru madde verilmiş"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 20.54,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 20.54,
+              "okuma2": 20.54,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 11.21,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 11.21,
+              "okuma2": 11.21,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 4.15,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 4.15,
+              "okuma2": 4.15,
+              "not": ""
+            },
+            {
+              "oge": "doymus_ya_toplam",
+              "deger": 24.11,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 24.11,
+              "okuma2": 24.11,
+              "not": "ΣSFA"
+            },
+            {
+              "oge": "tekli_doymamis_ya_toplam",
+              "deger": 37.11,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 37.11,
+              "okuma2": 37.11,
+              "not": "ΣMUFA"
+            },
+            {
+              "oge": "coklu_doymamis_ya_toplam",
+              "deger": 39.77,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 39.77,
+              "okuma2": 39.77,
+              "not": "ΣPUFA"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "DİKKAT: fileto kül değerleri (%3,8-4,3) çiğ balık filetosu için alışılmadık derecede yüksek; makalede böyle yazıyor, kullanmadan önce kontrol önerilir. Yöntem yalnız 'AOAC (1995)'; sıcaklık/Kjeldahl faktörü yazmıyor."
+        }
+      ]
+    },
+    {
+      "anahtar": "kalkan_kultur_cig",
+      "ad_tr": "Kalkan (Scophthalmus maximus), kültür (kapalı devre), Karadeniz, çiğ fileto",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kaya Öztürk D",
+            "yil": 2022,
+            "baslik": "Nutrient quality of cultured fish species in the Black Sea: Evaluation of fatty acids, amino acids and fillet colors",
+            "dergi": "Marine Science and Technology Bulletin",
+            "cilt_sayi_sayfa": "11(4):501-514",
+            "doi": "10.33714/masteb.1195335",
+            "url": "https://dergipark.org.tr/en/download/article-file/2734094"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/2734094",
+          "ornek": "Kültür balığı, Karadeniz (Sinop/Samsun/Trabzon tesisleri, 2020), kapalı devre (RAS); ortalama ağırlık 761.30 g; derisiz, kılçıksız fileto, analize kadar derin dondurucuda; 3 tekrar, ortalama ± SH; tür başına birey sayısı ek tabloda (okunmadı). Tür: Scophthalmus maximus (turbot)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 22.98,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 22.98,
+              "okuma2": 22.98,
+              "not": "nem ayrıca verilmemiş; kuru madde verilmiş"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 16.6,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 16.6,
+              "okuma2": 16.6,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 2.49,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 2.49,
+              "okuma2": 2.49,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 3.82,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 3.82,
+              "okuma2": 3.82,
+              "not": ""
+            },
+            {
+              "oge": "doymus_ya_toplam",
+              "deger": 27.35,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 27.35,
+              "okuma2": 27.35,
+              "not": "ΣSFA"
+            },
+            {
+              "oge": "tekli_doymamis_ya_toplam",
+              "deger": 28.71,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 28.71,
+              "okuma2": 28.71,
+              "not": "ΣMUFA"
+            },
+            {
+              "oge": "coklu_doymamis_ya_toplam",
+              "deger": 43.86,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 43.86,
+              "okuma2": 43.86,
+              "not": "ΣPUFA"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "DİKKAT: fileto kül değerleri (%3,8-4,3) çiğ balık filetosu için alışılmadık derecede yüksek; makalede böyle yazıyor, kullanmadan önce kontrol önerilir. Yöntem yalnız 'AOAC (1995)'; sıcaklık/Kjeldahl faktörü yazmıyor."
+        }
+      ]
+    },
+    {
+      "anahtar": "levrek_kultur_cig",
+      "ad_tr": "Levrek (Dicentrarchus labrax), kültür, Karadeniz ağ kafes, çiğ fileto",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kaya Öztürk D",
+            "yil": 2022,
+            "baslik": "Nutrient quality of cultured fish species in the Black Sea: Evaluation of fatty acids, amino acids and fillet colors",
+            "dergi": "Marine Science and Technology Bulletin",
+            "cilt_sayi_sayfa": "11(4):501-514",
+            "doi": "10.33714/masteb.1195335",
+            "url": "https://dergipark.org.tr/en/download/article-file/2734094"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/2734094",
+          "ornek": "Kültür balığı, Karadeniz (Sinop/Samsun/Trabzon tesisleri, 2020), deniz ağ kafes; ortalama ağırlık 533.18 g; derisiz, kılçıksız fileto, analize kadar derin dondurucuda; 3 tekrar, ortalama ± SH; tür başına birey sayısı ek tabloda (okunmadı). Tür: Dicentrarchus labrax (sea bass)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 35.08,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 35.08,
+              "okuma2": 35.08,
+              "not": "nem ayrıca verilmemiş; kuru madde verilmiş"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 21.96,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 21.96,
+              "okuma2": 21.96,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 8.2,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 8.2,
+              "okuma2": 8.2,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 3.85,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 3.85,
+              "okuma2": 3.85,
+              "not": ""
+            },
+            {
+              "oge": "doymus_ya_toplam",
+              "deger": 25.37,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 25.37,
+              "okuma2": 25.37,
+              "not": "ΣSFA"
+            },
+            {
+              "oge": "tekli_doymamis_ya_toplam",
+              "deger": 34.11,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 34.11,
+              "okuma2": 34.11,
+              "not": "ΣMUFA"
+            },
+            {
+              "oge": "coklu_doymamis_ya_toplam",
+              "deger": 40.5,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 40.5,
+              "okuma2": 40.5,
+              "not": "ΣPUFA"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "DİKKAT: fileto kül değerleri (%3,8-4,3) çiğ balık filetosu için alışılmadık derecede yüksek; makalede böyle yazıyor, kullanmadan önce kontrol önerilir. Yöntem yalnız 'AOAC (1995)'; sıcaklık/Kjeldahl faktörü yazmıyor."
+        }
+      ]
+    },
+    {
+      "anahtar": "cipura_kultur_cig",
+      "ad_tr": "Çipura (Sparus aurata), kültür, Karadeniz ağ kafes, çiğ fileto",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Kaya Öztürk D",
+            "yil": 2022,
+            "baslik": "Nutrient quality of cultured fish species in the Black Sea: Evaluation of fatty acids, amino acids and fillet colors",
+            "dergi": "Marine Science and Technology Bulletin",
+            "cilt_sayi_sayfa": "11(4):501-514",
+            "doi": "10.33714/masteb.1195335",
+            "url": "https://dergipark.org.tr/en/download/article-file/2734094"
+          },
+          "lisans": "belirtilmemiş (PDF'de lisans satırı yok; makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/2734094",
+          "ornek": "Kültür balığı, Karadeniz (Sinop/Samsun/Trabzon tesisleri, 2020), deniz ağ kafes; ortalama ağırlık 759.36 g; derisiz, kılçıksız fileto, analize kadar derin dondurucuda; 3 tekrar, ortalama ± SH; tür başına birey sayısı ek tabloda (okunmadı). Tür: Sparus aurata (sea bream)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 36.41,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 36.41,
+              "okuma2": 36.41,
+              "not": "nem ayrıca verilmemiş; kuru madde verilmiş"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 22.0,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 22.0,
+              "okuma2": 22.0,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 10.12,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 10.12,
+              "okuma2": 10.12,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 4.26,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık (metinde 'wet basis'; tabloda baz yazmıyor)",
+              "tablo": "Table 2",
+              "okuma1": 4.26,
+              "okuma2": 4.26,
+              "not": ""
+            },
+            {
+              "oge": "doymus_ya_toplam",
+              "deger": 26.77,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 26.77,
+              "okuma2": 26.77,
+              "not": "ΣSFA"
+            },
+            {
+              "oge": "tekli_doymamis_ya_toplam",
+              "deger": 34.94,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 34.94,
+              "okuma2": 34.94,
+              "not": "ΣMUFA"
+            },
+            {
+              "oge": "coklu_doymamis_ya_toplam",
+              "deger": 38.23,
+              "birim": "% toplam YA",
+              "baz": "yağ asidi dağılımı",
+              "tablo": "Table 4",
+              "okuma1": 38.23,
+              "okuma2": 38.23,
+              "not": "ΣPUFA"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "DİKKAT: fileto kül değerleri (%3,8-4,3) çiğ balık filetosu için alışılmadık derecede yüksek; makalede böyle yazıyor, kullanmadan önce kontrol önerilir. Yöntem yalnız 'AOAC (1995)'; sıcaklık/Kjeldahl faktörü yazmıyor."
+        }
+      ]
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "anahtar": "pastirma_kayseri",
+      "aranan_yerler": "DergiPark/web. Bulunanlar uygun değil: Ceviker vd. 2025 (Int J Gastronomy Res; 20 Kayseri piyasa örneği, yalnız nem+pH); Hazar Suncak & Gider 2024 (J Agric Prod, Kastamonu, yalnız nem/tuz); Erdem & Gökmen 2023 (NÖHÜ Müh Bil Derg, yalnız uygun/uygunsuz sayıları); Nizamlıoğlu vd. 1998 ve Gürbüz vd. 1997 (deneysel üretim, protein/yağ/kül yok); Kök 2003 (derleme); Gençcelep 2022 zaten veritabanında."
+    },
+    {
+      "anahtar": "et_doner_pismis",
+      "aranan_yerler": "Çimen & Çiçek 2021, GBAD 10(2):71-83 (Tokat, 12 döner): nem/protein/yağ/kül/tuz var ama yalnız örnek bazında, ortalama yok (EK2 kural 3 gereği alınmadı). Aralıklar: nem 35,74-48,57; protein 21,49-34,17; yağ 19,49-36,93; kül 2,50-4,04 (%)."
+    },
+    {
+      "anahtar": "kofte_piyasa (İnegöl/Tekirdağ)",
+      "aranan_yerler": "Çimen & Çiçek 2021 Tokat köftesi (12 örnek) ortalama yok; İçöz & Kayışoğlu 2012 (Akademik Gıda) yalnız hamburger/piliç burger. İnegöl ve Tekirdağ köftesine özgü kaynak bulunamadı."
+    },
+    {
+      "anahtar": "cig_kofte_etsiz",
+      "aranan_yerler": "Sancak & İşleyici 2006 (YYÜ Vet Fak Derg) yalnız mikrobiyoloji; Olum & Ata 2026 ilgisiz. Bileşimli kaynak bulunamadı."
+    },
+    {
+      "anahtar": "midye_cig (Mytilus galloprovincialis)",
+      "aranan_yerler": "Batır vd. 2024, J Environ Manage 372:123411, doi 10.1016/j.jenvman.2024.123411: PubMed özetinde yabani Karadeniz midyesi için nem/protein/yağ/kül değerleri var, ancak tam metin ücretli ve web okuması ile ikinci okuma yapılamadı (pubmed sayfası boş döndü); çift okuma kuralı gereği alınmadı. Elle doğrulanabilir."
+    },
+    {
+      "anahtar": "hamsi (mevsimsel kaynaklar)",
+      "aranan_yerler": "Özdemir vd. 2020 (Menba 6(2):53-62, Sinop) ve Karslı vd. 2025 (Front Nutr 12, doi 10.3389/fnut.2025.1684958) yalnız mevsim/ay değerleri veriyor, yıllık ortalama yok; alınmadı (hamsi için 3 başka kaynak var)."
+    },
+    {
+      "anahtar": "kalkan_yabani",
+      "aranan_yerler": "Harmantepe & Büyükhatipoğlu 2023 (GBAD) ve Ergun vd. 2008 (Isr J Aquacult) yalnız yavru tüm vücut, besleme denemesi; alınmadı. Kültür kalkan filetosu Kaya Öztürk 2022'den girildi."
+    },
+    {
+      "anahtar": "sardalya, mezgit, barbunya, inci kefali",
+      "aranan_yerler": "Kocatepe & Turan 2012 (Lipids 47(6):635-41; hamsi, lüfer, barbunya vb.) ücretli, okunamadı; Güner vd. 1998 (JSFA 78:337-342, Karadeniz türleri) ücretli. Açık erişimli uygun kaynak bulunamadı."
+    },
+    {
+      "anahtar": "kavurma, ev yapımı sucuk, kangal/ısıl işlem görmüş sucuk, Adana/Urfa kebap, kokoreç, tandır, içli köfte, lahmacun, mantı, midye dolma, lakerda",
+      "aranan_yerler": "Ilk aramalarda uygun kaynak çıkmadı. Oturumun ortak web arama kotası (200 arama) doldu, yeni arama yapılamadı; bu besinler hiç aranamadı ya da yalnız tek genel aramayla tarandı."
+    }
+  ]
+}

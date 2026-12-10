@@ -1,0 +1,627 @@
+belge,sayfa,bolum,yemek_no,yemek_adi,malzeme,miktar,birim,porsiyon_basina,not
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Yoğurt,30,g,evet,en az
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Pirinç,10,g,evet,en az
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Un,5,g,evet,en az
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Sıvı yağ,5,g,evet,en az
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Nane,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,YAYLA ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Mercimek,15,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Pirinç,5,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Un,5,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Sıvı yağ,3,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Bulgur,5,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Nane,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,EZOGELİN ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Sığır Kıyma,10,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Sıvı yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,DÜĞÜN ÇORBASI,Yoğurt,15,g,evet,en az
+karabuk_univ_2026,,normal,,MERCİMEK ÇORBA,Mercimek,20,g,evet,en az
+karabuk_univ_2026,,normal,,MERCİMEK ÇORBA,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,MERCİMEK ÇORBA,Sıvı Yağ,3,g,evet,en az
+karabuk_univ_2026,,normal,,MERCİMEK ÇORBA,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,MERCİMEK ÇORBA,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,MERCİMEK ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,DOMATES ÇORBA,Un,15,g,evet,en az
+karabuk_univ_2026,,normal,,DOMATES ÇORBA,Sıvı Yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,DOMATES ÇORBA,Salça,30,g,evet,en az
+karabuk_univ_2026,,normal,,DOMATES ÇORBA,Süt,20,g,evet,en az
+karabuk_univ_2026,,normal,,DOMATES ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYE ÇORBA,Şehriye,7,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYE ÇORBA,Un,5,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYE ÇORBA,Sıvı Yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYE ÇORBA,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYE ÇORBA,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYE ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TARHANA ÇORBA,Tarhana,20,g,evet,en az
+karabuk_univ_2026,,normal,,TARHANA ÇORBA,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,TARHANA ÇORBA,Sıvı Yağ,3,g,evet,en az
+karabuk_univ_2026,,normal,,TARHANA ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Kereviz,25,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Havuç,25,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Lahana,25,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Patates,25,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Kuru soğan,15,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Sıvı Yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Pirinç,5,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZE ÇORBA (MINESTRONE),Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PİRİNÇ ÇORBA,Pirinç,20,g,evet,en az
+karabuk_univ_2026,,normal,,PİRİNÇ ÇORBA,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,PİRİNÇ ÇORBA,Sıvı Yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,PİRİNÇ ÇORBA,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,PİRİNÇ ÇORBA,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,PİRİNÇ ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES ÇORBA,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES ÇORBA,Süt,50,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES ÇORBA,Un,5,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES ÇORBA,Sıvı Yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES ÇORBA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Piliç bonfile,10,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Un,8,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Sıvıyağ,3,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Tel şehriye,5,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Yoğurt,8,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU TEL ŞEHRİYE ÇORBASI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Yeşil mercimek,10,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Erişte,6,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Domates salçası,6,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Domates,8,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,YÖRÜK ÇORBASI (TUTMAÇ),Sıvı yağ,5,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI MANTAR ÇORBASI,Mantar,10,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI MANTAR ÇORBASI,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI MANTAR ÇORBASI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI MANTAR ÇORBASI,Un,8,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI MANTAR ÇORBASI,Sıvı yağ,4.5,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI MANTAR ÇORBASI,Dere otu,5,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI TAVUK ÇORBASI,Tavuk,10,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI TAVUK ÇORBASI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI TAVUK ÇORBASI,Karabiber,1,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI TAVUK ÇORBASI,Un,8,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI TAVUK ÇORBASI,Sıvı yağ,6,g,evet,en az
+karabuk_univ_2026,,normal,,KREMALI TAVUK ÇORBASI,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Aşurelik buğday,10,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Nohut,6,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Yoğurt,30,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Ayçiçek yağı,0.008,lt,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Kırmızı pul biber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Kuru nane,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Tuz,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,TOYGA ÇORBASI,Karabiber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Erişte,9,g,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Domates,9,g,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Ayçiçek yağı,0.008,lt,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Tuz,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Karabiber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,ŞAFAK ÇORBASI,Salça,6,g,evet,en az
+karabuk_univ_2026,,normal,,KEŞKEK ÇORBASI,Aşurelik Buğday,20,g,evet,en az
+karabuk_univ_2026,,normal,,KEŞKEK ÇORBASI,Salça,6,g,evet,en az
+karabuk_univ_2026,,normal,,KEŞKEK ÇORBASI,Sıvı Yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,KEŞKEK ÇORBASI,Karabiber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,KEŞKEK ÇORBASI,Un,5,g,evet,en az
+karabuk_univ_2026,,normal,,KEŞKEK ÇORBASI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Soğan,3,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Sığır Kıyma,10,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Sıvı yağ,7,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Yoğurt,15,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Kuru Nane,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,LEBENİYE ÇORBASI,Nohut,6,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Yoğurt,100,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Buğday yemeklik,15,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Kuru fasulye,5,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Nohut,5,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Tane mısır (konserve),5,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Tuz,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,AYRAN AŞI ÇORBA,Nane (kuru/taze),0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ÇOBAN KAVURMA (PATATES GARNİTÜRLÜ),Sığır eti,140,g,evet,en az
+karabuk_univ_2026,,normal,,ÇOBAN KAVURMA (PATATES GARNİTÜRLÜ),Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,ÇOBAN KAVURMA (PATATES GARNİTÜRLÜ),Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,ÇOBAN KAVURMA (PATATES GARNİTÜRLÜ),Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ÇOBAN KAVURMA (PATATES GARNİTÜRLÜ),Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ÇOBAN KAVURMA (PATATES GARNİTÜRLÜ),Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Sığır eti,140,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Patlıcan,200,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Domates,50,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Çarli biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Sıvı yağ,40,g,evet,en az
+karabuk_univ_2026,,normal,,İSLİM KEBAP,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ET DÖNER,Sığır eti,140,g,evet,en az
+karabuk_univ_2026,,normal,,ET DÖNER,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,ET DÖNER,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Patates,30,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Yeşil biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Kekik,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ET SOTE,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Patates,40,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Havuç,30,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Sıvı yağı,10,g,evet,en az
+karabuk_univ_2026,,normal,,TAS KEBABI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Havuç,25,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Kekik,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,ORMAN KEBAP,Bezelye,10,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Patlıcan,50,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Kabak,50,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Çarli biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Domates,30,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Patates,30,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Sıvı yağ,5,g,evet,en az
+karabuk_univ_2026,,normal,,BAHÇEVAN KEBAP,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Patates,30,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Çarli biber,50,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Domates,20,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Sıvı yağ,30,g,evet,en az
+karabuk_univ_2026,,normal,,KAĞIT KEBABI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN KEBAP,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN KEBAP,Patlıcan,200,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN KEBAP,Domates,30,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN KEBAP,Yeşil biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN KEBAP,Sıvı yağ,40,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN KEBAP,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Havuç,15,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Bezelye,15,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Kabak,15,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Kuru soğan,15,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Salça,6,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Un,3,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Patlıcan,15,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Domates,3,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KEBABI,Patates,20,g,evet,en az
+karabuk_univ_2026,,normal,,CİĞER SOTE,Ciğer,100,g,evet,en az
+karabuk_univ_2026,,normal,,CİĞER SOTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,CİĞER SOTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,CİĞER SOTE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,CİĞER SOTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,CİĞER SOTE,Yeşil biber,10,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYELİ GÜVEÇ,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYELİ GÜVEÇ,Şehriye,60,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYELİ GÜVEÇ,Sıvı yağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYELİ GÜVEÇ,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ŞEHRİYELİ GÜVEÇ,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ANKARA TAVA,Sığır eti,100,g,evet,en az
+karabuk_univ_2026,,normal,,ANKARA TAVA,Pirinç,40,g,evet,en az
+karabuk_univ_2026,,normal,,ANKARA TAVA,Sıvı yağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,ANKARA TAVA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ANKARA TAVA,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Sığır kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Sığır kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Havuç,20,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Bezelye,20,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ÇİFTLİK KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Sığır Kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Pirinç,10,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Yoğurt,20,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Nane,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,TERBİYELİ KÖFTE,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Sığır Kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Havuç,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Bezelye,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Süt,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Dere otu,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ DALYAN KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Sığır kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Süt,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Kaşar Peyniri,3,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ HASANPAŞA KÖFTE,Domates,3,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Sığır kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Süt,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Yumurta,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Nane,1,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Sıvı yağ,30,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Pirinç,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ KADIN BUDU KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Sığır kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Süt,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Yumurta,20,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Nane,1,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Sıvı yağ,30,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Soğan,8,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Yeşil biber,5,g,evet,en az
+karabuk_univ_2026,,normal,,PÜRELİ ROSTO KÖFTE,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Sığır kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Soğan,10,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Domates,15,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Sarımsak,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Tuz,0.2,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Karabiber,0.2,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Kimyon,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Yumurta,0.02,adet,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Maydanoz,0.02,demet,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Marul kıvırcık,8,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Ayçiçek yağı,0.007,lt,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Stick Ketçap,9,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Stick Mayonez,9,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Köfte burger ekmeği,100,g,evet,en az
+karabuk_univ_2026,,normal,,KÖFTE BURGER,Kornişon turşu,10,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Sığır Kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Kuru soğan,10,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Sıvı yağ,30,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KURU KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,TEPSİ KÖFTE,Sığır Kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,TEPSİ KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TEPSİ KÖFTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,TEPSİ KÖFTE,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,TEPSİ KÖFTE,Sıvı yağ,5,g,evet,en az
+karabuk_univ_2026,,normal,,TEPSİ KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Sığır Kıyma,110,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Yumurta,10,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Kimyon,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Yeşil biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Havuç,20,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Domates,20,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Sıvı yağ,40,g,evet,en az
+karabuk_univ_2026,,normal,,İZMİR KÖFTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN TAVUK,Tavuk eti kemikli (but veya bütün),250,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN TAVUK,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN TAVUK,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN TAVUK,Sıvı yağı,10,g,evet,en az
+karabuk_univ_2026,,normal,,FIRIN TAVUK,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Tavuk derisiz fleto,140,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Yeşil biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Domates,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK SOTE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Tavuk bonfile derisiz,140,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Kültür mantarı,40,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Kaşar peyniri,20,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Ayçiçek yağı,0.015,lt,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Tuz,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Karabiber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Kırmızı toz biber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,MANTARLI KAŞARLI TAVUK FLEMİNYON,Patates,80,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Tavuk bonfile derisiz,140,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Yeşil biber,15,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Kapya biber,15,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Sarımsak,0.05,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Domates,10,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Sıvı yağ,0.01,lt,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Tuz,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Karabiber,0.1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Patates,80,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK FAJITA,Süt,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Tavuk derisiz fleto,140,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Domates salçası,2,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Yeşil biber,8,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Sıvı yağ,0.05,lt,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Tuz,0.3,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Kırmızı toz biber,0.25,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK KAVURMA,Kara biber,0.25,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Tavuk eti(kemikli),250,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Havuç,20,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Konserve bezelye,20,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,SEBZELİ FIRIN TAVUK,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK BAGET,Tavuk baget,250,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK BAGET,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK BAGET,Sıvı yağ,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK BAGET,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Balık (çeşitleri),150,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Sıvı yağ,50,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Un,10,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Kuru soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Maydanoz,5,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK KIZARTMA,Limon,10,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Balık,150,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Kuru soğan,10,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Limon,10,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Defne yaprağı,0.2,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Havuç,20,g,evet,en az
+karabuk_univ_2026,,normal,,BALIK BUĞULAMA,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK ŞİNİTZEL,Tavuk derisiz fleto,140,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK ŞİNİTZEL,Galeta unu,30,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK ŞİNİTZEL,Yumurta,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK ŞİNİTZEL,Sıvı yağ,30,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK ŞİNİTZEL,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK ŞİNİTZEL,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK DÖNER,Tavuk,130,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUK DÖNER,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ KURU FASULYE,Kuru fasulye,60,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ KURU FASULYE,Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ KURU FASULYE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ KURU FASULYE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ KURU FASULYE,Sıvı yağ,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ KURU FASULYE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KURU FASULYE,Kuru fasulye,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KURU FASULYE,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KURU FASULYE,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KURU FASULYE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KURU FASULYE,Sıvı yağ,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KURU FASULYE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Kuru Fasulye,60,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Kuru soğan,15,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Domates,20,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Biber,10,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Salça,7,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Sıvı yağ,8,g,evet,en az
+karabuk_univ_2026,,normal,,GEMİCİ USULÜ KURU FASULYE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ NOHUT,Nohut,60,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ NOHUT,Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ NOHUT,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ NOHUT,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ NOHUT,Sıvı yağ,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ NOHUT,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI NOHUT,Nohut,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI NOHUT,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI NOHUT,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI NOHUT,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI NOHUT,Sıvı yağ,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI NOHUT,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YEŞİL MERCİMEK,Mercimek,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YEŞİL MERCİMEK,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YEŞİL MERCİMEK,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YEŞİL MERCİMEK,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YEŞİL MERCİMEK,Sıvı yağ,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YEŞİL MERCİMEK,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Taze fasulye,50,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Kabak,50,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Patates,50,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Patlıcan,50,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Yeşil biber,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Domates,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Sıvı yağ,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ YAZ TÜRLÜSÜ,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BAMYA,Bamya,200,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BAMYA,Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BAMYA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BAMYA,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BAMYA,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BAMYA,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BEZELYE/TÜRLÜ,Bezelye/Türlü,200,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BEZELYE/TÜRLÜ,Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BEZELYE/TÜRLÜ,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BEZELYE/TÜRLÜ,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BEZELYE/TÜRLÜ,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,KONSERVE BEZELYE/TÜRLÜ,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Lahana,150,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Kuru soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Kırmızı biber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KAPUSKA,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Sığır Eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Kereviz,150,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Limon,2,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Yumurta,2,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Yoğurt,20,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Un,5,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TERBİYE KEREVİZ,Patates,20,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Sığır kıyma,70,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Patates,150,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Kuru soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Maydanoz,2,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Sıvı yağ,25,g,evet,en az
+karabuk_univ_2026,,normal,,PATATES OTURTMA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Dolma Biber,80,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Pirinç,25,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Sıvıyağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Yoğurt,30,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Maydanoz,2,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BİBER DOLMA,Nane,2,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Ispanak,200,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Kuru soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Pirinç,10,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Yoğurt,100,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Sıvı yağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,YOĞURTLU KIYMALI ISPANAK,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,YUMURTALI ISPANAK,Yumurta,60,g,evet,en az
+karabuk_univ_2026,,normal,,YUMURTALI ISPANAK,Ispanak,200,g,evet,en az
+karabuk_univ_2026,,normal,,YUMURTALI ISPANAK,Kuru soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,YUMURTALI ISPANAK,Çiçek yağı,15,g,evet,en az
+karabuk_univ_2026,,normal,,YUMURTALI ISPANAK,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,YUMURTALI ISPANAK,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Bezelye,90,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Sıvı yağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ BEZELYE (TAZE),Kuru soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Salça,1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Piliç bonfile,40,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Karabiber,0.5,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Tereyağ,3,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Bezelye,90,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Havuç,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Patates,20,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Dereotu,2,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Domates,10,g,evet,en az
+karabuk_univ_2026,,normal,,TAVUKLU BEZELYE,Çarliston biber,5,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Sığır kıyma,70,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Patlıcan,200,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Kuru soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,PATLICAN MUSAKKA,Çarliston biber,5,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Kabak,100,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Pirinç,25,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Dereotu,2,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Sıvı yağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK DOLMA (YOĞURTLU),Yoğurt,100,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,Sığır kıyma,70,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,Kabak,150,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,Sıvıyağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KABAK MUSAKKA,Yoğurt,100,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Semizotu,250,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Salça,20,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Yoğurt,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Pirinç,5,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI SEMİZOTU (YOĞURTLU),Sıvıyağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,Karnıbahar,200,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,Sıvıyağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI KARNIBAHAR,Yoğurt,100,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI PIRASA,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI PIRASA,Pırasa,200,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI PIRASA,Pirinç,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI PIRASA,Sıvıyağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI PIRASA,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,Sığır eti,40,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,Taze Fasulye,200,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,ETLİ TAZE FASULYE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,Sığır kıyma,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,Taze Fasulye,200,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,Salça,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,K.Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI TAZE FASULYE,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Sığır kıyma,70,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Patlıcan,200,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,K.Soğan,20,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Domates,25,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Sıvı yağ,15,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Maydanoz,2,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Tuz,1,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Salça,5,g,evet,en az
+karabuk_univ_2026,,normal,,KARNIYARIK,Sıvıyağ,40,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YUMURTA,Sığır kıyma,70,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YUMURTA,Yumurta,60,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YUMURTA,Soğan,25,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YUMURTA,Sıvı yağ,10,g,evet,en az
+karabuk_univ_2026,,normal,,KIYMALI YUMURTA,Maydanoz,2,g,evet,en az

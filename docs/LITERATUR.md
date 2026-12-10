@@ -8,7 +8,7 @@ bu yüzden yalnız makalelerin kendi ölçümleri alınır.
 
 | Dosya | İçerik |
 |---|---|
-| `veri/literatur/kanit/*.json` | Makalelerden iki kez okunarak toplanan ham değerler: künye, lisans, örnek, tablo, baz, birim. 40 besin, 66 makale. |
+| `veri/literatur/kanit/*.json` | Makalelerden iki kez okunarak toplanan ham değerler: künye, lisans, örnek, tablo, baz, birim. İlk tur 40 besin, 66 makale (et, sut, tahil, tatli); ikinci tur peynir2, et2, tahil2, tatli2, baklagil2. |
 | `veri/literatur/TOPLAMA_KURALLARI.md` | Toplamanın kuralları (uydurma yok, çift okuma, baz ve birim kaydı). |
 | `veri/literatur/secim.json` | Veritabanına alınan kayıtlar ve her kayda giren değerler. |
 | `veri/literatur/literatur_aktar.py` | Değerleri kanıtla karşılaştırır, ürüne çevirir, `veri/web/besinler.json`'a ekler. `web_aktar.py` sonunda kendiliğinden çalışır. |
@@ -34,7 +34,9 @@ bu yüzden yalnız makalelerin kendi ölçümleri alınır.
 - Sodyum tuzdan hesaplanır: 1 g NaCl = 393,4 mg Na.
 - Her kaydın `hesap_notu` alanı bu adımları yazar; uygulama besin sayfasında gösterir.
 
-## Eklenen besinler (19)
+## Eklenen besinler (69)
+
+### İlk tur (19)
 
 | Besin | Makale | Not |
 |---|---|---|
@@ -54,6 +56,37 @@ bu yüzden yalnız makalelerin kendi ölçümleri alınır.
 | Dut pestili, köme | Yıldız 2013, Turk J Agric For | Şeker de ölçülmüş |
 | Dut pekmezi, Tortum | Karataş ve Şengül 2018, TURKJANS | Yağ ölçülmemiş |
 
+### İkinci tur (50)
+
+| Grup | Besinler | Makale |
+|---|---|---|
+| Peynir | Kars gravyeri | Çavuş ve Beykaya 2022, EJOSAT |
+| Peynir | Mengen peyniri | Sarı ve ark. 2018, GIDA |
+| Peynir | Örgü peyniri, taze ve olgun salamura | Hatipoğlu ve Çelik 2021, AKÜ FEMÜBİD |
+| Peynir | Künefe peyniri, taze, tuzlu ve eritme | Aslan Günay 2019, yüksek lisans tezi (HMKÜ) |
+| Peynir | Keş (Bolu) | Coşkun ve ark. 2020, GIDA |
+| Peynir | Divle obruk tulum | Morul ve İşleyici 2012, YYÜ Vet Fak Derg (protein sütunu tabloda «Azot» yazıyor, özetle aynı) |
+| Peynir | Kandırıf peyniri | Özdemir ve ark. 2022, EJOSAT |
+| Peynir | Bitlis tulum peyniri | Sancak ve ark. 2018, BEÜ Fen Bil Derg |
+| Peynir | Tulum, Samsun piyasası, deri ve plastik bidon | Evren ve Tutkun Şıvgın 2021, Anadolu Tarım Bil Derg |
+| Balık | İstavrit, tirsi, zargana, altınbaş kefal (çiğ) | Boran ve Karaçam 2011, TrJFAS |
+| Balık | Lüfer (çiğ) | Samsun 2017, SDÜ Eğirdir Su Ürün Fak Derg |
+| Balık | Hamsi çiğ, tava, ızgara, fırın, mikrodalga | Kocatepe ve ark. 2011, GIDA (enerji makaleden) |
+| Balık | Hamsi ve palamut (çiğ) | Çorapcı 2018, GIDA |
+| Tahıl | Geleneksel kuskus | Cankurtaran Kömürcü 2025, FSTI (kontrol örneği) |
+| Tahıl | Beyşehir tarhanası | Atar ve Özsisli 2022, TURJAF |
+| Tahıl | Tarhana, laboratuvar kontrolü | Göncü 2024, Food Sci Nutr (kuru maddeden çevrildi) |
+| Tahıl | Ev tipi yumurtalı erişte | Aktaş ve ark. 2015, J Food Sci Technol (kontrol örneği) |
+| Tatlı | Baklava (cevizli, fıstıklı, cevizli-fıstıklı, kuru), şöbiyet, padişah, havuç dilimi, sarığı burma, fıstıklı dürüm, kadayıf, künefe | Karabudak ve ark. 2013, GIDA (örnek sayısı az; havuç dilimi ve künefe tek örnek) |
+| Tatlı | Maraş dondurması | Fedakar ve Turgay 2020, Gıda ve Yem Bil Tek (değerler özetten) |
+| Tatlı | Sütlaç | Kadağan ve Arslan 2022, PAÜ Müh Bil Derg (kontrol örneği) |
+| Kuruyemiş | Tahin | Yetkin ve Gençcelep 2025, Harran Tarım Gıda Derg |
+| Kuruyemiş | Tombul fındık | Çetin ve ark. 2020, Turk J Agric For (baz yazmıyor; KM %98) |
+| Kuruyemiş | Şebin cevizi | Yerlikaya ve ark. 2012, Braz Arch Biol Technol |
+| Baklagil | Börülce, kuru tane ve taze | Kır ve ark. 2017, Anadolu J AARI (diyet lifi ölçülmüş) |
+| Baklagil | Kuru fasulye, Yenice ve Pınarlı | Köse ve ark. 2019, TURJFAS (ham lif diyet lifi değil, alınmadı) |
+| İçecek | Yağsız ayran (laboratuvar) | Kanca 2024, GIDA |
+
 ## Toplanıp alınmayanlar (kanıtta duruyor)
 
 | Besin | Neden |
@@ -72,7 +105,18 @@ bu yüzden yalnız makalelerin kendi ölçümleri alınır.
 | Keçiboynuzu pekmezi (Tetik 2010) | Kül yok |
 | Üzüm pekmezi, lokum, tahin helvası, nar ekşisi, isot | Temel ögelerden biri eksik |
 | Pastırma mineralleri (Aksu ve Erdemir 2014) | Başka makale ve kuru madde bazlı; Gençcelep kaydına karıştırılmadı |
-| Antep fıstığı, fındık | Temel ögeler tam değil |
+| Antep fıstığı, fındık (ilk tur) | Temel ögeler tam değil |
+| Kars gravyeri (Kamber 2008) | Tuz (%11) külden (%5,4) büyük |
+| Hellim (İncili 2019) | Yağ ve tuz kuru maddede, proteinin bazı belirsiz |
+| Sucuk, Afyon (Şevik 2024) | Tabloda protein hücresi hatalı, toplamlar tutmuyor |
+| Kültür alabalığı, kalkan, levrek, çipura (Kaya Öztürk 2022) | Kül %3,8-4,3, balık için olağandışı yüksek |
+| Hamsi (Koral 2016) | Aynı balık için daha tam iki çalışma alındı |
+| Mısır ekmeği (Demircioğlu 2025) | Glutensiz laboratuvar ekmeği, geleneksel ürün değil |
+| Kürtün ve Gümüşhane köy ekmekleri | Yağ yok |
+| Çam balı, tahin helvası (Kilci 2022, Soydinç 2016) | Protein ya da yağ yok |
+| Sütlaç, kazandibi, keşkül (Arslan 2026) | Kül yok |
+| Ceviz (Caglarirmak 2003) | Yalnız özet, tek okuma |
+| Yabani otlar (Ceylan ve Yücel 2015), madımak, kenger, mersin meyvesi | Baz belirsiz, kurutulmuş yem ya da yalnız özet; sebze kanıtı bu yüzden depoya alınmadı |
 
 ## Bulunamayanlar
 
@@ -91,3 +135,14 @@ tablosu ya da şekli kopyalanmaz. Yine de herkese açık yayından önce aşağ�
   Yörükoğlu 2016, Sayaslan 2016. Uygulama ücretli olursa bu kaynaklar için izin ya da hukuki görüş gerekir.
 - **İzin belirsiz:** Erdoğrul 2005, Özer 2019, Yaldız 2003, Güllü 2023, Karataş 2018 (lisans yazmıyor);
   Yıldız 2013 (dergi «CC BY 4.0» diyor ama 2026 öncesi telif devri modelini de belirtiyor).
+
+İkinci tur:
+
+- **CC BY 4.0:** Göncü 2024, Çetin 2020, Atar 2022.
+- **CC BY-NC 4.0:** Karabudak 2013, Sarı 2018, Coşkun 2020, Cankurtaran Kömürcü 2025, Yetkin 2025, Yerlikaya 2012.
+- **Telif yayıncıda:** Çavuş 2022, Aktaş 2015.
+- **Lisans yazmıyor:** Hatipoğlu 2021, Aslan Günay 2019 (tez), Morul 2012, Özdemir 2022, Sancak 2018, Evren 2021,
+  Boran 2011, Samsun 2017, Kocatepe 2011, Çorapcı 2018, Fedakar 2020, Kadağan 2022, Kır 2017, Köse 2019, Kanca 2024.
+
+besinX ücretsiz kalacak (Kemal, 10.12.2026). Bu durumda CC BY-NC kaynaklarının «ticari olmayan» koşulu
+sağlanıyor; uygulama ücretli olursa ya da reklam alırsa bu kaynaklar yeniden değerlendirilmeli.
