@@ -8,7 +8,7 @@ export function UstCubuk({ aktifBolum }: UstCubukProps) {
   return (
     <nav className={stiller.cubuk} aria-label="Ana bölümler">
       <a href="#/veritabani" className={stiller.marka}>
-        Besin
+        besin<span className={stiller.markaX}>X</span>
       </a>
       <div className={stiller.gezinme}>
         <a
