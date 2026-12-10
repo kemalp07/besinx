@@ -1,0 +1,43 @@
+{
+  "_aciklama": "docs/KIZARTMA.md Kural 2: Kızartma yağ emilimi kuralları. Dayanak: Bognár, A. (2002), BFE-R-02-03, Karlsruhe (±%30 doğruluk). Kaynağı doğrulanamayan tiplerde üst sınır (tarifteki yağın tamamı) kullanılır.",
+  "tipler": {
+    "et_galetasiz": {
+      "yontem": "sabit_g_100g",
+      "g_per_100g": 0.0,
+      "aralik_g_100g": [0.0, 0.0],
+      "kaynak": "Bognár 2002, Tablo 10, 12",
+      "aciklama": "Galetasız et / köfte / tavuk: ek yağ 0 (kızartma = fırın değeri)"
+    },
+    "et_galetali": {
+      "yontem": "sabit_g_100g",
+      "g_per_100g": 5.0,
+      "aralik_g_100g": [4.0, 6.0],
+      "kaynak": "Bognár 2002, Tablo 11, 13, 21, 23",
+      "aciklama": "Galetalı / unlu et, tavuk, balık: 4–6 g / 100 g çiğ (orta değer 5 g)"
+    },
+    "patates": {
+      "yontem": "ust_sinir",
+      "g_per_100g": null,
+      "kaynak": "üst sınır — tarifteki yağın tamamı",
+      "aciklama": "Bognár 2002 Tablo 31 orijinal PDF'ten doğrulanamadığı için üst sınır olarak bırakıldı"
+    },
+    "patlican": {
+      "yontem": "ust_sinir",
+      "g_per_100g": null,
+      "kaynak": "üst sınır — tarifteki yağın tamamı",
+      "aciklama": "Patlıcan için güvenilir tek değer yok; tarifteki yağın tamamı üst sınır"
+    },
+    "hamur": {
+      "yontem": "ust_sinir",
+      "g_per_100g": null,
+      "kaynak": "üst sınır — tarifteki yağın tamamı",
+      "aciklama": "Hamur işleri (börek, tulumba, lokma vb.) için tarifteki yağın tamamı üst sınır"
+    },
+    "diger": {
+      "yontem": "ust_sinir",
+      "g_per_100g": null,
+      "kaynak": "üst sınır — tarifteki yağın tamamı",
+      "aciklama": "Diğer kızartılan malzemeler için tarifteki yağın tamamı üst sınır"
+    }
+  }
+}

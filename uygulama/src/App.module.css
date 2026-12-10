@@ -1,0 +1,62 @@
+.sayfa {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: var(--bosluk-6) var(--bosluk-6) var(--bosluk-7);
+}
+
+.govde {
+  display: grid;
+  grid-template-columns: minmax(0, 62%) minmax(0, 38%);
+  gap: var(--bosluk-6);
+  align-items: start;
+}
+
+.sagSutun {
+  padding-left: var(--bosluk-6);
+  border-left: 1px solid var(--cizgi);
+}
+
+.geriAlCubugu {
+  position: fixed;
+  bottom: var(--bosluk-5);
+  left: 50%;
+  transform: translateX(-50%);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-4);
+  background: var(--yazi);
+  color: var(--zemin);
+  padding: var(--bosluk-2) var(--bosluk-4);
+  border-radius: var(--yaricap-kontrol);
+  font-size: var(--boyut-sm);
+  box-shadow: var(--golge-acilir);
+  z-index: 30;
+}
+
+.geriAlDugme {
+  background: none;
+  border: 1px solid var(--zemin);
+  border-radius: var(--yaricap-kontrol);
+  color: var(--zemin);
+  padding: 2px 10px;
+  font-size: var(--boyut-xs);
+  cursor: pointer;
+}
+
+.hata {
+  padding: var(--bosluk-6);
+  color: var(--uyari);
+}
+
+@media (max-width: 900px) {
+  .govde {
+    grid-template-columns: 1fr;
+  }
+
+  .sagSutun {
+    padding-left: 0;
+    border-left: none;
+    border-top: 1px solid var(--cizgi);
+    padding-top: var(--bosluk-5);
+  }
+}

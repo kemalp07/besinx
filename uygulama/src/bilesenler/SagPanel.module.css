@@ -1,0 +1,140 @@
+.panel {
+  display: flex;
+  flex-direction: column;
+}
+
+.makrolar {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bosluk-2);
+  margin-bottom: var(--bosluk-5);
+}
+
+.makroSatir {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--bosluk-3);
+}
+
+.makroAd {
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+}
+
+.makroDegerler {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--bosluk-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.makroYuzde {
+  font-size: var(--boyut-lg);
+  font-weight: 700;
+  color: var(--yazi);
+}
+
+.makroGram {
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+  min-width: 52px;
+  text-align: right;
+}
+
+.mikrolar {
+  border-top: 1px solid var(--cizgi);
+  margin-bottom: var(--bosluk-3);
+}
+
+.mikroSatir {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--bosluk-2);
+  padding: var(--bosluk-2) 0;
+  border-bottom: 1px solid var(--cizgi);
+  font-size: var(--boyut-sm);
+}
+
+.mikroUyari {
+  color: var(--uyari);
+}
+
+.mikroAdGrup {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--bosluk-2);
+}
+
+.mikroUyariEtiket {
+  font-size: var(--boyut-xs);
+  color: var(--uyari);
+}
+
+.mikroDeger {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.tumDegerlerDugme {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  padding: var(--bosluk-1) 0;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-bottom: var(--bosluk-3);
+}
+
+.tumDegerlerDugme:hover {
+  color: var(--yazi);
+}
+
+.tumDegerlerListe {
+  border-top: 1px solid var(--cizgi);
+  margin-bottom: var(--bosluk-4);
+}
+
+.tumDegerSatir {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--bosluk-2);
+  padding: 5px 0;
+  border-bottom: 1px solid var(--cizgi);
+  font-size: var(--boyut-xs);
+}
+
+.eksikNotlar {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: var(--bosluk-3);
+}
+
+.eksikNot {
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.uyariListe {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: var(--bosluk-4);
+}
+
+.uyariSatir {
+  font-size: var(--boyut-xs);
+  color: var(--uyari);
+}
+
+.kaynakSatir {
+  margin-top: var(--bosluk-2);
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}

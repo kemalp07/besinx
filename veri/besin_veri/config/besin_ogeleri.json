@@ -1,0 +1,377 @@
+{
+  "_aciklama": "Tutulacak besin ögeleri. usda: USDA nutrient.id (tercih sırasına göre; ilk dolu olan alınır). birim: hedef birim. Kaynak birimi farklıysa donustur kuralı uygulanır.",
+  "ogeler": [
+    {
+      "kod": "enerji_kcal",
+      "ad": "Enerji",
+      "birim": "kcal",
+      "usda": [
+        1008,
+        2047,
+        2048
+      ],
+      "bls": [
+        "ENERCC"
+      ]
+    },
+    {
+      "kod": "su_g",
+      "ad": "Su",
+      "birim": "g",
+      "usda": [
+        1051
+      ],
+      "bls": [
+        "WATER"
+      ]
+    },
+    {
+      "kod": "protein_g",
+      "ad": "Protein",
+      "birim": "g",
+      "usda": [
+        1003
+      ],
+      "bls": [
+        "PROT625"
+      ]
+    },
+    {
+      "kod": "yag_g",
+      "ad": "Toplam yağ",
+      "birim": "g",
+      "usda": [
+        1004,
+        1085
+      ],
+      "bls": [
+        "FAT"
+      ]
+    },
+    {
+      "kod": "doymus_yag_g",
+      "ad": "Doymuş yağ asitleri",
+      "birim": "g",
+      "usda": [
+        1258
+      ],
+      "bls": [
+        "FASAT"
+      ]
+    },
+    {
+      "kod": "tekli_doymamis_g",
+      "ad": "Tekli doymamış yağ asitleri",
+      "birim": "g",
+      "usda": [
+        1292
+      ],
+      "bls": [
+        "FAMS"
+      ]
+    },
+    {
+      "kod": "coklu_doymamis_g",
+      "ad": "Çoklu doymamış yağ asitleri",
+      "birim": "g",
+      "usda": [
+        1293
+      ],
+      "bls": [
+        "FAPU"
+      ]
+    },
+    {
+      "kod": "kolesterol_mg",
+      "ad": "Kolesterol",
+      "birim": "mg",
+      "usda": [
+        1253
+      ],
+      "bls": [
+        "CHORL"
+      ]
+    },
+    {
+      "kod": "karbonhidrat_g",
+      "ad": "Karbonhidrat (kullanılabilir, lif hariç)",
+      "birim": "g",
+      "usda": [
+        1005
+      ],
+      "bls": [
+        "CHO"
+      ],
+      "not": "USDA 1005 'farktan' hesaplanır ve lifi içerir; betik lifi çıkarır (karbonhidrat_yontemi sütununa bakın). BLS CHO zaten kullanılabilir karbonhidrattır."
+    },
+    {
+      "kod": "seker_g",
+      "ad": "Toplam şeker",
+      "birim": "g",
+      "usda": [
+        2000,
+        1063
+      ],
+      "bls": [
+        "SUGAR"
+      ]
+    },
+    {
+      "kod": "lif_g",
+      "ad": "Diyet lifi",
+      "birim": "g",
+      "usda": [
+        1079
+      ],
+      "bls": [
+        "FIBT"
+      ]
+    },
+    {
+      "kod": "sodyum_mg",
+      "ad": "Sodyum",
+      "birim": "mg",
+      "usda": [
+        1093
+      ],
+      "bls": [
+        "NA"
+      ]
+    },
+    {
+      "kod": "potasyum_mg",
+      "ad": "Potasyum",
+      "birim": "mg",
+      "usda": [
+        1092
+      ],
+      "bls": [
+        "K"
+      ]
+    },
+    {
+      "kod": "kalsiyum_mg",
+      "ad": "Kalsiyum",
+      "birim": "mg",
+      "usda": [
+        1087
+      ],
+      "bls": [
+        "CA"
+      ]
+    },
+    {
+      "kod": "magnezyum_mg",
+      "ad": "Magnezyum",
+      "birim": "mg",
+      "usda": [
+        1090
+      ],
+      "bls": [
+        "MG"
+      ]
+    },
+    {
+      "kod": "fosfor_mg",
+      "ad": "Fosfor",
+      "birim": "mg",
+      "usda": [
+        1091
+      ],
+      "bls": [
+        "P"
+      ]
+    },
+    {
+      "kod": "demir_mg",
+      "ad": "Demir",
+      "birim": "mg",
+      "usda": [
+        1089
+      ],
+      "bls": [
+        "FE"
+      ]
+    },
+    {
+      "kod": "cinko_mg",
+      "ad": "Çinko",
+      "birim": "mg",
+      "usda": [
+        1095
+      ],
+      "bls": [
+        "ZN"
+      ]
+    },
+    {
+      "kod": "vit_a_ug_rae",
+      "ad": "A vitamini (RAE)",
+      "birim": "µg",
+      "usda": [
+        1106
+      ],
+      "bls": [
+        "VITAA"
+      ]
+    },
+    {
+      "kod": "vit_d_ug",
+      "ad": "D vitamini",
+      "birim": "µg",
+      "usda": [
+        1114
+      ],
+      "bls": [
+        "VITD"
+      ]
+    },
+    {
+      "kod": "vit_e_mg",
+      "ad": "E vitamini (alfa-tokoferol)",
+      "birim": "mg",
+      "usda": [
+        1109
+      ],
+      "bls": [
+        "VITE"
+      ]
+    },
+    {
+      "kod": "vit_k_ug",
+      "ad": "K vitamini",
+      "birim": "µg",
+      "usda": [
+        1185
+      ],
+      "bls": [
+        "VITK1"
+      ],
+      "not": "Her iki kaynakta da yalnızca K1 (fillokinon)."
+    },
+    {
+      "kod": "vit_c_mg",
+      "ad": "C vitamini",
+      "birim": "mg",
+      "usda": [
+        1162
+      ],
+      "bls": [
+        "VITC"
+      ]
+    },
+    {
+      "kod": "tiamin_mg",
+      "ad": "B1 vitamini (tiamin)",
+      "birim": "mg",
+      "usda": [
+        1165
+      ],
+      "bls": [
+        "THIA"
+      ]
+    },
+    {
+      "kod": "riboflavin_mg",
+      "ad": "B2 vitamini (riboflavin)",
+      "birim": "mg",
+      "usda": [
+        1166
+      ],
+      "bls": [
+        "RIBF"
+      ]
+    },
+    {
+      "kod": "niasin_mg",
+      "ad": "B3 vitamini (niasin)",
+      "birim": "mg",
+      "usda": [
+        1167
+      ],
+      "bls": [
+        "NIA"
+      ]
+    },
+    {
+      "kod": "vit_b6_mg",
+      "ad": "B6 vitamini",
+      "birim": "mg",
+      "usda": [
+        1175
+      ],
+      "bls": [
+        "VITB6"
+      ]
+    },
+    {
+      "kod": "vit_b12_ug",
+      "ad": "B12 vitamini",
+      "birim": "µg",
+      "usda": [
+        1178
+      ],
+      "bls": [
+        "VITB12"
+      ]
+    },
+    {
+      "kod": "folat_ug_dfe",
+      "ad": "Folat (DFE)",
+      "birim": "µg",
+      "usda": [
+        1190
+      ],
+      "bls": [
+        "FOL"
+      ],
+      "not": "USDA: DFE. BLS: Folat-Äquivalent (DGE tanımı, DFE ile aynı mantık)."
+    }
+  ],
+  "birim_donusumleri": {
+    "_aciklama": "kaynak_birim -> hedef_birim çarpanı. USDA birim adları büyük harfle gelir (G, MG, UG, KCAL, kJ). IU kesinlikle kullanılmaz; RAE/DFE dışı A vitamini ve folat değerleri boş bırakılır.",
+    "G->g": 1,
+    "MG->mg": 1,
+    "UG->µg": 1,
+    "KCAL->kcal": 1,
+    "kJ->kcal": 0.239006,
+    "MG->g": 0.001,
+    "UG->mg": 0.001,
+    "G->mg": 1000,
+    "MG->µg": 1000,
+    "µg->mg": 0.001,
+    "mg->µg": 1000,
+    "kcal->kcal": 1,
+    "g->g": 1,
+    "mg->mg": 1,
+    "µg->µg": 1
+  },
+  "bls_ozel_degerler": {
+    "_aciklama": "BLS'de sayı olmayan hücreler. '-' = ölçülmemiş (boş). Eser ve tespit sınırı altı değerler 0 kabul edilir (yaygın uygulama).",
+    "bos": [
+      "-"
+    ],
+    "sifir": [
+      "TR",
+      "<LOD",
+      "<LOQ",
+      "<LOD or <LOQ"
+    ]
+  },
+  "bls_veri_kaynagi_tr": {
+    "Analyse": "analiz",
+    "Rezeptberechnung": "tarif hesabı",
+    "Formelberechnung": "formül",
+    "Musterberechnung": "örnek hesap",
+    "Nährstoffdatenbank": "başka veri tabanı",
+    "Reskalierung": "yeniden ölçekleme",
+    "Übernommener Wert": "benzer besinden alınmış",
+    "Logische Null": "mantıksal sıfır",
+    "Logische Annahme": "mantıksal varsayım",
+    "Literatur": "literatür",
+    "Aggregation": "ortalama",
+    "Spuren": "eser miktar",
+    "Labelangabe": "etiket bilgisi",
+    "-": ""
+  }
+}

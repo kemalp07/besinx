@@ -1,0 +1,52 @@
+# Veri
+
+## Kaynaklar
+| Kaynak | Ne | Lisans | Not |
+|---|---|---|---|
+| USDA FoodData Central, SR Legacy (2018) | ~7.800 besin | Kamuya açık, CC0. Kaynak gösterilmesi rica ediliyor | Klasik ABD besin tablosu |
+| USDA FoodData Central, Foundation Foods (29.10.2026) | 498 besin | CC0 | Laboratuvar analizli, en kaliteli |
+| BLS 4.0, Max Rubner-Institut (Aralık 2025) | 7.140 besin | Ücretsiz, "lisans engeli olmadan"; uygulama ve yazılım geliştirme kullanım alanı olarak sayılıyor | **Ham Excel dağıtılmaz** (yeniden dağıtım şartı belirsiz). Yayın öncesi enstitüden yazılı teyit alınacak. Atıf: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0, DOI: 10.25826/Data20251217-134202-0 |
+| TÜRKOMP | 580 besin, Türkiye'de analiz | Ticari kullanım firma üyeliğiyle | **Henüz eklenmedi**; üyelik şartları öğrenilecek |
+
+## Veri hattı
+`veri/besin_veri/besin_temizle.py` ham dosyaları okur, `cikti/temel_besinler.csv` üretir. Ham dosyalar bu klasörde yok (Kemal'de). 69 test: `python -m pytest -q test_besin_temizle.py`.
+
+## `temel_besinler.csv` sütunları
+| Sütun | Anlam |
+|---|---|
+| `kaynak` | `USDA_SR`, `USDA_FOUNDATION`, `BLS_4_0` |
+| `kaynak_id` | Kaynaktaki kimlik (fdc_id ya da BLS kodu) |
+| `ad_en`, `ad_de`, `ad_tr` | Adlar. `ad_tr` henüz boş (Gemini ile çevrilip Kemal onaylayacak) |
+| `grup`, `alt_grup` (+ `_ad`) | 11 temel grup ve alt grupları (`config/gruplar.json`) |
+| `durum` | `cig` ya da `pismis` |
+| `gizli` | `True` ise aramada varsayılan olarak görünmez (markalı ürün, domuz eti) |
+| `markali` | Açıklamada marka adı var |
+| `veri_kokeni` | BLS için değerin nasıl elde edildiği (analiz, tarif hesabı, literatür...). USDA'da boş |
+| `karbonhidrat_yontemi` | Aşağıya bak |
+| 29 besin ögesi | 100 g yenilebilir kısım başına. Kodlar: `config/besin_ogeleri.json` |
+
+## Önemli tanımlar
+- **Karbonhidrat = kullanılabilir karbonhidrat (lif hariç).** BLS böyle veriyor. USDA "farktan" veriyor ve lifi içeriyor; betik lifi çıkarıyor. Lif değeri yoksa USDA değeri olduğu gibi kalır ve `karbonhidrat_yontemi` = "farktan, lif dahil" yazar. Arayüz bu durumda küçük bir not gösterir.
+- **Enerji:** Her kaynağın kendi hesabı (BLS lifi 2 kcal/g sayar). Karıştırma, yeniden hesaplama yapma.
+- **A vitamini:** yalnızca RAE (µg). IU kullanılmaz.
+- **Folat:** yalnızca DFE / folat eşdeğeri (µg).
+- **K vitamini:** yalnızca K1.
+- **Eser ve ölçüm sınırı altı (BLS: TR, <LOD, <LOQ):** 0. **Ölçülmemiş:** boş. Boş, sıfır değildir; arayüzde "veri yok".
+
+## Aynı besin birden fazla kaynakta
+İkisi de tutulur. Arayüzde öncelik: TÜRKOMP (eklenince) > BLS > USDA Foundation > USDA SR. Kullanıcı satırdan kaynağı değiştirebilir.
+
+## Bilinen sınırlar
+- ABD unu demirle zenginleştirilmiş; USDA ekmek ve un değerlerinde demir Türkiye için yüksek çıkar (beyaz ekmek: USDA 3,6 mg, BLS 0,9 mg). Tahıl grubunda BLS öncelikli olmalı.
+- Mercimek, bulgur gibi Türk temel besinlerinde USDA zayıf; BLS'de kırmızı mercimek, salamura beyaz peynir, ayran var.
+- Pişmiş Türk yemekleri (tarifler) henüz yok. Sonraki aşama.
+- Türk ev ölçüleri (kepçe, kibrit kutusu, ince dilim) henüz yok. USDA `food_portion.csv` Amerikan ölçüleri içeriyor; Türk ölçüleri Kemal tanımlayacak.
+
+## Karşılaştırma
+`cikti/usda_bls_karsilastirma.csv`: 8 temel besinde USDA ve BLS farkı. Makale için başlangıç tablosu.
+
+## Türkiye'ye özgü eksikler (karar 10 Aralık 2026)
+TÜRKOMP verisi izinsiz (kazınmış) kullanılmaz. Eksikler:
+1. Bileşik ürünler (simit, sucuk, lokum, bisküvi, kek, biber salçası, leblebi…) → standart reçete + BLS/USDA malzemeleriyle tarif hesabı.
+2. Tek besinler (kızılcık, iğde, alıç, kabak çiçeği, ebegümeci, turp otu, mürdümük…) → hakemli makalelerdeki analiz değerleri, kaynak gösterilerek; çoğu başka adla BLS/USDA'da olabilir, önce ad eşlemesi denenir.
+3. TÜRKOMP'a ücretsiz/eğitim amaçlı kullanım izni için resmi başvuru (isteğe bağlı).

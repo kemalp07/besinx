@@ -1,0 +1,248 @@
+# Çekirdek besin listesi (Claude, 10 Aralık 2026)
+# Türkiye'de diyet yazarken en sık seçilen temel besinler. Aramada her zaman önce çıkarlar.
+# Biçim: GRUP | yaygın ad | eşleme ipucu (hangi kayıt aranmalı)
+# Kural: her satıra besinler.json'dan TEK kayıt. Öncelik BLS > USDA SR > Foundation. Ham/çiğ hali; "haşlanmış" yazanlar pişmiş kayıt.
+# Eşleşme bulunamazsa satır boş bırakılır, uydurulmaz.
+
+TAHIL | Beyaz ekmek | buğday ekmeği, beyaz/tip 550 (Weizenbrot)
+TAHIL | Tam buğday ekmeği | tam buğday ekmeği
+TAHIL | Çavdar ekmeği | çavdar ekmeği (Roggenbrot, saf çavdar değilse karışık)
+TAHIL | Kepekli ekmek | kepekli/tam tahıllı karışık ekmek
+TAHIL | Yulaf ekmeği | yulaf ekmeği
+TAHIL | Lavaş / yufka | buğday unu yassı ekmek; yoksa tortilla (buğday)
+TAHIL | Simit | yoksa susamlı kaplı simit benzeri; bulunamazsa boş
+TAHIL | Galeta | galeta / peksimet (Zwieback)
+TAHIL | Pirinç, çiğ | beyaz pirinç, cilalı, çiğ
+TAHIL | Pirinç, haşlanmış | beyaz pirinç, haşlanmış
+TAHIL | Esmer pirinç, çiğ | kahverengi/tam pirinç
+TAHIL | Bulgur, çiğ | bulgur
+TAHIL | Bulgur, haşlanmış | bulgur, haşlanmış
+TAHIL | Makarna, çiğ | yumurtasız makarna (durum), çiğ
+TAHIL | Makarna, haşlanmış | yumurtasız makarna, haşlanmış
+TAHIL | Tam buğday makarna, çiğ | tam buğday makarna
+TAHIL | Şehriye, çiğ | ince makarna/şehriye; yoksa yumurtasız makarna
+TAHIL | Erişte, çiğ | yumurtalı makarna/erişte
+TAHIL | Yulaf ezmesi | yulaf ezmesi
+TAHIL | Buğday unu (beyaz) | buğday unu tip 550/405
+TAHIL | Tam buğday unu | tam buğday unu
+TAHIL | İrmik | buğday irmiği (durum)
+TAHIL | Mısır unu | mısır unu
+TAHIL | Mısır, konserve | tatlı mısır, konserve, süzülmüş
+TAHIL | Pirinç unu | pirinç unu
+TAHIL | Nişasta | mısır nişastası
+TAHIL | Mısır gevreği | sade corn flakes
+TAHIL | Patlamış mısır | patlamış mısır, sade
+TAHIL | Kuskus, çiğ | kuskus
+TAHIL | Karabuğday | karabuğday tanesi
+TAHIL | Kinoa, çiğ | kinoa
+BAKLAGIL | Kırmızı mercimek, kuru | kırmızı mercimek, kuru
+BAKLAGIL | Kırmızı mercimek, haşlanmış | kırmızı mercimek, haşlanmış
+BAKLAGIL | Yeşil mercimek, kuru | mercimek, kuru (yeşil/kahverengi)
+BAKLAGIL | Yeşil mercimek, haşlanmış | mercimek, haşlanmış
+BAKLAGIL | Nohut, kuru | nohut, kuru
+BAKLAGIL | Nohut, haşlanmış | nohut, haşlanmış
+BAKLAGIL | Nohut, konserve | nohut, konserve, süzülmüş
+BAKLAGIL | Kuru fasulye, kuru | beyaz fasulye, kuru
+BAKLAGIL | Kuru fasulye, haşlanmış | beyaz fasulye, haşlanmış
+BAKLAGIL | Barbunya, kuru | barbunya (cranberry/borlotti), kuru
+BAKLAGIL | Börülce, kuru | börülce, kuru
+BAKLAGIL | Bakla, kuru | bakla, kuru
+BAKLAGIL | Maş fasulyesi, kuru | maş, kuru
+BAKLAGIL | Bezelye, kuru (yarma) | kuru bezelye
+BAKLAGIL | Humus | humus/nohut ezmesi
+BAKLAGIL | Soya fasulyesi, kuru | soya fasulyesi, kuru
+ET | Dana kıyma, orta yağlı | sığır kıyması (~%15-20 yağ)
+ET | Dana kıyma, az yağlı | sığır kıyması, yağsız (~%5-10)
+ET | Dana kuşbaşı (but) | dana but, çiğ
+ET | Dana bonfile | dana bonfile/fileto
+ET | Dana antrikot | dana antrikot/bel
+ET | Kuzu but | kuzu but
+ET | Kuzu kol | kuzu kol/kürek
+ET | Kuzu pirzola | kuzu kotlet/pirzola
+ET | Tavuk göğsü, derisiz | tavuk göğüs, derisiz, çiğ
+ET | Tavuk but, derisiz | tavuk but, derisiz, çiğ
+ET | Tavuk but, derili | tavuk but, derili, çiğ
+ET | Tavuk kanat | tavuk kanat, çiğ
+ET | Bütün tavuk | tavuk, et ve deri, çiğ
+ET | Hindi göğsü | hindi göğüs, çiğ
+ET | Dana ciğer | dana ciğeri, çiğ
+ET | Tavuk ciğeri | tavuk ciğeri, çiğ
+ET | Yumurta | tavuk yumurtası, bütün, çiğ
+ET | Yumurta, haşlanmış | tavuk yumurtası, haşlanmış
+ET | Yumurta akı | tavuk yumurtası akı
+ET | Yumurta sarısı | tavuk yumurtası sarısı
+ET | Hamsi | hamsi/Avrupa hamsisi, çiğ
+ET | Levrek | levrek, çiğ
+ET | Çipura | çipura, çiğ
+ET | Alabalık | alabalık, çiğ
+ET | Somon | Atlantik somonu, çiğ
+ET | Uskumru | uskumru, çiğ
+ET | Sardalya | sardalya, çiğ
+ET | Palamut / torik | palamut (bonito); yoksa uskumru ailesi
+ET | Mezgit | mezgit (whiting), çiğ
+ET | Ton balığı, konserve (suda) | ton balığı, konserve, suda, süzülmüş
+ET | Ton balığı, konserve (yağda) | ton balığı, konserve, yağda, süzülmüş
+ET | Karides | karides, çiğ
+ET | Kalamar | kalamar, çiğ
+ET | Midye | midye, çiğ
+ET | Sucuk | baharatlı fermente sığır sucuğu; yoksa salam benzeri boş bırak
+ET | Pastırma | kurutulmuş sığır eti (Bündnerfleisch/bresaola)
+ET | Hindi füme | hindi göğsü, füme/dilim
+ET | Sosis (tavuk/dana) | sosis, sığır/kümes
+SUT | İnek sütü, tam yağlı (%3,5) | inek sütü %3,5
+SUT | İnek sütü, yarım yağlı (%1,5) | inek sütü %1,5
+SUT | İnek sütü, yağsız | yağsız süt
+SUT | Laktozsuz süt | laktozsuz süt
+SUT | Yoğurt, tam yağlı | yoğurt %3,5
+SUT | Yoğurt, az yağlı | yoğurt %1,5
+SUT | Süzme yoğurt | yoğurt, süzme/Greek (%10 değilse en yakın)
+SUT | Ayran | ayran
+SUT | Kefir | kefir %3,5
+SUT | Beyaz peynir (tam yağlı) | feta / beyaz salamura peynir
+SUT | Beyaz peynir (az yağlı) | yağı azaltılmış feta/salamura peynir
+SUT | Kaşar peyniri | sarı yarı sert peynir (Gouda/Edam %45 yağ KM'de)
+SUT | Tulum peyniri | sert, tuzlu koyun peyniri; yoksa boş
+SUT | Lor peyniri | lor / ricotta benzeri az yağlı taze peynir
+SUT | Çökelek | ekşi süt peyniri / quark yağsız
+SUT | Labne / krem peynir | krem peynir
+SUT | Hellim | halloumi
+SUT | Parmesan | parmesan
+SUT | Mozzarella | mozzarella
+SUT | Krema (süt kreması) | krema %30-35
+SUT | Kaymak | kaymak/clotted cream; yoksa krema %40
+SUT | Süt tozu | yağsız süt tozu
+SEBZE | Domates | domates, çiğ
+SEBZE | Salatalık | salatalık, çiğ
+SEBZE | Sivri biber | yeşil acı/sivri biber, çiğ
+SEBZE | Dolmalık biber (yeşil) | yeşil dolmalık biber, çiğ
+SEBZE | Kırmızı biber (kapya) | kırmızı dolmalık biber, çiğ
+SEBZE | Kuru soğan | soğan, çiğ
+SEBZE | Taze soğan | taze soğan, çiğ
+SEBZE | Sarımsak | sarımsak, çiğ
+SEBZE | Patates, çiğ | patates, soyulmuş, çiğ
+SEBZE | Patates, haşlanmış | patates, haşlanmış
+SEBZE | Havuç | havuç, çiğ
+SEBZE | Kabak | kabak (sakız/zucchini), çiğ
+SEBZE | Patlıcan | patlıcan, çiğ
+SEBZE | Taze fasulye | yeşil fasulye, çiğ
+SEBZE | Bezelye (taze/dondurulmuş) | bezelye, çiğ
+SEBZE | Ispanak | ıspanak, çiğ
+SEBZE | Pazı | pazı, çiğ
+SEBZE | Semizotu | semizotu, çiğ
+SEBZE | Marul | marul (yeşil/göbek), çiğ
+SEBZE | Roka | roka, çiğ
+SEBZE | Maydanoz | maydanoz yaprağı, çiğ
+SEBZE | Dereotu | dereotu, taze
+SEBZE | Nane, taze | nane, taze
+SEBZE | Tere | tere, çiğ
+SEBZE | Beyaz lahana | beyaz lahana, çiğ
+SEBZE | Kırmızı lahana | kırmızı lahana, çiğ
+SEBZE | Karnabahar | karnabahar, çiğ
+SEBZE | Brokoli | brokoli, çiğ
+SEBZE | Pırasa | pırasa, çiğ
+SEBZE | Kereviz kökü | kereviz kökü, çiğ
+SEBZE | Sap kereviz | sap kereviz, çiğ
+SEBZE | Enginar | enginar, çiğ
+SEBZE | Bamya | bamya, çiğ
+SEBZE | Pancar | kırmızı pancar, çiğ
+SEBZE | Turp | turp, çiğ
+SEBZE | Mantar | kültür mantarı, çiğ
+SEBZE | Balkabağı | balkabağı, çiğ
+SEBZE | Mısır, taze | tatlı mısır, çiğ
+SEBZE | Tatlı patates | tatlı patates, çiğ
+SEBZE | Turşu (salatalık) | salatalık turşusu, süzülmüş
+SEBZE | Domates salçası | domates salçası (konsantre); domates püresi DEĞİL
+SEBZE | Biber salçası | biber salçası; yoksa boş
+SEBZE | Domates, konserve (rende) | domates, konserve
+MEYVE | Elma | elma, çiğ
+MEYVE | Armut | armut, çiğ
+MEYVE | Portakal | portakal, çiğ
+MEYVE | Mandalina | mandalina, çiğ
+MEYVE | Greyfurt | greyfurt, çiğ
+MEYVE | Limon | limon, çiğ
+MEYVE | Limon suyu | limon suyu, taze
+MEYVE | Muz | muz, çiğ
+MEYVE | Üzüm | üzüm, çiğ
+MEYVE | Çilek | çilek, çiğ
+MEYVE | Kiraz | tatlı kiraz, çiğ
+MEYVE | Vişne | vişne, çiğ
+MEYVE | Kayısı | kayısı, çiğ
+MEYVE | Şeftali | şeftali, çiğ
+MEYVE | Erik | erik, çiğ
+MEYVE | Karpuz | karpuz, çiğ (meyve eti)
+MEYVE | Kavun | kavun, çiğ
+MEYVE | İncir | incir, taze
+MEYVE | Nar | nar, çiğ
+MEYVE | Kivi | kivi, çiğ
+MEYVE | Ayva | ayva, çiğ
+MEYVE | Dut | dut, çiğ
+MEYVE | Ananas | ananas, çiğ
+MEYVE | Avokado | avokado, çiğ
+MEYVE | Kuru kayısı | kayısı, kurutulmuş
+MEYVE | Kuru incir | incir, kurutulmuş
+MEYVE | Kuru üzüm | kuru üzüm/sultaniye
+MEYVE | Hurma | hurma, kurutulmuş
+MEYVE | Kuru erik | erik, kurutulmuş
+MEYVE | Portakal suyu | portakal suyu, taze/%100
+MEYVE | Elma suyu | elma suyu %100
+YAG | Zeytinyağı | zeytinyağı
+YAG | Ayçiçek yağı | ayçiçek yağı
+YAG | Mısırözü yağı | mısır yağı
+YAG | Fındık yağı | fındık yağı
+YAG | Tereyağı | tereyağı (tuzsuz)
+YAG | Margarin | margarin, tam yağlı (kalıp)
+YAG | Sade yağ | sade yağ / tereyağı yağı (ghee)
+YAG | Zeytin, siyah | siyah zeytin, salamura, süzülmüş
+YAG | Zeytin, yeşil | yeşil zeytin, salamura, süzülmüş
+YAG | Mayonez | mayonez
+KURUYEMIS | Ceviz | ceviz içi
+KURUYEMIS | Fındık | fındık içi
+KURUYEMIS | Badem | badem, tatlı
+KURUYEMIS | Antep fıstığı | antep fıstığı, kavrulmuş
+KURUYEMIS | Yer fıstığı | yer fıstığı, kavrulmuş
+KURUYEMIS | Kaju | kaju
+KURUYEMIS | Ay çekirdeği | ay çekirdeği içi
+KURUYEMIS | Kabak çekirdeği | kabak çekirdeği içi
+KURUYEMIS | Leblebi | kavrulmuş nohut; yoksa boş
+KURUYEMIS | Susam | susam
+KURUYEMIS | Tahin | tahin
+KURUYEMIS | Fıstık ezmesi | fıstık ezmesi
+KURUYEMIS | Keten tohumu | keten tohumu
+KURUYEMIS | Chia tohumu | chia
+KURUYEMIS | Kestane | kestane
+SEKER | Toz şeker | beyaz şeker
+SEKER | Esmer şeker | esmer şeker
+SEKER | Bal | bal (çiçek)
+SEKER | Pekmez | üzüm pekmezi / üzüm şurubu
+SEKER | Reçel | reçel (meyveli, şekerli)
+SEKER | Tahin helvası | helva, tahinli
+SEKER | Sütlü çikolata | sütlü çikolata
+SEKER | Bitter çikolata | bitter çikolata (%50-70)
+SEKER | Lokum | lokum; yoksa boş
+SEKER | Dondurma (sade) | sade/vanilyalı dondurma
+SEKER | Bisküvi (sade) | sade bisküvi (Butterkeks)
+SEKER | Kek (sade) | sade kek (Rührkuchen)
+SEKER | Kraker | tuzlu kraker
+SEKER | Cips | patates cipsi
+ICECEK | Su | içme suyu
+ICECEK | Maden suyu | doğal mineralli su, gazlı
+ICECEK | Çay (demlenmiş) | siyah çay, demlenmiş (alkolsüz)
+ICECEK | Türk kahvesi / filtre kahve | kahve, demlenmiş
+ICECEK | Bitki çayı | bitki çayı, demlenmiş
+ICECEK | Kola | kola, şekerli
+ICECEK | Kola, şekersiz | kola, tatlandırıcılı
+ICECEK | Gazoz / meyveli soda | limonata/gazoz, şekerli
+ICECEK | Şalgam suyu | yoksa boş
+BAHARAT | Tuz | sofra tuzu (iyotlu)
+BAHARAT | Karabiber | karabiber, öğütülmüş
+BAHARAT | Pul biber | pul biber / kırmızı biber, kurutulmuş
+BAHARAT | Kırmızı toz biber | kırmızı toz biber (paprika)
+BAHARAT | Kimyon | kimyon, öğütülmüş
+BAHARAT | Kekik, kuru | kekik, kurutulmuş
+BAHARAT | Nane, kuru | nane, kurutulmuş
+BAHARAT | Tarçın | tarçın, öğütülmüş
+BAHARAT | Zerdeçal | zerdeçal, öğütülmüş
+BAHARAT | Sirke | üzüm/elma sirkesi
+BAHARAT | Ketçap | ketçap
+BAHARAT | Hardal | hardal
+BAHARAT | Soya sosu | soya sosu

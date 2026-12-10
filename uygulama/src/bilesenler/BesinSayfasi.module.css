@@ -1,0 +1,336 @@
+.geriBaglanti {
+  display: inline-block;
+  margin-bottom: var(--bosluk-4);
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+  text-decoration: none;
+}
+
+.geriBaglanti:hover {
+  color: var(--yazi);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.ust {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--bosluk-6);
+  margin-bottom: var(--bosluk-5);
+}
+
+.ustSol {
+  min-width: 0;
+}
+
+.baslik {
+  margin: 0;
+  font-size: var(--boyut-xl);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--yazi);
+}
+
+.orijinalAd {
+  margin: var(--bosluk-1) 0 0;
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+}
+
+.kaynakSatir {
+  margin-top: var(--bosluk-2);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-2);
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.cizim {
+  width: 96px;
+  height: 96px;
+  flex-shrink: 0;
+  object-fit: contain;
+}
+
+.kontrolSeridi {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: var(--bosluk-4);
+  padding: var(--bosluk-4) 0;
+  border-top: 1px solid var(--cizgi);
+  border-bottom: 1px solid var(--cizgi);
+  margin-bottom: var(--bosluk-6);
+}
+
+.miktarGrup {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.miktarSatir {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-2);
+}
+
+.miktarEtiket {
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+}
+
+.miktarGirdi {
+  width: 120px;
+  height: 36px;
+  padding: 0 var(--bosluk-2);
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  background: var(--zemin);
+  font-size: var(--boyut-md);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--yazi);
+}
+
+.miktarGirdi:focus {
+  border-color: var(--yazi);
+}
+
+.miktarIpucu {
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.dugmeler {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-3);
+}
+
+.birincilDugme {
+  height: 36px;
+  padding: 0 var(--bosluk-4);
+  border: 1px solid var(--yazi);
+  border-radius: var(--yaricap-kontrol);
+  background: var(--yazi);
+  color: var(--zemin);
+  font-size: var(--boyut-sm);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.ikincilDugme {
+  height: 36px;
+  padding: 0 var(--bosluk-4);
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  background: var(--zemin);
+  color: var(--yazi);
+  font-size: var(--boyut-sm);
+  cursor: pointer;
+}
+
+.ikincilDugme:hover {
+  border-color: var(--yazi);
+}
+
+.karsilastirArama {
+  position: relative;
+  flex: 1;
+  min-width: 240px;
+  max-width: 380px;
+}
+
+.karsilastirGirdi {
+  width: 100%;
+  height: 36px;
+  padding: 0 var(--bosluk-3);
+  border: 1px solid var(--yazi);
+  border-radius: var(--yaricap-kontrol);
+  font-size: var(--boyut-sm);
+  color: var(--yazi);
+  background: var(--zemin);
+}
+
+.karsilastirListe {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  z-index: 20;
+  background: var(--zemin);
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  box-shadow: var(--golge-acilir);
+  list-style: none;
+  margin: 0;
+  padding: var(--bosluk-1) 0;
+}
+
+.karsilastirOge {
+  display: flex;
+  align-items: center;
+  gap: var(--bosluk-2);
+  padding: var(--bosluk-2) var(--bosluk-3);
+  cursor: pointer;
+  font-size: var(--boyut-sm);
+}
+
+.karsilastirOge:hover {
+  background: var(--zemin-ikincil);
+}
+
+.karsilastirBaslik {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px 180px;
+  gap: var(--bosluk-4);
+  align-items: baseline;
+  padding-bottom: var(--bosluk-2);
+  border-bottom: 1px solid var(--yazi);
+  margin-bottom: var(--bosluk-4);
+  font-size: var(--boyut-sm);
+  font-weight: 600;
+}
+
+.karsilastirAdSutun {
+  text-align: right;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--bosluk-2);
+}
+
+.kapatDugme {
+  background: none;
+  border: none;
+  padding: 0 4px;
+  cursor: pointer;
+  color: var(--yazi-ikincil);
+  font-size: var(--boyut-md);
+}
+
+.kapatDugme:hover {
+  color: var(--yazi);
+}
+
+.bloklar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--bosluk-6) var(--bosluk-7);
+  margin-bottom: var(--bosluk-6);
+}
+
+.bloklarTek {
+  display: flex;
+  flex-direction: column;
+  gap: var(--bosluk-5);
+  margin-bottom: var(--bosluk-6);
+}
+
+.blokBaslik {
+  margin: 0 0 var(--bosluk-2);
+  font-size: var(--boyut-md);
+  font-weight: 700;
+  color: var(--yazi);
+}
+
+.ogeTablo {
+  border-top: 1px solid var(--cizgi);
+}
+
+.ogeSatir {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--bosluk-3);
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--cizgi);
+  font-size: var(--boyut-sm);
+}
+
+.ogeSatirKarsilastir {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 180px 180px;
+  gap: var(--bosluk-4);
+  align-items: baseline;
+  padding: 7px 0;
+  border-bottom: 1px solid var(--cizgi);
+  font-size: var(--boyut-sm);
+}
+
+.ogeAd {
+  color: var(--yazi);
+}
+
+.ogeDeger {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: var(--yazi);
+}
+
+.ogeBos {
+  color: var(--yazi-ikincil);
+}
+
+.ogeKoken {
+  text-align: right;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.benzerBolum {
+  padding-top: var(--bosluk-5);
+  border-top: 1px solid var(--cizgi);
+  margin-bottom: var(--bosluk-6);
+}
+
+.benzerListe {
+  list-style: none;
+  margin: var(--bosluk-2) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.benzerSatir {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--bosluk-3);
+  padding: 7px 0;
+  border-bottom: 1px solid var(--cizgi);
+  font-size: var(--boyut-sm);
+}
+
+.benzerBaglanti {
+  color: var(--yazi);
+  text-decoration: none;
+}
+
+.benzerBaglanti:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.benzerKcal {
+  font-variant-numeric: tabular-nums;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+  flex-shrink: 0;
+}
+
+.dipnot {
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+  padding-top: var(--bosluk-3);
+  border-top: 1px solid var(--cizgi);
+}
+
+@media (max-width: 860px) {
+  .bloklar {
+    grid-template-columns: 1fr;
+  }
+}

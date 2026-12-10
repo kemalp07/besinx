@@ -1,0 +1,21 @@
+{
+  "_aciklama": "Adet -> gram çevrim tablosu. Değerleri Kemal onaylar. onaysiz=true olan değerler geçici kullanılır ve yemeğe 'adet→g çevrimi onay bekliyor' uyarısı eklenir. Tabloda olmayan adet birimleri asla gram sayılmaz, eşlenmemiş sayılır.",
+  "besin_id_ile": {
+    "BLS_4_0:E111100": {
+      "ad": "Tavuk yumurtası, çiğ (M boy, yenen kısım)",
+      "gram": 50.0,
+      "onaysiz": false,
+      "not": "Kemal onayı 10.12.2026. Dayanak: TGK Yumurta Tebliği (2014/55) M boy 53–63 g kabuklu; FAO besin tablosu kabuk atığı %11 → ~51 g yenen kısım."
+    },
+    "USDA_FOUNDATION:748967": {
+      "ad": "Tavuk yumurtası, çiğ (M boy, yenen kısım)",
+      "gram": 50.0,
+      "onaysiz": false,
+      "not": "Kemal onayı 10.12.2026. Dayanak: TGK Yumurta Tebliği (2014/55) M boy 53–63 g kabuklu; FAO besin tablosu kabuk atığı %11 → ~51 g yenen kısım."
+    }
+  },
+  "tartim_bekleyen_demetler": [
+    "maydanoz",
+    "dereotu"
+  ]
+}

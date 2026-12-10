@@ -1,0 +1,44 @@
+.cubuk {
+  display: flex;
+  align-items: baseline;
+  gap: var(--bosluk-6);
+  padding-bottom: var(--bosluk-3);
+  margin-bottom: var(--bosluk-5);
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.marka {
+  font-size: var(--boyut-md);
+  font-weight: 700;
+  color: var(--yazi);
+  text-decoration: none;
+  letter-spacing: -0.01em;
+}
+
+.gezinme {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--bosluk-3);
+}
+
+.baglanti {
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+  text-decoration: none;
+  padding-bottom: 2px;
+}
+
+.baglanti:hover {
+  color: var(--yazi);
+}
+
+.aktif {
+  color: var(--yazi);
+  font-weight: 600;
+  border-bottom: 2px solid var(--yazi);
+}
+
+.nokta {
+  color: var(--yazi-ikincil);
+  user-select: none;
+}

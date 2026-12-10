@@ -1,0 +1,9 @@
+﻿besin,usda_ad,bls_ad,enerji_kcal_usda,enerji_kcal_bls,protein_g_usda,protein_g_bls,karbonhidrat_g_usda,karbonhidrat_g_bls,lif_g_usda,lif_g_bls,demir_mg_usda,demir_mg_bls,folat_ug_dfe_usda,folat_ug_dfe_bls,bls_koken
+"Kırmızı mercimek, kuru","Lentils, raw",Lentil red mature,352.0,334.0,24.63,25.6,52.65,48.8,10.7,8.5,6.51,7.39,479.0,178.0,ortalama
+"Mercimek, kuru","Lentils, raw",Lentil mature,352.0,323.0,24.63,23.357,52.65,44.8,10.7,17.6,6.51,8.03,479.0,116.0,başka veri tabanı
+"Bulgur, kuru","Bulgur, dry",Bulgur (durum wheat) raw,342.0,353.0,12.29,12.4,63.37,68.0,12.5,6.7,2.46,1.1,27.0,27.0,ortalama
+"Beyaz peynir (koyun, %45 KM yağ) / feta","Cheese, feta","Brine cheese made from sheep's milk, min. 45 % fat in dry matter",265.0,283.0,14.21,15.445,3.88,0.0,0.0,0.0,0.65,0.5,32.0,15.0,ortalama
+"Yumurta, çiğ","Egg, whole, raw, fresh",Chicken egg raw,143.0,135.0,12.56,13.175,0.72,0.34,0.0,0.0,1.75,1.8,47.0,76.0,ortalama
+Beyaz ekmek,"Bread, white, commercially prepared (includes soft bread crumbs)",White bread/wheat bread,266.0,272.0,8.85,8.69,46.72,50.54,2.7,4.0,3.61,0.865,171.0,19.0,analiz
+"Ispanak, çiğ","Spinach, raw",Spinach raw,23.0,18.0,2.86,2.067,1.43,0.93,2.2,1.8,2.71,2.1,194.0,152.0,ortalama
+Zeytinyağı,"Oil, olive, salad or cooking",Olive oil,884.0,899.0,0.0,0.0,0.0,0.0,0.0,0.0,0.56,0.132,0.0,0.0,mantıksal sıfır

@@ -1,0 +1,50 @@
+﻿yemek,malzeme,g_porsiyon,aralik_min,aralik_max,gerekce
+Aşure,"Kuru üzüm/sultaniye (üzüm, kurutulmuş)",4.5,2.5,4.0,ana_malzemeye_oran_duzeltmesi
+Bulgur pilavı,Domates salçası,5.2,4.0,5.0,ana_malzemeye_oran_duzeltmesi
+Cacık,Zeytinyağı,1.7,2.0,5.0,ana_malzemeye_oran_duzeltmesi
+Düğün çorbası,"Yoğurt, az yağlı, %1,5-%1,8 yağlı",18.8,15.0,15.0,ana_malzemeye_oran_duzeltmesi
+Et döner,"Yoğurt, az yağlı, %1,5-%1,8 yağlı",92.3,100.0,100.0,ana_malzemeye_oran_duzeltmesi
+Et döner,Buğday ekmeği/beyaz ekmek,64.6,70.0,70.0,ana_malzemeye_oran_duzeltmesi
+Et döner,"Patates, soyulmuş, çiğ",49.1,45.0,45.0,ana_malzemeye_oran_duzeltmesi
+Et döner,"Domates, çiğ",23.1,25.0,25.0,ana_malzemeye_oran_duzeltmesi
+Et döner,"Acı biber, yeşil, çiğ",13.8,15.0,15.0,ana_malzemeye_oran_duzeltmesi
+Et döner,"Soğan, çiğ",9.2,10.0,10.0,ana_malzemeye_oran_duzeltmesi
+Et döner,Domates salçası,4.6,5.0,5.0,ana_malzemeye_oran_duzeltmesi
+Et döner,"Baharat, kimyon tohumu",0.9,1.0,1.0,ana_malzemeye_oran_duzeltmesi
+Et döner,Sofra tuzu,0.9,1.0,1.0,ana_malzemeye_oran_duzeltmesi
+Etli biber dolması,"Yoğurt, az yağlı, %1,5-%1,8 yağlı",120.0,100.0,100.0,ana_malzemeye_oran_duzeltmesi
+Etli kuru fasulye,"Dana but, çiğ",39.6,40.0,50.0,ana_malzemeye_oran_duzeltmesi
+Etli kuru fasulye,"Soğan, çiğ",14.2,5.0,5.0,ana_malzemeye_oran_duzeltmesi
+Etli kuru fasulye,Ayçiçek yağı,9.5,10.0,10.0,ana_malzemeye_oran_duzeltmesi
+Etli kuru fasulye,Domates salçası,2.9,12.0,12.0,ana_malzemeye_oran_duzeltmesi
+Etli kış türlüsü,"Havuç, çiğ",40.0,35.0,35.0,cocuk_kaynak_oran_katkisi
+Etli kış türlüsü,"Soğan, çiğ",20.0,15.0,15.0,cocuk_kaynak_oran_katkisi
+Etli kış türlüsü,Ayçiçek yağı,20.0,5.0,5.0,cocuk_kaynak_oran_katkisi
+Etli kış türlüsü,Domates salçası,10.0,5.0,5.0,cocuk_kaynak_oran_katkisi
+Fırın sütlaç,"Tavuk yumurtası, çiğ",18.4,5.0,15.0,ana_malzemeye_oran_duzeltmesi
+Fırın tavuk,"Soğan, çiğ",7.4,5.0,5.0,ana_malzemeye_oran_duzeltmesi
+Havuç salatası,Zeytinyağı,18.0,6.0,7.0,ana_malzemeye_oran_duzeltmesi
+Havuç tarator,Sofra tuzu,0.2,0.1,0.1,ana_malzemeye_oran_duzeltmesi
+Kadınbudu köfte,"Buğday unu, tip 550",11.2,8.0,8.0,ana_malzemeye_oran_duzeltmesi
+Karışık kızartma,Ayçiçek yağı,33.8,50.0,70.0,ana_malzemeye_oran_duzeltmesi
+Kıymalı bezelye,"Dana but, çiğ",60.0,50.0,50.0,cocuk_kaynak_oran_katkisi
+Kıymalı bezelye,"Havuç, çiğ",50.0,25.0,25.0,yalniz_cocuk_kaynagi_olcekli
+Kıymalı bezelye,"Patates, soyulmuş, çiğ",50.0,25.0,25.0,yalniz_cocuk_kaynagi_olcekli
+Kıymalı bezelye,"Soğan, çiğ",20.0,10.0,10.0,cocuk_kaynak_oran_katkisi
+Kıymalı bezelye,Ayçiçek yağı,20.0,15.0,15.0,cocuk_kaynak_oran_katkisi
+Kıymalı bezelye,"Maydanoz yaprağı, çiğ",4.0,2.0,2.0,yalniz_cocuk_kaynagi_olcekli
+Kıymalı ıspanak,"Dana but, çiğ",30.0,50.0,50.0,cocuk_kaynak_oran_katkisi
+Kıymalı ıspanak,"Soğan, çiğ",5.0,10.0,10.0,cocuk_kaynak_oran_katkisi
+Kıymalı ıspanak,Ayçiçek yağı,5.0,10.0,10.0,cocuk_kaynak_oran_katkisi
+Kıymalı ıspanak,Domates salçası,1.0,10.0,10.0,cocuk_kaynak_oran_katkisi
+Peynirli tepsi böreği,"Tam yağlı süt, %3,5 yağlı, UHT",20.0,10.0,10.0,cocuk_kaynak_oran_katkisi
+Peynirli tepsi böreği,Ayçiçek yağı,8.5,7.0,7.0,cocuk_kaynak_oran_katkisi
+Tavuk haşlama,"Soğan, çiğ",15.4,10.0,10.0,ana_malzemeye_oran_duzeltmesi
+Tavuk sote,"Soğan, çiğ",10.9,5.0,10.0,ana_malzemeye_oran_duzeltmesi
+Zeytinyağlı pırasa,"Havuç, çiğ",31.2,25.0,25.0,cocuk_kaynak_oran_katkisi
+Zeytinyağlı pırasa,"Soğan, çiğ",8.1,10.0,10.0,cocuk_kaynak_oran_katkisi
+Zeytinyağlı pırasa,"Pirinç, beyaz, cilalı, çiğ",6.9,5.0,5.0,cocuk_kaynak_oran_katkisi
+Çoban salata,"Limon, çiğ",15.5,20.0,20.0,cocuk_kaynak_oran_katkisi
+Üzüm hoşafı,"Kuru üzüm/sultaniye (üzüm, kurutulmuş)",55.0,30.0,30.0,cocuk_kaynak_oran_katkisi
+İnegöl köfte,Ayçiçek yağı,15.8,10.0,15.0,ana_malzemeye_oran_duzeltmesi
+İslim kebabı,Domates salçası,10.7,10.0,10.0,ana_malzemeye_oran_duzeltmesi

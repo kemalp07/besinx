@@ -1,0 +1,55 @@
+{
+  "_aciklama": "docs/KIZARTMA.md Kural 1 + C10b: Kesin kızartma yemekleri (pisirme_tipi='kizartma') ve kizartma_secilebilir=true olacak 12 yemek + kızartılan malzemeleri.",
+  "ad_anahtarlar": [
+    "kizartma",
+    "kizartmasi"
+  ],
+  "sabit_yemekler": [
+    "sigara boregi",
+    "tulumba",
+    "lokma",
+    "pisi",
+    "pacanga",
+    "cig borek",
+    "ciborek"
+  ],
+  "secilebilir_yemekler": {
+    "kadinbudu kofte": [
+      {"hedef": "et", "tip": "et_galetali"}
+    ],
+    "kuru kofte": [
+      {"hedef": "et", "tip": "et_galetasiz"}
+    ],
+    "inegol kofte": [
+      {"hedef": "et", "tip": "et_galetasiz"}
+    ],
+    "hamburger kofte": [
+      {"hedef": "et", "tip": "et_galetasiz"}
+    ],
+    "salcali kofte": [
+      {"hedef": "et", "tip": "et_galetasiz"}
+    ],
+    "ciftlik kofte": [
+      {"hedef": "et", "tip": "et_galetasiz"}
+    ],
+    "izmir kofte": [
+      {"hedef": "et", "tip": "et_galetasiz"},
+      {"hedef": "patates", "tip": "patates"}
+    ],
+    "karniyarik": [
+      {"hedef": "patlican", "tip": "patlican"}
+    ],
+    "imam bayildi": [
+      {"hedef": "patlican", "tip": "patlican"}
+    ],
+    "patlican musakka": [
+      {"hedef": "patlican", "tip": "patlican"}
+    ],
+    "patlican kebabi": [
+      {"hedef": "patlican", "tip": "patlican"}
+    ],
+    "islim kofte": [
+      {"hedef": "patlican", "tip": "patlican"}
+    ]
+  }
+}

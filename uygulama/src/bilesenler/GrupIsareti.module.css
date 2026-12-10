@@ -1,0 +1,39 @@
+.kare {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.ikon {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  vertical-align: middle;
+}
+
+.kare.tahil { background-color: var(--grup-tahil); }
+.kare.baklagil { background-color: var(--grup-baklagil); }
+.kare.et { background-color: var(--grup-et); }
+.kare.sut { background-color: var(--grup-sut); }
+.kare.sebze { background-color: var(--grup-sebze); }
+.kare.meyve { background-color: var(--grup-meyve); }
+.kare.yag { background-color: var(--grup-yag); }
+.kare.kuruyemis { background-color: var(--grup-kuruyemis); }
+.kare.seker { background-color: var(--grup-seker); }
+.kare.icecek { background-color: var(--grup-icecek); }
+.kare.baharat { background-color: var(--grup-baharat); }
+
+.ikon.tahil { color: var(--grup-tahil); }
+.ikon.baklagil { color: var(--grup-baklagil); }
+.ikon.et { color: var(--grup-et); }
+.ikon.sut { color: var(--grup-sut); }
+.ikon.sebze { color: var(--grup-sebze); }
+.ikon.meyve { color: var(--grup-meyve); }
+.ikon.yag { color: var(--grup-yag); }
+.ikon.kuruyemis { color: var(--grup-kuruyemis); }
+.ikon.seker { color: var(--grup-seker); }
+.ikon.icecek { color: var(--grup-icecek); }
+.ikon.baharat { color: var(--grup-baharat); }

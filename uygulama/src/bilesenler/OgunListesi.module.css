@@ -1,0 +1,171 @@
+.sutunBaslik {
+  display: grid;
+  grid-template-columns: 16px minmax(0, 1fr) 92px 64px;
+  gap: var(--bosluk-2);
+  padding: 0 var(--bosluk-1) var(--bosluk-2);
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+}
+
+.sutunSag {
+  text-align: right;
+}
+
+.ogun {
+  margin-bottom: var(--bosluk-5);
+}
+
+.ogunSuruklenen {
+  opacity: 0.45;
+}
+
+.ogunHedef {
+  border-top: 2px solid var(--yazi);
+}
+
+.ogunBaslikSatiri {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--bosluk-2);
+  padding-bottom: var(--bosluk-2);
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.ogunSol {
+  display: flex;
+  align-items: center;
+  gap: var(--bosluk-2);
+  min-width: 0;
+}
+
+.tutamac {
+  background: none;
+  border: none;
+  padding: 2px 4px;
+  cursor: grab;
+  color: var(--yazi-ikincil);
+  font-size: var(--boyut-sm);
+  line-height: 1;
+  user-select: none;
+  opacity: 0;
+}
+
+.ogunBaslikSatiri:hover .tutamac,
+.tutamac:focus-visible {
+  opacity: 1;
+}
+
+.tutamac:active {
+  cursor: grabbing;
+}
+
+.ogunAdi {
+  margin: 0;
+  font-size: var(--boyut-lg);
+  font-weight: 700;
+  color: var(--yazi);
+  cursor: pointer;
+}
+
+.ogunAdGirdi {
+  font-size: var(--boyut-lg);
+  font-weight: 700;
+  color: var(--yazi);
+  border: 1px solid var(--yazi);
+  border-radius: var(--yaricap-kontrol);
+  padding: 1px 6px;
+  background: var(--zemin);
+  width: 220px;
+}
+
+.ogunSag {
+  display: flex;
+  align-items: baseline;
+  gap: var(--bosluk-3);
+  flex-shrink: 0;
+}
+
+.ogunKcal {
+  font-size: var(--boyut-md);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--yazi);
+}
+
+.ogunSil {
+  background: none;
+  border: none;
+  padding: 0 4px;
+  font-size: var(--boyut-md);
+  color: var(--yazi-ikincil);
+  cursor: pointer;
+  line-height: 1;
+}
+
+.ogunSil:hover {
+  color: var(--uyari);
+}
+
+.bosOgun {
+  padding: var(--bosluk-2) var(--bosluk-1);
+  border-bottom: 1px solid var(--cizgi);
+}
+
+.bosEkleDugme {
+  background: none;
+  border: none;
+  padding: 2px 0;
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+  cursor: pointer;
+}
+
+.bosEkleDugme:hover {
+  color: var(--yazi);
+}
+
+.yeniOgunAlani {
+  margin-top: var(--bosluk-4);
+}
+
+.yeniOgunDugme {
+  background: none;
+  border: none;
+  padding: var(--bosluk-1) 0;
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+  cursor: pointer;
+}
+
+.yeniOgunDugme:hover {
+  color: var(--yazi);
+}
+
+.yeniOgunForm {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-2);
+}
+
+.yeniOgunGirdi {
+  border: 1px solid var(--yazi);
+  border-radius: var(--yaricap-kontrol);
+  padding: 4px 8px;
+  font-size: var(--boyut-sm);
+  width: 200px;
+}
+
+.kucukDugme {
+  background: none;
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  padding: 4px 10px;
+  font-size: var(--boyut-xs);
+  color: var(--yazi);
+  cursor: pointer;
+}
+
+.kucukDugme:hover {
+  background: var(--zemin-ikincil);
+}

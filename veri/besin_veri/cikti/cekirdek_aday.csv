@@ -1,0 +1,243 @@
+﻿grup,yaygin_ad,ipucu,besin_id,ad_tr,kaynak,enerji_kcal,onay
+TAHIL,Beyaz ekmek,"buğday ekmeği, beyaz/tip 550 (Weizenbrot)",BLS_4_0:B311000,Buğday ekmeği/beyaz ekmek,BLS_4_0,272.0,evet
+TAHIL,Tam buğday ekmeği,tam buğday ekmeği,BLS_4_0:B111000,Tam buğday ekmeği,BLS_4_0,180.0,evet
+TAHIL,Çavdar ekmeği,"çavdar ekmeği (Roggenbrot, saf çavdar değilse karışık)",BLS_4_0:B221000,Çavdar ekmeği,BLS_4_0,220.0,evet
+TAHIL,Kepekli ekmek,kepekli/tam tahıllı karışık ekmek,BLS_4_0:B271000,Çavdar-buğday karışık ekmek,BLS_4_0,218.0,evet
+TAHIL,Yulaf ekmeği,yulaf ekmeği,BLS_4_0:B231000,Yulaf ekmeği,BLS_4_0,212.0,evet
+TAHIL,Lavaş / yufka,buğday unu yassı ekmek; yoksa tortilla (buğday),BLS_4_0:B782100,Buğday yassı ekmeği,BLS_4_0,248.0,evet
+TAHIL,Simit,yoksa susamlı kaplı simit benzeri; bulunamazsa boş,,,,,
+TAHIL,Galeta,galeta / peksimet (Zwieback),,,,,
+TAHIL,"Pirinç, çiğ","beyaz pirinç, cilalı, çiğ",BLS_4_0:C352000,"Pirinç, beyaz, cilalı, çiğ",BLS_4_0,351.0,evet
+TAHIL,"Pirinç, haşlanmış","beyaz pirinç, haşlanmış",BLS_4_0:C352032,"Pirinç, beyaz, haşlanmış",BLS_4_0,117.0,evet
+TAHIL,"Esmer pirinç, çiğ",kahverengi/tam pirinç,BLS_4_0:C351000,"Esmer pirinç, çiğ",BLS_4_0,360.0,evet
+TAHIL,"Bulgur, çiğ",bulgur,BLS_4_0:C119100,"Bulgur (durum buğdayı), çiğ",BLS_4_0,353.0,evet
+TAHIL,"Bulgur, haşlanmış","bulgur, haşlanmış",BLS_4_0:C119132,"Bulgur (durum buğdayı), haşlanmış",BLS_4_0,152.0,evet
+TAHIL,"Makarna, çiğ","yumurtasız makarna (durum), çiğ",BLS_4_0:E401000,"Yumurtasız makarna, çiğ",BLS_4_0,346.0,evet
+TAHIL,"Makarna, haşlanmış","yumurtasız makarna, haşlanmış",BLS_4_0:E401032,"Yumurtasız makarna, haşlanmış",BLS_4_0,146.0,evet
+TAHIL,"Tam buğday makarna, çiğ",tam buğday makarna,BLS_4_0:E510000,"Tam buğday unlu yumurtasız makarna, çiğ",BLS_4_0,356.0,evet
+TAHIL,"Şehriye, çiğ",ince makarna/şehriye; yoksa yumurtasız makarna,BLS_4_0:E401000,"Yumurtasız makarna, çiğ",BLS_4_0,346.0,evet
+TAHIL,"Erişte, çiğ",yumurtalı makarna/erişte,BLS_4_0:E432000,"Yumurtalı makarna, çiğ",BLS_4_0,342.0,evet
+TAHIL,Yulaf ezmesi,yulaf ezmesi,BLS_4_0:C133000,Yulaf ezmesi,BLS_4_0,348.0,evet
+TAHIL,Buğday unu (beyaz),buğday unu tip 550/405,BLS_4_0:C214200,"Buğday unu, tip 550",BLS_4_0,349.0,evet
+TAHIL,Tam buğday unu,tam buğday unu,BLS_4_0:C211000,Tam buğday unu,BLS_4_0,339.0,evet
+TAHIL,İrmik,buğday irmiği (durum),BLS_4_0:C219300,Sert buğday irmiği,BLS_4_0,352.0,evet
+TAHIL,Mısır unu,mısır unu,BLS_4_0:C443000,Mısır unu,BLS_4_0,330.0,evet
+TAHIL,"Mısır, konserve","tatlı mısır, konserve, süzülmüş",BLS_4_0:C341032,"Mısır, haşlanmış",BLS_4_0,88.0,evet
+TAHIL,Pirinç unu,pirinç unu,BLS_4_0:C453000,Pirinç unu,BLS_4_0,347.0,evet
+TAHIL,Nişasta,mısır nişastası,BLS_4_0:C446000,Mısır nişastası,BLS_4_0,348.0,evet
+TAHIL,Mısır gevreği,sade corn flakes,BLS_4_0:C515400,"Mısır gevreği, şekersiz",BLS_4_0,376.0,evet
+TAHIL,Patlamış mısır,"patlamış mısır, sade",BLS_4_0:C533000,"Patlamış mısır, şekersiz",BLS_4_0,338.0,evet
+TAHIL,"Kuskus, çiğ",kuskus,BLS_4_0:C119200,"Kuskus (durum buğdayı), çiğ",BLS_4_0,350.0,evet
+TAHIL,Karabuğday,karabuğday tanesi,BLS_4_0:C322000,"Karabuğday, çiğ",BLS_4_0,339.0,evet
+TAHIL,"Kinoa, çiğ",kinoa,BLS_4_0:C118000,"Kinoa, beyaz, çiğ",BLS_4_0,361.0,evet
+BAKLAGIL,"Kırmızı mercimek, kuru","kırmızı mercimek, kuru",BLS_4_0:H730000,"Kırmızı mercimek, kuru",BLS_4_0,334.0,evet
+BAKLAGIL,"Kırmızı mercimek, haşlanmış","kırmızı mercimek, haşlanmış",BLS_4_0:H730032,"Kırmızı mercimek, kuru, haşlanmış",BLS_4_0,113.0,evet
+BAKLAGIL,"Yeşil mercimek, kuru","mercimek, kuru (yeşil/kahverengi)",BLS_4_0:H725100,"Mercimek, kuru",BLS_4_0,323.0,evet
+BAKLAGIL,"Yeşil mercimek, haşlanmış","mercimek, haşlanmış",BLS_4_0:H730132,"Mercimek, kuru, haşlanmış",BLS_4_0,119.0,evet
+BAKLAGIL,"Nohut, kuru","nohut, kuru",BLS_4_0:G770400,"Nohut, kuru",BLS_4_0,317.0,evet
+BAKLAGIL,"Nohut, haşlanmış","nohut, haşlanmış",BLS_4_0:G770432,"Nohut, kuru, haşlanmış",BLS_4_0,151.0,evet
+BAKLAGIL,"Nohut, konserve","nohut, konserve, süzülmüş",BLS_4_0:H720902,"Nohut, kuru, konserve, süzülmüş",BLS_4_0,136.0,evet
+BAKLAGIL,"Kuru fasulye, kuru","beyaz fasulye, kuru",BLS_4_0:H739400,Kuru fasulye,BLS_4_0,344.0,evet
+BAKLAGIL,"Kuru fasulye, haşlanmış","beyaz fasulye, haşlanmış",BLS_4_0:H740132,"Kuru fasulye, haşlanmış",BLS_4_0,131.0,evet
+BAKLAGIL,"Barbunya, kuru","barbunya (cranberry/borlotti), kuru",USDA_SR:175189,"Barbunya, kuru, çiğ",USDA_SR,335.0,evet
+BAKLAGIL,"Börülce, kuru","börülce, kuru",BLS_4_0:H702100,"Börülce, kuru",BLS_4_0,319.0,evet
+BAKLAGIL,"Bakla, kuru","bakla, kuru",BLS_4_0:H750100,"Bakla, kuru",BLS_4_0,349.0,evet
+BAKLAGIL,"Maş fasulyesi, kuru","maş, kuru",BLS_4_0:H770100,"Maş fasulyesi, kuru",BLS_4_0,292.0,evet
+BAKLAGIL,"Bezelye, kuru (yarma)",kuru bezelye,USDA_SR:172428,"Bezelye, yeşil, kırık, kuru, çiğ",USDA_SR,364.0,evet
+BAKLAGIL,Humus,humus/nohut ezmesi,BLS_4_0:H960000,Humus/nohut ezmesi,BLS_4_0,324.0,evet
+BAKLAGIL,"Soya fasulyesi, kuru","soya fasulyesi, kuru",USDA_SR:174270,"Soya fasulyesi, kuru, çiğ",USDA_SR,446.0,evet
+ET,"Dana kıyma, orta yağlı",sığır kıyması (~%15-20 yağ),USDA_SR:174036,"Dana kıyma, %20 yağlı, çiğ",USDA_SR,254.0,evet
+ET,"Dana kıyma, az yağlı","sığır kıyması, yağsız (~%5-10)",USDA_SR:174030,"Dana kıyma, %10 yağlı, çiğ",USDA_SR,176.0,evet
+ET,Dana kuşbaşı (but),"dana but, çiğ",BLS_4_0:U482100,"Dana but, çiğ",BLS_4_0,89.0,evet
+ET,Dana bonfile,dana bonfile/fileto,BLS_4_0:U216100,"Dana bonfile, çiğ",BLS_4_0,121.0,evet
+ET,Dana antrikot,dana antrikot/bel,BLS_4_0:U235100,"Sığır antrikot (kaburga), çiğ",BLS_4_0,155.0,evet
+ET,Kuzu but,kuzu but,BLS_4_0:U817100,"Kuzu but, çiğ",BLS_4_0,121.0,evet
+ET,Kuzu kol,kuzu kol/kürek,BLS_4_0:U867100,"Kuzu kol, çiğ",BLS_4_0,121.0,evet
+ET,Kuzu pirzola,kuzu kotlet/pirzola,BLS_4_0:U727100,"Kuzu pirzola, çiğ",BLS_4_0,217.0,evet
+ET,"Tavuk göğsü, derisiz","tavuk göğüs, derisiz, çiğ",BLS_4_0:V4A6100,"Tavuk göğsü, derisiz, çiğ",BLS_4_0,109.0,evet
+ET,"Tavuk but, derisiz","tavuk but, derisiz, çiğ",USDA_FOUNDATION:2646171,"Tavuk, but, kemiksiz, derisiz, çiğ",USDA_FOUNDATION,144.07,evet
+ET,"Tavuk but, derili","tavuk but, derili, çiğ",BLS_4_0:V4A5100,"Tavuk but, derili, çiğ",BLS_4_0,212.0,evet
+ET,Tavuk kanat,"tavuk kanat, çiğ",BLS_4_0:V417100,"Tavuk kanat, derili, çiğ",BLS_4_0,199.0,evet
+ET,Bütün tavuk,"tavuk, et ve deri, çiğ",BLS_4_0:V414100,"Bütün tavuk, kemiksiz, derili, çiğ",BLS_4_0,186.0,evet
+ET,Hindi göğsü,"hindi göğüs, çiğ",BLS_4_0:V486100,"Hindi göğüs, derisiz, çiğ",BLS_4_0,105.0,evet
+ET,Dana ciğer,"dana ciğeri, çiğ",BLS_4_0:V531100,"Dana ciğeri, çiğ",BLS_4_0,131.0,evet
+ET,Tavuk ciğeri,"tavuk ciğeri, çiğ",BLS_4_0:V634100,"Tavuk ciğeri, çiğ",BLS_4_0,112.0,evet
+ET,Yumurta,"tavuk yumurtası, bütün, çiğ",BLS_4_0:E111100,"Tavuk yumurtası, çiğ",BLS_4_0,135.0,evet
+ET,"Yumurta, haşlanmış","tavuk yumurtası, haşlanmış",BLS_4_0:E111132,"Tavuk yumurtası, haşlanmış",BLS_4_0,144.0,evet
+ET,Yumurta akı,tavuk yumurtası akı,BLS_4_0:E113100,"Tavuk yumurtası akı, çiğ",BLS_4_0,42.0,evet
+ET,Yumurta sarısı,tavuk yumurtası sarısı,BLS_4_0:E112100,"Tavuk yumurtası sarısı, çiğ",BLS_4_0,345.0,evet
+ET,Hamsi,"hamsi/Avrupa hamsisi, çiğ",BLS_4_0:T104100,"Hamsi, çiğ",BLS_4_0,204.0,evet
+ET,Levrek,"levrek, çiğ",BLS_4_0:T601100,"Avrupa levreği, çiğ",BLS_4_0,79.0,evet
+ET,Çipura,"çipura, çiğ",BLS_4_0:T617100,"Çipura, çiğ",BLS_4_0,102.0,evet
+ET,Alabalık,"alabalık, çiğ",BLS_4_0:T422100,"Alabalık, çiğ",BLS_4_0,156.0,evet
+ET,Somon,"Atlantik somonu, çiğ",BLS_4_0:T410100,"Somon, çiğ",BLS_4_0,180.0,evet
+ET,Uskumru,"uskumru, çiğ",BLS_4_0:T107100,"Uskumru, çiğ",BLS_4_0,149.0,evet
+ET,Sardalya,"sardalya, çiğ",BLS_4_0:T105100,"Sardalya, çiğ",BLS_4_0,151.0,evet
+ET,Palamut / torik,palamut (bonito); yoksa uskumru ailesi,BLS_4_0:T120100,"Palamut, çiğ",BLS_4_0,139.0,evet
+ET,Mezgit,"mezgit (whiting), çiğ",BLS_4_0:T208100,"Mezgit, çiğ",BLS_4_0,85.0,evet
+ET,"Ton balığı, konserve (suda)","ton balığı, konserve, suda, süzülmüş",USDA_SR:173709,"Ton balığı, light, suda konserve, süzülmüş",USDA_SR,86.0,evet
+ET,"Ton balığı, konserve (yağda)","ton balığı, konserve, yağda, süzülmüş",BLS_4_0:T121702,"Ton balığı, konserve, yağlı, süzülmüş",BLS_4_0,207.0,evet
+ET,Karides,"karides, çiğ",BLS_4_0:T753100,"Karides, çiğ",BLS_4_0,87.0,evet
+ET,Kalamar,"kalamar, çiğ",USDA_FOUNDATION:2747671,"Kalamar, dondurulmuş, sadece tüp",USDA_FOUNDATION,43.911,evet
+ET,Midye,"midye, çiğ",BLS_4_0:T792100,"Midye, çiğ",BLS_4_0,60.0,evet
+ET,Sucuk,baharatlı fermente sığır sucuğu; yoksa salam benzeri boş bırak,,,,,
+ET,Pastırma,kurutulmuş sığır eti (Bündnerfleisch/bresaola),BLS_4_0:U101400,"Dana eti, (but) kurutulmuş",BLS_4_0,258.0,evet
+ET,Hindi füme,"hindi göğsü, füme/dilim",USDA_SR:167713,"Hindi, beyaz veya koyu et, tütsülenmiş, derisiz, kemiksiz",USDA_SR,162.0,evet
+ET,Sosis (tavuk/dana),"sosis, sığır/kümes",,,,,
+SUT,"İnek sütü, tam yağlı (%3,5)","inek sütü %3,5",BLS_4_0:M113300,"Tam yağlı süt, %3,5 yağlı, UHT",BLS_4_0,62.0,evet
+SUT,"İnek sütü, yarım yağlı (%1,5)","inek sütü %1,5",BLS_4_0:M113200,"Süt, az yağlı, %1,5 yağlı, UHT",BLS_4_0,44.0,evet
+SUT,"İnek sütü, yağsız",yağsız süt,BLS_4_0:M113100,"Süt, yağsız, en fazla %0,5 yağlı, UHT",BLS_4_0,35.0,evet
+SUT,Laktozsuz süt,laktozsuz süt,BLS_4_0:M1A5200,"Süt, az yağlı, %1,5 yağlı, laktozsuz, UHT",BLS_4_0,46.0,evet
+SUT,"Yoğurt, tam yağlı","yoğurt %3,5",USDA_SR:171284,"Yoğurt, sade, tam yağlı sütlü",USDA_SR,61.0,evet
+SUT,"Yoğurt, az yağlı","yoğurt %1,5",BLS_4_0:M141200,"Yoğurt, az yağlı, %1,5-%1,8 yağlı",BLS_4_0,62.0,evet
+SUT,Süzme yoğurt,"yoğurt, süzme/Greek (%10 değilse en yakın)",USDA_SR:171304,"Yoğurt, süzme, sade, tam yağlı sütlü",USDA_SR,97.0,evet
+SUT,Ayran,ayran,BLS_4_0:M2S8300,"Ayran, yoğurt içeceği, tuzlu",BLS_4_0,39.0,evet
+SUT,Kefir,"kefir %3,5",BLS_4_0:M130300,"Kefir, en az %3,5 yağlı",BLS_4_0,63.0,evet
+SUT,Beyaz peynir (tam yağlı),feta / beyaz salamura peynir,BLS_4_0:M052000,"İnek sütü salamura peynir, en az %45 yağ KM'de",BLS_4_0,259.0,evet
+SUT,Beyaz peynir (az yağlı),yağı azaltılmış feta/salamura peynir,,,,,
+SUT,Kaşar peyniri,sarı yarı sert peynir (Gouda/Edam %45 yağ KM'de),BLS_4_0:M400600,"Yarı sert peynir, en az %45 yağ KM'de",BLS_4_0,337.0,evet
+SUT,Tulum peyniri,"sert, tuzlu koyun peyniri; yoksa boş",BLS_4_0:M410700,"Koyun sütünden yarı sert peynir, en az %50 yağ KM'de",BLS_4_0,383.0,evet
+SUT,Lor peyniri,lor / ricotta benzeri az yağlı taze peynir,USDA_SR:173417,"Az yağlı lor peyniri, %1 süt yağı",USDA_SR,72.0,evet
+SUT,Çökelek,ekşi süt peyniri / quark yağsız,BLS_4_0:M730100,"Ekşi süt peyniri, <%10 yağ KM'de",BLS_4_0,128.0,evet
+SUT,Labne / krem peynir,krem peynir,USDA_SR:173418,Krem peynir,USDA_SR,350.0,evet
+SUT,Hellim,halloumi,BLS_4_0:M524500,Halloumi ızgara peyniri,BLS_4_0,315.0,evet
+SUT,Parmesan,parmesan,BLS_4_0:M306400,"Parmesan peyniri, en az %30 yağ KM'de",BLS_4_0,391.0,evet
+SUT,Mozzarella,mozzarella,BLS_4_0:M032100,"Mozzarella, en az %45 yağ KM'de",BLS_4_0,259.0,evet
+SUT,Krema (süt kreması),krema %30-35,BLS_4_0:M173800,"Çırpma kreması, en az %30 yağlı",BLS_4_0,308.0,evet
+SUT,Kaymak,kaymak/clotted cream; yoksa krema %40,,,,,
+SUT,Süt tozu,yağsız süt tozu,BLS_4_0:M884000,Yağsız süt tozu,BLS_4_0,347.0,evet
+SEBZE,Domates,"domates, çiğ",BLS_4_0:G561100,"Domates, çiğ",BLS_4_0,22.0,evet
+SEBZE,Salatalık,"salatalık, çiğ",BLS_4_0:G520100,"Salatalık, çiğ",BLS_4_0,16.0,evet
+SEBZE,Sivri biber,"yeşil acı/sivri biber, çiğ",BLS_4_0:G553100,"Acı biber, yeşil, çiğ",BLS_4_0,41.0,evet
+SEBZE,Dolmalık biber (yeşil),"yeşil dolmalık biber, çiğ",BLS_4_0:G541100,"Dolmalık biber, yeşil, çiğ",BLS_4_0,38.0,evet
+SEBZE,Kırmızı biber (kapya),"kırmızı dolmalık biber, çiğ",BLS_4_0:G543100,"Dolmalık biber, kırmızı, çiğ",BLS_4_0,36.0,evet
+SEBZE,Kuru soğan,"soğan, çiğ",BLS_4_0:G480100,"Soğan, çiğ",BLS_4_0,34.0,evet
+SEBZE,Taze soğan,"taze soğan, çiğ",BLS_4_0:G482100,"Taze soğan, çiğ",BLS_4_0,27.0,evet
+SEBZE,Sarımsak,"sarımsak, çiğ",BLS_4_0:G490100,"Sarımsak, çiğ",BLS_4_0,97.0,evet
+SEBZE,"Patates, çiğ","patates, soyulmuş, çiğ",BLS_4_0:K110100,"Patates, soyulmuş, çiğ",BLS_4_0,83.0,evet
+SEBZE,"Patates, haşlanmış","patates, haşlanmış",BLS_4_0:K110132,"Patates, soyulmuş, haşlanmış",BLS_4_0,76.0,evet
+SEBZE,Havuç,"havuç, çiğ",BLS_4_0:G620100,"Havuç, çiğ",BLS_4_0,40.0,evet
+SEBZE,Kabak,"kabak (sakız/zucchini), çiğ",BLS_4_0:G582100,"Kabak, çiğ",BLS_4_0,22.0,evet
+SEBZE,Patlıcan,"patlıcan, çiğ",BLS_4_0:G510100,"Patlıcan, çiğ",BLS_4_0,19.0,evet
+SEBZE,Taze fasulye,"yeşil fasulye, çiğ",BLS_4_0:G710100,"Yeşil fasulye, çiğ",BLS_4_0,28.0,evet
+SEBZE,Bezelye (taze/dondurulmuş),"bezelye, çiğ",BLS_4_0:G760200,"Bezelye, dondurulmuş",BLS_4_0,77.0,evet
+SEBZE,Ispanak,"ıspanak, çiğ",BLS_4_0:G211100,"Ispanak, çiğ",BLS_4_0,18.0,evet
+SEBZE,Pazı,"pazı, çiğ",BLS_4_0:G230100,"Pazı, çiğ",BLS_4_0,17.0,evet
+SEBZE,Semizotu,"semizotu, çiğ",BLS_4_0:G460100,"Semizotu, çiğ",BLS_4_0,14.0,evet
+SEBZE,Marul,"marul (yeşil/göbek), çiğ",BLS_4_0:G103100,"Göbek marul, çiğ",BLS_4_0,15.0,evet
+SEBZE,Roka,"roka, çiğ",BLS_4_0:G130100,"Roka, çiğ",BLS_4_0,21.0,evet
+SEBZE,Maydanoz,"maydanoz yaprağı, çiğ",BLS_4_0:G250100,"Maydanoz yaprağı, çiğ",BLS_4_0,33.0,evet
+SEBZE,Dereotu,"dereotu, taze",USDA_SR:172233,"Dereotu, taze",USDA_SR,43.0,evet
+SEBZE,"Nane, taze","nane, taze",USDA_SR:173475,"Bahçe nanesi, taze",USDA_SR,44.0,evet
+SEBZE,Tere,"tere, çiğ",BLS_4_0:G280100,"Tere, çiğ",BLS_4_0,31.0,evet
+SEBZE,Beyaz lahana,"beyaz lahana, çiğ",BLS_4_0:G342100,"Beyaz lahana, çiğ",BLS_4_0,32.0,evet
+SEBZE,Kırmızı lahana,"kırmızı lahana, çiğ",BLS_4_0:G341100,"Kırmızı lahana, çiğ",BLS_4_0,28.0,evet
+SEBZE,Karnabahar,"karnabahar, çiğ",BLS_4_0:G311100,"Karnabahar, çiğ",BLS_4_0,35.0,evet
+SEBZE,Brokoli,"brokoli, çiğ",BLS_4_0:G312100,"Brokoli, çiğ",BLS_4_0,35.0,evet
+SEBZE,Pırasa,"pırasa, çiğ",BLS_4_0:G470100,"Pırasa, çiğ",BLS_4_0,36.0,evet
+SEBZE,Kereviz kökü,"kereviz kökü, çiğ",BLS_4_0:G660100,"Kereviz kökü, çiğ",BLS_4_0,30.0,evet
+SEBZE,Sap kereviz,"sap kereviz, çiğ",BLS_4_0:G220100,"Sap kereviz, çiğ",BLS_4_0,17.0,evet
+SEBZE,Enginar,"enginar, çiğ",BLS_4_0:G410100,"Enginar, çiğ",BLS_4_0,44.0,evet
+SEBZE,Bamya,"bamya, çiğ",BLS_4_0:G530100,"Bamya, çiğ",BLS_4_0,32.0,evet
+SEBZE,Pancar,"kırmızı pancar, çiğ",BLS_4_0:G613100,"Pancar, çiğ",BLS_4_0,43.0,evet
+SEBZE,Turp,"turp, çiğ",BLS_4_0:G680100,"Turp, çiğ",BLS_4_0,21.0,evet
+SEBZE,Mantar,"kültür mantarı, çiğ",BLS_4_0:K701100,"Kültür mantarı, çiğ",BLS_4_0,28.0,evet
+SEBZE,Balkabağı,"balkabağı, çiğ",BLS_4_0:G581100,"Balkabağı (C. pepo), çiğ",BLS_4_0,36.0,evet
+SEBZE,"Mısır, taze","tatlı mısır, çiğ",USDA_SR:169998,"Mısır, tatlı, sarı, çiğ",USDA_SR,86.0,evet
+SEBZE,Tatlı patates,"tatlı patates, çiğ",BLS_4_0:K420100,"Tatlı patates, çiğ",BLS_4_0,119.0,evet
+SEBZE,Turşu (salatalık),"salatalık turşusu, süzülmüş",BLS_4_0:G890702,"Salatalık turşusu, laktik asit fermente, süzülmüş",BLS_4_0,12.0,evet
+SEBZE,Domates salçası,domates salçası (konsantre); domates püresi DEĞİL,BLS_4_0:R160000,Domates salçası,BLS_4_0,81.0,evet
+SEBZE,Biber salçası,biber salçası; yoksa boş,,,,,
+SEBZE,"Domates, konserve (rende)","domates, konserve",BLS_4_0:G560900,"Domates, konserve",BLS_4_0,19.0,evet
+MEYVE,Elma,"elma, çiğ",BLS_4_0:F110100,"Elma, çiğ",BLS_4_0,58.0,evet
+MEYVE,Armut,"armut, çiğ",BLS_4_0:F130100,"Armut, çiğ",BLS_4_0,58.0,evet
+MEYVE,Portakal,"portakal, çiğ",BLS_4_0:F603100,"Portakal, çiğ",BLS_4_0,49.0,evet
+MEYVE,Mandalina,"mandalina, çiğ",BLS_4_0:F606100,"Mandalina, çiğ",BLS_4_0,53.0,evet
+MEYVE,Greyfurt,"greyfurt, çiğ",BLS_4_0:F604100,"Greyfurt, çiğ",BLS_4_0,35.0,evet
+MEYVE,Limon,"limon, çiğ",BLS_4_0:F601100,"Limon, çiğ",BLS_4_0,40.0,evet
+MEYVE,Limon suyu,"limon suyu, taze",BLS_4_0:F601600,Limon suyu,BLS_4_0,30.0,evet
+MEYVE,Muz,"muz, çiğ",BLS_4_0:F503100,"Muz, çiğ",BLS_4_0,79.0,evet
+MEYVE,Üzüm,"üzüm, çiğ",BLS_4_0:F310100,"Üzüm, çiğ",BLS_4_0,61.0,evet
+MEYVE,Çilek,"çilek, çiğ",BLS_4_0:F301100,"Çilek, çiğ",BLS_4_0,38.0,evet
+MEYVE,Kiraz,"tatlı kiraz, çiğ",BLS_4_0:F211100,"Tatlı kiraz, çiğ",BLS_4_0,70.0,evet
+MEYVE,Vişne,"vişne, çiğ",BLS_4_0:F212100,"Vişne, çiğ",BLS_4_0,69.0,evet
+MEYVE,Kayısı,"kayısı, çiğ",BLS_4_0:F201100,"Kayısı, çiğ",BLS_4_0,42.0,evet
+MEYVE,Şeftali,"şeftali, çiğ",BLS_4_0:F203100,"Şeftali, çiğ",BLS_4_0,39.0,evet
+MEYVE,Erik,"erik, çiğ",BLS_4_0:F220100,"Erik, çiğ",BLS_4_0,48.0,evet
+MEYVE,Karpuz,"karpuz, çiğ (meyve eti)",BLS_4_0:F535100,"Karpuz, çiğ",BLS_4_0,35.0,evet
+MEYVE,Kavun,"kavun, çiğ",BLS_4_0:F532100,"Kavun/Cantaloupe, çiğ",BLS_4_0,25.0,evet
+MEYVE,İncir,"incir, taze",BLS_4_0:F505100,"İncir, çiğ",BLS_4_0,52.0,evet
+MEYVE,Nar,"nar, çiğ",BLS_4_0:F506100,"Nar, çiğ",BLS_4_0,79.0,evet
+MEYVE,Kivi,"kivi, çiğ",BLS_4_0:F514100,"Kivi, çiğ",BLS_4_0,61.0,evet
+MEYVE,Ayva,"ayva, çiğ",BLS_4_0:F140100,"Ayva, çiğ",BLS_4_0,53.0,evet
+MEYVE,Dut,"dut, çiğ",BLS_4_0:F331100,"Dut, çiğ",BLS_4_0,51.0,evet
+MEYVE,Ananas,"ananas, çiğ",BLS_4_0:F501100,"Ananas, çiğ",BLS_4_0,46.0,evet
+MEYVE,Avokado,"avokado, çiğ",BLS_4_0:F502100,"Avokado, çiğ",BLS_4_0,132.0,evet
+MEYVE,Kuru kayısı,"kayısı, kurutulmuş",BLS_4_0:F201400,"Kayısı, kurutulmuş",BLS_4_0,216.0,evet
+MEYVE,Kuru incir,"incir, kurutulmuş",BLS_4_0:F505400,"İncir, kurutulmuş",BLS_4_0,276.0,evet
+MEYVE,Kuru üzüm,kuru üzüm/sultaniye,BLS_4_0:F840100,"Kuru üzüm/sultaniye (üzüm, kurutulmuş)",BLS_4_0,288.0,evet
+MEYVE,Hurma,"hurma, kurutulmuş",BLS_4_0:F504400,"Hurma, kurutulmuş",BLS_4_0,356.0,evet
+MEYVE,Kuru erik,"erik, kurutulmuş",BLS_4_0:F220400,"Erik, kurutulmuş",BLS_4_0,205.0,evet
+MEYVE,Portakal suyu,"portakal suyu, taze/%100",BLS_4_0:F603600,Portakal suyu,BLS_4_0,41.0,evet
+MEYVE,Elma suyu,elma suyu %100,BLS_4_0:F110600,Elma suyu,BLS_4_0,44.0,evet
+YAG,Zeytinyağı,zeytinyağı,BLS_4_0:Q120000,Zeytinyağı,BLS_4_0,899.0,evet
+YAG,Ayçiçek yağı,ayçiçek yağı,BLS_4_0:Q320000,Ayçiçek yağı,BLS_4_0,900.0,evet
+YAG,Mısırözü yağı,mısır yağı,BLS_4_0:Q260000,Mısır özü yağı,BLS_4_0,900.0,evet
+YAG,Fındık yağı,fındık yağı,BLS_4_0:Q140000,Fındık yağı,BLS_4_0,899.0,evet
+YAG,Tereyağı,tereyağı (tuzsuz),BLS_4_0:Q611000,"Tereyağı, hafif ekşitilmiş",BLS_4_0,747.0,evet
+YAG,Margarin,"margarin, tam yağlı (kalıp)",USDA_SR:173585,"Margarin, standart, %80 yağlı, kalıp, tuzsuz",USDA_SR,717.0,evet
+YAG,Sade yağ,sade yağ / tereyağı yağı (ghee),BLS_4_0:Q683000,Sade yağ,BLS_4_0,897.0,evet
+YAG,"Zeytin, siyah","siyah zeytin, salamura, süzülmüş",BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,140.0,evet
+YAG,"Zeytin, yeşil","yeşil zeytin, salamura, süzülmüş",BLS_4_0:H510802,"Yeşil zeytin, salamura, süzülmüş",BLS_4_0,132.0,evet
+YAG,Mayonez,mayonez,BLS_4_0:Q991000,Mayonez (hazır ürün),BLS_4_0,750.0,evet
+KURUYEMIS,Ceviz,ceviz içi,BLS_4_0:H120100,Ceviz,BLS_4_0,721.0,evet
+KURUYEMIS,Fındık,fındık içi,BLS_4_0:H130100,Fındık,BLS_4_0,667.0,evet
+KURUYEMIS,Badem,"badem, tatlı",BLS_4_0:H210100,"Badem, tatlı",BLS_4_0,544.0,evet
+KURUYEMIS,Antep fıstığı,"antep fıstığı, kavrulmuş",BLS_4_0:H250600,"Antep fıstığı, yağsız kavrulmuş",BLS_4_0,603.0,evet
+KURUYEMIS,Yer fıstığı,"yer fıstığı, kavrulmuş",BLS_4_0:H110600,"Yer fıstığı, kavrulmuş",BLS_4_0,620.0,evet
+KURUYEMIS,Kaju,kaju,BLS_4_0:H170100,Kaju fıstığı,BLS_4_0,618.0,evet
+KURUYEMIS,Ay çekirdeği,ay çekirdeği içi,BLS_4_0:H430100,Ay çekirdeği,BLS_4_0,564.0,evet
+KURUYEMIS,Kabak çekirdeği,kabak çekirdeği içi,BLS_4_0:H310100,Kabak çekirdeği,BLS_4_0,588.0,evet
+KURUYEMIS,Leblebi,kavrulmuş nohut; yoksa boş,,,,,
+KURUYEMIS,Susam,susam,BLS_4_0:H420100,Susam,BLS_4_0,565.0,evet
+KURUYEMIS,Tahin,tahin,USDA_SR:169406,"Susam ezmesi, tahin, kavrulmamış çekirdekten",USDA_SR,607.0,evet
+KURUYEMIS,Fıstık ezmesi,fıstık ezmesi,BLS_4_0:H880200,Fıstık ezmesi,BLS_4_0,606.0,evet
+KURUYEMIS,Keten tohumu,keten tohumu,BLS_4_0:H410100,Keten tohumu,BLS_4_0,470.0,evet
+KURUYEMIS,Chia tohumu,chia,BLS_4_0:H480100,Chia tohumu,BLS_4_0,479.0,evet
+KURUYEMIS,Kestane,kestane,BLS_4_0:H230100,Kestane,BLS_4_0,210.0,evet
+SEKER,Toz şeker,beyaz şeker,BLS_4_0:S111000,Beyaz şeker (rafine şeker),BLS_4_0,400.0,evet
+SEKER,Esmer şeker,esmer şeker,BLS_4_0:S112000,Esmer şeker (kandis/ham şeker),BLS_4_0,387.0,evet
+SEKER,Bal,bal (çiçek),BLS_4_0:S121000,Çiçek balı,BLS_4_0,318.0,evet
+SEKER,Pekmez,üzüm pekmezi / üzüm şurubu,BLS_4_0:S157000,Üzüm şurubu,BLS_4_0,270.0,evet
+SEKER,Reçel,"reçel (meyveli, şekerli)",BLS_4_0:S132000,"Reçel, ekstra kalite",BLS_4_0,234.0,evet
+SEKER,Tahin helvası,"helva, tahinli",USDA_SR:167996,"Şekerleme, helva, sade",USDA_SR,469.0,evet
+SEKER,Sütlü çikolata,sütlü çikolata,BLS_4_0:S530000,Sütlü çikolata,BLS_4_0,532.0,evet
+SEKER,Bitter çikolata,bitter çikolata (%50-70),BLS_4_0:S570000,Bitter çikolata,BLS_4_0,563.0,evet
+SEKER,Lokum,lokum; yoksa boş,,,,,
+SEKER,Dondurma (sade),sade/vanilyalı dondurma,USDA_SR:167575,"Dondurma, vanilyalı",USDA_SR,207.0,evet
+SEKER,Bisküvi (sade),sade bisküvi (Butterkeks),,,,,
+SEKER,Kek (sade),sade kek (Rührkuchen),,,,,
+SEKER,Kraker,tuzlu kraker,,,,,
+SEKER,Cips,patates cipsi,,,,,
+ICECEK,Su,içme suyu,BLS_4_0:N110000,İçme suyu,BLS_4_0,0.0,evet
+ICECEK,Maden suyu,"doğal mineralli su, gazlı",BLS_4_0:N127000,"Doğal maden suyu, gazlı",BLS_4_0,0.0,evet
+ICECEK,Çay (demlenmiş),"siyah çay, demlenmiş (alkolsüz)",BLS_4_0:N630000,"Siyah çay, demlenmiş",BLS_4_0,0.0,evet
+ICECEK,Türk kahvesi / filtre kahve,"kahve, demlenmiş",BLS_4_0:N419000,Türk kahvesi,BLS_4_0,0.0,evet
+ICECEK,Bitki çayı,"bitki çayı, demlenmiş",BLS_4_0:N720100,Bitki çayı (demleme),BLS_4_0,0.0,evet
+ICECEK,Kola,"kola, şekerli",BLS_4_0:N330000,"Kola, kafeinli",BLS_4_0,41.0,evet
+ICECEK,"Kola, şekersiz","kola, tatlandırıcılı",BLS_4_0:N331000,"Kola, kafeinli, yapay tatlandırıcılı",BLS_4_0,0.0,evet
+ICECEK,Gazoz / meyveli soda,"limonata/gazoz, şekerli",BLS_4_0:N310400,Gazlı limonata,BLS_4_0,38.0,evet
+ICECEK,Şalgam suyu,yoksa boş,,,,,
+BAHARAT,Tuz,sofra tuzu (iyotlu),BLS_4_0:R111000,Sofra tuzu,BLS_4_0,0.0,evet
+BAHARAT,Karabiber,"karabiber, öğütülmüş",BLS_4_0:R258100,"Karabiber, kurutulmuş",BLS_4_0,304.0,evet
+BAHARAT,Pul biber,"pul biber / kırmızı biber, kurutulmuş",USDA_SR:171329,"Baharat, kırmızı toz biber",USDA_SR,282.0,evet
+BAHARAT,Kırmızı toz biber,kırmızı toz biber (paprika),USDA_SR:171329,"Baharat, kırmızı toz biber",USDA_SR,282.0,evet
+BAHARAT,Kimyon,"kimyon, öğütülmüş",USDA_SR:170923,"Baharat, kimyon tohumu",USDA_SR,375.0,evet
+BAHARAT,"Kekik, kuru","kekik, kurutulmuş",USDA_SR:170938,"Baharat, kekik, kurutulmuş",USDA_SR,276.0,evet
+BAHARAT,"Nane, kuru","nane, kurutulmuş",USDA_SR:172239,"Bahçe nanesi, kurutulmuş",USDA_SR,285.0,evet
+BAHARAT,Tarçın,"tarçın, öğütülmüş",USDA_SR:171320,"Baharat, tarçın, öğütülmüş",USDA_SR,247.0,evet
+BAHARAT,Zerdeçal,"zerdeçal, öğütülmüş",USDA_SR:172231,"Baharat, zerdeçal, öğütülmüş",USDA_SR,312.0,evet
+BAHARAT,Sirke,üzüm/elma sirkesi,BLS_4_0:R122000,Üzüm sirkesi,BLS_4_0,25.0,evet
+BAHARAT,Ketçap,ketçap,BLS_4_0:R141100,Domates ketçabı,BLS_4_0,98.0,evet
+BAHARAT,Hardal,hardal,BLS_4_0:R133000,Acı hardal,BLS_4_0,111.0,evet
+BAHARAT,Soya sosu,soya sosu,BLS_4_0:R143000,Soya sosu,BLS_4_0,66.0,evet

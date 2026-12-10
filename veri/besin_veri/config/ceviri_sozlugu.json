@@ -1,0 +1,186 @@
+{
+  "aciklama": "Türkçe besin adlarında sabit terimler. 'en' ve 'de' regex'tir (büyük/küçük harf duyarsız). Eşleşen kayıtta 'tr' ifadesi geçmeli, 'yasak' ifadeleri geçmemeli. Gemini'ye sistem talimatıyla birlikte verilir; ceviri_kontrol.py ile denetlenir.",
+  "terimler": [
+    {
+      "en": "mature seeds?",
+      "de": "\\breif\\b",
+      "tr": "kuru",
+      "yasak": [
+        "olgun tohum",
+        "olgun"
+      ],
+      "not": "Kurubaklagilde 'mature' = kuru tane. Filizlenmiş olanlarda da 'kuru' yazma, 'filizlenmiş' yaz."
+    },
+    {
+      "en": "\\badzuki\\b",
+      "tr": "adzuki",
+      "yasak": [
+        "barbunya"
+      ]
+    },
+    {
+      "en": "kidney bean|beans, kidney",
+      "de": "kidneybohne",
+      "tr": "kırmızı fasulye",
+      "yasak": [
+        "barbunya",
+        "kidney fasulye"
+      ],
+      "not": "Kidney bean Türkiye'de 'kırmızı fasulye' olarak satılır; barbunya ayrı (cranberry/borlotti)."
+    },
+    {
+      "en": "cranberry bean|borlotti",
+      "tr": "barbunya"
+    },
+    {
+      "en": "\\bnavy\\b",
+      "tr": "beyaz fasulye (navy)",
+      "yasak": [
+        "kuru fasulye"
+      ]
+    },
+    {
+      "en": "great northern",
+      "tr": "beyaz fasulye (great northern)",
+      "yasak": [
+        "büyük kuzey"
+      ]
+    },
+    {
+      "en": "\\bpinto\\b",
+      "tr": "pinto fasulyesi"
+    },
+    {
+      "en": "black turtle",
+      "tr": "siyah fasulye",
+      "yasak": [
+        "kaplumbağa"
+      ]
+    },
+    {
+      "en": "pigeon pea",
+      "tr": "güvercin bezelyesi"
+    },
+    {
+      "en": "\\bquark\\b",
+      "de": "\\bquark\\b",
+      "tr": "quark (taze peynir)",
+      "yasak": [
+        "çökelek"
+      ],
+      "not": "Quark çökelek değildir; değerleri farklı."
+    },
+    {
+      "en": "green spelt|grünkern",
+      "de": "grünkern",
+      "tr": "yeşil kavuzlu buğday",
+      "yasak": [
+        "firik"
+      ],
+      "not": "Firik yeşil durum buğdayıdır, Grünkern yeşil kavuzlu buğday (spelt). Karıştırma."
+    },
+    {
+      "en": "\\bspelt\\b",
+      "de": "dinkel",
+      "tr": "kavuzlu buğday"
+    },
+    {
+      "en": "\\bpoached\\b",
+      "de": "pochiert",
+      "tr": "haşlanmış"
+    },
+    {
+      "de": "gedünstet",
+      "tr": "buğulanmış",
+      "yasak": [
+        "haşlanmış"
+      ],
+      "not": "Yalnız BLS 'gedünstet' = az suda/kendi suyunda pişirme → 'buğulanmış'. USDA 'stewed' (tavuk, et) Türkçede 'haşlama' olarak kalabilir."
+    },
+    {
+      "en": "\\bboiled\\b",
+      "de": "gekocht",
+      "tr": "haşlanmış"
+    },
+    {
+      "en": "\\bsteamed\\b",
+      "de": "gedämpft",
+      "tr": "buharda"
+    },
+    {
+      "en": "\\bbraised\\b",
+      "de": "geschmort",
+      "tr": "kısık ateşte",
+      "not": "'Braised/geschmort' tek biçimde: 'kısık ateşte pişmiş'. Haşlanmış/buğulanmış ile karıştırma."
+    },
+    {
+      "en": "for roasting|\\broasting\\b",
+      "de": "bratenfleisch",
+      "tr": "fırınlık",
+      "yasak": [
+        "kızartmalık"
+      ]
+    },
+    {
+      "en": "deep-frozen|\\bfrozen\\b(?! novelties| yogurt| dessert)",
+      "de": "tiefgefroren",
+      "tr": "dondurulmuş"
+    },
+    {
+      "en": "drained and rinsed",
+      "tr": "süzülüp durulanmış"
+    },
+    {
+      "en": "solids and liquids",
+      "tr": "suyuyla",
+      "yasak": [
+        "katı ve sıvı"
+      ]
+    },
+    {
+      "en": "drained solids",
+      "tr": "süzülmüş",
+      "yasak": [
+        "katı madde"
+      ]
+    },
+    {
+      "en": "without salt",
+      "tr": "tuzsuz"
+    },
+    {
+      "en": "with salt",
+      "tr": "tuzlu"
+    },
+    {
+      "en": "fat in dry matter",
+      "tr": "KM'de",
+      "not": "Peynirde 'kuru maddede % yağ' kısaltması: '%45 yağ KM'de'."
+    },
+    {
+      "en": "\\bqueso\\b",
+      "tr": "queso",
+      "yasak": [
+        "beyaz peynir"
+      ],
+      "not": "Latin Amerika peynirleri (queso blanco/seco/fresco) Türk beyaz peyniri değildir; adı 'Queso blanco (Latin peyniri)' gibi kalsın."
+    }
+  ],
+  "silinecek_ifadeler": [
+    "Includes foods for USDA's Food Distribution Program",
+    "USDA Gıda Dağıtım Programı",
+    "musluk suyunda"
+  ],
+  "genel_kurallar": [
+    "Ad en fazla 70 karakter. Önce besin, sonra çeşit, sonra durum: 'Kuru fasulye, beyaz (navy), haşlanmış, tuzsuz'.",
+    "Kurubaklagilde ad hep '<Türkçe ad>' ile başlar: 'Fasulye, kidney' değil 'Kırmızı fasulye'.",
+    "Aynı kaynaktaki iki farklı kayıt aynı Türkçe adı ALAMAZ; farkı (pişirme yöntemi, yağ oranı, çeşit) adda göster.",
+    "Bilinmeyen yabancı çeşit adı çevrilmez, parantezde kalır: 'Fasulye (great northern)'.",
+    "Ad içinde marka, program adı, laboratuvar ayrıntısı olmaz."
+  ],
+  "sabit_adlar": {
+    "BLS_4_0:D072000": "Milföy hamuru, yumurtasız, çiğ",
+    "USDA_SR:172790": "Milföy hamuru, dondurulmuş",
+    "USDA_SR:172791": "Yufka (phyllo hamuru)"
+  }
+}

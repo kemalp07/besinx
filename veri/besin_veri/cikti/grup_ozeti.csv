@@ -1,0 +1,180 @@
+﻿kaynak,grup_ad,alt_grup_ad,durum,kayit
+BLS_4_0,Baharat ve çeşniler,Baharat ve otlar,cig,95
+BLS_4_0,Baharat ve çeşniler,Baharat ve otlar,pismis,2
+BLS_4_0,"Et, tavuk, balık ve yumurta",Balık ve deniz ürünleri,cig,181
+BLS_4_0,"Et, tavuk, balık ve yumurta",Balık ve deniz ürünleri,pismis,338
+BLS_4_0,"Et, tavuk, balık ve yumurta",Domuz eti (varsayılan gizli),cig,85
+BLS_4_0,"Et, tavuk, balık ve yumurta",Domuz eti (varsayılan gizli),pismis,165
+BLS_4_0,"Et, tavuk, balık ve yumurta","Kırmızı et (sığır, dana, kuzu)",cig,181
+BLS_4_0,"Et, tavuk, balık ve yumurta","Kırmızı et (sığır, dana, kuzu)",pismis,336
+BLS_4_0,"Et, tavuk, balık ve yumurta",Sakatat,cig,65
+BLS_4_0,"Et, tavuk, balık ve yumurta",Sakatat,pismis,87
+BLS_4_0,"Et, tavuk, balık ve yumurta",Tavuk ve hindi,cig,54
+BLS_4_0,"Et, tavuk, balık ve yumurta",Tavuk ve hindi,pismis,168
+BLS_4_0,"Et, tavuk, balık ve yumurta",Yumurta,cig,12
+BLS_4_0,"Et, tavuk, balık ve yumurta",Yumurta,pismis,16
+BLS_4_0,Kurubaklagiller,Diğer kurubaklagiller,cig,13
+BLS_4_0,Kurubaklagiller,Diğer kurubaklagiller,pismis,8
+BLS_4_0,Kurubaklagiller,"Kuru fasulye, barbunya, börülce",cig,1
+BLS_4_0,Kurubaklagiller,"Kuru fasulye, barbunya, börülce",pismis,3
+BLS_4_0,Kurubaklagiller,Mercimek,cig,4
+BLS_4_0,Kurubaklagiller,Mercimek,pismis,3
+BLS_4_0,Kurubaklagiller,Nohut,cig,3
+BLS_4_0,Kurubaklagiller,Nohut,pismis,2
+BLS_4_0,Kurubaklagiller,Soya ve ürünleri,cig,8
+BLS_4_0,Kurubaklagiller,Soya ve ürünleri,pismis,9
+BLS_4_0,Meyveler,Kuru meyveler,cig,21
+BLS_4_0,Meyveler,Meyve suları,cig,65
+BLS_4_0,Meyveler,Meyve suları,pismis,7
+BLS_4_0,Meyveler,Taze meyveler,cig,89
+BLS_4_0,Meyveler,Taze meyveler,pismis,93
+BLS_4_0,Sebzeler,Diğer sebzeler,cig,156
+BLS_4_0,Sebzeler,Diğer sebzeler,pismis,386
+BLS_4_0,Sebzeler,"Nişastalı sebzeler (patates, mısır, bezelye)",cig,16
+BLS_4_0,Sebzeler,"Nişastalı sebzeler (patates, mısır, bezelye)",pismis,44
+BLS_4_0,Sebzeler,Yeşil yapraklı sebzeler,cig,25
+BLS_4_0,Sebzeler,Yeşil yapraklı sebzeler,pismis,59
+BLS_4_0,Süt ve süt ürünleri,Diğer süt ürünleri,cig,37
+BLS_4_0,Süt ve süt ürünleri,Krema ve kaymak,cig,12
+BLS_4_0,Süt ve süt ürünleri,Peynirler,cig,132
+BLS_4_0,Süt ve süt ürünleri,Peynirler,pismis,7
+BLS_4_0,Süt ve süt ürünleri,Süt,cig,42
+BLS_4_0,Süt ve süt ürünleri,Yoğurt ve kefir,cig,49
+BLS_4_0,"Tahıllar, ekmek ve makarna","Diğer tahıllar (yulaf, arpa, mısır)",cig,92
+BLS_4_0,"Tahıllar, ekmek ve makarna","Diğer tahıllar (yulaf, arpa, mısır)",pismis,30
+BLS_4_0,"Tahıllar, ekmek ve makarna",Ekmek,cig,180
+BLS_4_0,"Tahıllar, ekmek ve makarna",Ekmek,pismis,6
+BLS_4_0,"Tahıllar, ekmek ve makarna",Makarna ve erişte,cig,25
+BLS_4_0,"Tahıllar, ekmek ve makarna",Makarna ve erişte,pismis,51
+BLS_4_0,"Tahıllar, ekmek ve makarna",Pirinç,cig,18
+BLS_4_0,"Tahıllar, ekmek ve makarna",Pirinç,pismis,14
+BLS_4_0,"Tahıllar, ekmek ve makarna","Un, irmik, bulgur",cig,56
+BLS_4_0,"Tahıllar, ekmek ve makarna","Un, irmik, bulgur",pismis,25
+BLS_4_0,Yağlar,Diğer,cig,24
+BLS_4_0,Yağlar,"Sıvı yağlar (zeytinyağı, ayçiçek vb.)",cig,23
+BLS_4_0,Yağlar,"Tereyağı, margarin, iç yağı",cig,22
+BLS_4_0,Yağlı tohumlar ve kuruyemişler,"Fındık, ceviz, badem vb.",cig,19
+BLS_4_0,Yağlı tohumlar ve kuruyemişler,"Fındık, ceviz, badem vb.",pismis,18
+BLS_4_0,Yağlı tohumlar ve kuruyemişler,Tohumlar ve tahin,cig,9
+BLS_4_0,Yağlı tohumlar ve kuruyemişler,Tohumlar ve tahin,pismis,4
+BLS_4_0,Yağlı tohumlar ve kuruyemişler,Yer fıstığı,cig,2
+BLS_4_0,Yağlı tohumlar ve kuruyemişler,Yer fıstığı,pismis,3
+BLS_4_0,İçecekler,Diğer içecekler,cig,59
+BLS_4_0,İçecekler,Çay ve kahve,cig,55
+BLS_4_0,"Şeker, bal ve tatlılar",Diğer tatlılar,cig,222
+BLS_4_0,"Şeker, bal ve tatlılar",Diğer tatlılar,pismis,4
+BLS_4_0,"Şeker, bal ve tatlılar","Şeker, bal, pekmez, reçel",cig,24
+BLS_4_0,"Şeker, bal ve tatlılar","Şeker, bal, pekmez, reçel",pismis,3
+USDA_FOUNDATION,Baharat ve çeşniler,Baharat ve otlar,cig,3
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta",Balık ve deniz ürünleri,cig,22
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta",Balık ve deniz ürünleri,pismis,2
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta",Domuz eti (varsayılan gizli),cig,5
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta","Kırmızı et (sığır, dana, kuzu)",cig,19
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta","Kırmızı et (sığır, dana, kuzu)",pismis,4
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta",Tavuk ve hindi,cig,8
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta",Tavuk ve hindi,pismis,4
+USDA_FOUNDATION,"Et, tavuk, balık ve yumurta",Yumurta,cig,9
+USDA_FOUNDATION,Kurubaklagiller,Diğer kurubaklagiller,cig,1
+USDA_FOUNDATION,Kurubaklagiller,"Kuru fasulye, barbunya, börülce",cig,2
+USDA_FOUNDATION,Kurubaklagiller,"Kuru fasulye, barbunya, börülce",pismis,12
+USDA_FOUNDATION,Kurubaklagiller,Mercimek,cig,1
+USDA_FOUNDATION,Kurubaklagiller,Nohut,cig,1
+USDA_FOUNDATION,Kurubaklagiller,Nohut,pismis,1
+USDA_FOUNDATION,Kurubaklagiller,Soya ve ürünleri,cig,5
+USDA_FOUNDATION,Meyveler,Kuru meyveler,cig,6
+USDA_FOUNDATION,Meyveler,Meyve suları,cig,11
+USDA_FOUNDATION,Meyveler,Meyve suları,pismis,1
+USDA_FOUNDATION,Meyveler,Taze meyveler,cig,56
+USDA_FOUNDATION,Sebzeler,Diğer sebzeler,cig,65
+USDA_FOUNDATION,Sebzeler,Diğer sebzeler,pismis,8
+USDA_FOUNDATION,Sebzeler,"Nişastalı sebzeler (patates, mısır, bezelye)",cig,6
+USDA_FOUNDATION,Sebzeler,"Nişastalı sebzeler (patates, mısır, bezelye)",pismis,1
+USDA_FOUNDATION,Sebzeler,Yeşil yapraklı sebzeler,cig,17
+USDA_FOUNDATION,Sebzeler,Yeşil yapraklı sebzeler,pismis,1
+USDA_FOUNDATION,Süt ve süt ürünleri,Diğer süt ürünleri,cig,3
+USDA_FOUNDATION,Süt ve süt ürünleri,Krema ve kaymak,cig,2
+USDA_FOUNDATION,Süt ve süt ürünleri,Peynirler,cig,21
+USDA_FOUNDATION,Süt ve süt ürünleri,Süt,cig,9
+USDA_FOUNDATION,Süt ve süt ürünleri,Yoğurt ve kefir,cig,5
+USDA_FOUNDATION,"Tahıllar, ekmek ve makarna","Diğer tahıllar (yulaf, arpa, mısır)",cig,27
+USDA_FOUNDATION,"Tahıllar, ekmek ve makarna",Ekmek,cig,6
+USDA_FOUNDATION,"Tahıllar, ekmek ve makarna",Makarna ve erişte,cig,2
+USDA_FOUNDATION,"Tahıllar, ekmek ve makarna",Pirinç,cig,13
+USDA_FOUNDATION,"Tahıllar, ekmek ve makarna","Un, irmik, bulgur",cig,29
+USDA_FOUNDATION,Yağlar,Diğer,cig,4
+USDA_FOUNDATION,Yağlar,"Sıvı yağlar (zeytinyağı, ayçiçek vb.)",cig,9
+USDA_FOUNDATION,Yağlı tohumlar ve kuruyemişler,"Fındık, ceviz, badem vb.",cig,14
+USDA_FOUNDATION,Yağlı tohumlar ve kuruyemişler,"Fındık, ceviz, badem vb.",pismis,1
+USDA_FOUNDATION,Yağlı tohumlar ve kuruyemişler,Tohumlar ve tahin,cig,3
+USDA_FOUNDATION,Yağlı tohumlar ve kuruyemişler,Tohumlar ve tahin,pismis,1
+USDA_FOUNDATION,Yağlı tohumlar ve kuruyemişler,Yer fıstığı,cig,4
+USDA_FOUNDATION,İçecekler,Diğer içecekler,cig,4
+USDA_FOUNDATION,"Şeker, bal ve tatlılar","Şeker, bal, pekmez, reçel",cig,2
+USDA_SR,Baharat ve çeşniler,Baharat ve otlar,cig,60
+USDA_SR,Baharat ve çeşniler,Baharat ve otlar,pismis,1
+USDA_SR,"Et, tavuk, balık ve yumurta",Balık ve deniz ürünleri,cig,124
+USDA_SR,"Et, tavuk, balık ve yumurta",Balık ve deniz ürünleri,pismis,137
+USDA_SR,"Et, tavuk, balık ve yumurta",Domuz eti (varsayılan gizli),cig,145
+USDA_SR,"Et, tavuk, balık ve yumurta",Domuz eti (varsayılan gizli),pismis,177
+USDA_SR,"Et, tavuk, balık ve yumurta","Kırmızı et (sığır, dana, kuzu)",cig,572
+USDA_SR,"Et, tavuk, balık ve yumurta","Kırmızı et (sığır, dana, kuzu)",pismis,772
+USDA_SR,"Et, tavuk, balık ve yumurta",Sakatat,cig,56
+USDA_SR,"Et, tavuk, balık ve yumurta",Sakatat,pismis,66
+USDA_SR,"Et, tavuk, balık ve yumurta",Tavuk ve hindi,cig,147
+USDA_SR,"Et, tavuk, balık ve yumurta",Tavuk ve hindi,pismis,202
+USDA_SR,"Et, tavuk, balık ve yumurta",Yumurta,cig,23
+USDA_SR,"Et, tavuk, balık ve yumurta",Yumurta,pismis,5
+USDA_SR,Kurubaklagiller,Diğer kurubaklagiller,cig,27
+USDA_SR,Kurubaklagiller,Diğer kurubaklagiller,pismis,10
+USDA_SR,Kurubaklagiller,"Kuru fasulye, barbunya, börülce",cig,28
+USDA_SR,Kurubaklagiller,"Kuru fasulye, barbunya, börülce",pismis,89
+USDA_SR,Kurubaklagiller,Mercimek,cig,2
+USDA_SR,Kurubaklagiller,Mercimek,pismis,2
+USDA_SR,Kurubaklagiller,Nohut,cig,2
+USDA_SR,Kurubaklagiller,Nohut,pismis,6
+USDA_SR,Kurubaklagiller,Soya ve ürünleri,cig,88
+USDA_SR,Kurubaklagiller,Soya ve ürünleri,pismis,8
+USDA_SR,Meyveler,Kuru meyveler,cig,24
+USDA_SR,Meyveler,Kuru meyveler,pismis,15
+USDA_SR,Meyveler,Meyve suları,cig,48
+USDA_SR,Meyveler,Meyve suları,pismis,40
+USDA_SR,Meyveler,Taze meyveler,cig,134
+USDA_SR,Meyveler,Taze meyveler,pismis,90
+USDA_SR,Sebzeler,Diğer sebzeler,cig,227
+USDA_SR,Sebzeler,Diğer sebzeler,pismis,321
+USDA_SR,Sebzeler,"Nişastalı sebzeler (patates, mısır, bezelye)",cig,60
+USDA_SR,Sebzeler,"Nişastalı sebzeler (patates, mısır, bezelye)",pismis,121
+USDA_SR,Sebzeler,Yeşil yapraklı sebzeler,cig,41
+USDA_SR,Sebzeler,Yeşil yapraklı sebzeler,pismis,44
+USDA_SR,Süt ve süt ürünleri,Diğer süt ürünleri,cig,42
+USDA_SR,Süt ve süt ürünleri,Krema ve kaymak,cig,21
+USDA_SR,Süt ve süt ürünleri,Peynirler,cig,92
+USDA_SR,Süt ve süt ürünleri,Süt,cig,41
+USDA_SR,Süt ve süt ürünleri,Süt,pismis,4
+USDA_SR,Süt ve süt ürünleri,Yoğurt ve kefir,cig,52
+USDA_SR,"Tahıllar, ekmek ve makarna","Diğer tahıllar (yulaf, arpa, mısır)",cig,42
+USDA_SR,"Tahıllar, ekmek ve makarna","Diğer tahıllar (yulaf, arpa, mısır)",pismis,13
+USDA_SR,"Tahıllar, ekmek ve makarna",Ekmek,cig,67
+USDA_SR,"Tahıllar, ekmek ve makarna",Ekmek,pismis,17
+USDA_SR,"Tahıllar, ekmek ve makarna",Makarna ve erişte,cig,18
+USDA_SR,"Tahıllar, ekmek ve makarna",Makarna ve erişte,pismis,27
+USDA_SR,"Tahıllar, ekmek ve makarna",Pirinç,cig,18
+USDA_SR,"Tahıllar, ekmek ve makarna",Pirinç,pismis,15
+USDA_SR,"Tahıllar, ekmek ve makarna","Un, irmik, bulgur",cig,45
+USDA_SR,"Tahıllar, ekmek ve makarna","Un, irmik, bulgur",pismis,1
+USDA_SR,Yağlar,Diğer,cig,55
+USDA_SR,Yağlar,Diğer,pismis,3
+USDA_SR,Yağlar,"Sıvı yağlar (zeytinyağı, ayçiçek vb.)",cig,76
+USDA_SR,Yağlar,"Tereyağı, margarin, iç yağı",cig,79
+USDA_SR,Yağlı tohumlar ve kuruyemişler,"Fındık, ceviz, badem vb.",cig,47
+USDA_SR,Yağlı tohumlar ve kuruyemişler,"Fındık, ceviz, badem vb.",pismis,32
+USDA_SR,Yağlı tohumlar ve kuruyemişler,Tohumlar ve tahin,cig,30
+USDA_SR,Yağlı tohumlar ve kuruyemişler,Tohumlar ve tahin,pismis,18
+USDA_SR,Yağlı tohumlar ve kuruyemişler,Yer fıstığı,cig,17
+USDA_SR,Yağlı tohumlar ve kuruyemişler,Yer fıstığı,pismis,21
+USDA_SR,İçecekler,Diğer içecekler,cig,286
+USDA_SR,İçecekler,Diğer içecekler,pismis,14
+USDA_SR,İçecekler,Çay ve kahve,cig,62
+USDA_SR,"Şeker, bal ve tatlılar",Diğer tatlılar,cig,285
+USDA_SR,"Şeker, bal ve tatlılar",Diğer tatlılar,pismis,4
+USDA_SR,"Şeker, bal ve tatlılar","Şeker, bal, pekmez, reçel",cig,68

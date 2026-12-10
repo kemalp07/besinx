@@ -1,0 +1,42 @@
+--- Sayfa 30 (Kısaltmalar) ---
+K.Soğan Kuru Soğan
+Y.Margarin Yemeklik Margarin
+P.Pirinç Pilavlık Pirinç
+Y.Pirinç Yemeklik Pirinç
+N.Yağ Nebati Sıvı Yağ
+Z.Yağ Zeytinyağı
+Gramaj Listesi
+.Not: her çeşit yemeğin tarifi tek tek verilmemiş olup söz konusu yemek çeşidi hangi grup yemek
+türüne giriyorsa (büyük parça et yemekleri, küçük parça et yemekleri, etli kurubaklagil yemekleri, etli sebze
+yemekleri, börekler, pilavlar gibi aşağı listede belirtilmiştir) o grubun gramaj miktarlarına göre
+hazırlanacaktır.
+[s.32 BÜYÜK PARÇA ET YEMEĞİ] Fırın tavuk için 250 gramlık kalçalı but, haşlama tavuk için 200 gramlık baget kullanılacaktır. Kuzu Kapamada 30 Gr. Kuru Soğan Ankara Tava için Şehriyeli Güveç için Domates yerine 5 Gr. Salça Haşlama Et, Koyun Kızartma vb. Yemeklere Toplam (Garnitür Olarak) Kuzu Kapamada; 20 Gr. Havuç, 10 Gr. Kıvırcık, 30 Gr. Taze Soğan, 3 Gr. Dere Otu, 75 Gr. Patates
+[s.32 KÜÇÜK PARÇA ET YEMEĞİ] Yerine 5 Gr. Salça
+[s.33 KÖFTELER] Kadınbudu Köfte ; 10 Gr. Pirinç, 1/4 Adet Yumurta, Püre İçin 100 Gr. Patates, 30 Gr. Süt, 5 Gr. Yemeklik Yağ. Dalyan Köftede 1/4 Adet Yumurta Yağda Kızartma Köfteler İçin 40 Gr. Bitkisel Sıvı Yağ Salçalı veya İzmir Köftede Çiftlik Köfte vb. Sebzeli Köftelerde Toplam Miktarı
+[s.33 ETLİ KURU BAKLAGİLLER] Yerine 5 Gr. Salça
+[s.33 ETLİ SEBZE YEMEKLERİ] Dondurulmuş 150 Gr.
+[s.33 ETLİ DOLMA VE SARMALAR] Yerine 10 Gr. Salça İstenirse 5 Gr. Dereotu
+[s.34 YUMURTALI SEBZE YEMEKLERİ] Dondurulmuş 150 Menemende Toplam 200 Gr. Domates ve Biber Kullanılır.
+[s.34 KIYMALI YUMURTA] Yerine 5 Gr. Salça
+[s.34 PİLAVLAR] - Bulgur İse 50 Gr. Bulgur, 10 Gr. Kuru Soğan veya Yerine 25 Gr. Taze Soğan - Nohutlu, Şehriye, Bezelye vb.Pilavlarda; 50 Gr. Pirinç, 10 Gr. Nohut, Şehriye veya Bezelye - Garnitür Pilavlarda 30 Gr. Pirinç - İç Pilavda; 5 Gr. Kuş Üzümü, 5 Gr. Çam Fıstığı, 0,2 Gr. Baharat, 5 Gr. Dereotu - Bulgur veya Domatesli Pilavda 50 Gr. Domates
+[s.34 MAKARNALAR] Fırın Makarnada ; 40 Gr. Makarna, 1/4 Adet Yumurta , 20 Gr. Un, 10 Gr. Kaşar Peynir, 15 Gr. Süt - Peynirli Makarnada 20 Gr. Peynir - Soslu Makarnada 50 Gr. Domates veya 10 Gr. Salça - Kıymalı Makarnada 20 Gr. Kıyma - Erişte Makarnada 60 Gr. Erişte
+[s.35 BÖREKLER] - Yufka Börekte; 100 gr Yufka, 30 Gr. Süt,1/4 Adet Yumurta - Yağlı Hamurlarda; 40 Gr. Yağ, Yağda Kızartma Böreklerde Kızartma İçin 40 Gr. Yağ - Peynirli Börekte 20 Gr. Peynir , 30 Gr. Lor Peynir - Kıymalı Börekte 30 Gr. Kıyma - Sebzeli Börekte 75 Gr. Sebze - Talaş Böreğinde; 40 Gr. Yağ, 1/4 Adet Yumurta, 30 Gr. Kemiksiz Et, 20 Gr. Bezelye, 15 Gr. Havuç
+[s.35 ZEYTİNYAĞLI SEBZE YEMEKLERİ] -Zeytinyağlı Pırasada; 20 Gr. Havuç, 10 Gr. Pirinç, 1/4 Adet Limon, 5 Gr. Salça - İmam Bayıldı da; 50 Gr. K.Soğan, 5 Gr. Sarımsak, Kızartma İçin 40 Gr. Yağ, 5 Gr. Maydanoz - Zeytinyağlı Baklada; 5 Gr. Dereotu, 1/4 Adet Limon, 100 Gr. Yoğurt Yerine 5 Gr. Salça
+[s.35 ZEYTİNYAĞLI DOLMA VE SARMALAR] Yerine 150gr. Sebze Yerine 10 Gr. Salça
+[s.35 SEBZE KIZARTMALAR] Karışık Kızartmalarda; Toplam Sebze Miktarı 200 Gr. - Havuç, Karnıbahar ve Kabak Kızartmalarında 10 Gr. Un, 5 Gr. Salça, 1/8 Yumurta, 10 Gr. Yoğurt
+[s.36 TANE ÇORBALAR] - Mercimek Çorbada; 10 Gr. Havuç, 10 Gr. Patates, 10 Gr. Kuru Soğan - Şehriye Çorbada; 5 Gr. Un, 15 Gr. Şehriye, 5 Gr.Maydanoz -Toyga Çorbada: 10 gr aşurelik buğday,10 gr nohut,20 gr yoğurt - Sebze Çorbada; 5 Gr. Pirinç, Mevsime Göre Toplam 60 Gr. Sebze, 10 Gr. Kuru Soğan - Ezo Gelin Çorbada; 10 Gr. Kırmızı Mercimek, 5 Gr. Bulgur, 5 Gr. Pirinç, 5 Gr. Un, 10 Gr. Kuru Soğan Yerine 20 Gr. Domates Kemiksiz et 20 Gr.
+[s.36 UNLU ÇORBALAR] - Tarhana Çorbada ;15 Gr. Tarhana, 10 Gr. Kıyma, 20 Gr. Domates veya 5 Gr Salça - Domates Çorbada ; 50 Gr. Domates veya 10 Gr. Salça, 10 Gr. Süt - Düğün Çorbada ; 1/10 Adet Yumurta, 20 Gr. Kemiksiz Et, 1/8 Adet Limon, 10 Gr. Süt veya Yoğurt
+[s.37 SALATALAR] - Çoban salatada; 100 Gr. Domates, 50 Gr. Salatalık, 20 Gr. Çarliston Biber, ¼ Adet Limon, 5 Gr. Sıvı yağ - Karışık Mevsim ve Patates Salatada Toplam Sebze Miktarı 200 Gr. - Patates Salatada 1/4 Adet Yumurta, 0.2 Gr. Baharat Yerine 25 Gr. Taze Soğan
+[s.37 PİYAZLAR] Yerine 25 Gr. Taze Soğan
+[s.37 HAZIR TATLILAR] 60 Gr. Tel Kadayıf ve Yassı Kadayıf , 75 Gr. Şeker
+[s.37 HAZIR TATLILAR] - Yassı Kadayıfta 1/4 Yumurta, Kızartma İçin 40 Gr. Sıvıyağ
+[s.37 HAZIR TATLILAR] - Gerekirse 15 Gr. Ceviz Veya Fındık İçi
+[s.37 HAMUR TATLILARI] - Tulumba Tatlısında; 40 Gr. Ayçiçek yağı , 75 Gr. Şeker , 25 Gr. Un, ¼ Adet Yumurta - Kızartmalarda 40 Gr. Sıvı yağ - Revanide; 20 Gr. İrmik, 20 Gr. Un - Un ve İrmik Helvada; 50 Gr. Un ve İrmik, 40 Gr. Şeker, 30 Gr. Süt, 5 Gr. Çam Fıstığı - Şurup İçin 75 Gr. Şeker - Hanim Göbeği, Tulumba Tatlısı vb. Yağlı Hamurlarda İçine 20 Gr. Böreklik Yağ
+[s.38 SÜTLÜ TATLILAR] - Sütlaçta 10 Gr. Pirinç, 10 Gr. Pirinç veya Nişasta - Kakaolu Tatlılarda/puding/supangle 10 Gr. Kakao - Yumurtalı Sütlü Tatlılarda 1/6 Adet Yumurta -Muhallebi: 10 gr yağ(Tatlandırıcılı olanlarda şeker yerine 40 gr tatlandırıcı eklenecek)
+[s.38 KOMPOSTO VE HOŞAFLAR] - Taze Meyve Kompostolarında 60 Gr. Meyve - Dondurulmuş meyve 40 Gr. Tatlandırıcılı olanlarda şeker yerine 40 gr tatlandırıcı eklenecek
+[s.38 TAZE MEYVELER] Kavun, Karpuz250 Gr.
+[s.39 LİMONATA] İstenirse Portakal 200 Gr. , Mandalina Gr. 200
+[s.39 YOĞURT] Yoğurtlu Salatalarda; 100 Gr. Yoğurt, 200 Gr. Sebze
+[s.39 MEYVE SUYU] 300 gram elma/armut/mandalina/portakal dan ne kadar su çıkarsa onun üzerine içme suyu eklenerek 200 ml meyve suyuna tamamlanacak.
+[s.39 PELTE] Tatlandırıcılı olana şeker yerine 40 gr tatlandırıcı koyulacak.
+[s.93 EK:6] NOT: BU LİSTEDEKİ GRAMAJLAR HASTA DİYET LİSTESİNDEKİ

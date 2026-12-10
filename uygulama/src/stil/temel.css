@@ -1,0 +1,36 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--zemin);
+  color: var(--yazi);
+  font-family: var(--yazi-tipi);
+  font-size: var(--boyut-md);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: none;
+  box-shadow: var(--odak-halkasi);
+  border-radius: var(--yaricap-kontrol);
+}
+
+.rakam {
+  font-variant-numeric: tabular-nums;
+}

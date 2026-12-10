@@ -1,0 +1,115 @@
+.ust {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--bosluk-5);
+  margin-bottom: var(--bosluk-4);
+}
+
+.sol {
+  min-width: 0;
+}
+
+.baslik {
+  margin: 0;
+  font-size: var(--boyut-xl);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.015em;
+  color: var(--yazi);
+}
+
+.kuralSeridi {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--bosluk-2);
+  margin-top: var(--bosluk-2);
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+}
+
+.kuralDugme {
+  background: none;
+  border: none;
+  padding: 2px 0;
+  cursor: pointer;
+  color: var(--yazi);
+  font-size: var(--boyut-sm);
+  line-height: 1.3;
+}
+
+.kuralNot {
+  color: var(--yazi-ikincil);
+}
+
+.kuralDugme:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.kuralKapali {
+  color: var(--yazi-ikincil);
+  text-decoration: line-through;
+}
+
+.ayirici {
+  color: var(--yazi-ikincil);
+  user-select: none;
+}
+
+.sag {
+  display: flex;
+  align-items: center;
+  gap: var(--bosluk-4);
+  flex-shrink: 0;
+  padding-top: 4px;
+}
+
+.gorunumAnahtari {
+  display: inline-flex;
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  overflow: hidden;
+}
+
+.gorunumDugme {
+  border: none;
+  background: var(--zemin);
+  color: var(--yazi-ikincil);
+  padding: 6px 14px;
+  font-size: var(--boyut-sm);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.gorunumAktif {
+  background: var(--yazi);
+  color: var(--zemin);
+}
+
+.gorunumPasif {
+  cursor: not-allowed;
+  color: var(--yazi-ikincil);
+}
+
+.eylemler {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-3);
+}
+
+.eylemDugme {
+  background: none;
+  border: none;
+  padding: 4px 2px;
+  font-size: var(--boyut-sm);
+  color: var(--yazi-ikincil);
+  cursor: not-allowed;
+}
+
+.dikeyCizgi {
+  width: 1px;
+  height: 14px;
+  background-color: var(--cizgi);
+}

@@ -1,0 +1,51 @@
+{
+  "_aciklama": "Yemek adındaki anahtar kelime -> zorunlu malzeme grubu listesi. Her zorunlu grup, kabul edilebilir besin_id listesinden oluşur (ör. taze/dondurulmuş bezelye aynı ana malzeme sayılır). Bir yemek adında geçen zorunlu malzeme eşik yüzünden düşürülmez; hiçbir kaynakta yoksa yemek 'taslak' olur ve 'ana malzeme eksik' uyarısı alır.",
+  "anahtar_gruplar": {
+    "bezelye": [["BLS_4_0:G760100", "BLS_4_0:G760200", "USDA_SR:170104", "USDA_SR:172428"]],
+    "taze fasulye": [["BLS_4_0:G710100", "BLS_4_0:G710200"]],
+    "patlıcan": [["BLS_4_0:G510100"]],
+    "karnıyarık": [["BLS_4_0:G510100"]],
+    "imambayıldı": [["BLS_4_0:G510100"]],
+    "kabak": [["BLS_4_0:G582100", "BLS_4_0:G581100"]],
+    "ıspanak": [["BLS_4_0:G211100", "BLS_4_0:G211200"]],
+    "pırasa": [["BLS_4_0:G470100"]],
+    "bamya": [["BLS_4_0:G530100"]],
+    "nohut": [["BLS_4_0:G770400", "BLS_4_0:G770432", "BLS_4_0:H720902"]],
+    "kırmızı mercimek": [["BLS_4_0:H730000", "BLS_4_0:H730032"]],
+    "mercimek": [["BLS_4_0:H730000", "BLS_4_0:H725100", "BLS_4_0:H730032", "BLS_4_0:H730132"]],
+    "kuru fasulye": [["BLS_4_0:H739400", "BLS_4_0:H740132"]],
+    "barbunya": [["USDA_SR:175189"]],
+    "bulgur": [["BLS_4_0:C119100", "BLS_4_0:C119132"]],
+    "pirinç": [["BLS_4_0:C352000", "BLS_4_0:C352032", "BLS_4_0:C351000"]],
+    "şehriye": [["BLS_4_0:E401000", "BLS_4_0:E432000"]],
+    "makarna": [["BLS_4_0:E401000", "BLS_4_0:E432000", "BLS_4_0:E510000"]],
+    "irmik": [["BLS_4_0:C219300"]],
+    "patates": [["BLS_4_0:K110100", "BLS_4_0:K110132"]],
+    "izmir köfte": [["BLS_4_0:K110100"]],
+    "karnabahar": [["BLS_4_0:G311100"]],
+    "brokoli": [["BLS_4_0:G312100"]],
+    "lahana": [["BLS_4_0:G342100", "BLS_4_0:G341100"]],
+    "kapuska": [["BLS_4_0:G342100"]],
+    "enginar": [["BLS_4_0:G410100"]],
+    "kereviz": [["BLS_4_0:G660100", "BLS_4_0:G220100"]],
+    "mantar": [["BLS_4_0:K701100"]],
+    "havuç": [["BLS_4_0:G620100"]],
+    "cacık": [["BLS_4_0:G520100"], ["BLS_4_0:M141200", "USDA_SR:171284", "USDA_SR:171304", "BLS_4_0:M121300"]],
+    "sütlaç": [["BLS_4_0:C352000", "BLS_4_0:C453000"], ["BLS_4_0:M113300", "BLS_4_0:M110300"]],
+    "revani": [
+      ["BLS_4_0:C219300"],
+      ["BLS_4_0:E111100", "USDA_FOUNDATION:748967"]
+    ],
+    "aşure": [
+      ["BLS_4_0:C111000", "BLS_4_0:C211000"],
+      ["BLS_4_0:G770400", "BLS_4_0:H720902"]
+    ],
+    "elma": [["BLS_4_0:F110100"]],
+    "ayva": [["BLS_4_0:F140100"]],
+    "kayısı": [["BLS_4_0:F201100", "BLS_4_0:F201400"]],
+    "vişne": [["BLS_4_0:F212100"]],
+    "üzüm": [["BLS_4_0:F840100", "BLS_4_0:F310100"]],
+    "sigara böreği": [["BLS_4_0:M052000", "USDA_SR:173417", "BLS_4_0:M730100", "BLS_4_0:M400600", "BLS_4_0:M012200"]],
+    "peynirli": [["BLS_4_0:M052000", "USDA_SR:173417", "BLS_4_0:M730100", "BLS_4_0:M400600", "BLS_4_0:M012200"]]
+  }
+}

@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Liste Görünümü — 3 İşaret Seçeneği Karşılaştırması</title>
+<style>
+  :root {
+    --zemin: #FFFFFF;
+    --zemin-ikincil: #F2F2F2;
+    --yazi: #151515;
+    --yazi-ikincil: #5E5E5E;
+    --cizgi: #E3E3E3;
+    --grup-tahil: #C9A46A;
+    --grup-baklagil: #B0782E;
+    --grup-et: #B5553A;
+    --grup-sut: #7FA3C2;
+    --grup-sebze: #6E8B3D;
+    --grup-meyve: #C46B7E;
+    --grup-yag: #D8B23A;
+    --grup-kuruyemis: #8A6A4F;
+    --grup-seker: #B9A3C9;
+    --grup-icecek: #8FAFA8;
+    --grup-baharat: #9C8F7A;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #EFEFEF;
+    color: var(--yazi);
+    padding: 24px;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
+  }
+  .panel {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  .panelTag {
+    font-size: 13px;
+    font-weight: 700;
+    color: #151515;
+    padding: 0 2px;
+  }
+  .panelSub {
+    font-weight: 400;
+    color: #5E5E5E;
+  }
+  .sayfa {
+    background: var(--zemin);
+    border: 1px solid #DCDCDC;
+    border-radius: 6px;
+    padding: 20px 22px 24px;
+  }
+  .ustBaslik {
+    padding-bottom: 14px;
+    margin-bottom: 12px;
+    border-bottom: 1px solid var(--cizgi);
+  }
+  .danisan {
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--yazi);
+    margin-bottom: 3px;
+  }
+  .ozet {
+    font-size: 12px;
+    color: var(--yazi-ikincil);
+  }
+  .sutunBaslik {
+    display: grid;
+    gap: 8px;
+    padding: 0 4px 8px;
+    font-size: 12px;
+    color: var(--yazi-ikincil);
+  }
+  .sag { text-align: right; }
+  .ogun {
+    margin-bottom: 20px;
+  }
+  .ogun:last-child {
+    margin-bottom: 0;
+  }
+  .ogunBaslik {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--cizgi);
+  }
+  .ogunBaslik h2 {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--yazi);
+  }
+  .ogunKcal {
+    font-size: 15px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+  }
+  .satir {
+    display: grid;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 4px;
+    border-bottom: 1px solid var(--cizgi);
+  }
+  .isaretKutu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .ad {
+    font-size: 14px;
+    color: var(--yazi);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .gram {
+    text-align: right;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    color: var(--yazi);
+  }
+  .birim {
+    color: var(--yazi-ikincil);
+  }
+  .kcal {
+    text-align: right;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    color: var(--yazi);
+  }
+  .kare {
+    display: inline-block;
+    width: 8px;
+    height: 8px;
+  }
+  .ikon {
+    display: block;
+    flex-shrink: 0;
+  }
+  .g-tahil { color: var(--grup-tahil); }
+  .g-baklagil { color: var(--grup-baklagil); }
+  .g-et { color: var(--grup-et); }
+  .g-sut { color: var(--grup-sut); }
+  .g-sebze { color: var(--grup-sebze); }
+  .g-meyve { color: var(--grup-meyve); }
+  .g-yag { color: var(--grup-yag); }
+  .g-kuruyemis { color: var(--grup-kuruyemis); }
+  .g-seker { color: var(--grup-seker); }
+  .g-icecek { color: var(--grup-icecek); }
+  .g-baharat { color: var(--grup-baharat); }
+
+  .kare.g-tahil { background-color: var(--grup-tahil); }
+  .kare.g-baklagil { background-color: var(--grup-baklagil); }
+  .kare.g-et { background-color: var(--grup-et); }
+  .kare.g-sut { background-color: var(--grup-sut); }
+  .kare.g-sebze { background-color: var(--grup-sebze); }
+  .kare.g-meyve { background-color: var(--grup-meyve); }
+  .kare.g-yag { background-color: var(--grup-yag); }
+  .kare.g-kuruyemis { background-color: var(--grup-kuruyemis); }
+  .kare.g-seker { background-color: var(--grup-seker); }
+  .kare.g-icecek { background-color: var(--grup-icecek); }
+  .kare.g-baharat { background-color: var(--grup-baharat); }
+</style>
+</head>
+<body>
+  <div class="grid">
+    
+      <div class="panel">
+        <div class="panelTag">(a) 20 px renkli işaret <span class="panelSub">— isaret/*.svg, 20×20</span></div>
+        <div class="sayfa">
+          <div class="ustBaslik">
+            <div class="danisan">Ayşe Hanım için · 12–18 Aralık · 2. hafta</div>
+            <div class="ozet">1600 kcal hedef · Diyabet · Sodyum &lt; 2000 mg · Gün toplamı: <strong>1085 kcal</strong></div>
+          </div>
+          <div class="sutunBaslik" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+            <span></span><span>Besin</span><span class="sag">Miktar</span><span class="sag">kcal</span>
+          </div>
+          
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Kahvaltı</h2>
+              <span class="ogunKcal">331 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-et" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.5C13.2 2.5 15.8 7.5 15.8 11.6C15.8 15.2 13.3 17.5 10 17.5C6.7 17.5 4.2 15.2 4.2 11.6C4.2 7.5 6.8 2.5 10 2.5Z"/><circle cx="10" cy="12" r="2.8"/></svg></span>
+                <span class="ad">Tavuk yumurtası, çiğ</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">135</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-sut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5H12.5"/><path d="M8.2 2.5V5.2L6.2 7.8C5.9 8.2 5.8 8.7 5.8 9.2V16C5.8 16.9 6.5 17.5 7.4 17.5H12.6C13.5 17.5 14.2 16.9 14.2 16V9.2C14.2 8.7 14.1 8.2 13.8 7.8L11.8 5.2V2.5"/><path d="M6 9.5H14"/></svg></span>
+                <span class="ad">Beyaz peynir, feta</span>
+                <span class="gram">40 <span class="birim">g</span></span>
+                <span class="kcal">106</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-tahil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16L15.5 4.5"/><path d="M10.5 9.5C9.5 6.8 11 5.2 13 4.8C12.8 6.8 11.5 8.5 10.5 9.5Z"/><path d="M7.8 12.2C6.8 9.5 8.3 7.9 10.3 7.5"/><path d="M10.5 9.5C13.2 10.5 14.8 9 15.2 7"/><path d="M7.8 12.2C10.5 13.2 12.1 11.7 12.5 9.7"/></svg></span>
+                <span class="ad">Tam buğday ekmeği</span>
+                <span class="gram">50 <span class="birim">g</span></span>
+                <span class="kcal">90</span>
+              </div>
+            
+          </section>
+        
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Öğle</h2>
+              <span class="ogunKcal">348 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-baklagil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 13.4C2.4 10.6 4.8 8.8 7.6 9.2C9.2 9.4 9.8 10.4 11.2 10.4C12.6 10.4 13.8 11.4 13.6 13.2C13.4 15.4 10.6 16.8 7.4 16.4C4.4 16 2.8 15 2.6 13.4Z"/><path d="M7.4 9.1C7.6 6.4 10.2 4 13.2 3.8C15.8 3.6 17.6 5.2 17.4 7.4C17.2 9.4 15.6 10.8 13.6 11.4"/></svg></span>
+                <span class="ad">Kırmızı mercimek, kuru, haşlanmış</span>
+                <span class="gram">200 <span class="birim">g</span></span>
+                <span class="kcal">226</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-sut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5H12.5"/><path d="M8.2 2.5V5.2L6.2 7.8C5.9 8.2 5.8 8.7 5.8 9.2V16C5.8 16.9 6.5 17.5 7.4 17.5H12.6C13.5 17.5 14.2 16.9 14.2 16V9.2C14.2 8.7 14.1 8.2 13.8 7.8L11.8 5.2V2.5"/><path d="M6 9.5H14"/></svg></span>
+                <span class="ad">Yoğurt (koyu kıvamlı), en az %3,5 yağlı</span>
+                <span class="gram">150 <span class="birim">g</span></span>
+                <span class="kcal">100</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-sebze" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 16.8L10.6 5.8C11.5 4.8 13.1 4.9 14.1 5.9C15.1 6.9 15.2 8.5 14.2 9.4L3.2 16.8Z"/><path d="M13.8 6.2L16.8 3.2"/><path d="M13.2 5.4L13.8 2.6"/><path d="M14.6 6.8L17.4 6.2"/><path d="M9.6 8.4L11.4 10.2"/><path d="M7.1 11.4L8.6 12.9"/></svg></span>
+                <span class="ad">Domates, çiğ</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">22</span>
+              </div>
+            
+          </section>
+        
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Akşam</h2>
+              <span class="ogunKcal">406 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-et" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.5C13.2 2.5 15.8 7.5 15.8 11.6C15.8 15.2 13.3 17.5 10 17.5C6.7 17.5 4.2 15.2 4.2 11.6C4.2 7.5 6.8 2.5 10 2.5Z"/><circle cx="10" cy="12" r="2.8"/></svg></span>
+                <span class="ad">Tavuk göğsü, derisiz, çiğ</span>
+                <span class="gram">150 <span class="birim">g</span></span>
+                <span class="kcal">164</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-tahil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16L15.5 4.5"/><path d="M10.5 9.5C9.5 6.8 11 5.2 13 4.8C12.8 6.8 11.5 8.5 10.5 9.5Z"/><path d="M7.8 12.2C6.8 9.5 8.3 7.9 10.3 7.5"/><path d="M10.5 9.5C13.2 10.5 14.8 9 15.2 7"/><path d="M7.8 12.2C10.5 13.2 12.1 11.7 12.5 9.7"/></svg></span>
+                <span class="ad">Bulgur (durum buğdayı), haşlanmış</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">152</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 22px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="20" height="20" class="ikon g-yag" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="6.8" cy="11.2" rx="4.6" ry="3.1"/><path d="M11.3 10.6C13.2 8.6 15.6 8.2 17.8 9.2C16.2 11.4 13.8 12.2 11.3 10.6Z"/></svg></span>
+                <span class="ad">Zeytinyağı</span>
+                <span class="gram">10 <span class="birim">g</span></span>
+                <span class="kcal">90</span>
+              </div>
+            
+          </section>
+        
+        </div>
+      </div>
+    
+    
+      <div class="panel">
+        <div class="panelTag">(b) 16 px renkli işaret <span class="panelSub">— isaret/*.svg, 16×16</span></div>
+        <div class="sayfa">
+          <div class="ustBaslik">
+            <div class="danisan">Ayşe Hanım için · 12–18 Aralık · 2. hafta</div>
+            <div class="ozet">1600 kcal hedef · Diyabet · Sodyum &lt; 2000 mg · Gün toplamı: <strong>1085 kcal</strong></div>
+          </div>
+          <div class="sutunBaslik" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+            <span></span><span>Besin</span><span class="sag">Miktar</span><span class="sag">kcal</span>
+          </div>
+          
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Kahvaltı</h2>
+              <span class="ogunKcal">331 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-et" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.5C13.2 2.5 15.8 7.5 15.8 11.6C15.8 15.2 13.3 17.5 10 17.5C6.7 17.5 4.2 15.2 4.2 11.6C4.2 7.5 6.8 2.5 10 2.5Z"/><circle cx="10" cy="12" r="2.8"/></svg></span>
+                <span class="ad">Tavuk yumurtası, çiğ</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">135</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-sut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5H12.5"/><path d="M8.2 2.5V5.2L6.2 7.8C5.9 8.2 5.8 8.7 5.8 9.2V16C5.8 16.9 6.5 17.5 7.4 17.5H12.6C13.5 17.5 14.2 16.9 14.2 16V9.2C14.2 8.7 14.1 8.2 13.8 7.8L11.8 5.2V2.5"/><path d="M6 9.5H14"/></svg></span>
+                <span class="ad">Beyaz peynir, feta</span>
+                <span class="gram">40 <span class="birim">g</span></span>
+                <span class="kcal">106</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-tahil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16L15.5 4.5"/><path d="M10.5 9.5C9.5 6.8 11 5.2 13 4.8C12.8 6.8 11.5 8.5 10.5 9.5Z"/><path d="M7.8 12.2C6.8 9.5 8.3 7.9 10.3 7.5"/><path d="M10.5 9.5C13.2 10.5 14.8 9 15.2 7"/><path d="M7.8 12.2C10.5 13.2 12.1 11.7 12.5 9.7"/></svg></span>
+                <span class="ad">Tam buğday ekmeği</span>
+                <span class="gram">50 <span class="birim">g</span></span>
+                <span class="kcal">90</span>
+              </div>
+            
+          </section>
+        
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Öğle</h2>
+              <span class="ogunKcal">348 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-baklagil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2.6 13.4C2.4 10.6 4.8 8.8 7.6 9.2C9.2 9.4 9.8 10.4 11.2 10.4C12.6 10.4 13.8 11.4 13.6 13.2C13.4 15.4 10.6 16.8 7.4 16.4C4.4 16 2.8 15 2.6 13.4Z"/><path d="M7.4 9.1C7.6 6.4 10.2 4 13.2 3.8C15.8 3.6 17.6 5.2 17.4 7.4C17.2 9.4 15.6 10.8 13.6 11.4"/></svg></span>
+                <span class="ad">Kırmızı mercimek, kuru, haşlanmış</span>
+                <span class="gram">200 <span class="birim">g</span></span>
+                <span class="kcal">226</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-sut" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 2.5H12.5"/><path d="M8.2 2.5V5.2L6.2 7.8C5.9 8.2 5.8 8.7 5.8 9.2V16C5.8 16.9 6.5 17.5 7.4 17.5H12.6C13.5 17.5 14.2 16.9 14.2 16V9.2C14.2 8.7 14.1 8.2 13.8 7.8L11.8 5.2V2.5"/><path d="M6 9.5H14"/></svg></span>
+                <span class="ad">Yoğurt (koyu kıvamlı), en az %3,5 yağlı</span>
+                <span class="gram">150 <span class="birim">g</span></span>
+                <span class="kcal">100</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-sebze" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3.2 16.8L10.6 5.8C11.5 4.8 13.1 4.9 14.1 5.9C15.1 6.9 15.2 8.5 14.2 9.4L3.2 16.8Z"/><path d="M13.8 6.2L16.8 3.2"/><path d="M13.2 5.4L13.8 2.6"/><path d="M14.6 6.8L17.4 6.2"/><path d="M9.6 8.4L11.4 10.2"/><path d="M7.1 11.4L8.6 12.9"/></svg></span>
+                <span class="ad">Domates, çiğ</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">22</span>
+              </div>
+            
+          </section>
+        
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Akşam</h2>
+              <span class="ogunKcal">406 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-et" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2.5C13.2 2.5 15.8 7.5 15.8 11.6C15.8 15.2 13.3 17.5 10 17.5C6.7 17.5 4.2 15.2 4.2 11.6C4.2 7.5 6.8 2.5 10 2.5Z"/><circle cx="10" cy="12" r="2.8"/></svg></span>
+                <span class="ad">Tavuk göğsü, derisiz, çiğ</span>
+                <span class="gram">150 <span class="birim">g</span></span>
+                <span class="kcal">164</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-tahil" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 16L15.5 4.5"/><path d="M10.5 9.5C9.5 6.8 11 5.2 13 4.8C12.8 6.8 11.5 8.5 10.5 9.5Z"/><path d="M7.8 12.2C6.8 9.5 8.3 7.9 10.3 7.5"/><path d="M10.5 9.5C13.2 10.5 14.8 9 15.2 7"/><path d="M7.8 12.2C10.5 13.2 12.1 11.7 12.5 9.7"/></svg></span>
+                <span class="ad">Bulgur (durum buğdayı), haşlanmış</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">152</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><svg width="16" height="16" class="ikon g-yag" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="6.8" cy="11.2" rx="4.6" ry="3.1"/><path d="M11.3 10.6C13.2 8.6 15.6 8.2 17.8 9.2C16.2 11.4 13.8 12.2 11.3 10.6Z"/></svg></span>
+                <span class="ad">Zeytinyağı</span>
+                <span class="gram">10 <span class="birim">g</span></span>
+                <span class="kcal">90</span>
+              </div>
+            
+          </section>
+        
+        </div>
+      </div>
+    
+    
+      <div class="panel">
+        <div class="panelTag">(c) 8 px grup renk karesi <span class="panelSub">— işaret yok, mevcut kare</span></div>
+        <div class="sayfa">
+          <div class="ustBaslik">
+            <div class="danisan">Ayşe Hanım için · 12–18 Aralık · 2. hafta</div>
+            <div class="ozet">1600 kcal hedef · Diyabet · Sodyum &lt; 2000 mg · Gün toplamı: <strong>1085 kcal</strong></div>
+          </div>
+          <div class="sutunBaslik" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+            <span></span><span>Besin</span><span class="sag">Miktar</span><span class="sag">kcal</span>
+          </div>
+          
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Kahvaltı</h2>
+              <span class="ogunKcal">331 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-et"></span></span>
+                <span class="ad">Tavuk yumurtası, çiğ</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">135</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-sut"></span></span>
+                <span class="ad">Beyaz peynir, feta</span>
+                <span class="gram">40 <span class="birim">g</span></span>
+                <span class="kcal">106</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-tahil"></span></span>
+                <span class="ad">Tam buğday ekmeği</span>
+                <span class="gram">50 <span class="birim">g</span></span>
+                <span class="kcal">90</span>
+              </div>
+            
+          </section>
+        
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Öğle</h2>
+              <span class="ogunKcal">348 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-baklagil"></span></span>
+                <span class="ad">Kırmızı mercimek, kuru, haşlanmış</span>
+                <span class="gram">200 <span class="birim">g</span></span>
+                <span class="kcal">226</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-sut"></span></span>
+                <span class="ad">Yoğurt (koyu kıvamlı), en az %3,5 yağlı</span>
+                <span class="gram">150 <span class="birim">g</span></span>
+                <span class="kcal">100</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-sebze"></span></span>
+                <span class="ad">Domates, çiğ</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">22</span>
+              </div>
+            
+          </section>
+        
+          <section class="ogun">
+            <div class="ogunBaslik">
+              <h2>Akşam</h2>
+              <span class="ogunKcal">406 kcal</span>
+            </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-et"></span></span>
+                <span class="ad">Tavuk göğsü, derisiz, çiğ</span>
+                <span class="gram">150 <span class="birim">g</span></span>
+                <span class="kcal">164</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-tahil"></span></span>
+                <span class="ad">Bulgur (durum buğdayı), haşlanmış</span>
+                <span class="gram">100 <span class="birim">g</span></span>
+                <span class="kcal">152</span>
+              </div>
+            
+              <div class="satir" style="grid-template-columns: 18px minmax(0, 1fr) 70px 52px;">
+                <span class="isaretKutu"><span class="kare g-yag"></span></span>
+                <span class="ad">Zeytinyağı</span>
+                <span class="gram">10 <span class="birim">g</span></span>
+                <span class="kcal">90</span>
+              </div>
+            
+          </section>
+        
+        </div>
+      </div>
+    
+  </div>
+</body>
+</html>

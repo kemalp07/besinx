@@ -1,0 +1,93 @@
+.kapsayici {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: var(--bosluk-5);
+}
+
+.svg {
+  width: 220px;
+  height: 220px;
+  display: block;
+}
+
+.kcalRakam {
+  font-size: 36px;
+  font-weight: 700;
+  fill: var(--yazi);
+  font-variant-numeric: tabular-nums;
+}
+
+.kcalAsim {
+  fill: var(--uyari);
+}
+
+.hedefMetin {
+  font-size: 13px;
+  font-weight: 400;
+  fill: var(--yazi-ikincil);
+  font-variant-numeric: tabular-nums;
+}
+
+.grupListe {
+  width: 100%;
+  list-style: none;
+  margin: var(--bosluk-4) 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.grupOge {
+  width: 100%;
+}
+
+.grupSatir {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--bosluk-2);
+  padding: 2px 4px;
+  margin: 0 -4px;
+  background: none;
+  border: none;
+  border-radius: var(--yaricap-kontrol);
+  font-size: var(--boyut-xs);
+  color: var(--yazi);
+  cursor: pointer;
+  text-align: left;
+}
+
+.grupSatir:hover {
+  background: var(--zemin-ikincil);
+}
+
+.grupSol {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--bosluk-2);
+  min-width: 0;
+}
+
+.grupAd {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.grupSag {
+  display: inline-flex;
+  align-items: baseline;
+  gap: var(--bosluk-2);
+  font-variant-numeric: tabular-nums;
+  color: var(--yazi-ikincil);
+  flex-shrink: 0;
+}
+
+.grupYuzde {
+  min-width: 32px;
+  text-align: right;
+  color: var(--yazi);
+}

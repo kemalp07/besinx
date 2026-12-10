@@ -1,0 +1,5 @@
+# Kategori/grup kuralına takılsa bile veritabanına dahil edilecek kayıtlar (beyaz liste)
+# Biçim: kaynak:kaynak_id | grup_kodu
+BLS_4_0:D072000 | TAHIL
+USDA_SR:172790 | TAHIL
+USDA_SR:172791 | TAHIL

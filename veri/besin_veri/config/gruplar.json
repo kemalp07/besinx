@@ -1,0 +1,791 @@
+{
+  "_aciklama": [
+    "Temel besin grupları (ham besinler). Tarifler bu grupların üstüne kurulacak.",
+    "usda_kategoriler: USDA SR Legacy / Foundation food_category_id.",
+    "kosullu_kategoriler: bu kategoriden yalnızca anahtar kelimesi eşleşen kayıtlar alınır, gerisi atılır.",
+    "Alt grup seçimi sırası: (1) anahtar_kelime eşleşen ilk alt grup, (2) usda_kategoriler eşleşen ilk alt grup, (3) varsayilan: true olan alt grup.",
+    "yonlendir: eşleşen kayıt başka bir gruptaki alt gruba taşınır (ör. yumurta USDA'da süt kategorisinde)."
+  ],
+  "gruplar": [
+    {
+      "kod": "SUT",
+      "ad": "Süt ve süt ürünleri",
+      "usda_kategoriler": [
+        1
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "SUT_YUMURTA_YONLENDIR",
+          "ad": "-",
+          "anahtar_kelime": [
+            "egg"
+          ],
+          "haric": [
+            "eggnog"
+          ],
+          "yonlendir": "ET_YUMURTA"
+        },
+        {
+          "kod": "SUT_YOGURT",
+          "ad": "Yoğurt ve kefir",
+          "anahtar_kelime": [
+            "yogurt",
+            "kefir"
+          ]
+        },
+        {
+          "kod": "SUT_PEYNIR",
+          "ad": "Peynirler",
+          "anahtar_kelime": [
+            "cheese"
+          ]
+        },
+        {
+          "kod": "SUT_KREMA",
+          "ad": "Krema ve kaymak",
+          "anahtar_kelime": [
+            "cream"
+          ],
+          "haric": [
+            "ice cream"
+          ]
+        },
+        {
+          "kod": "SUT_SUT",
+          "ad": "Süt",
+          "anahtar_kelime": [
+            "milk"
+          ],
+          "haric": [
+            "chocolate",
+            "coconut",
+            "soy",
+            "human"
+          ]
+        },
+        {
+          "kod": "SUT_DIGER",
+          "ad": "Diğer süt ürünleri",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "ET",
+      "ad": "Et, tavuk, balık ve yumurta",
+      "usda_kategoriler": [
+        5,
+        10,
+        13,
+        15,
+        17
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "ET_SAKATAT",
+          "ad": "Sakatat",
+          "anahtar_kelime": [
+            "liver",
+            "kidney",
+            "heart",
+            "tongue",
+            "brain",
+            "tripe",
+            "sweetbread",
+            "lung",
+            "giblet",
+            "spleen"
+          ]
+        },
+        {
+          "kod": "ET_KIRMIZI",
+          "ad": "Kırmızı et (sığır, dana, kuzu)",
+          "usda_kategoriler": [
+            13,
+            17
+          ]
+        },
+        {
+          "kod": "ET_KUMES",
+          "ad": "Tavuk ve hindi",
+          "usda_kategoriler": [
+            5
+          ]
+        },
+        {
+          "kod": "ET_BALIK",
+          "ad": "Balık ve deniz ürünleri",
+          "usda_kategoriler": [
+            15
+          ]
+        },
+        {
+          "kod": "ET_DOMUZ",
+          "ad": "Domuz eti (varsayılan gizli)",
+          "usda_kategoriler": [
+            10
+          ],
+          "varsayilan_gizli": true
+        },
+        {
+          "kod": "ET_YUMURTA",
+          "ad": "Yumurta",
+          "sadece_yonlendirme": true
+        }
+      ]
+    },
+    {
+      "kod": "BAKLAGIL",
+      "ad": "Kurubaklagiller",
+      "usda_kategoriler": [
+        16
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "BAK_YERFISTIGI_YONLENDIR",
+          "ad": "-",
+          "anahtar_kelime": [
+            "peanut"
+          ],
+          "yonlendir": "KY_YERFISTIGI"
+        },
+        {
+          "kod": "BAK_MERCIMEK",
+          "ad": "Mercimek",
+          "anahtar_kelime": [
+            "lentil"
+          ]
+        },
+        {
+          "kod": "BAK_NOHUT",
+          "ad": "Nohut",
+          "anahtar_kelime": [
+            "chickpea",
+            "chick pea",
+            "garbanzo"
+          ]
+        },
+        {
+          "kod": "BAK_SOYA",
+          "ad": "Soya ve ürünleri",
+          "anahtar_kelime": [
+            "soy",
+            "tofu"
+          ]
+        },
+        {
+          "kod": "BAK_FASULYE",
+          "ad": "Kuru fasulye, barbunya, börülce",
+          "anahtar_kelime": [
+            "beans",
+            "cowpea",
+            "blackeye"
+          ]
+        },
+        {
+          "kod": "BAK_DIGER",
+          "ad": "Diğer kurubaklagiller",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "KURUYEMIS",
+      "ad": "Yağlı tohumlar ve kuruyemişler",
+      "usda_kategoriler": [
+        12
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "KY_TOHUM",
+          "ad": "Tohumlar ve tahin",
+          "anahtar_kelime": [
+            "seed",
+            "sesame",
+            "tahini"
+          ]
+        },
+        {
+          "kod": "KY_YERFISTIGI",
+          "ad": "Yer fıstığı",
+          "anahtar_kelime": [
+            "peanut"
+          ]
+        },
+        {
+          "kod": "KY_KURUYEMIS",
+          "ad": "Fındık, ceviz, badem vb.",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "SEBZE",
+      "ad": "Sebzeler",
+      "usda_kategoriler": [
+        11
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "SEB_NISASTALI",
+          "ad": "Nişastalı sebzeler (patates, mısır, bezelye)",
+          "anahtar_kelime": [
+            "potato",
+            "corn",
+            "peas"
+          ],
+          "haric": [
+            "sweet potato leaves"
+          ]
+        },
+        {
+          "kod": "SEB_YAPRAK",
+          "ad": "Yeşil yapraklı sebzeler",
+          "anahtar_kelime": [
+            "spinach",
+            "lettuce",
+            "chard",
+            "kale",
+            "parsley",
+            "dill",
+            "arugula",
+            "purslane",
+            "cabbage",
+            "leaves",
+            "cress"
+          ]
+        },
+        {
+          "kod": "SEB_DIGER",
+          "ad": "Diğer sebzeler",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "MEYVE",
+      "ad": "Meyveler",
+      "usda_kategoriler": [
+        9
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "MEY_ZEYTIN_YONLENDIR",
+          "ad": "-",
+          "anahtar_kelime": [
+            "olive"
+          ],
+          "yonlendir": "YAG_DIGER"
+        },
+        {
+          "kod": "MEY_SU",
+          "ad": "Meyve suları",
+          "anahtar_kelime": [
+            "juice",
+            "nectar"
+          ]
+        },
+        {
+          "kod": "MEY_KURU",
+          "ad": "Kuru meyveler",
+          "anahtar_kelime": [
+            "dried",
+            "dehydrated",
+            "raisin"
+          ]
+        },
+        {
+          "kod": "MEY_TAZE",
+          "ad": "Taze meyveler",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "TAHIL",
+      "ad": "Tahıllar, ekmek ve makarna",
+      "usda_kategoriler": [
+        20
+      ],
+      "kosullu_kategoriler": {
+        "18": [
+          "bread",
+          "pita",
+          "lavash"
+        ]
+      },
+      "alt_gruplar": [
+        {
+          "kod": "TAH_EKMEK",
+          "ad": "Ekmek",
+          "anahtar_kelime": [
+            "bread",
+            "pita",
+            "lavash"
+          ]
+        },
+        {
+          "kod": "TAH_MAKARNA",
+          "ad": "Makarna ve erişte",
+          "anahtar_kelime": [
+            "pasta",
+            "spaghetti",
+            "macaroni",
+            "noodle"
+          ]
+        },
+        {
+          "kod": "TAH_PIRINC",
+          "ad": "Pirinç",
+          "anahtar_kelime": [
+            "rice"
+          ]
+        },
+        {
+          "kod": "TAH_UN",
+          "ad": "Un, irmik, bulgur",
+          "anahtar_kelime": [
+            "flour",
+            "semolina",
+            "bulgur",
+            "meal"
+          ]
+        },
+        {
+          "kod": "TAH_DIGER",
+          "ad": "Diğer tahıllar (yulaf, arpa, mısır)",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "YAG",
+      "ad": "Yağlar",
+      "usda_kategoriler": [
+        4
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "YAG_KATI",
+          "ad": "Tereyağı, margarin, iç yağı",
+          "anahtar_kelime": [
+            "butter",
+            "margarine",
+            "shortening",
+            "lard",
+            "tallow"
+          ]
+        },
+        {
+          "kod": "YAG_SIVI",
+          "ad": "Sıvı yağlar (zeytinyağı, ayçiçek vb.)",
+          "anahtar_kelime": [
+            "oil"
+          ]
+        },
+        {
+          "kod": "YAG_DIGER",
+          "ad": "Diğer",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "SEKER",
+      "ad": "Şeker, bal ve tatlılar",
+      "usda_kategoriler": [
+        19
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "SEK_SEKER",
+          "ad": "Şeker, bal, pekmez, reçel",
+          "anahtar_kelime": [
+            "sugar",
+            "honey",
+            "molasses",
+            "syrup",
+            "jam",
+            "jelly",
+            "preserves"
+          ]
+        },
+        {
+          "kod": "SEK_DIGER",
+          "ad": "Diğer tatlılar",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "ICECEK",
+      "ad": "İçecekler",
+      "usda_kategoriler": [
+        14
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "ICE_SICAK",
+          "ad": "Çay ve kahve",
+          "anahtar_kelime": [
+            "tea",
+            "coffee"
+          ]
+        },
+        {
+          "kod": "ICE_DIGER",
+          "ad": "Diğer içecekler",
+          "varsayilan": true
+        }
+      ]
+    },
+    {
+      "kod": "BAHARAT",
+      "ad": "Baharat ve çeşniler",
+      "usda_kategoriler": [
+        2
+      ],
+      "alt_gruplar": [
+        {
+          "kod": "BAH_BAHARAT",
+          "ad": "Baharat ve otlar",
+          "varsayilan": true
+        }
+      ]
+    }
+  ],
+  "dahil_degil_usda_kategoriler": {
+    "3": "Bebek mamaları",
+    "6": "Hazır çorba ve soslar",
+    "7": "Sosis ve şarküteri (Amerikan)",
+    "8": "Kahvaltılık gevrekler",
+    "21": "Fast food",
+    "22": "Hazır yemekler",
+    "23": "Atıştırmalıklar",
+    "24": "Amerikan yerli yiyecekleri",
+    "25": "Restoran yemekleri",
+    "26": "Markalı ürünler",
+    "27": "Kalite kontrol örnekleri",
+    "28": "Alkollü içecekler"
+  },
+  "durum_kurallari": {
+    "_aciklama": "Tarif hesabı için çiğ değer esastır. Pişmiş kayıtlar da tutulur ama durum=pismis olarak işaretlenir.",
+    "pismis_anahtar": [
+      "cooked",
+      "boiled",
+      "roasted",
+      "fried",
+      "baked",
+      "grilled",
+      "braised",
+      "broiled",
+      "stewed",
+      "canned",
+      "microwaved",
+      "steamed",
+      "toasted",
+      "poached",
+      "deep-fried",
+      "cooked"
+    ],
+    "atilacak_anahtar": [
+      "babyfood",
+      "infant formula",
+      "imitation",
+      "fast foods",
+      "restaurant",
+      "mcdonald",
+      "kraft",
+      "0% moisture"
+    ],
+    "marka_haric_kelimeler": [
+      "USDA",
+      "NFS",
+      "DHA",
+      "EPA",
+      "UHT",
+      "RTE",
+      "RTF"
+    ],
+    "_marka": "Açıklamada tamamı büyük harfli (3+ harf) bir kelime varsa kayıt markalı sayılır: markali=True, gizli=True. Silinmez."
+  },
+  "bls_harf_kurallari": {
+    "_aciklama": "BLS kodunun ilk harfine göre. kurallar sırayla denenir; hedef bir alt grup kodu, bir grup kodu (o grubun kendi alt grup seçimi çalışır) ya da 'AT' (atılır).",
+    "B": {
+      "varsayilan": "TAH_EKMEK"
+    },
+    "C": {
+      "kurallar": [
+        {
+          "kelime": [
+            "rice"
+          ],
+          "hedef": "TAH_PIRINC"
+        },
+        {
+          "kelime": [
+            "flour",
+            "semolina",
+            "bulgur",
+            "grits",
+            "meal"
+          ],
+          "hedef": "TAH_UN"
+        }
+      ],
+      "varsayilan": "TAH_DIGER"
+    },
+    "D": {
+      "varsayilan": "AT",
+      "not": "Kek, bisküvi, kuru pasta"
+    },
+    "E": {
+      "kurallar": [
+        {
+          "kelime": [
+            "pasta",
+            "noodle",
+            "dumpling",
+            "ravioli",
+            "tortell",
+            "gnocchi",
+            "spaetzle"
+          ],
+          "hedef": "TAH_MAKARNA"
+        },
+        {
+          "kelime": [
+            "egg"
+          ],
+          "hedef": "ET_YUMURTA"
+        }
+      ],
+      "varsayilan": "AT"
+    },
+    "F": {
+      "varsayilan": "MEYVE"
+    },
+    "G": {
+      "kurallar": [
+        {
+          "kelime": [
+            "chick pea",
+            "chickpea",
+            "kichererbse"
+          ],
+          "hedef": "BAK_NOHUT"
+        },
+        {
+          "kelime": [
+            "olive"
+          ],
+          "hedef": "YAG_DIGER"
+        }
+      ],
+      "varsayilan": "SEBZE"
+    },
+    "H": {
+      "kurallar": [
+        {
+          "kelime": [
+            "drink",
+            "alternative",
+            "dessert",
+            "vegan",
+            "burger",
+            "lecithin",
+            "sausage"
+          ],
+          "hedef": "AT"
+        },
+        {
+          "kelime": [
+            "olive"
+          ],
+          "hedef": "YAG_DIGER"
+        },
+        {
+          "kelime": [
+            "bamboo"
+          ],
+          "hedef": "SEB_DIGER"
+        },
+        {
+          "kelime": [
+            "peanut"
+          ],
+          "hedef": "KY_YERFISTIGI"
+        },
+        {
+          "kelime": [
+            "nut",
+            "almond",
+            "hazelnut",
+            "walnut",
+            "pistachio",
+            "seed",
+            "sesame",
+            "tahini",
+            "chestnut",
+            "pine",
+            "cashew",
+            "linseed",
+            "pecan"
+          ],
+          "hedef": "KURUYEMIS"
+        }
+      ],
+      "varsayilan": "BAKLAGIL"
+    },
+    "K": {
+      "kurallar": [
+        {
+          "kelime": [
+            "chips",
+            "crisps",
+            "pancake",
+            "rösti",
+            "fries",
+            "sticks",
+            "croquette",
+            "dumpling",
+            "instant",
+            "powder"
+          ],
+          "hedef": "AT"
+        },
+        {
+          "kelime": [
+            "mushroom",
+            "morel",
+            "porcini",
+            "truffle",
+            "chanterelle",
+            "bolete",
+            "cep",
+            "oyster"
+          ],
+          "hedef": "SEB_DIGER"
+        },
+        {
+          "kelime": [
+            "starch",
+            "tapioca",
+            "arrowroot",
+            "flour"
+          ],
+          "hedef": "TAH_UN"
+        }
+      ],
+      "varsayilan": "SEB_NISASTALI"
+    },
+    "M": {
+      "varsayilan": "SUT"
+    },
+    "N": {
+      "varsayilan": "ICECEK"
+    },
+    "P": {
+      "varsayilan": "AT",
+      "not": "Alkollü içecekler"
+    },
+    "Q": {
+      "varsayilan": "YAG"
+    },
+    "R": {
+      "varsayilan": "BAH_BAHARAT"
+    },
+    "S": {
+      "varsayilan": "SEKER"
+    },
+    "T": {
+      "varsayilan": "ET_BALIK"
+    },
+    "U": {
+      "kurallar": [
+        {
+          "kelime": [
+            "liver",
+            "kidney",
+            "heart",
+            "tongue",
+            "brain",
+            "tripe",
+            "lung",
+            "giblet",
+            "spleen"
+          ],
+          "hedef": "ET_SAKATAT"
+        },
+        {
+          "kelime": [
+            "pork",
+            "boar"
+          ],
+          "hedef": "ET_DOMUZ"
+        }
+      ],
+      "varsayilan": "ET_KIRMIZI"
+    },
+    "V": {
+      "kurallar": [
+        {
+          "kelime": [
+            "snail",
+            "frog"
+          ],
+          "hedef": "AT"
+        },
+        {
+          "kelime": [
+            "liver",
+            "kidney",
+            "heart",
+            "tongue",
+            "brain",
+            "tripe",
+            "lung",
+            "giblet",
+            "spleen"
+          ],
+          "hedef": "ET_SAKATAT"
+        },
+        {
+          "kelime": [
+            "pork",
+            "boar"
+          ],
+          "hedef": "ET_DOMUZ"
+        },
+        {
+          "kelime": [
+            "chicken",
+            "turkey",
+            "goose",
+            "duck",
+            "quail",
+            "poultry",
+            "partridge",
+            "pheasant",
+            "pigeon",
+            "guinea"
+          ],
+          "hedef": "ET_KUMES"
+        }
+      ],
+      "varsayilan": "ET_KIRMIZI"
+    },
+    "W": {
+      "varsayilan": "AT",
+      "not": "Sosis ve şarküteri (Alman)"
+    },
+    "X": {
+      "varsayilan": "AT",
+      "not": "Hazır yemekler; ileride tarif karşılaştırması için ayrı kullanılabilir"
+    },
+    "Y": {
+      "varsayilan": "AT",
+      "not": "Hazır yemekler; ileride tarif karşılaştırması için ayrı kullanılabilir"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "_aciklama": "Adım B eşleştirmeden önce ham malzeme adlarına uygulanacak OCR ve yazım düzeltme tablosu. Eşleştirme onayı yine Claude'dadır.",
+  "tam_esleme": {
+    "pathcan": "patlıcan",
+    "kiyrna": "kıyma",
+    "dometes": "domates",
+    "prasa": "pırasa",
+    "sarmısak": "sarımsak",
+    "maydonoz": "maydanoz",
+    "toz şeer": "toz şeker",
+    "sogan": "soğan",
+    "kuru sogan": "kuru soğan",
+    "havuc": "havuç",
+    "pirinc": "pirinç",
+    "salca": "salça",
+    "domates salca": "domates salçası",
+    "domates salcasi": "domates salçası",
+    "ekmek ici": "ekmek içi"
+  },
+  "parca_duzeltme": {
+    "dometes": "domates",
+    "pathcan": "patlıcan",
+    "kiyrna": "kıyma",
+    "maydonoz": "maydanoz",
+    "sarmısak": "sarımsak",
+    "şeer": "şeker",
+    "sal§a": "salça",
+    "sođan": "soğan"
+  }
+}

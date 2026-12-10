@@ -1,0 +1,56 @@
+/*
+ * Geçici nötr görsel kimlik tokenları.
+ * Kaynak: docs/TASARIM_KURALLARI.md ("Kimlik: henüz karar verilmedi").
+ * Kimlik kararı gelince yalnızca bu dosya güncellenir; bileşenlerde sabit renk/yazı tipi kullanılmaz.
+ */
+
+:root {
+  /* Yüzey ve yazı */
+  --zemin: #FFFFFF;
+  --zemin-ikincil: #F2F2F2;
+  --yazi: #151515;
+  --yazi-ikincil: #5E5E5E;
+  --cizgi: #E3E3E3;
+  --uyari: #C62828;
+
+  /* Grup renkleri (bilgi taşır; yalnızca grup işareti, tabak dilimi ve değişim tablosunda) */
+  --grup-tahil: #C9A46A;
+  --grup-baklagil: #B0782E;
+  --grup-et: #B5553A;
+  --grup-sut: #7FA3C2;
+  --grup-sebze: #6E8B3D;
+  --grup-meyve: #C46B7E;
+  --grup-yag: #D8B23A;
+  --grup-kuruyemis: #8A6A4F;
+  --grup-seker: #B9A3C9;
+  --grup-icecek: #8FAFA8;
+  --grup-baharat: #9C8F7A;
+
+  /* Yazı tipi (tek değişkenden değiştirilebilir) */
+  --yazi-tipi: system-ui, sans-serif;
+
+  /* Tipografi ölçeği */
+  --boyut-xs: 0.75rem;    /* 12px */
+  --boyut-sm: 0.875rem;   /* 14px */
+  --boyut-md: 1rem;       /* 16px */
+  --boyut-lg: 1.25rem;    /* 20px */
+  --boyut-xl: 1.75rem;    /* 28px */
+  --boyut-2xl: 2.25rem;   /* 36px */
+
+  /* Aralıklar */
+  --bosluk-1: 4px;
+  --bosluk-2: 8px;
+  --bosluk-3: 12px;
+  --bosluk-4: 16px;
+  --bosluk-5: 24px;
+  --bosluk-6: 32px;
+  --bosluk-7: 48px;
+
+  /* Köşe yarıçapları (en fazla 6px, kontrollerde 4px) */
+  --yaricap-kontrol: 4px;
+  --yaricap-kap: 6px;
+
+  /* Gölge (yalnızca açılır menü ve odak halkasında) */
+  --golge-acilir: 0 4px 12px rgba(21, 21, 21, 0.08);
+  --odak-halkasi: 0 0 0 2px var(--yazi);
+}

@@ -1,0 +1,37 @@
+# Ortam ve gizli anahtarlar
+.env
+.env.*
+!.env.example
+
+# Node / Vite
+node_modules/
+uygulama/node_modules/
+uygulama/dist/
+uygulama/.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Ham besin veritabanı paketleri (USDA / BLS — büyük dosyalar)
+veri/besin_veri/ham/*
+!veri/besin_veri/ham/.gitkeep
+
+# Ham şartname PDF'leri ve ham tarif kaynakları (çıkarılan CSV'ler repoda tutulur)
+veri/tarifler/sartnameler/*.pdf
+veri/tarifler/ham/*
+!veri/tarifler/ham/.gitkeep
+
+# Geçici önbellek ve sayfa görüntüleri
+veri/yemekler/cikti/_sayfa_goruntuleri/
+veri/yemekler/.malzeme_onbellek*.json
+veri/yemekler/.yemek_onbellek*.json
+*.log
+
+# İşletim sistemi / editör
+.DS_Store
+Thumbs.db
+_to_delete/
