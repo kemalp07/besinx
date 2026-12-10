@@ -1,0 +1,2411 @@
+{
+ "besinler": [
+  {
+   "anahtar": "tarhana_kuru",
+   "ad_tr": "Tarhana, kuru (yöresel; Maraş piyasa örnekleri ve İç Anadolu 7 il geleneksel örnekleri)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Tarık Yörükoğlu, Kenan Sinan Dayısoylu",
+      "yil": 2016,
+      "baslik": "Yöresel Maraş Tarhanasının Fonksiyonel ve Kimyasal Bazı Özellikleri",
+      "dergi": "Atatürk Üniversitesi Ziraat Fakültesi Dergisi",
+      "cilt_sayi_sayfa": "47(1):53-63",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/278068"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/ataunizfd/article/293470",
+     "ornek": "13 piyasa örneği, Kahramanmaraş il merkezinde tarhana satan 13 farklı işletmeden; örnekleme yılı belirtilmemiş; değerler 13 örneğin genel ortalaması",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 92.66,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Çizelge 1",
+       "okuma1": 92.66,
+       "okuma2": 92.66,
+       "not": "min 90.87, max 93.76"
+      },
+      {
+       "oge": "su_g",
+       "deger": 7.34,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tartışma metni",
+       "okuma1": 7.34,
+       "okuma2": 7.34,
+       "not": "rutubet min 6.3, max 9.13; metinden alındı"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 15.65,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Çizelge 3",
+       "okuma1": 15.65,
+       "okuma2": 15.65,
+       "not": "min 14.49, max 18.12; azot faktörü okunmadı"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 3.9,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Çizelge 2",
+       "okuma1": 3.9,
+       "okuma2": 3.9,
+       "not": "min 1.87, max 5.86"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 5.27,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Çizelge 4",
+       "okuma1": 5.27,
+       "okuma2": 5.27,
+       "not": "min 4.37, max 6.47"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 4.2,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Çizelge 5",
+       "okuma1": 4.2,
+       "okuma2": 4.2,
+       "not": "min 3.29, max 5.59"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 4.35,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Çizelge 8",
+       "okuma1": 4.35,
+       "okuma2": 4.35,
+       "not": "makalede 'selüloz'; diyet lifi DEĞİL; min 3.35, max 5.74"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 75.18,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Çizelge 9",
+       "okuma1": 75.18,
+       "okuma2": 75.18,
+       "not": "min 72.67, max 78.59"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 398.41,
+       "birim": "kcal/100 g",
+       "baz": "kuru madde (çıkarım; makalede tabloda baz yazmıyor, hesap kuru madde bazlı verilerden)",
+       "tablo": "Çizelge 10",
+       "okuma1": 398.41,
+       "okuma2": 398.41,
+       "not": "FAO FNP 77 Atwater katsayılarıyla hesaplanmış; max 410.33"
+      }
+     ],
+     "uyusmazlik": [
+      "Makalenin kendi içinde: enerji minimumu Çizelge 10'da 387.75, Özet/Sonuç'ta 387.95 (ortalama 398.41 etkilenmiyor). İki okuma arasında sayı uyuşmazlığı yok."
+     ],
+     "karbonhidrat_yontemi": "Makale 'formülasyon yolu ile hesaplanmıştır' diyor, formül vermiyor. Not: 15.65+3.90+5.27+75.18=100.00 (kuru madde), yani farktan hesaplanmış görünüyor ve selüloz (ham lif) karbonhidrata DAHİL görünüyor; bu benim çıkarımım, makalede açıkça yazmıyor.",
+     "not": "Bulgular bölümünde 'Analiz sonuçları kuru madde değerleri üzerinden hesaplanmıştır' ifadesi var; tablolarda tek tek baz etiketi yok. Mineral (Na hariç tuz) ölçülmemiş. Piyasa (işletme) örnekleri; katkısız/katkılı olduğu belirtilmemiş."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Ali Cingöz, Zeynep Erdoğan",
+      "yil": 2025,
+      "baslik": "Physicochemical, Functional, Sensory, and Rheological Properties of Traditional Tarhanas from the Central Anatolian Region",
+      "dergi": "Black Sea Journal of Agriculture",
+      "cilt_sayi_sayfa": "8(1):88-95",
+      "doi": "10.47115/bsagriculture.1589653",
+      "url": "https://dergipark.org.tr/tr/download/article-file/4386239"
+     },
+     "lisans": "CC BY-NC 4.0 (makale PDF başlığında: 'This work is licensed (CC BY-NC 4.0) under Creative Commons Attribution 4.0 International License'; DergiPark makale sayfasında lisans ibaresi yok)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/4386239 (PDF başlığı); kontrol edilen sayfa: https://dergipark.org.tr/tr/pub/bsagriculture/issue/88938/1589653",
+     "ornek": "7 geleneksel tarhana, her biri bir ilden (Ankara, Konya, Kayseri, Eskişehir, Nevşehir, Aksaray, Sivas), yerel üreticilerden satın alınmış; her il tek örnek (ölçüm ortalaması ± SS); makale örnekler arası genel ortalama VERMİYOR. Ev/ticari ayrımı yapılmamış.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 17.36,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 17.36,
+       "okuma2": 17.36,
+       "not": "",
+       "ornek_alt": "Ankara"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 5.36,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 5.36,
+       "okuma2": 5.36,
+       "not": "",
+       "ornek_alt": "Ankara"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.64,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 11.64,
+       "okuma2": 11.64,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Ankara"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.12,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.12,
+       "okuma2": 1.12,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Ankara"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 5.82,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 5.82,
+       "okuma2": 5.82,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Ankara"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 12.79,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 12.79,
+       "okuma2": 12.79,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Ankara"
+      },
+      {
+       "oge": "su_g",
+       "deger": 12.38,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 12.38,
+       "okuma2": 12.38,
+       "not": "",
+       "ornek_alt": "Konya"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 4.49,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 4.49,
+       "okuma2": 4.49,
+       "not": "",
+       "ornek_alt": "Konya"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.22,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 11.22,
+       "okuma2": 11.22,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Konya"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 0.81,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 0.81,
+       "okuma2": 0.81,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Konya"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 4.25,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 4.25,
+       "okuma2": 4.25,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Konya"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 15.58,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 15.58,
+       "okuma2": 15.58,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Konya"
+      },
+      {
+       "oge": "su_g",
+       "deger": 7.55,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 7.55,
+       "okuma2": 7.55,
+       "not": "",
+       "ornek_alt": "Kayseri"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 4.63,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 4.63,
+       "okuma2": 4.63,
+       "not": "",
+       "ornek_alt": "Kayseri"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.19,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 12.19,
+       "okuma2": 12.19,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Kayseri"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.65,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.65,
+       "okuma2": 1.65,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Kayseri"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 4.48,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 4.48,
+       "okuma2": 4.48,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Kayseri"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 15.6,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 15.6,
+       "okuma2": 15.6,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Kayseri"
+      },
+      {
+       "oge": "su_g",
+       "deger": 16.64,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 16.64,
+       "okuma2": 16.64,
+       "not": "",
+       "ornek_alt": "Eskişehir"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 7.4,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 7.4,
+       "okuma2": 7.4,
+       "not": "",
+       "ornek_alt": "Eskişehir"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 8.88,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 8.88,
+       "okuma2": 8.88,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Eskişehir"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.27,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.27,
+       "okuma2": 1.27,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Eskişehir"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 8.21,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 8.21,
+       "okuma2": 8.21,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Eskişehir"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 14.93,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 14.93,
+       "okuma2": 14.93,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Eskişehir"
+      },
+      {
+       "oge": "su_g",
+       "deger": 7.52,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 7.52,
+       "okuma2": 7.52,
+       "not": "",
+       "ornek_alt": "Nevşehir"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 5.17,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 5.17,
+       "okuma2": 5.17,
+       "not": "",
+       "ornek_alt": "Nevşehir"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.57,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 11.57,
+       "okuma2": 11.57,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Nevşehir"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 4.23,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 4.23,
+       "okuma2": 4.23,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Nevşehir"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 4.17,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 4.17,
+       "okuma2": 4.17,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Nevşehir"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 16.21,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 16.21,
+       "okuma2": 16.21,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Nevşehir"
+      },
+      {
+       "oge": "su_g",
+       "deger": 11.55,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 11.55,
+       "okuma2": 11.55,
+       "not": "",
+       "ornek_alt": "Aksaray"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 5.48,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 5.48,
+       "okuma2": 5.48,
+       "not": "",
+       "ornek_alt": "Aksaray"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 10.42,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 10.42,
+       "okuma2": 10.42,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Aksaray"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 0.91,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 0.91,
+       "okuma2": 0.91,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Aksaray"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 5.86,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 5.86,
+       "okuma2": 5.86,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Aksaray"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 9.66,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 9.66,
+       "okuma2": 9.66,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Aksaray"
+      },
+      {
+       "oge": "su_g",
+       "deger": 7.98,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 3",
+       "okuma1": 7.98,
+       "okuma2": 7.98,
+       "not": "",
+       "ornek_alt": "Sivas"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 3.66,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 3.66,
+       "okuma2": 3.66,
+       "not": "",
+       "ornek_alt": "Sivas"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.62,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 12.62,
+       "okuma2": 12.62,
+       "not": "mikro-Kjeldahl; azot faktörü makalede yok",
+       "ornek_alt": "Sivas"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.63,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 1.63,
+       "okuma2": 1.63,
+       "not": "Ankom yöntemi",
+       "ornek_alt": "Sivas"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 2.3,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 2.3,
+       "okuma2": 2.3,
+       "not": "AgNO3 titrasyonu",
+       "ornek_alt": "Sivas"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 15.36,
+       "birim": "mg ksiloz/100 g tarhana (makalede yazdığı gibi)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 3",
+       "okuma1": 15.36,
+       "okuma2": 15.36,
+       "not": "fenol-sülfürik asit, ksiloz standardı; mg/100 g düzeyi şeker için çok düşük, birim hatası olabilir; seker_g olarak KULLANMAYIN",
+       "ornek_alt": "Sivas"
+      }
+     ],
+     "uyusmazlik": [
+      "İki okuma arasında sayı uyuşmazlığı yok. Makalenin kendi içinde: Yöntemde 'on örnek' denmiş ama 7 il listelenip analiz edilmiş."
+     ],
+     "karbonhidrat_yontemi": "Karbonhidrat raporlanmamış.",
+     "not": "Değerlerin kuru madde mi yaş mı olduğu tabloda/metinde belirtilmemiş; nem aynı tabloda verildiği için yaş baz olması muhtemel ama doğrulanamadı. Mineral ölçülmemiş. Örnekler arası değişkenlik büyük (nem %7.5-17.4); ortalamayı ben hesaplamadım."
+    }
+   ]
+  },
+  {
+   "anahtar": "firik",
+   "ad_tr": "Firik (yeşil kavrulmuş buğday), Hatay yöresel",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Erdem Çarşanba, İsmail Akça, Mahir Timur",
+      "yil": 2017,
+      "baslik": "Hatay Bölgesinde Üretilen Firiğin Besinsel Değerlerinin İncelenmesi / Examination of Firik Produced in Hatay Region in Terms of Nutritional Aspect",
+      "dergi": "GIDA (The Journal of Food)",
+      "cilt_sayi_sayfa": "42(6):726-730",
+      "doi": "10.15237/gida.GD17064",
+      "url": "https://dergipark.org.tr/en/download/article-file/365521"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/gida/article/327974",
+     "ornek": "4 firik örneği, Hatay Altınözü köylerinden yerel üreticilerden; örnekleme yılı belirtilmemiş; değerler 4 örneğin ortalaması (Table 1 'Average' satırı)",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 10.58,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi) olmalı; makale tabloda baz belirtmiyor",
+       "tablo": "Table 1",
+       "okuma1": 10.58,
+       "okuma2": 10.58,
+       "not": "örnek aralığı 10.00-10.94"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.44,
+       "birim": "g/100 g (%)",
+       "baz": "belirsiz: yöntemde 'average values were calculated on dry basis' deniyor, tabloda baz etiketi yok",
+       "tablo": "Table 1",
+       "okuma1": 11.44,
+       "okuma2": 11.44,
+       "not": "örnek aralığı 8.91-13.42; metinde 'yaklaşık %13' deniyor, tablo değeri alındı; azot faktörü belirtilmemiş"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.86,
+       "birim": "g/100 g (%)",
+       "baz": "belirsiz (yöntemde 'dry basis')",
+       "tablo": "Table 1",
+       "okuma1": 1.86,
+       "okuma2": 1.86,
+       "not": "aralık 1.61-2.01"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.73,
+       "birim": "g/100 g (%)",
+       "baz": "belirsiz (yöntemde 'dry basis')",
+       "tablo": "Table 1",
+       "okuma1": 1.73,
+       "okuma2": 1.73,
+       "not": "aralık 1.56-1.90"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.27,
+       "birim": "g/100 g (%)",
+       "baz": "belirsiz (yöntemde 'dry basis')",
+       "tablo": "Table 1",
+       "okuma1": 0.27,
+       "okuma2": 0.27,
+       "not": "aralık 0.24-0.31"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 3.81,
+       "birim": "g/100 g (%)",
+       "baz": "belirsiz (yöntemde 'dry basis')",
+       "tablo": "Table 1",
+       "okuma1": 3.81,
+       "okuma2": 3.81,
+       "not": "makalede 'Raw Cellulose' (Table 2'de 'Crude Fibre'); diyet lifi DEĞİL"
+      },
+      {
+       "oge": "toplam_seker_makale",
+       "deger": 63.18,
+       "birim": "g/100 g (%)",
+       "baz": "belirsiz (yöntemde 'dry basis')",
+       "tablo": "Table 1",
+       "okuma1": 63.18,
+       "okuma2": 63.18,
+       "not": "makalede 'Total Sugars'; Table 2'de aynı değer 'Carbohydrate' sütununda. Serbest şeker olamayacak kadar yüksek; muhtemelen toplam karbonhidrat/hidroliz sonrası şeker. seker_g olarak KULLANMAYIN"
+      },
+      {
+       "oge": "C16_0_palmitik",
+       "deger": 22.5,
+       "birim": "% toplam YA",
+       "baz": "yağ asidi dağılımı",
+       "tablo": "Table 3",
+       "okuma1": 22.5,
+       "okuma2": 22.5,
+       "not": "ortalama"
+      },
+      {
+       "oge": "C18_0_stearik",
+       "deger": 2.14,
+       "birim": "% toplam YA",
+       "baz": "yağ asidi dağılımı",
+       "tablo": "Table 3",
+       "okuma1": 2.14,
+       "okuma2": 2.14,
+       "not": "ortalama"
+      },
+      {
+       "oge": "C18_1_oleik",
+       "deger": 26.35,
+       "birim": "% toplam YA",
+       "baz": "yağ asidi dağılımı",
+       "tablo": "Table 3",
+       "okuma1": 26.35,
+       "okuma2": 26.35,
+       "not": "ortalama"
+      },
+      {
+       "oge": "C18_2_linoleik",
+       "deger": 45.08,
+       "birim": "% toplam YA",
+       "baz": "yağ asidi dağılımı",
+       "tablo": "Table 3",
+       "okuma1": 45.08,
+       "okuma2": 45.08,
+       "not": "ortalama"
+      },
+      {
+       "oge": "C18_3_linolenik",
+       "deger": 2.99,
+       "birim": "% toplam YA",
+       "baz": "yağ asidi dağılımı",
+       "tablo": "Table 3",
+       "okuma1": 2.99,
+       "okuma2": 2.99,
+       "not": "ortalama"
+      }
+     ],
+     "uyusmazlik": [
+      "C15:0 (0.10) ve C20:1 (0.83) yalnız birinci okumada çıktı, ikinci okumada sorulmadı/teyit edilmedi; alınmadı.",
+      "Makale içi: metinde protein 'around 13%', tabloda ortalama 11.44.",
+      "Makalede SFA ~%25, doymamış ~%75 diye yaklaşık toplamlar metinde var; ayrı MUFA/PUFA verilmemiş; alınmadı."
+     ],
+     "karbonhidrat_yontemi": "Karbonhidrat ayrı ölçülmemiş; 'Total Sugars' 63.18 verilmiş (Table 2'de Carbohydrate olarak tekrarlanmış). Yöntemi okunamadı.",
+     "not": "Baz belirsiz: Yöntemde tüm analizlerin ortalamalarının kuru bazda hesaplandığı yazıyor; nem aynı tabloda olduğundan nem dışı ögeler kuru madde bazlı olabilir. Kullanmadan önce dikkat. Mineral ölçülmemiş. Daha iyi kaynak adayı: Pekkirişci B. (2022) yüksek lisans tezi, Necmettin Erbakan Üni., 10 piyasa firik örneği, mineraller dahil (https://hdl.handle.net/20.500.12452/8992) - PDF'e erişilemedi; ilgili makale Cereal Chemistry 100(4), 2023 kapalı erişim."
+    }
+   ]
+  },
+  {
+   "anahtar": "yufka",
+   "ad_tr": "Yufka (sacda pişmiş, kontrol formülasyon, beyaz un)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Nilgün Ertaş",
+      "yil": 2016,
+      "baslik": "The Effect of Microwave, Autoclave and Hot Air Oven Stabilized Wheat Bran Substitution on Nutritional and Sensorial Properties of Flat Breads",
+      "dergi": "Food and Health",
+      "cilt_sayi_sayfa": "2(4):147-158",
+      "doi": "10.3153/JFHS16016",
+      "url": "https://dergipark.org.tr/en/download/article-file/273314"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/jfhs/article/289839",
+     "ornek": "Laboratuvarda yapılmış kontrol yufka (kepeksiz, tam buğday unu içermeyen; 'Control yufka'); un %0.57 kül, %13.5 protein; tarif: un 100, tuz 1.5, vital gluten 1.4, SSL 0.5, su değişken; 1 mm, elektrikli sacda 280±5 °C 1 dk pişirme. Tek formülasyon, üçlü/çoklu analiz ortalaması ± SS.",
+     "degerler": [
+      {
+       "oge": "kul_g",
+       "deger": 1.62,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 4",
+       "okuma1": 1.62,
+       "okuma2": 1.62,
+       "not": "'Control yufka' satırı"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.85,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 4",
+       "okuma1": 11.85,
+       "okuma2": 11.85,
+       "not": "azot faktörü okunmadı"
+      },
+      {
+       "oge": "fitik_asit_mg",
+       "deger": 235.2,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 4",
+       "okuma1": 235.2,
+       "okuma2": 235.2,
+       "not": "ek bilgi"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 25.55,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 25.55,
+       "okuma2": 25.55,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 224.68,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 224.68,
+       "okuma2": 224.68,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 35.36,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 35.36,
+       "okuma2": 35.36,
+       "not": ""
+      },
+      {
+       "oge": "manganez_mg",
+       "deger": 0.83,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 0.83,
+       "okuma2": 0.83,
+       "not": "ek öge"
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 224.44,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 224.44,
+       "okuma2": 224.44,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 2.36,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 2.36,
+       "okuma2": 2.36,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 0.86,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 0.86,
+       "okuma2": 0.86,
+       "not": ""
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 611.98,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 611.98,
+       "okuma2": 611.98,
+       "not": "tarifte %1.5 tuz (un bazında)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Karbonhidrat raporlanmamış.",
+     "not": "Nem ve yağ raporlanmamış (yöntemde nem analizi geçiyor ama sonuç yok), bu yüzden kuru maddeden yaşa çevirmek için makale içinde nem yok. Tarifte vital gluten ve SSL katkısı var (tamamen geleneksel değil). Piyasa örneği değil. Tablo 4/5 dipnotu 'based on dry matter' (iki okumada aynı); üçüncü okumada Table 5 başlığı yalnız '(mg/100g)' olarak aktarıldı."
+    }
+   ]
+  },
+  {
+   "anahtar": "bazlama",
+   "ad_tr": "Bazlama (sacda pişmiş, kontrol formülasyon, beyaz un)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Nilgün Ertaş",
+      "yil": 2016,
+      "baslik": "The Effect of Microwave, Autoclave and Hot Air Oven Stabilized Wheat Bran Substitution on Nutritional and Sensorial Properties of Flat Breads",
+      "dergi": "Food and Health",
+      "cilt_sayi_sayfa": "2(4):147-158",
+      "doi": "10.3153/JFHS16016",
+      "url": "https://dergipark.org.tr/en/download/article-file/273314"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/jfhs/article/289839",
+     "ornek": "Laboratuvarda yapılmış kontrol bazlama ('Control bazlama', kepeksiz, tam buğday unu içermeyen); un %0.57 kül, %13.5 protein; tarif: un 100, tuz 1.5, vital gluten 1.4, SSL 0.5, pudra şekeri 1, maya 2.5, su değişken; 30 °C %85 bağıl nemde 1 sa fermantasyon, 17 cm çap 10 mm kalınlık, elektrikli sacda 8 dk (her yüz 4 dk).",
+     "degerler": [
+      {
+       "oge": "kul_g",
+       "deger": 1.68,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 4",
+       "okuma1": 1.68,
+       "okuma2": 1.68,
+       "not": "'Control bazlama' satırı"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.36,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 4",
+       "okuma1": 12.36,
+       "okuma2": 12.36,
+       "not": "azot faktörü okunmadı"
+      },
+      {
+       "oge": "fitik_asit_mg",
+       "deger": 58.8,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 4",
+       "okuma1": 58.8,
+       "okuma2": 58.8,
+       "not": "ek bilgi"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 24.52,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 24.52,
+       "okuma2": 24.52,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 231.3,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 231.3,
+       "okuma2": 231.3,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 32.92,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 32.92,
+       "okuma2": 32.92,
+       "not": ""
+      },
+      {
+       "oge": "manganez_mg",
+       "deger": 0.78,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 0.78,
+       "okuma2": 0.78,
+       "not": "ek öge"
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 200.45,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 200.45,
+       "okuma2": 200.45,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 2.32,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 2.32,
+       "okuma2": 2.32,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 0.79,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 0.79,
+       "okuma2": 0.79,
+       "not": ""
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 686.03,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 5",
+       "okuma1": 686.03,
+       "okuma2": 686.03,
+       "not": "tarifte %1.5 tuz (un bazında)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Karbonhidrat raporlanmamış.",
+     "not": "Nem ve yağ raporlanmamış. Tarifte vital gluten ve SSL katkısı var (tamamen geleneksel değil). Piyasa örneği değil. Fitik asit SS'si büyük (58.80 ± 24.82)."
+    }
+   ]
+  },
+  {
+   "anahtar": "lavas",
+   "ad_tr": "Lavaş (kontrol formülasyon, beyaz un)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Gökçen Yıldız, Nermin Bilgiçli",
+      "yil": 2012,
+      "baslik": "Effects of Whole Buckwheat Flour on Physical, Chemical, and Sensory Properties of Flat Bread, Lavaş",
+      "dergi": "Czech Journal of Food Sciences",
+      "cilt_sayi_sayfa": "30(6):534-540",
+      "doi": "10.17221/10/2012-CJFS",
+      "url": "https://www.agriculturejournals.cz/publicFiles/10_2012-CJFS.pdf"
+     },
+     "lisans": "CC BY-NC 4.0 (makale sayfası: 'This is an open access article distributed under the terms of the Attribution-NonCommercial 4.0 International (CC BY-NC 4.0.)'; ayrıca '© Czech Journal of Food Sciences, 2012')",
+     "lisans_kaynagi": "https://cjfs.agriculturejournals.cz/artkey/cjf-201206-0007_effects-of-whole-buckwheat-flour-on-physical-chemical-and-sensory-properties-of-flat-bread-lava.php",
+     "ornek": "Laboratuvarda yapılmış kontrol lavaş (Table 2 satır '0' = %0 karabuğday unu, katkısız); ticari beyaz un (%0.47 kül, %11.6 protein); tarif: 200 g un (%14 nem bazında), 3 g tuz, 2 g yaş maya, 0.5 g kabartma tozu, su farinografa göre; 1.5 sa fermantasyon, 3 mm/20 cm, 280±5 °C demir sacda 2 dk. Çift örnekte üçlü ölçüm ortalaması ± SS.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 23.6,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi) olmalı; tablo dipnotu tüm tabloya 'dry matter' diyor ama nem için anlamsız",
+       "tablo": "Table 2",
+       "okuma1": 23.6,
+       "okuma2": 23.6,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.31,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 1.31,
+       "okuma2": 1.31,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.61,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 11.61,
+       "okuma2": 11.61,
+       "not": "dipnot: buğday unu için N×5.70"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 0.53,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 0.53,
+       "okuma2": 0.53,
+       "not": "makalede 'crude fiber'; diyet lifi DEĞİL"
+      },
+      {
+       "oge": "fitik_asit_mg",
+       "deger": 192,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 192,
+       "okuma2": 192,
+       "not": "ek bilgi"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 25.4,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 25.4,
+       "okuma2": 25.4,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 0.93,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 0.93,
+       "okuma2": 0.93,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 152.5,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 152.5,
+       "okuma2": 152.5,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 35.9,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 35.9,
+       "okuma2": 35.9,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 126.2,
+       "birim": "mg/100 g",
+       "baz": "kuru madde",
+       "tablo": "Table 2",
+       "okuma1": 126.2,
+       "okuma2": 126.2,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Karbonhidrat raporlanmamış.",
+     "not": "Yağ, sodyum, çinko ölçülmemiş. Piyasa örneği değil, kontrol formülasyon. Tarifte kabartma tozu var."
+    }
+   ]
+  },
+  {
+   "anahtar": "simit",
+   "ad_tr": "Simit (kazan simidi, pekmezli, susamlı; kontrol formülasyon)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Sultan Acun, Hülya Gül, Fatma Dağlılar, Zeynep Yurt",
+      "yil": 2025,
+      "baslik": "Evaluation of Production and Quality of Boiled Simit Enriched with Wheat Germ, a By-product of Wheat Milling",
+      "dergi": "Şırnak Üniversitesi Fen Bilimleri Dergisi",
+      "cilt_sayi_sayfa": "9:39-59 (sayı 9; cilt numarası sayfada yok)",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/5256894"
+     },
+     "lisans": "CC BY-NC-ND 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/sufbd/article/1787353",
+     "ornek": "Laboratuvarda yapılmış kontrol kazan simidi (HSWGF-0, %0 rüşeym unu); 1 kg özel amaçlı buğday unu, 600 mL su, 20 g tuz, 30 g yaş maya; üzüm pekmezi (600 mL pekmez + 300 mL su) banyosunda 30 sn, susamla kaplanmış; 110 g hamur, 270 °C 8 dk taş tabanlı fırın. Tek formülasyon, ortalama ± SS.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 28.43,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi) muhtemel; makale baz belirtmiyor",
+       "tablo": "Table 2",
+       "okuma1": 28.43,
+       "okuma2": 28.43,
+       "not": "DİKKAT: metin (3.2) aynı 28.43'ü 'en düşük kuru madde' olarak anıyor; tablo başlığı 'Moisture (%)'"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.19,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 2",
+       "okuma1": 1.19,
+       "okuma2": 1.19,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 8.86,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 2",
+       "okuma1": 8.86,
+       "okuma2": 8.86,
+       "not": "azot faktörü belirtilmemiş"
+      },
+      {
+       "oge": "lif_g",
+       "deger": 6.2,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 2",
+       "okuma1": 6.2,
+       "okuma2": 6.2,
+       "not": "Total Dietary Fiber; çözünür/çözünmez ayrımı yok"
+      }
+     ],
+     "uyusmazlik": [
+      "İki okuma arasında sayı uyuşmazlığı yok. Makale içi çelişki: 28.43 tabloda nem, metinde kuru madde olarak geçiyor."
+     ],
+     "karbonhidrat_yontemi": "Karbonhidrat raporlanmamış.",
+     "not": "Yağ, tuz, mineral ölçülmemiş. Piyasa örneği değil; kontrol formülasyon. Piyasa simidi bileşimi veren hakemli makale bulunamadı."
+    }
+   ]
+  },
+  {
+   "anahtar": "eriste_ev",
+   "ad_tr": "Erişte, yumurtalı, kuru (piyasa örnekleri; ev yapımı değil)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kemal Kemahlıoğlu, Kemal Demirağ",
+      "yil": 2018,
+      "baslik": "İzmir'de Tüketime Sunulan Çeşitli Firmalara Ait Erişte ve Noodle Ürünlerinin Bazı Kimyasal ve Fiziksel Kalite Nitelikleri",
+      "dergi": "Akademik Gıda",
+      "cilt_sayi_sayfa": "16(1):60-66",
+      "doi": "10.24323/akademik-gida.415890",
+      "url": "https://dergipark.org.tr/en/download/article-file/458758"
+     },
+     "lisans": "CC BY-NC 4.0 (dergi düzeyinde; telif Sidas Medya'da kalır). Makale sayfasında lisans ibaresi yok.",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/akademik-gida/policy (makale sayfası kontrol edildi: https://dergipark.org.tr/en/pub/akademik-gida/issue/36746/415890)",
+     "ornek": "12 piyasa erişte örneği (8 firma), İzmir hipermarketlerinden farklı zamanlarda; yalnız yumurtalı olarak işaretlenen 9, 10, 11 numaralı örnekler alındı (tek tek; makale ortalama vermiyor). Değerler ortalama ± standart hata.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 10.78,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 1",
+       "okuma1": 10.78,
+       "okuma2": 10.78,
+       "not": "",
+       "ornek_alt": "Örnek 9 (yumurtalı)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.6,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 1",
+       "okuma1": 0.6,
+       "okuma2": 0.6,
+       "not": "dipnot ***: kuru madde üzerinden",
+       "ornek_alt": "Örnek 9 (yumurtalı)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 11.69,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 1",
+       "okuma1": 11.69,
+       "okuma2": 11.69,
+       "not": "dipnot ***: kuru madde üzerinden; TS 1620, faktör belirtilmemiş",
+       "ornek_alt": "Örnek 9 (yumurtalı)"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.14,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş (tabloda kuru madde işareti yok)",
+       "tablo": "Table 1",
+       "okuma1": 1.14,
+       "okuma2": 1.14,
+       "not": "",
+       "ornek_alt": "Örnek 9 (yumurtalı)"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.06,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 1",
+       "okuma1": 0.06,
+       "okuma2": 0.06,
+       "not": "",
+       "ornek_alt": "Örnek 9 (yumurtalı)"
+      },
+      {
+       "oge": "su_g",
+       "deger": 10.36,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 1",
+       "okuma1": 10.36,
+       "okuma2": 10.36,
+       "not": "",
+       "ornek_alt": "Örnek 10 (yumurtalı)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.66,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 1",
+       "okuma1": 0.66,
+       "okuma2": 0.66,
+       "not": "dipnot ***: kuru madde üzerinden",
+       "ornek_alt": "Örnek 10 (yumurtalı)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.67,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 1",
+       "okuma1": 12.67,
+       "okuma2": 12.67,
+       "not": "dipnot ***: kuru madde üzerinden; TS 1620, faktör belirtilmemiş",
+       "ornek_alt": "Örnek 10 (yumurtalı)"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.97,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş (tabloda kuru madde işareti yok)",
+       "tablo": "Table 1",
+       "okuma1": 1.97,
+       "okuma2": 1.97,
+       "not": "",
+       "ornek_alt": "Örnek 10 (yumurtalı)"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.14,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 1",
+       "okuma1": 0.14,
+       "okuma2": 0.14,
+       "not": "",
+       "ornek_alt": "Örnek 10 (yumurtalı)"
+      },
+      {
+       "oge": "su_g",
+       "deger": 12.96,
+       "birim": "g/100 g (%)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Table 1",
+       "okuma1": 12.96,
+       "okuma2": 12.96,
+       "not": "",
+       "ornek_alt": "Örnek 11 (yumurtalı)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.3,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 1",
+       "okuma1": 1.3,
+       "okuma2": 1.3,
+       "not": "dipnot ***: kuru madde üzerinden",
+       "ornek_alt": "Örnek 11 (yumurtalı)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.52,
+       "birim": "g/100 g (%)",
+       "baz": "kuru madde",
+       "tablo": "Table 1",
+       "okuma1": 12.52,
+       "okuma2": 12.52,
+       "not": "dipnot ***: kuru madde üzerinden; TS 1620, faktör belirtilmemiş",
+       "ornek_alt": "Örnek 11 (yumurtalı)"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 1.52,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş (tabloda kuru madde işareti yok)",
+       "tablo": "Table 1",
+       "okuma1": 1.52,
+       "okuma2": 1.52,
+       "not": "",
+       "ornek_alt": "Örnek 11 (yumurtalı)"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.61,
+       "birim": "g/100 g (%)",
+       "baz": "belirtilmemiş",
+       "tablo": "Table 1",
+       "okuma1": 0.61,
+       "okuma2": 0.61,
+       "not": "",
+       "ornek_alt": "Örnek 11 (yumurtalı)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Karbonhidrat raporlanmamış.",
+     "not": "Ticari/paketli yumurtalı erişte; 'ev eriştesi' değil. Ev yapımı erişte bileşimi veren hakemli kaynak bulunamadı. Mineral ölçülmemiş. Yumurta oranı belirtilmemiş."
+    }
+   ]
+  },
+  {
+   "anahtar": "boza",
+   "ad_tr": "Boza (ticari; darı ve mısır/mısır-buğday)",
+   "durum": "hazir_icecek",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Mehlika Borcaklı, Tarık Öztürk, Erdem Yeşilada",
+      "yil": 2018,
+      "baslik": "Cereal source and microbial consortia of the starter culture influence the chemical composition and physicochemical characteristics of boza",
+      "dergi": "Turkish Journal of Agriculture and Forestry",
+      "cilt_sayi_sayfa": "42(6):412-422",
+      "doi": "10.3906/tar-1802-3",
+      "url": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=1196&context=agriculture"
+     },
+     "lisans": "CC BY 4.0 (PDF'te: 'This work is licensed under a Creative Commons Attribution 4.0 International License'; © TÜBİTAK). Makale sayfasında lisans metni görünmedi.",
+     "lisans_kaynagi": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=1196&context=agriculture (PDF); sayfa: https://journals.tubitak.gov.tr/agriculture/vol42/iss6/4/",
+     "ornek": "Türkiye'nin farklı bölgelerindeki 3 ticari boza üreticisinden endüstriyel boza (geleneksel yöntem); burada 2 tanesi: Mi (%100 darı) ve MaW (%70 mısır + %30 buğday). Örnekleme 0 sa (fermantasyon öncesi), 16 sa (fermantasyon sonu), 1 ve 2 hafta (12 °C depolama). Tek üretim partisi; tekrar sayısı okunmadı.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 83.4,
+       "birim": "g/100 mL boza (makalede 'Moisture (boza 100 mL)')",
+       "baz": "sıvı boza, olduğu gibi",
+       "tablo": "Table 2",
+       "okuma1": 83.4,
+       "okuma2": 83.4,
+       "not": "yalnız 0 sa (fermantasyon ÖNCESİ) sütununda verilmiş; bitmiş ürün nemi değil",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 364.78,
+       "birim": "kcal/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 364.78,
+       "okuma2": 364.78,
+       "not": "2 hafta depolama sonrası; DİKKAT: üç örnekte de aynı değer (364.78) basılmış, şüpheli",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 79.15,
+       "birim": "g/100 g (birim tabloda yok)",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 79.15,
+       "okuma2": 79.15,
+       "not": "2 hafta depolama sonrası",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "kalinti_nem_liyofilize_g",
+       "deger": 5.42,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 5.42,
+       "okuma2": 5.42,
+       "not": "liyofilize tozun kalıntı nemi; 2 hafta",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.38,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.38,
+       "okuma2": 0.38,
+       "not": "2 hafta depolama sonrası",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 3.5,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 3.5,
+       "okuma2": 3.5,
+       "not": "N×6.25; 2 hafta depolama sonrası",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 0.56,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.56,
+       "okuma2": 0.56,
+       "not": "2 hafta depolama sonrası",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 53.03,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 53.03,
+       "okuma2": 53.03,
+       "not": "toplam şeker; 16 sa (fermantasyon sonu, taze boza)",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 50.82,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 50.82,
+       "okuma2": 50.82,
+       "not": "16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "fruktoz_g",
+       "deger": 2.31,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 2.31,
+       "okuma2": 2.31,
+       "not": "16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "glukoz_g",
+       "deger": 0.93,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.93,
+       "okuma2": 0.93,
+       "not": "16 sa; maltoz 16 sa'te ND (saptanmadı)",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "lif_g",
+       "deger": 3.94,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 3.94,
+       "okuma2": 3.94,
+       "not": "diyet lifi; 16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 0.36,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.36,
+       "okuma2": 0.36,
+       "not": "raw cellulose; 16 sa; diyet lifi DEĞİL",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "tiamin",
+       "deger": 19.5,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 19.5,
+       "okuma2": 19.5,
+       "not": "16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "riboflavin",
+       "deger": 37,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 37,
+       "okuma2": 37,
+       "not": "16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "vit_b6",
+       "deger": 44.5,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 44.5,
+       "okuma2": 44.5,
+       "not": "16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "vit_b12_ug",
+       "deger": 0.066,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.066,
+       "okuma2": 0.066,
+       "not": "16 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "vit_k2_menakinon_ug",
+       "deger": 1.63,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 1.63,
+       "okuma2": 1.63,
+       "not": "16 sa; yalnız K2",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "kalsiyum",
+       "deger": 198,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu (mineral bazı yöntemde ayrıca belirtilmemiş)",
+       "tablo": "Table 2",
+       "okuma1": 198,
+       "okuma2": 198,
+       "not": "yalnız 0 sa (fermantasyon öncesi) ölçülmüş",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "sodyum",
+       "deger": 144,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 144,
+       "okuma2": 144,
+       "not": "0 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "potasyum",
+       "deger": 870,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 870,
+       "okuma2": 870,
+       "not": "0 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "magnezyum",
+       "deger": 176,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 176,
+       "okuma2": 176,
+       "not": "0 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "manganez",
+       "deger": 2.86,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 2.86,
+       "okuma2": 2.86,
+       "not": "0 sa; ek öge",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "fosfor",
+       "deger": 1400,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 1400,
+       "okuma2": 1400,
+       "not": "0 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "demir",
+       "deger": 1.341,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 1.341,
+       "okuma2": 1.341,
+       "not": "0 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "cinko",
+       "deger": 14.2,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 14.2,
+       "okuma2": 14.2,
+       "not": "0 sa",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "selenyum",
+       "deger": 0.018,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.018,
+       "okuma2": 0.018,
+       "not": "0 sa; ek öge",
+       "ornek_alt": "Mi (%100 darı)"
+      },
+      {
+       "oge": "su_g",
+       "deger": 79.98,
+       "birim": "g/100 mL boza (makalede 'Moisture (boza 100 mL)')",
+       "baz": "sıvı boza, olduğu gibi",
+       "tablo": "Table 2",
+       "okuma1": 79.98,
+       "okuma2": 79.98,
+       "not": "yalnız 0 sa (fermantasyon ÖNCESİ) sütununda verilmiş; bitmiş ürün nemi değil",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 364.78,
+       "birim": "kcal/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 364.78,
+       "okuma2": 364.78,
+       "not": "2 hafta depolama sonrası; DİKKAT: üç örnekte de aynı değer (364.78) basılmış, şüpheli",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 79.82,
+       "birim": "g/100 g (birim tabloda yok)",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 79.82,
+       "okuma2": 79.82,
+       "not": "2 hafta depolama sonrası",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "kalinti_nem_liyofilize_g",
+       "deger": 5.41,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 5.41,
+       "okuma2": 5.41,
+       "not": "liyofilize tozun kalıntı nemi; 2 hafta",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.53,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.53,
+       "okuma2": 0.53,
+       "not": "2 hafta depolama sonrası",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 2.31,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 2.31,
+       "okuma2": 2.31,
+       "not": "N×6.25; 2 hafta depolama sonrası",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 0.86,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.86,
+       "okuma2": 0.86,
+       "not": "2 hafta depolama sonrası",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 64.02,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 64.02,
+       "okuma2": 64.02,
+       "not": "toplam şeker; 16 sa (fermantasyon sonu, taze boza)",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 64.07,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 64.07,
+       "okuma2": 64.07,
+       "not": "16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "fruktoz_g",
+       "deger": 2.36,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 2.36,
+       "okuma2": 2.36,
+       "not": "16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "glukoz_g",
+       "deger": 0.57,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.57,
+       "okuma2": 0.57,
+       "not": "16 sa; maltoz 16 sa'te ND (saptanmadı)",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "lif_g",
+       "deger": 5.32,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 5.32,
+       "okuma2": 5.32,
+       "not": "diyet lifi; 16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 0.58,
+       "birim": "g/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.58,
+       "okuma2": 0.58,
+       "not": "raw cellulose; 16 sa; diyet lifi DEĞİL",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "tiamin",
+       "deger": 20.5,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 20.5,
+       "okuma2": 20.5,
+       "not": "16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "riboflavin",
+       "deger": 47.5,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 47.5,
+       "okuma2": 47.5,
+       "not": "16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "vit_b6",
+       "deger": 66,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 66,
+       "okuma2": 66,
+       "not": "16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "vit_b12_ug",
+       "deger": 0.049,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 0.049,
+       "okuma2": 0.049,
+       "not": "16 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "vit_k2_menakinon_ug",
+       "deger": 2.05,
+       "birim": "µg/100 g",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 2.05,
+       "okuma2": 2.05,
+       "not": "16 sa; yalnız K2",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "kalsiyum",
+       "deger": 136,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu (mineral bazı yöntemde ayrıca belirtilmemiş)",
+       "tablo": "Table 2",
+       "okuma1": 136,
+       "okuma2": 136,
+       "not": "yalnız 0 sa (fermantasyon öncesi) ölçülmüş",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "sodyum",
+       "deger": 454,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 454,
+       "okuma2": 454,
+       "not": "0 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "potasyum",
+       "deger": 1090,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 1090,
+       "okuma2": 1090,
+       "not": "0 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "magnezyum",
+       "deger": 255,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 255,
+       "okuma2": 255,
+       "not": "0 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "manganez",
+       "deger": 3.75,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 3.75,
+       "okuma2": 3.75,
+       "not": "0 sa; ek öge",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "fosfor",
+       "deger": 1278,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 1278,
+       "okuma2": 1278,
+       "not": "0 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      },
+      {
+       "oge": "demir",
+       "deger": 1.864,
+       "birim": "mg/kg",
+       "baz": "liyofilize (dondurularak kurutulmuş) boza tozu",
+       "tablo": "Table 2",
+       "okuma1": 1.864,
+       "okuma2": 1.864,
+       "not": "0 sa",
+       "ornek_alt": "MaW (%70 mısır + %30 buğday)"
+      }
+     ],
+     "uyusmazlik": [
+      "Niasin değerleri (ör. Mi 16 sa 900, MaW 16 sa 800) tabloda 'mg/100 g' basılmış; boza için olanaksız yüksek, muhtemel birim hatası (µg?). İki okumada sayılar aynı ama değer güvenilmez olduğu için ALINMADI.",
+      "MaW Zn tabloda '13.' ve Se '0,017' olarak (tipografik bozuk) basılmış; ALINMADI.",
+      "Enerji değeri üç örnekte de aynı (0 sa 373.42, 2 hf 364.78); şüpheli, notla alındı."
+     ],
+     "karbonhidrat_yontemi": "Yöntem okunmadı; karbonhidrat birimi tabloda basılmamış.",
+     "not": "ÖNEMLİ BAZ: Yöntem: 'All analyses (except microbiological and moisture analyses) were conducted on freeze-dried samples.' Yani bileşim değerleri liyofilize boza tozu (kalıntı nem ~%5) bazında; sıvı bozaya çevirmek için sıvı nemi (g/100 mL, yalnız fermantasyon öncesi 0 sa) var ama bitmiş ürün nemi yok. Mineraller yalnız 0 sa (fermantasyon öncesi hamur). Proksimat yalnız 0 sa ve 2 hafta sütunlarında; burada 2 hafta alındı. Şekerler/lif/vitaminler için 16 sa (taze boza) alındı. Karışık zaman noktaları; dikkatli kullanın."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Songül Atabay, Yağmur Erim Köse",
+      "yil": 2024,
+      "baslik": "Farklı Tahıl Çeşitlerinden Endüstriyel Olarak Üretilmiş Bozaların Antioksidan Aktivite Değerleri ve Besin Element İçeriklerinin Belirlenmesi",
+      "dergi": "Yüzüncü Yıl Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+      "cilt_sayi_sayfa": "29(1):200-211",
+      "doi": "10.53433/yyufbed.1244695",
+      "url": "https://dergipark.org.tr/en/download/article-file/2926623"
+     },
+     "lisans": "belirtilmemiş (makale sayfasında ve PDF'te lisans ibaresi bulunamadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/yyufbed/article/1244695",
+     "ornek": "8 ticari endüstriyel boza, 8 farklı firmadan (satın alma yeri belirtilmemiş); burada II (mısır) ve III (darı) alındı, her biri tek firma örneği (ölçüm ort. ± değer). Diğerleri karışım: IV buğday+mısır, V buğday+darı, VI mısır+darı, VII üçlü, VIII çimlendirilmiş tahıl.",
+     "degerler": [
+      {
+       "oge": "kalsiyum",
+       "deger": 188.5,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 188.5,
+       "okuma2": 188.5,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "potasyum",
+       "deger": 180.25,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 180.25,
+       "okuma2": 180.25,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "magnezyum",
+       "deger": 160.25,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 160.25,
+       "okuma2": 160.25,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "sodyum",
+       "deger": 250.0,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 250.0,
+       "okuma2": 250.0,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "fosfor",
+       "deger": 235.0,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 235.0,
+       "okuma2": 235.0,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "demir",
+       "deger": 5.25,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 4",
+       "okuma1": 5.25,
+       "okuma2": 5.25,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "manganez",
+       "deger": 0.63,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 4",
+       "okuma1": 0.63,
+       "okuma2": 0.63,
+       "not": "ek öge",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "cinko",
+       "deger": 3.75,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 4",
+       "okuma1": 3.75,
+       "okuma2": 3.75,
+       "not": "",
+       "ornek_alt": "II (mısır bozası)"
+      },
+      {
+       "oge": "kalsiyum",
+       "deger": 191.25,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 191.25,
+       "okuma2": 191.25,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "potasyum",
+       "deger": 200.0,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 200.0,
+       "okuma2": 200.0,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "magnezyum",
+       "deger": 165.0,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 165.0,
+       "okuma2": 165.0,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "sodyum",
+       "deger": 275.0,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 275.0,
+       "okuma2": 275.0,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "fosfor",
+       "deger": 242.5,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 3",
+       "okuma1": 242.5,
+       "okuma2": 242.5,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "demir",
+       "deger": 3.25,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 4",
+       "okuma1": 3.25,
+       "okuma2": 3.25,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "manganez",
+       "deger": 0.7,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 4",
+       "okuma1": 0.7,
+       "okuma2": 0.7,
+       "not": "ek öge",
+       "ornek_alt": "III (darı bozası)"
+      },
+      {
+       "oge": "cinko",
+       "deger": 4.25,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/kuru bazı makalede yok; kuru yakma ile ICP-OES)",
+       "tablo": "Çizelge 4",
+       "okuma1": 4.25,
+       "okuma2": 4.25,
+       "not": "",
+       "ornek_alt": "III (darı bozası)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Raporlanmamış.",
+     "not": "Yalnız mineraller; nem/kuru madde makalede yok, bu yüzden baz belirlenemiyor (muhtemelen yaş ürün ama doğrulanamadı). Yazarların proksimat veren yüksek lisans tezi (Atabay 2023, YYÜ, tez no 773907) var ama PDF'e erişilemedi."
+    }
+   ]
+  },
+  {
+   "anahtar": "salgam_suyu",
+   "ad_tr": "Şalgam suyu (ticari, paketli)",
+   "durum": "hazir_icecek",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Bilal Ağırman",
+      "yil": 2024,
+      "baslik": "Bazı Ticari Şalgam Sularının Kalite Özelliklerinin Belirlenmesi",
+      "dergi": "Karadeniz Fen Bilimleri Dergisi (The Black Sea Journal of Sciences)",
+      "cilt_sayi_sayfa": "14(3):1524-1541",
+      "doi": "10.31466/kfbd.1487121",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3943365"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/kfbd/article/1487121",
+     "ornek": "5 ticari paketli şalgam suyu, farklı markalar, Adana marketlerinden iki farklı zamanda alınmış; Ş1-Ş5 her biri tek marka (iki tekrarlı analiz ort. ± değer); makale ortalama satırı vermiyor.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 2.39,
+       "birim": "% (makale: '% olarak')",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 2.39,
+       "okuma2": 2.39,
+       "not": "",
+       "ornek_alt": "Ş1"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.58,
+       "birim": "% (g/100 g)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.58,
+       "okuma2": 1.58,
+       "not": "",
+       "ornek_alt": "Ş1"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 1.78,
+       "birim": "%",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.78,
+       "okuma2": 1.78,
+       "not": "NaCl cinsinden",
+       "ornek_alt": "Ş1"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 2.34,
+       "birim": "% (makale: '% olarak')",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 2.34,
+       "okuma2": 2.34,
+       "not": "",
+       "ornek_alt": "Ş2"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.7,
+       "birim": "% (g/100 g)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.7,
+       "okuma2": 1.7,
+       "not": "",
+       "ornek_alt": "Ş2"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 1.84,
+       "birim": "%",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.84,
+       "okuma2": 1.84,
+       "not": "NaCl cinsinden",
+       "ornek_alt": "Ş2"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 2.71,
+       "birim": "% (makale: '% olarak')",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 2.71,
+       "okuma2": 2.71,
+       "not": "",
+       "ornek_alt": "Ş3"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.65,
+       "birim": "% (g/100 g)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.65,
+       "okuma2": 1.65,
+       "not": "",
+       "ornek_alt": "Ş3"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 2.19,
+       "birim": "%",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 2.19,
+       "okuma2": 2.19,
+       "not": "NaCl cinsinden",
+       "ornek_alt": "Ş3"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 2.29,
+       "birim": "% (makale: '% olarak')",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 2.29,
+       "okuma2": 2.29,
+       "not": "",
+       "ornek_alt": "Ş4"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.48,
+       "birim": "% (g/100 g)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.48,
+       "okuma2": 1.48,
+       "not": "",
+       "ornek_alt": "Ş4"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 1.78,
+       "birim": "%",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.78,
+       "okuma2": 1.78,
+       "not": "NaCl cinsinden",
+       "ornek_alt": "Ş4"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 1.59,
+       "birim": "% (makale: '% olarak')",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.59,
+       "okuma2": 1.59,
+       "not": "",
+       "ornek_alt": "Ş5"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.96,
+       "birim": "% (g/100 g)",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 0.96,
+       "okuma2": 0.96,
+       "not": "",
+       "ornek_alt": "Ş5"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 1.39,
+       "birim": "%",
+       "baz": "yaş (olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.39,
+       "okuma2": 1.39,
+       "not": "NaCl cinsinden",
+       "ornek_alt": "Ş5"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Raporlanmamış.",
+     "not": "Baz: sıvı ürün olduğu gibi (kuru madde ölçümü bunu gösteriyor). Mineral, protein, şeker yok. Mineral için aday: Yilmaz-Ersan L., Turan M.A. (2012) Int J Food Properties 15(4):903-911, DOI 10.1080/10942912.2010.506621 (Bursa piyasası, ICP-OES Na/K/Ca/Mg/P/Fe/Zn) - kapalı erişim, tam metin okunamadı, ALINMADI."
+    }
+   ]
+  }
+ ],
+ "bulunamayanlar": [
+  {
+   "anahtar": "dovme_bugday",
+   "aranan_yerler": "WebSearch (TR/EN): 'dövme buğday / aşurelik buğday kimyasal bileşim protein kül mineral', 'dövme wheat dehulled composition'; DergiPark, Ankara Üni. ve N. Erbakan Üni. açık arşiv tezleri (Arslan Ünal 2025 - kavuzlu buğday unları; Eymir 2024 - endüstriyel bulgur ara ürünleri) incelendi; dövme/aşurelik ürünün kendisi analiz edilmemiş. Yalnız market ürün sayfaları çıktı (kullanılmadı)."
+  },
+  {
+   "anahtar": "pide_turk",
+   "aranan_yerler": "WebSearch (TR/EN): 'Ramazan pidesi kimyasal bileşim', 'pide market samples composition'; bulunanlar: Pekmez 2019 TURJAF (Gaziantep pidesi ununu analiz ediyor, pide verisi Ticaret Borsası'ndan alıntı - kullanılmadı), Karaduman ve ark. 2024 EFSE (pide/lavaş/bazlama UNLARI, ürün değil), PAÜ tez PDF'leri açılamadı. Uygun hakemli pide ürün analizi bulunamadı."
+  }
+ ],
+ "genel_not": "TÜRKOMP ve TÜRKOMP alıntılı tablolar kullanılmadı. Her sayı iki ayrı WebFetch okumasıyla teyit edildi (bazlama/yufka Na ve Table 5 üç okuma). 'ornek_alt' alanı: makale tek tek örnek veriyor ve ortalama vermiyorsa hangi örnek olduğu. Ortalama ben hesaplamadım. Mineral birimleri makaledeki gibi (mg/kg ise çevrilmedi; o ögelerde oge adı '_mg' soneksiz yazıldı ki mg/100 g ile karışmasın)."
+}

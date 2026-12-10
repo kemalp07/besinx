@@ -1,0 +1,3046 @@
+{
+ "besinler": [
+  {
+   "anahtar": "uzum_pekmezi",
+   "ad_tr": "Üzüm pekmezi, sıvı (geleneksel)",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Türkben C, Suna S, İzli G, Uylaşer V, Demir C",
+      "yil": 2016,
+      "baslik": "Physical and Chemical Properties of Pekmez (Molasses) Produced with Different Grape Cultivars",
+      "dergi": "Tarım Bilimleri Dergisi / Journal of Agricultural Sciences",
+      "cilt_sayi_sayfa": "22(3):339-348",
+      "doi": "10.1501/Tarimbil_0000001392",
+      "url": "https://dergipark.org.tr/en/download/article-file/1569181"
+     },
+     "lisans": "CC BY",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+     "ornek": "14 üzüm çeşidinden (Bursa, Nevşehir, Giresun, Hatay, Manisa, Tokat, Amasya kökenli) geleneksel yöntemle (pekmez toprağı ile) üretilmiş 14 pekmez; üç tekerrür. Piyasa örneği değil. Aşağıdaki değerler metinde verilen 14 örnek ortalamasıdır.",
+     "degerler": [
+      {
+       "oge": "potasyum_mg",
+       "deger": 4449.86,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Tablo 4 ortalaması)",
+       "okuma1": 4449.86,
+       "okuma2": 4449.86,
+       "not": "Aralık tabloda 3370.58-5109.56"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 1275.52,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Tablo 4 ortalaması)",
+       "okuma1": 1275.52,
+       "okuma2": 1275.52,
+       "not": "Aralık 163.12-4973.93; pekmez toprağı (CaCO3) kullanımı Ca'yı artırır"
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 369.96,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Tablo 4 ortalaması)",
+       "okuma1": 369.96,
+       "okuma2": 369.96,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 344.79,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Tablo 4 ortalaması)",
+       "okuma1": 344.79,
+       "okuma2": 344.79,
+       "not": ""
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 119.56,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Tablo 4 ortalaması)",
+       "okuma1": 119.56,
+       "okuma2": 119.56,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 46.91,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin",
+       "okuma1": 46.91,
+       "okuma2": 46.91,
+       "not": "Ortalama tek bir aykırı örnekten (Müşküle 403.67 mg/kg) şişmiş; diğer 13 örnek 2.27-42.51 mg/kg"
+      },
+      {
+       "oge": "fruktoz_g",
+       "deger": 28.42,
+       "birim": "g/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Şekil 1)",
+       "okuma1": 28.42,
+       "okuma2": 28.42,
+       "not": "Aralık 22.34-34.69"
+      },
+      {
+       "oge": "glikoz_g",
+       "deger": 31.67,
+       "birim": "g/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin (Şekil 1)",
+       "okuma1": 31.67,
+       "okuma2": 31.67,
+       "not": "Aralık 27.57-41.11; sakkaroz ölçülmemiş, toplam şeker verilmemiş"
+      }
+     ],
+     "uyusmazlik": [
+      "Makale içi tutarsızlık: Müşküle fosforu metinde 597.87, Tablo 4'te 597.81 mg/kg (ortalamaya alınmadı, yalnız not)."
+     ],
+     "karbonhidrat_yontemi": "",
+     "not": "Nem/protein/kül ölçülmemiş; SÇKM %66.19-80.57 (Tablo 3, örnek bazında). Çeşit bazında mineral değerleri Tablo 4'te iki okumada da aynı çıktı; istenirse eklenebilir."
+    }
+   ]
+  },
+  {
+   "anahtar": "dut_pekmezi",
+   "ad_tr": "Dut pekmezi (geleneksel)",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karataş N, Şengül M",
+      "yil": 2018,
+      "baslik": "Dut Pekmezinin Bazı Kimyasal ve Fiziksel Özellikleri ile Antioksidan Aktivitesi Üzerine Depolamanın Etkisi",
+      "dergi": "Türk Tarım ve Doğa Bilimleri Dergisi",
+      "cilt_sayi_sayfa": "5(1):34-43",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/407853"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/turkjans/issue/34475/381429",
+     "ornek": "Erzurum Tortum köylerinden alınmış 15 taze geleneksel dut pekmezi; değerler depolama 0. ay ortalaması (Çizelge 4, n=30).",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 78.23,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Çizelge 4 (0. ay)",
+       "okuma1": 78.23,
+       "okuma2": 78.23,
+       "not": "Nem ayrıca verilmemiş"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.5,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Çizelge 4 (0. ay)",
+       "okuma1": 2.5,
+       "okuma2": 2.5,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.68,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Çizelge 4 (0. ay)",
+       "okuma1": 1.68,
+       "okuma2": 1.68,
+       "not": ""
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 40.59,
+       "birim": "g/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Çizelge 4 (0. ay)",
+       "okuma1": 40.59,
+       "okuma2": 40.59,
+       "not": ""
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 23.24,
+       "birim": "g/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Çizelge 4 (0. ay)",
+       "okuma1": 23.24,
+       "okuma2": 23.24,
+       "not": ""
+      },
+      {
+       "oge": "seker_g",
+       "deger": 63.84,
+       "birim": "g/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Çizelge 4 (0. ay)",
+       "okuma1": 63.84,
+       "okuma2": 63.84,
+       "not": "Makalenin 'toplam şeker' değeri"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Mineraller ölçülmemiş (yalnız kül). ± değerinin SS mi SH mı olduğu yazmıyor. Örnek bazında değerler Çizelge 3'te."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Salık MA, Arslaner A, Çakmakçı S",
+      "yil": 2021,
+      "baslik": "Erzincan Geleneksel Dut Pekmezinin Bazı Fiziksel, Kimyasal ve Antioksidan Özelliklerinin Belirlenmesi (Determination of Some Physical, Chemical and Antioxidant Properties of Erzincan Traditional Mulberry Pekmez)",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology (TURJAF)",
+      "cilt_sayi_sayfa": "9(1):181-190",
+      "doi": "10.24925/turjaf.v9i1.181-190.3802",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/3802/1959/31815"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/view/3802",
+     "ornek": "Erzincan Bayırbağ köyü, aynı bahçenin beyaz dutundan geleneksel yöntemle üretilmiş 10 pekmez (P1-P5 2018, P6-P10 2019), 4 paralel. Tabloda ortalama satırı yok; örnek bazında verildi.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 72.34,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 72.34,
+       "okuma2": 72.34,
+       "not": "P1 (2018)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.25,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.25,
+       "okuma2": 2.25,
+       "not": "P1 (2018)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 2.36,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.36,
+       "okuma2": 2.36,
+       "not": "P1 (2018)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 65.04,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 65.04,
+       "okuma2": 65.04,
+       "not": "P1 (2018); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 47.99,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 47.99,
+       "okuma2": 47.99,
+       "not": "P1 (2018)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 16.2,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 16.2,
+       "okuma2": 16.2,
+       "not": "P1 (2018)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 269.61,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 269.61,
+       "okuma2": 269.61,
+       "not": "P1 (2018); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 79.82,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 79.82,
+       "okuma2": 79.82,
+       "not": "P2 (2018)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.94,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.94,
+       "okuma2": 1.94,
+       "not": "P2 (2018)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.65,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.65,
+       "okuma2": 1.65,
+       "not": "P2 (2018)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 69.26,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 69.26,
+       "okuma2": 69.26,
+       "not": "P2 (2018); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 41.27,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 41.27,
+       "okuma2": 41.27,
+       "not": "P2 (2018)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 26.59,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 26.59,
+       "okuma2": 26.59,
+       "not": "P2 (2018)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 283.64,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 283.64,
+       "okuma2": 283.64,
+       "not": "P2 (2018); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 71.91,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 71.91,
+       "okuma2": 71.91,
+       "not": "P3 (2018)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.44,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.44,
+       "okuma2": 1.44,
+       "not": "P3 (2018)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.47,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.47,
+       "okuma2": 1.47,
+       "not": "P3 (2018)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 64.04,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 64.04,
+       "okuma2": 64.04,
+       "not": "P3 (2018); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 56.15,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 56.15,
+       "okuma2": 56.15,
+       "not": "P3 (2018)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 7.76,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 7.76,
+       "okuma2": 7.76,
+       "not": "P3 (2018)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 262.01,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 262.01,
+       "okuma2": 262.01,
+       "not": "P3 (2018); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 77.51,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 77.51,
+       "okuma2": 77.51,
+       "not": "P4 (2018)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.82,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.82,
+       "okuma2": 1.82,
+       "not": "P4 (2018)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.58,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.58,
+       "okuma2": 1.58,
+       "not": "P4 (2018)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 64.63,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 64.63,
+       "okuma2": 64.63,
+       "not": "P4 (2018); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 53.87,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 53.87,
+       "okuma2": 53.87,
+       "not": "P4 (2018)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 10.58,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 10.58,
+       "okuma2": 10.58,
+       "not": "P4 (2018)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 264.8,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 264.8,
+       "okuma2": 264.8,
+       "not": "P4 (2018); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 78.73,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 78.73,
+       "okuma2": 78.73,
+       "not": "P5 (2018)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.73,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.73,
+       "okuma2": 1.73,
+       "not": "P5 (2018)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.6,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.6,
+       "okuma2": 1.6,
+       "not": "P5 (2018)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 69.06,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 69.06,
+       "okuma2": 69.06,
+       "not": "P5 (2018); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 44.63,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 44.63,
+       "okuma2": 44.63,
+       "not": "P5 (2018)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 23.21,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 23.21,
+       "okuma2": 23.21,
+       "not": "P5 (2018)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 282.64,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 282.64,
+       "okuma2": 282.64,
+       "not": "P5 (2018); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 73.81,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 73.81,
+       "okuma2": 73.81,
+       "not": "P6 (2019)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.74,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.74,
+       "okuma2": 1.74,
+       "not": "P6 (2019)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.71,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 1.71,
+       "okuma2": 1.71,
+       "not": "P6 (2019)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 65.24,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 65.24,
+       "okuma2": 65.24,
+       "not": "P6 (2019); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 44.25,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 44.25,
+       "okuma2": 44.25,
+       "not": "P6 (2019)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 19.94,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 19.94,
+       "okuma2": 19.94,
+       "not": "P6 (2019)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 267.81,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 267.81,
+       "okuma2": 267.81,
+       "not": "P6 (2019); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 83.01,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 83.01,
+       "okuma2": 83.01,
+       "not": "P7 (2019)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 3.06,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 3.06,
+       "okuma2": 3.06,
+       "not": "P7 (2019)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 3.19,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 3.19,
+       "okuma2": 3.19,
+       "not": "P7 (2019)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 69.16,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 69.16,
+       "okuma2": 69.16,
+       "not": "P7 (2019); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 50.84,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 50.84,
+       "okuma2": 50.84,
+       "not": "P7 (2019)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 17.4,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 17.4,
+       "okuma2": 17.4,
+       "not": "P7 (2019)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 289.4,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 289.4,
+       "okuma2": 289.4,
+       "not": "P7 (2019); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 73.68,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 73.68,
+       "okuma2": 73.68,
+       "not": "P8 (2019)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.64,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.64,
+       "okuma2": 2.64,
+       "not": "P8 (2019)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 2.7,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.7,
+       "okuma2": 2.7,
+       "not": "P8 (2019)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 64.67,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 64.67,
+       "okuma2": 64.67,
+       "not": "P8 (2019); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 40.46,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 40.46,
+       "okuma2": 40.46,
+       "not": "P8 (2019)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 22.99,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 22.99,
+       "okuma2": 22.99,
+       "not": "P8 (2019)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 269.48,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 269.48,
+       "okuma2": 269.48,
+       "not": "P8 (2019); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 77.39,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 77.39,
+       "okuma2": 77.39,
+       "not": "P9 (2019)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 3.47,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 3.47,
+       "okuma2": 3.47,
+       "not": "P9 (2019)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 2.58,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.58,
+       "okuma2": 2.58,
+       "not": "P9 (2019)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 66.09,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 66.09,
+       "okuma2": 66.09,
+       "not": "P9 (2019); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 46.76,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 46.76,
+       "okuma2": 46.76,
+       "not": "P9 (2019)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 18.36,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 18.36,
+       "okuma2": 18.36,
+       "not": "P9 (2019)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 274.66,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 274.66,
+       "okuma2": 274.66,
+       "not": "P9 (2019); hesaplanmış (bkz. not)"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 84.07,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 84.07,
+       "okuma2": 84.07,
+       "not": "P10 (2019)"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.09,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.09,
+       "okuma2": 2.09,
+       "not": "P10 (2019)"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 2.24,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 1",
+       "okuma1": 2.24,
+       "okuma2": 2.24,
+       "not": "P10 (2019)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 71.4,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 71.4,
+       "okuma2": 71.4,
+       "not": "P10 (2019); toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 48.92,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 48.92,
+       "okuma2": 48.92,
+       "not": "P10 (2019)"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 21.35,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 21.35,
+       "okuma2": 21.35,
+       "not": "P10 (2019)"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 294.54,
+       "birim": "kcal/100 g",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 2",
+       "okuma1": 294.54,
+       "okuma2": 294.54,
+       "not": "P10 (2019); hesaplanmış (bkz. not)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Kalori yazarlarca 1169/2011 faktörleriyle (karbonhidrat x4 + protein x4, yağ %0 kabul) hesaplanmış; tablo dipnotu 'toplam şeker ve protein' diyor. Mineral ölçülmemiş. Tek bahçe kaynaklı."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Petek B",
+      "yil": 2025,
+      "baslik": "Nutritional profile of traditional Tortum Bağbaşı (Haho) mulberry pekmez (molasses)",
+      "dergi": "Toros University Journal of Food, Nutrition and Gastronomy",
+      "cilt_sayi_sayfa": "4(2):237-249",
+      "doi": "10.58625/jfng-3076",
+      "url": "https://dergipark.org.tr/en/download/article-file/5350492"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/jfng/article/1808214",
+     "ornek": "TEK örnek (Tortum Bağbaşı, Temmuz 2022 üretimi). Düşük temsil gücü; yazar da sınırlılık olarak belirtiyor.",
+     "degerler": [
+      {
+       "oge": "kul_g",
+       "deger": 2.02,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Metin/Table 1",
+       "okuma1": 2.02,
+       "okuma2": 2.02,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 166.9,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 3",
+       "okuma1": 166.9,
+       "okuma2": 166.9,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 199.5,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 3",
+       "okuma1": 199.5,
+       "okuma2": 199.5,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 2497.44,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 3",
+       "okuma1": 2497.44,
+       "okuma2": 2497.44,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 52.13,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 3",
+       "okuma1": 52.13,
+       "okuma2": 52.13,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 7.52,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 3",
+       "okuma1": 7.52,
+       "okuma2": 7.52,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 5.42,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (makalede açıkça yazmıyor; analiz pekmez örneğinin kendisinde yapılmış)",
+       "tablo": "Table 3",
+       "okuma1": 5.42,
+       "okuma2": 5.42,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Dut pekmezi için okunabilir tek mineral verisi; tek örnek olduğu için düşük güven. SÇKM %76.5. Na verilmemiş."
+    }
+   ]
+  },
+  {
+   "anahtar": "keciboynuzu_pekmezi",
+   "ad_tr": "Keçiboynuzu (harnup) pekmezi",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Yavuz Küçük A, Duraklı Velioğlu S",
+      "yil": 2022,
+      "baslik": "'Keçiboynuzu Özü' Adı Altında Satışa Sunulan Ürünün Bazı Kimyasal Özelliklerinin Belirlenmesi ve Keçiboynuzu Pekmezi ile Karşılaştırılması",
+      "dergi": "GIDA / The Journal of Food",
+      "cilt_sayi_sayfa": "47(5):889-903",
+      "doi": "10.15237/gida.GD22033",
+      "url": "https://dergipark.org.tr/en/download/article-file/2310683"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/gida/article/1088113",
+     "ornek": "Piyasadan alınmış 12 keçiboynuzu pekmezi (12 'keçiboynuzu özü' ayrıca; burada yalnız pekmez grubu). Ortalama ± SS.",
+     "degerler": [
+      {
+       "oge": "sckm_g",
+       "deger": 74.5,
+       "birim": "% (m/m)",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 1",
+       "okuma1": 74.5,
+       "okuma2": 74.5,
+       "not": "Suda çözünür kuru madde; aralık 69.0-79.4"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.9,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 1",
+       "okuma1": 2.9,
+       "okuma2": 2.9,
+       "not": "aralık 1.7-3.4"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.27,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 1",
+       "okuma1": 1.27,
+       "okuma2": 1.27,
+       "not": "aralık 0.17-1.81"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 20.45,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 2",
+       "okuma1": 20.45,
+       "okuma2": 20.45,
+       "not": "aralık 4.31-37.15; glikoz/fruktoz ölçülmemiş"
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 1246.11,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 1246.11,
+       "okuma2": 1246.11,
+       "not": "SS 556.02; aralık 180.20-2121.72 (çok değişken, yüksek)"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 818.92,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 818.92,
+       "okuma2": 818.92,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 10.2,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 10.2,
+       "okuma2": 10.2,
+       "not": "SS 21.57; aralık 2.20-78.54"
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 431.78,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 431.78,
+       "okuma2": 431.78,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 588.82,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 588.82,
+       "okuma2": 588.82,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 9616.34,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 9616.34,
+       "okuma2": 9616.34,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 3102.07,
+       "birim": "µg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 3102.07,
+       "okuma2": 3102.07,
+       "not": "Birim µg/kg (çevrilmedi)"
+      },
+      {
+       "oge": "bakir_mg",
+       "deger": 475.11,
+       "birim": "µg/kg",
+       "baz": "belirtilmemiş (yaklaşık 0.5 g pekmez örneği analiz edilmiş; büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Çizelge 4",
+       "okuma1": 475.11,
+       "okuma2": 475.11,
+       "not": "Birim µg/kg (çevrilmedi)"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Nem ayrıca ölçülmemiş."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Tetik N, Turhan İ, Karhan M, Öziyci HR",
+      "yil": 2010,
+      "baslik": "Keçiboynuzu Pekmezinin Karakteristiği ve 5-Hidroksimetilfurfural İçeriği (Characterization of, and 5-Hydroxymethylfurfural Concentration in Carob Pekmez)",
+      "dergi": "GIDA / The Journal of Food",
+      "cilt_sayi_sayfa": "35(6):417-422",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/78500"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/gida/issue/6894/92212",
+     "ornek": "Yerel marketlerden alınmış 4 ticari geleneksel keçiboynuzu pekmezi; ortalama ± SS (n=4). Alım yılı/yer belirtilmemiş.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 72.18,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 72.18,
+       "okuma2": 72.18,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.18,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.18,
+       "okuma2": 1.18,
+       "not": ""
+      },
+      {
+       "oge": "seker_g",
+       "deger": 62.8,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 62.8,
+       "okuma2": 62.8,
+       "not": "Toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 17.05,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 17.05,
+       "okuma2": 17.05,
+       "not": ""
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 45.0,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 45.0,
+       "okuma2": 45.0,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 1057.3,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1057.3,
+       "okuma2": 1057.3,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 77.8,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 77.8,
+       "okuma2": 77.8,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 55.6,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 55.6,
+       "okuma2": 55.6,
+       "not": "Tablo ve özet 55.6; metinde bir yerde 55.06 yazıyor (makale içi tutarsızlık)"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 314.9,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 314.9,
+       "okuma2": 314.9,
+       "not": ""
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 17.1,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 17.1,
+       "okuma2": 17.1,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 1.4,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 1.4,
+       "okuma2": 1.4,
+       "not": ""
+      },
+      {
+       "oge": "bakir_mg",
+       "deger": 0.5,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 0.5,
+       "okuma2": 0.5,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 0.4,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": "SS 0.31"
+      },
+      {
+       "oge": "mangan_mg",
+       "deger": 0.3,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (büyük olasılıkla ürün olduğu gibi)",
+       "tablo": "Tablo 1",
+       "okuma1": 0.3,
+       "okuma2": 0.3,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [
+      "Makale içi: Mg tablo 55.6 vs metin 55.06 mg/100 g (tablo değeri alındı)."
+     ],
+     "karbonhidrat_yontemi": "",
+     "not": "Kül verilmemiş. İki kaynak arasında Na farkı büyük (1246 mg/kg vs 17.1 mg/100 g = farklı örnekler)."
+    }
+   ]
+  },
+  {
+   "anahtar": "pestil",
+   "ad_tr": "Pestil, dut (Gümüşhane, sade)",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Yıldız O",
+      "yil": 2013,
+      "baslik": "Physicochemical and sensory properties of mulberry products: Gümüşhane pestil and köme",
+      "dergi": "Turkish Journal of Agriculture and Forestry",
+      "cilt_sayi_sayfa": "37(6):762-771",
+      "doi": "10.3906/tar-1301-41",
+      "url": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=1594&context=agriculture"
+     },
+     "lisans": "belirsiz: derginin telif sayfası 'tüm makaleler CC BY 4.0' diyor ama 1 Ocak 2026 öncesi telif devri modeli olduğunu da belirtiyor; 2013 makalesi için lisans doğrulanamadı",
+     "lisans_kaynagi": "https://journals.tubitak.gov.tr/agriculture/copyright-statement.html",
+     "ornek": "Gümüşhane'de Kral Pestil fabrikasında 2011 hasadı beyaz duttan (Morus alba) geleneksel yöntemle üretilmiş sade pestil; Tablo 2 '5 belirlemenin ortalaması'. Piyasa çok-örnek analizi değil.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 9.78,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 9.78,
+       "okuma2": 9.78,
+       "not": ""
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 0.52,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 0.52,
+       "okuma2": 0.52,
+       "not": "Ham lif (crude fiber); diyet lifi değil"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.34,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 4.34,
+       "okuma2": 4.34,
+       "not": ""
+      },
+      {
+       "oge": "yag_g",
+       "deger": 0.98,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 0.98,
+       "okuma2": 0.98,
+       "not": "Ham yağ"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.2,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 1.2,
+       "okuma2": 1.2,
+       "not": ""
+      },
+      {
+       "oge": "seker_g",
+       "deger": 62.54,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 62.54,
+       "okuma2": 62.54,
+       "not": "Toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 56.23,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 56.23,
+       "okuma2": 56.23,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Dut pestili. Fındıklı/cevizli pestil değerleri de tabloda var (alınmadı)."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Güler B, Baltacı C, Küçük M, İlyasoğlu H, Şahinöz T, Karpuz Ö, Yılmaz F, Kılınç K",
+      "yil": 2025,
+      "baslik": "Sensory and physicochemical characteristics of mulberry leathers enriched with sesame, almond, sunflower seeds, coconut, and peanut",
+      "dergi": "Turkish Journal of Analytical Chemistry",
+      "cilt_sayi_sayfa": "7(1):9-21",
+      "doi": "10.51435/turkjac.1594643",
+      "url": "https://dergipark.org.tr/en/download/article-file/4408914"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/turkjac/article/1594643",
+     "ornek": "Yazarlarca Gümüşhane'de yerel marketten alınan hammaddeyle üretilmiş katkısız (kontrol, ML) dut pestili; tek formülasyon. Katkılı (susam, badem vb.) örnekler alınmadı.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 15.49,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 15.49,
+       "okuma2": 15.49,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 6.75,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 6.75,
+       "okuma2": 6.75,
+       "not": ""
+      },
+      {
+       "oge": "yag_g",
+       "deger": 0.23,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 0.23,
+       "okuma2": 0.23,
+       "not": "Tablo başlığında birim 'g/100' yazıyor"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.44,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 0.44,
+       "okuma2": 0.44,
+       "not": ""
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 0.36,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 0.36,
+       "okuma2": 0.36,
+       "not": "Makalede 'selüloz'; diyet lifi değil"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 39.01,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 39.01,
+       "okuma2": 39.01,
+       "not": "Toplam şeker"
+      },
+      {
+       "oge": "glikoz_g",
+       "deger": 10.35,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 10.35,
+       "okuma2": 10.35,
+       "not": ""
+      },
+      {
+       "oge": "fruktoz_g",
+       "deger": 10.31,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 10.31,
+       "okuma2": 10.31,
+       "not": ""
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 18.65,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 18.65,
+       "okuma2": 18.65,
+       "not": ""
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 76.62,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 76.62,
+       "okuma2": 76.62,
+       "not": "Yöntem belirtilmemiş"
+      },
+      {
+       "oge": "enerji_kcal",
+       "deger": 336.67,
+       "birim": "kcal/100 g",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 2",
+       "okuma1": 336.67,
+       "okuma2": 336.67,
+       "not": ""
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 700.79,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 700.79,
+       "okuma2": 700.79,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 415.01,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 415.01,
+       "okuma2": 415.01,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 888.04,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 888.04,
+       "okuma2": 888.04,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 2127.72,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 2127.72,
+       "okuma2": 2127.72,
+       "not": ""
+      },
+      {
+       "oge": "mangan_mg",
+       "deger": 54.15,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 54.15,
+       "okuma2": 54.15,
+       "not": ""
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 195.84,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 195.84,
+       "okuma2": 195.84,
+       "not": "KUŞKULU: pestil için olağandışı yüksek; kullanmadan önce değerlendirin"
+      },
+      {
+       "oge": "bakir_mg",
+       "deger": 11.77,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 11.77,
+       "okuma2": 11.77,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 284.17,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 284.17,
+       "okuma2": 284.17,
+       "not": "KUŞKULU: olağandışı yüksek (~28 mg/100 g); kullanmadan önce değerlendirin"
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 250.78,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Table 6",
+       "okuma1": 250.78,
+       "okuma2": 250.78,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [
+      "Makale içi birim tutarsızlığı: özet mineralleri mg/100 g, Tablo 6 mg/kg veriyor (özetteki aralıklar katkılı örneklere ait). Tablo birimi alındı."
+     ],
+     "karbonhidrat_yontemi": "Makalede yöntem belirtilmemiş (nem+protein+yağ+kül+karbonhidrat toplamı ~99.5 olduğu için farktan hesaplanmış olabilir — bu benim çıkarımım, makalede yazmıyor; lif dahil mi bilinmiyor).",
+     "not": "Toplam şeker (39.01) ile karbonhidrat (76.62) arasındaki büyük fark ve Fe/Zn düzeyleri nedeniyle bu kaynak ikincil/düşük güven."
+    }
+   ]
+  },
+  {
+   "anahtar": "kome_cevizli_sucuk",
+   "ad_tr": "Köme / cevizli sucuk (Gümüşhane, dut herleli, cevizli)",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Yıldız O",
+      "yil": 2013,
+      "baslik": "Physicochemical and sensory properties of mulberry products: Gümüşhane pestil and köme",
+      "dergi": "Turkish Journal of Agriculture and Forestry",
+      "cilt_sayi_sayfa": "37(6):762-771",
+      "doi": "10.3906/tar-1301-41",
+      "url": "https://journals.tubitak.gov.tr/cgi/viewcontent.cgi?article=1594&context=agriculture"
+     },
+     "lisans": "belirsiz: derginin telif sayfası 'tüm makaleler CC BY 4.0' diyor ama 1 Ocak 2026 öncesi telif devri modeli olduğunu da belirtiyor; 2013 makalesi için lisans doğrulanamadı",
+     "lisans_kaynagi": "https://journals.tubitak.gov.tr/agriculture/copyright-statement.html",
+     "ornek": "Gümüşhane Kral Pestil fabrikasında 2011 hasadı beyaz dut herlesi ve ceviz içiyle üretilmiş köme; 3 tekrar üretim, Tablo 2 '5 belirlemenin ortalaması'.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 20.06,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 20.06,
+       "okuma2": 20.06,
+       "not": ""
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 1.42,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 1.42,
+       "okuma2": 1.42,
+       "not": "Ham lif; diyet lifi değil"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.74,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 5.74,
+       "okuma2": 5.74,
+       "not": ""
+      },
+      {
+       "oge": "yag_g",
+       "deger": 13.24,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 13.24,
+       "okuma2": 13.24,
+       "not": "Ham yağ"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.66,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 0.66,
+       "okuma2": 0.66,
+       "not": ""
+      },
+      {
+       "oge": "seker_g",
+       "deger": 41.04,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 41.04,
+       "okuma2": 41.04,
+       "not": "Toplam şeker"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 37.52,
+       "birim": "%",
+       "baz": "belirtilmemiş (yaş/ürün bazı açıkça yazmıyor; nem aynı tabloda verildiği için ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 37.52,
+       "okuma2": 37.52,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Cevizli köme (dut herlesi). Mineral verisi yok. Tek üretici."
+    }
+   ]
+  },
+  {
+   "anahtar": "lokum",
+   "ad_tr": "Lokum, sade",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Urun Bayraktaroğlu G, Kasım S, Ergün K, İçier F",
+      "yil": 2012,
+      "baslik": "Farklı Lokum Çeşitlerinin Depolama Süresince Fiziksel, Kimyasal, Dokusal ve Duyusal Özelliklerindeki Değişimler",
+      "dergi": "Akademik Gıda",
+      "cilt_sayi_sayfa": "10(2):31-39",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/1189238"
+     },
+     "lisans": "belirtilmemiş (Ege Üniv. açık arşiv kaydı yalnız 'openAccess' diyor; DergiPark makale sayfası bulunamadı)",
+     "lisans_kaynagi": "https://acikerisim.ege.edu.tr/items/21c11a69-c540-4f44-851c-d333a2b9fd83/full",
+     "ornek": "Manisa'da tek bir lokum işletmesinden alınmış sade lokum (SL); 2 tekrar. Piyasa çok-örnek analizi değil.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 90.71,
+       "birim": "birim yazmıyor (büyük olasılıkla %)",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 1",
+       "okuma1": 90.71,
+       "okuma2": 90.71,
+       "not": "SL; ± 0.94"
+      },
+      {
+       "oge": "indirgen_seker_g",
+       "deger": 36.39,
+       "birim": "birim yazmıyor (büyük olasılıkla %)",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 1",
+       "okuma1": 36.39,
+       "okuma2": 36.39,
+       "not": "SL; Lane-Eynon"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 10.68,
+       "birim": "birim yazmıyor (büyük olasılıkla %)",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 1",
+       "okuma1": 10.68,
+       "okuma2": 10.68,
+       "not": "SL"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 47.07,
+       "birim": "birim yazmıyor (büyük olasılıkla %)",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 1",
+       "okuma1": 47.07,
+       "okuma2": 47.07,
+       "not": "SL; toplam şeker, Lane-Eynon"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Tablo 1 depolama günü belirtmeden tek değer veriyor. Birimler tabloda yazmıyor. Düşük-orta güven."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Göksel Saraç M, Dedebaş T",
+      "yil": 2019,
+      "baslik": "Turunçgil Albedoları ile Zenginleştirilmiş Lokum Üretimi ve Karakterizasyonu",
+      "dergi": "GIDA / The Journal of Food",
+      "cilt_sayi_sayfa": "44(6):1121-1135",
+      "doi": "10.15237/gida.GD19084",
+      "url": "https://dergipark.org.tr/en/download/article-file/857144"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/gida/article/570365",
+     "ornek": "Afyon'da bir lokum firmasında üretilmiş albedosuz KONTROL lokum (KL); tek formülasyon. Albedolu örnekler alınmadı.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 11.04,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Çizelge 2",
+       "okuma1": 11.04,
+       "okuma2": 11.04,
+       "not": "KL sütunu (sütun sırası GAL, LAL, MAL, TAL, KL olarak doğrulandı); ± 0.44"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Yalnız nem kullanılabilir; kül/protein/şeker kontrol için raporlanmamış."
+    }
+   ]
+  },
+  {
+   "anahtar": "tahin_helvasi",
+   "ad_tr": "Tahin helvası, sade",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kilci Z, Çetin RÜ",
+      "yil": 2023,
+      "baslik": "Güney Marmara Bölgesi'nde Tüketime Sunulan Tahin Helvalarının Kimyasal Kalitesi ve Standartlara Uygunluğu (Chemical Properties of Tahini Halva Marketed in The Southern Marmara Region of Turkey and Their Compliance with Turkish Food Codex)",
+      "dergi": "Akademik Gıda",
+      "cilt_sayi_sayfa": "21(1):20-26",
+      "doi": "10.24323/akademik-gida.1273970",
+      "url": "https://dergipark.org.tr/tr/download/article-file/3047447"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/akademik-gida/issue/76577/1273970",
+     "ornek": "Balıkesir, Bilecik, Bursa, Çanakkale'de üretici ve marketlerden Ocak-Mart 2022'de alınmış 15 marka × 2 parti (3 çeşitte toplam 90 örnek); değerler SADE helva ortalaması (Tablo 2).",
+     "degerler": [
+      {
+       "oge": "seker_g",
+       "deger": 40.1,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (belirtilmemiş)",
+       "tablo": "Tablo 2",
+       "okuma1": 40.1,
+       "okuma2": 40.1,
+       "not": "Toplam şeker (Fehling/Lane-Eynon, sakkaroz hesabıyla); aralık 39.45-42.57"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 34.7,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (belirtilmemiş)",
+       "tablo": "Tablo 2",
+       "okuma1": 34.7,
+       "okuma2": 34.7,
+       "not": "aralık 33.60-35.30"
+      },
+      {
+       "oge": "toplam_tahin_g",
+       "deger": 69.35,
+       "birim": "%",
+       "baz": "ürün olduğu gibi (belirtilmemiş)",
+       "tablo": "Tablo 2",
+       "okuma1": 69.35,
+       "okuma2": 69.35,
+       "not": "aralık 53.82-73.17"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.4,
+       "birim": "g/100 g",
+       "baz": "ürün olduğu gibi (belirtilmemiş)",
+       "tablo": "Tablo 2",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": "aralık 0.35-0.96"
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 15.06,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (belirtilmemiş)",
+       "tablo": "Tablo 2",
+       "okuma1": 15.06,
+       "okuma2": 15.06,
+       "not": ""
+      },
+      {
+       "oge": "bakir_mg",
+       "deger": 7.13,
+       "birim": "mg/kg",
+       "baz": "ürün olduğu gibi (belirtilmemiş)",
+       "tablo": "Tablo 2",
+       "okuma1": 7.13,
+       "okuma2": 7.13,
+       "not": ""
+      },
+      {
+       "oge": "palmitik_asit",
+       "deger": 9.2,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 9.2,
+       "okuma2": 9.2,
+       "not": ""
+      },
+      {
+       "oge": "stearik_asit",
+       "deger": 5.5,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 5.5,
+       "okuma2": 5.5,
+       "not": ""
+      },
+      {
+       "oge": "oleik_asit",
+       "deger": 43.1,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 43.1,
+       "okuma2": 43.1,
+       "not": ""
+      },
+      {
+       "oge": "linoleik_asit",
+       "deger": 40.7,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 40.7,
+       "okuma2": 40.7,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [
+      "Makale içi: şeker maks. tabloda 42.57, metinde 43.78; tuz min. tabloda 0.35, metinde 0.45 (ortalamalar etkilenmiyor).",
+      "Tablo 5'teki küçük yağ asitleri (palmitoleik 0.1, linolenik 0.3, araşidik 0.6, eikosenoik 0.2, behenik 0.1, lignoserik 0.08) yalnız bir okumada sorgulandı; alınmadı."
+     ],
+     "karbonhidrat_yontemi": "",
+     "not": "Nem, kül, protein ölçülmemiş (yalnız kodeks limitleri verilmiş). Sade helva için örnek sayısı tabloda ayrıca yazmıyor."
+    }
+   ]
+  },
+  {
+   "anahtar": "nar_eksisi",
+   "ad_tr": "Nar ekşisi (glikoz şurupsuz ticari örnekler)",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "İncedayı B, Tamer CE, Çopur ÖU",
+      "yil": 2010,
+      "baslik": "Nar Ekşilerinin Bileşimi Üzerine Bir Araştırma (A Research on the Composition of Pomegranate Molasses)",
+      "dergi": "Uludağ Üniversitesi Ziraat Fakültesi Dergisi",
+      "cilt_sayi_sayfa": "24(2):37-47",
+      "doi": null,
+      "url": "https://dergipark.org.tr/tr/download/article-file/154115"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/ziraatuludag/issue/16756/174203",
+     "ornek": "Bursa marketlerinden 7 marka nar ekşisi; 4'ünde glikoz şurubu bulunduğu için yalnız glikoz şurubu içermeyen 3 örnek (1, 5, 7) alındı. Bunların tamamen katkısız/geleneksel olduğu makalede doğrulanmıyor. Örnek bazında.",
+     "degerler": [
+      {
+       "oge": "protein_g",
+       "deger": 0.4,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": "örnek 1 (glikoz şurubu yok)"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 57.6,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 57.6,
+       "okuma2": 57.6,
+       "not": "örnek 1 (glikoz şurubu yok)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 65.3,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 65.3,
+       "okuma2": 65.3,
+       "not": "örnek 1 (glikoz şurubu yok); toplam şeker"
+      },
+      {
+       "oge": "sckm_g",
+       "deger": 74.25,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 74.25,
+       "okuma2": 74.25,
+       "not": "örnek 1 (glikoz şurubu yok); suda çözünür kuru madde"
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 762,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 762,
+       "okuma2": 762,
+       "not": "örnek 1 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 400.81,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 400.81,
+       "okuma2": 400.81,
+       "not": "örnek 1 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 84.96,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 84.96,
+       "okuma2": 84.96,
+       "not": "örnek 1 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 4.79,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 4.79,
+       "okuma2": 4.79,
+       "not": "örnek 1 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.21,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.21,
+       "okuma2": 1.21,
+       "not": "örnek 5 (glikoz şurubu yok)"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 40.8,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 40.8,
+       "okuma2": 40.8,
+       "not": "örnek 5 (glikoz şurubu yok)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 44.8,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 44.8,
+       "okuma2": 44.8,
+       "not": "örnek 5 (glikoz şurubu yok); toplam şeker"
+      },
+      {
+       "oge": "sckm_g",
+       "deger": 68.5,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 68.5,
+       "okuma2": 68.5,
+       "not": "örnek 5 (glikoz şurubu yok); suda çözünür kuru madde"
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 4700,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 4700,
+       "okuma2": 4700,
+       "not": "örnek 5 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 1803.63,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 1803.63,
+       "okuma2": 1803.63,
+       "not": "örnek 5 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 409.1,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 409.1,
+       "okuma2": 409.1,
+       "not": "örnek 5 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 14.18,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 14.18,
+       "okuma2": 14.18,
+       "not": "örnek 5 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 1.54,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.54,
+       "okuma2": 1.54,
+       "not": "örnek 7 (glikoz şurubu yok)"
+      },
+      {
+       "oge": "invert_seker_g",
+       "deger": 45.6,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 45.6,
+       "okuma2": 45.6,
+       "not": "örnek 7 (glikoz şurubu yok)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 46.5,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 46.5,
+       "okuma2": 46.5,
+       "not": "örnek 7 (glikoz şurubu yok); toplam şeker"
+      },
+      {
+       "oge": "sckm_g",
+       "deger": 74.5,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 4",
+       "okuma1": 74.5,
+       "okuma2": 74.5,
+       "not": "örnek 7 (glikoz şurubu yok); suda çözünür kuru madde"
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 3861,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 3861,
+       "okuma2": 3861,
+       "not": "örnek 7 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 617.66,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 617.66,
+       "okuma2": 617.66,
+       "not": "örnek 7 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 238.9,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 238.9,
+       "okuma2": 238.9,
+       "not": "örnek 7 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 22.99,
+       "birim": "mg/100 g",
+       "baz": "belirtilmemiş (ürün olduğu gibi olması muhtemel)",
+       "tablo": "Tablo 5",
+       "okuma1": 22.99,
+       "okuma2": 22.99,
+       "not": "örnek 7 (glikoz şurubu yok); KUŞKULU: makaledeki birim mg/100 g ama nar ekşisi için olağandışı yüksek, birim hatası olabilir — doğrulamadan kullanmayın"
+      }
+     ],
+     "uyusmazlik": [
+      "Makale içi: örnek 7 HMF tabloda 1542.98, özette 1524.98 mg/kg (alınmadı)."
+     ],
+     "karbonhidrat_yontemi": "",
+     "not": "Mineral değerleri (ör. K 4700 mg/100 g, Ca 1803 mg/100 g) gerçekçi değil; birim hatası şüphesi var. Şeker ve protein değerleri daha güvenilir. Nem/kül yok."
+    }
+   ]
+  },
+  {
+   "anahtar": "sumak",
+   "ad_tr": "Sumak (Rhus coriaria) meyve perikarpı",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Ünver A, Özcan MM",
+      "yil": 2006,
+      "baslik": "Türkiye'de Yabani Olarak Yetişen Bazı Sumak (Rhus coriaria L.) Meyvelerinin Fiziksel ve Kimyasal Özelliklerinin Belirlenmesi",
+      "dergi": "Selçuk Üniversitesi Ziraat Fakültesi Dergisi (Selcuk Journal of Agriculture and Food Sciences)",
+      "cilt_sayi_sayfa": "20(40):111-116",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/3076351"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/selcukjafsci/article/1281223",
+     "ornek": "10 lokasyondan (Eylül-Ekim 2002) yabani bitkilerden toplanmış olgun sumak meyvesi; PERİKARP (baharat olarak kullanılan kabuk kısmı) değerleri, her lokasyon n=3. Piyasa baharatı değil; genel ortalama verilmemiş, lokasyon bazında.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 4.33,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 4.33,
+       "okuma2": 4.33,
+       "not": "Çanakkale"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.21,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 2.21,
+       "okuma2": 2.21,
+       "not": "Çanakkale"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 1.24,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.24,
+       "okuma2": 1.24,
+       "not": "Çanakkale"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.71,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 4.71,
+       "okuma2": 4.71,
+       "not": "Çanakkale; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 32.26,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 32.26,
+       "okuma2": 32.26,
+       "not": "Çanakkale"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 24.4,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 24.4,
+       "okuma2": 24.4,
+       "not": "Çanakkale; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 6.81,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 6.81,
+       "okuma2": 6.81,
+       "not": "Hakkari"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.12,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 2.12,
+       "okuma2": 2.12,
+       "not": "Hakkari"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 0.99,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.99,
+       "okuma2": 0.99,
+       "not": "Hakkari"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 8.1,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 8.1,
+       "okuma2": 8.1,
+       "not": "Hakkari; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 32.54,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 32.54,
+       "okuma2": 32.54,
+       "not": "Hakkari"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 19.94,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 19.94,
+       "okuma2": 19.94,
+       "not": "Hakkari; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 8.22,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 8.22,
+       "okuma2": 8.22,
+       "not": "Hatay"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.77,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.77,
+       "okuma2": 1.77,
+       "not": "Hatay"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 0.21,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.21,
+       "okuma2": 0.21,
+       "not": "Hatay"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 6.05,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 6.05,
+       "okuma2": 6.05,
+       "not": "Hatay; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 13.77,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 13.77,
+       "okuma2": 13.77,
+       "not": "Hatay"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 19.69,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 19.69,
+       "okuma2": 19.69,
+       "not": "Hatay; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 5.45,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 5.45,
+       "okuma2": 5.45,
+       "not": "İskenderun"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.94,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.94,
+       "okuma2": 0.94,
+       "not": "İskenderun"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 0.51,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.51,
+       "okuma2": 0.51,
+       "not": "İskenderun"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.82,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 4.82,
+       "okuma2": 4.82,
+       "not": "İskenderun; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 34.8,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 34.8,
+       "okuma2": 34.8,
+       "not": "İskenderun"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 19.68,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 19.68,
+       "okuma2": 19.68,
+       "not": "İskenderun; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 2.13,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 2.13,
+       "okuma2": 2.13,
+       "not": "Kahramanmaraş"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.5,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.5,
+       "okuma2": 1.5,
+       "not": "Kahramanmaraş"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 0.73,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.73,
+       "okuma2": 0.73,
+       "not": "Kahramanmaraş"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.48,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 5.48,
+       "okuma2": 5.48,
+       "not": "Kahramanmaraş; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 28.77,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 28.77,
+       "okuma2": 28.77,
+       "not": "Kahramanmaraş"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 20.74,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 20.74,
+       "okuma2": 20.74,
+       "not": "Kahramanmaraş; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 2.6,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 2.6,
+       "okuma2": 2.6,
+       "not": "Kastamonu"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.1,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 2.1,
+       "okuma2": 2.1,
+       "not": "Kastamonu"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 1.17,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.17,
+       "okuma2": 1.17,
+       "not": "Kastamonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.62,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 4.62,
+       "okuma2": 4.62,
+       "not": "Kastamonu; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 29.98,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 29.98,
+       "okuma2": 29.98,
+       "not": "Kastamonu"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 23.51,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 23.51,
+       "okuma2": 23.51,
+       "not": "Kastamonu; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 8.82,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 8.82,
+       "okuma2": 8.82,
+       "not": "Manisa"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.62,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 2.62,
+       "okuma2": 2.62,
+       "not": "Manisa"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 1.12,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.12,
+       "okuma2": 1.12,
+       "not": "Manisa"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.28,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 5.28,
+       "okuma2": 5.28,
+       "not": "Manisa; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 27.54,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 27.54,
+       "okuma2": 27.54,
+       "not": "Manisa"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 20.26,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 20.26,
+       "okuma2": 20.26,
+       "not": "Manisa; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 6.23,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 6.23,
+       "okuma2": 6.23,
+       "not": "Mut"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.25,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.25,
+       "okuma2": 1.25,
+       "not": "Mut"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 0.42,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.42,
+       "okuma2": 0.42,
+       "not": "Mut"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.7,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 4.7,
+       "okuma2": 4.7,
+       "not": "Mut; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 37.25,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 37.25,
+       "okuma2": 37.25,
+       "not": "Mut"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 19.21,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 19.21,
+       "okuma2": 19.21,
+       "not": "Mut; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 7.65,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 7.65,
+       "okuma2": 7.65,
+       "not": "Siirt"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.03,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 2.03,
+       "okuma2": 2.03,
+       "not": "Siirt"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 1.03,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.03,
+       "okuma2": 1.03,
+       "not": "Siirt"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.15,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 5.15,
+       "okuma2": 5.15,
+       "not": "Siirt; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 25.52,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 25.52,
+       "okuma2": 25.52,
+       "not": "Siirt"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 20.28,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 20.28,
+       "okuma2": 20.28,
+       "not": "Siirt; ham selüloz, diyet lifi değil"
+      },
+      {
+       "oge": "su_g",
+       "deger": 6.55,
+       "birim": "%",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 4",
+       "okuma1": 6.55,
+       "okuma2": 6.55,
+       "not": "Silifke"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.89,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 1.89,
+       "okuma2": 1.89,
+       "not": "Silifke"
+      },
+      {
+       "oge": "hcl_cozunmeyen_kul_g",
+       "deger": 0.13,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 0.13,
+       "okuma2": 0.13,
+       "not": "Silifke"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.94,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 4.94,
+       "okuma2": 4.94,
+       "not": "Silifke; N faktörü belirtilmemiş"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 23.01,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 23.01,
+       "okuma2": 23.01,
+       "not": "Silifke"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 19.96,
+       "birim": "%",
+       "baz": "kuru madde (yöntem metni: rutubet dışındaki analizler kuru madde üzerinden; Tablo 4 dipnotunda ayrıca yazmıyor)",
+       "tablo": "Tablo 4",
+       "okuma1": 19.96,
+       "okuma2": 19.96,
+       "not": "Silifke; ham selüloz, diyet lifi değil"
+      }
+     ],
+     "uyusmazlik": [
+      "Makale içi: perikarp yağ maks. metinde %37.5, tabloda (Mut) 37.25 (tablo değeri alındı)."
+     ],
+     "karbonhidrat_yontemi": "",
+     "not": "Ticari öğütülmüş sumak tuzlu olabilir; bu veriler tuzsuz perikarptır. Yol kenarından toplanma nedeniyle HCl'de çözünmeyen kül yüksek olabilir (yazarların notu). Mineral ve yağ asidi verisi yok. Tohum (çekirdek) değerleri Tablo 5'te (alınmadı)."
+    }
+   ]
+  },
+  {
+   "anahtar": "isot",
+   "ad_tr": "İsot (Urfa biberi), pul",
+   "durum": "islenmis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Erol ÜH, Gümüş P, Arpacı BB",
+      "yil": 2024,
+      "baslik": "Türkiye'deki biber baharat tiplerinin yağ asidi profilleri, fitokimyasal ve mineral madde içeriklerinin karşılaştırmalı analizi",
+      "dergi": "Mustafa Kemal Üniversitesi Tarım Bilimleri Dergisi",
+      "cilt_sayi_sayfa": "29(1):133-147",
+      "doi": "10.37908/mkutbd.1369509",
+      "url": "https://dergipark.org.tr/en/download/article-file/3447009"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/pub/mkutbd/article/1369509",
+     "ornek": "Kilis/Gaziantep/Kahramanmaraş/Şanlıurfa baharatçılarından alınan 15 biber baharatından TEK isot pul biber örneği (S1). Düşük temsil gücü.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 9.88,
+       "birim": "m/m %",
+       "baz": "ürün olduğu gibi",
+       "tablo": "Tablo 2",
+       "okuma1": 9.88,
+       "okuma2": 9.88,
+       "not": "S1"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 12.89,
+       "birim": "m/m %",
+       "baz": "kuru madde (metin)",
+       "tablo": "Tablo 2",
+       "okuma1": 12.89,
+       "okuma2": 12.89,
+       "not": "S1; yüksek kül eklenmiş tuzu düşündürür"
+      },
+      {
+       "oge": "asitte_cozunmeyen_kul_g",
+       "deger": 0.98,
+       "birim": "m/m %",
+       "baz": "kuru madde (muhtemel)",
+       "tablo": "Tablo 2",
+       "okuma1": 0.98,
+       "okuma2": 0.98,
+       "not": "S1"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 111.51,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 111.51,
+       "okuma2": 111.51,
+       "not": "S1"
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 169.92,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 169.92,
+       "okuma2": 169.92,
+       "not": "S1"
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 3375.73,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 3375.73,
+       "okuma2": 3375.73,
+       "not": "S1; kırmızı biber için düşük görünüyor"
+      },
+      {
+       "oge": "bakir_mg",
+       "deger": 1.02,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 1.02,
+       "okuma2": 1.02,
+       "not": "S1"
+      },
+      {
+       "oge": "demir_mg",
+       "deger": 7.63,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 7.63,
+       "okuma2": 7.63,
+       "not": "S1"
+      },
+      {
+       "oge": "mangan_mg",
+       "deger": 0.93,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 0.93,
+       "okuma2": 0.93,
+       "not": "S1"
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 34.52,
+       "birim": "mg/kg",
+       "baz": "belirtilmemiş (mineraller); kül metinde 'kuru maddede' olarak verilmiş",
+       "tablo": "Tablo 6",
+       "okuma1": 34.52,
+       "okuma2": 34.52,
+       "not": "S1; KUŞKULU: tuzlu ürün ve %12.89 kül ile tutarsız derecede düşük — doğrulamadan kullanmayın"
+      },
+      {
+       "oge": "doymus_yag_asitleri",
+       "deger": 18.16,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 18.16,
+       "okuma2": 18.16,
+       "not": "S1; ΣSFA"
+      },
+      {
+       "oge": "tekli_doymamis_yag_asitleri",
+       "deger": 8.85,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 8.85,
+       "okuma2": 8.85,
+       "not": "S1; ΣMUFA"
+      },
+      {
+       "oge": "coklu_doymamis_yag_asitleri",
+       "deger": 74.15,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 74.15,
+       "okuma2": 74.15,
+       "not": "S1; ΣPUFA"
+      },
+      {
+       "oge": "palmitik_asit",
+       "deger": 11.95,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 11.95,
+       "okuma2": 11.95,
+       "not": "S1"
+      },
+      {
+       "oge": "oleik_asit",
+       "deger": 8.43,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 8.43,
+       "okuma2": 8.43,
+       "not": "S1"
+      },
+      {
+       "oge": "linoleik_asit",
+       "deger": 69.87,
+       "birim": "% toplam YA",
+       "baz": "yağ",
+       "tablo": "Tablo 5",
+       "okuma1": 69.87,
+       "okuma2": 69.87,
+       "not": "S1"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Toplam yağ, protein, lif, tuz ölçülmemiş. Mineral verisinin güvenilirliği düşük (Na/kül tutarsızlığı). Korkmaz ve ark. 2016 (Harran Tarım Gıda Bil Derg 20(3):204-213) geleneksel/fabrikasyon isotta yalnız rutubet/aw/pH/renk veriyor; alınmadı."
+    }
+   ]
+  }
+ ],
+ "bulunamayanlar": [
+  {
+   "anahtar": "kuru_dut",
+   "aranan_yerler": "WebSearch (TR/EN: 'kuru dut/dut kurusu bileşim mineral şeker', 'dried white mulberry composition Turkey'), PubMed. Tek uygun aday Bakkalbaşı E, Yemiş O, Artık N (2004) 'Dut Kurusunun Fiziksel ve Kimyasal Özellikleri...' GIDA 29(3) (10 örnek, Erzincan/Elazığ/Malatya; CC BY-NC 4.0) — PDF taranmış görüntü, metin okunamadı, sayı alınamadı. Güçer ve ark. 2022 (YYÜ FBE Derg 27(1), Tut dutu kurusu) yalnız Briks/pH/asitlik/renk/uçucu veriyor. Kıralan & Gündoğdu 2021 yalnız organik asit/C vit. Karlıdağ ve ark. 2012 taze dut."
+  },
+  {
+   "anahtar": "uzum_pekmezi_kati (çalma/katı pekmez)",
+   "aranan_yerler": "Ayrı veri bulunamadı; bu nedenle ayrı anahtar açılmadı. Üstün & Tosun 1997 'Pekmezlerin Bileşimi' (GIDA 22(6), 11 örnek, CC BY-NC 4.0) ve Şimşek & Artık 2002 (GIDA 27(6), üzüm/dut/incir/keçiboynuzu pekmezi) PDF'leri taranmış görüntü, okunamadı."
+  }
+ ],
+ "dislanan_kaynaklar": [
+  "PMC12267665 ('Nutritional Profile and Functional Characteristics of Various Types of Traditionally Produced PEKMEZ - Part I', Food Sci Nutr 2025, doi 10.1002/fsn3.70662, 8 geleneksel pekmez): mineral tablosu birim hatası içeriyor (K ~1 mg/kg, Na en yüksek mineral) ve şeker değerleri (sakkaroz tüm örneklerde ~10.6) şüpheli; alınmadı.",
+  "Tokat tahin helvası tezi (acikbilim 20.500.12812/683838, 20 market örneği): yalnız özet aralıkları erişilebilir (protein %10.42-13.46, nem %0.63-1.96, kül %1.34-1.74, yağ %24.57-36.63, şeker %41.42-54.27), tam metin yok; alınmadı."
+ ]
+}

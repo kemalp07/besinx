@@ -6,6 +6,7 @@ Kullanım: python web_aktar.py
 """
 import json
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
@@ -82,6 +83,10 @@ def main():
     print(f"Eksi karbonhidrat 0 yazıldı: {eksi_kh}")
     print(f"Çekirdek (onay='evet') kayıt: {len(cekirdek_ids)}")
     print(f"{len(rows)} besin -> {hedef}  (Türkçe adı olan: {sum(1 for x in rows if x['ad_tr'])})")
+    # Hakemli Türk literatüründen gelen besinler (veri/literatur): tablo her yeniden üretildiğinde eklenir
+    sys.path.insert(0, str(KOK.parent / "literatur"))
+    from literatur_aktar import ekle as literatur_ekle
+    literatur_ekle(hedef)
 
 
 if __name__ == "__main__":

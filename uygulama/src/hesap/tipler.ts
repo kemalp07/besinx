@@ -48,7 +48,16 @@ export const GRUP_KODLARI = [
 
 export type GrupKodu = (typeof GRUP_KODLARI)[number];
 
-export type KaynakKodu = 'BLS_4_0' | 'USDA_FOUNDATION' | 'USDA_SR';
+/** TR_LITERATUR: hakemli Türk literatüründen derlenen besinler (veri/literatur, docs/LITERATUR.md) */
+export type KaynakKodu = 'BLS_4_0' | 'USDA_FOUNDATION' | 'USDA_SR' | 'TR_LITERATUR';
+
+/** Literatür kaydının künyesi: makale, DOI ya da bağlantı ve makalenin yeniden kullanım lisansı */
+export interface Kaynakca {
+  readonly metin: string;
+  readonly doi: string;
+  readonly url: string;
+  readonly lisans: string;
+}
 
 export type DurumKodu = 'cig' | 'pismis';
 
@@ -67,6 +76,10 @@ export interface Besin {
   readonly cekirdek?: boolean;
   /** Kaynak verisinin kendi iç tutarsızlığı (veri/besin_veri/besin_denetim.py); değer kaynaktaki gibi kalır */
   readonly tutarsizlik?: string;
+  /** Yalnız TR_LITERATUR kayıtlarında: değerlerin alındığı makale */
+  readonly kaynakca?: Kaynakca;
+  /** Yalnız TR_LITERATUR kayıtlarında: baz çevirisi, farktan karbonhidrat, enerji ve sodyum hesabının notları */
+  readonly hesap_notu?: readonly string[];
   /** 100 g yenilebilir kısım başına 29 öge değeri; ölçülmemiş değerler null */
   readonly d: readonly (number | null)[];
 }

@@ -159,11 +159,26 @@ def main() -> None:
 
     kopya_notlari = {ad: g["gerekce"] for ad, g in kopya.items()}
 
+    # Hakemli Türk literatürü (veri/literatur, docs/LITERATUR.md): makale başına bir satır
+    literatur: dict[str, dict] = {}
+    for b in besinler:
+        if b["kaynak"] != "TR_LITERATUR":
+            continue
+        k = b["kaynakca"]
+        satir = literatur.setdefault(k["metin"], {
+            "atif": k["metin"],
+            "baglanti": f"https://doi.org/{k['doi']}" if k["doi"] else k["url"],
+            "lisans": k["lisans"],
+            "besinler": [],
+        })
+        satir["besinler"].append(b["ad_tr"])
+
     veri = {
         "bilesim_tablolari": tablolar,
         "sartnameler": sartnameler,
         "kopya_gruplari": kopya_notlari,
         "yontem": YONTEM_KAYNAKLARI,
+        "literatur": list(literatur.values()),
     }
     CIKTI_JSON.write_text(json.dumps(veri, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(f"kaynaklar.json: {len(tablolar)} tablo, {len(sartnameler)} şartname, {len(YONTEM_KAYNAKLARI)} yöntem -> {CIKTI_JSON}")
@@ -205,6 +220,20 @@ def md_yaz(v: dict) -> None:
         s += ["", "Kopya grupları aynı şablondan türeyen belgelerdir; bir yemekte tek kaynak sayılır."]
         for ad, g in v["kopya_gruplari"].items():
             s.append(f"- **{ad}:** {g}")
+    if v["literatur"]:
+        s += [
+            "",
+            "## Türk literatürü (makalelerdeki laboratuvar analizleri)",
+            "",
+            "Seçim ve hesap kuralları: `docs/LITERATUR.md`. Lisans sütunu makalenin kendi yayın sayfasında "
+            "yazandır; «belirtilmemiş» olanlar yeniden kullanım izni açısından belirsizdir.",
+            "",
+            "| Makale | Bu veritabanındaki besin | Lisans |",
+            "|---|---|---|",
+        ]
+        for r in v["literatur"]:
+            atif = f"[{r['atif']}]({r['baglanti']})" if r["baglanti"] else r["atif"]
+            s.append(f"| {atif} | {'; '.join(r['besinler'])} | {r['lisans']} |")
     s += ["", "## Yöntem kaynakları", ""]
     for y in v["yontem"]:
         s.append(f"- **{y['konu']}:** {y['atif']} Kullanım: {y['kullanim']}")

@@ -329,6 +329,22 @@
   max-width: 64ch;
 }
 
+.hesapNotu {
+  margin: var(--bosluk-2) 0 0;
+  font-size: var(--boyut-xs);
+  color: var(--yazi-ikincil);
+  max-width: 64ch;
+}
+
+.hesapNotu summary {
+  cursor: pointer;
+}
+
+.hesapNotu ul {
+  margin: var(--bosluk-1) 0 0;
+  padding-left: 1.2em;
+}
+
 .dipnot {
   font-size: var(--boyut-xs);
   color: var(--yazi-ikincil);

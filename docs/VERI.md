@@ -6,6 +6,7 @@
 | USDA FoodData Central, SR Legacy (2018) | ~7.800 besin | Kamuya açık, CC0. Kaynak gösterilmesi rica ediliyor | Klasik ABD besin tablosu |
 | USDA FoodData Central, Foundation Foods (29.10.2026) | 498 besin | CC0 | Laboratuvar analizli, en kaliteli |
 | BLS 4.0, Max Rubner-Institut (Aralık 2025) | 7.140 besin | Ücretsiz, "lisans engeli olmadan"; uygulama ve yazılım geliştirme kullanım alanı olarak sayılıyor | **Ham Excel dağıtılmaz** (yeniden dağıtım şartı belirsiz). Yayın öncesi enstitüden yazılı teyit alınacak. Atıf: Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0, DOI: 10.25826/Data20251217-134202-0 |
+| Türk literatürü (`TR_LITERATUR`) | 19 geleneksel Türk besini, hakemli makalelerdeki laboratuvar analizi | Makaleye göre değişir: CC BY, CC BY-NC ya da belirtilmemiş | Her besin tek makaleye dayanır, künyesi besin sayfasında. Ayrıntı ve lisans listesi: `docs/LITERATUR.md` |
 | TÜRKOMP | 580 besin, Türkiye'de analiz | Ticari kullanım firma üyeliğiyle | **Henüz eklenmedi**; üyelik şartları öğrenilecek |
 
 ## Veri hattı
@@ -56,6 +57,7 @@ TÜRKOMP verisi izinsiz (kazınmış) kullanılmaz. Eksikler:
 1. Bileşik ürünler (simit, sucuk, lokum, bisküvi, kek, biber salçası, leblebi…) → standart reçete + BLS/USDA malzemeleriyle tarif hesabı.
 2. Tek besinler (kızılcık, iğde, alıç, kabak çiçeği, ebegümeci, turp otu, mürdümük…) → hakemli makalelerdeki analiz değerleri, kaynak gösterilerek; çoğu başka adla BLS/USDA'da olabilir, önce ad eşlemesi denenir.
 3. TÜRKOMP'a ücretsiz/eğitim amaçlı kullanım izni için resmi başvuru (isteğe bağlı).
+4. Ek (10 Aralık 2026): sucuk, pastırma, tulum, civil, tarhana, leblebi, pestil gibi ürünlerin bir kısmı için ürünün kendisini analiz eden hakemli makale bulundu; bunlar `TR_LITERATUR` kaydı olarak eklendi (`docs/LITERATUR.md`). Madde 1'deki tarif hesabı bunların yerine geçmez, ikisi yan yana durabilir.
 
 ## Ev ölçüleri (`veri/olculer/`)
 

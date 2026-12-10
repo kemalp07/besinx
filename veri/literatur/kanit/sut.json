@@ -1,0 +1,2050 @@
+{
+  "besinler": [
+    {
+      "anahtar": "kaymak_manda",
+      "ad_tr": "Kaymak, manda (piyasa, Çukurova)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Çağla Özbek, Nuray Güzeler, Murat Kalender",
+            "yil": 2021,
+            "baslik": "Aroma profiles and mineral composition of Buffalo kaymak collected from markets in the Çukurova region of Turkey",
+            "dergi": "International Journal of Agriculture, Environment and Food Sciences",
+            "cilt_sayi_sayfa": "5(4):666-674",
+            "doi": "10.31015/jaefs.2021.4.28",
+            "url": "https://dergipark.org.tr/en/download/article-file/1941271"
+          },
+          "lisans": "CC BY 4.0 (dergi sayfası altbilgisi)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/jaefs/article/986922",
+          "ornek": "20 manda kaymağı, 20 farklı yerel üretici, Mersin ve Adana pazarları, 2019 ilkbaharı; ortalama",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 85.31,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Şekil 1",
+              "okuma1": 85.31,
+              "okuma2": 85.31,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 78.0,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Şekil 1",
+              "okuma1": 78.0,
+              "okuma2": 78.0,
+              "not": "Gerber"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 4.01,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Şekil 1",
+              "okuma1": 4.01,
+              "okuma2": 4.01,
+              "not": "mikro-Kjeldahl, N x 6.38"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 0.44,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Şekil 1",
+              "okuma1": 0.44,
+              "okuma2": 0.44,
+              "not": ""
+            },
+            {
+              "oge": "kalsiyum_mg",
+              "deger": 408.96,
+              "birim": "mg/L (makaledeki birim; katı üründe mg/L yazılmış, çevrilmedi)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 408.96,
+              "okuma2": 408.96,
+              "not": "AAS; SS 47.36"
+            },
+            {
+              "oge": "potasyum_mg",
+              "deger": 542.42,
+              "birim": "mg/L (makaledeki birim)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 542.42,
+              "okuma2": 542.42,
+              "not": ""
+            },
+            {
+              "oge": "magnezyum_mg",
+              "deger": 289.39,
+              "birim": "mg/L (makaledeki birim)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 289.39,
+              "okuma2": 289.39,
+              "not": "kaymak için olağandışı yüksek görünüyor; makaledeki değer"
+            },
+            {
+              "oge": "sodyum_mg",
+              "deger": 238.84,
+              "birim": "mg/L (makaledeki birim)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 238.84,
+              "okuma2": 238.84,
+              "not": ""
+            },
+            {
+              "oge": "demir_mg",
+              "deger": 5.65,
+              "birim": "ppm (mg/kg)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 5.65,
+              "okuma2": 5.65,
+              "not": "ICP-MS"
+            },
+            {
+              "oge": "cinko_mg",
+              "deger": 14.7,
+              "birim": "ppm (mg/kg)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 14.7,
+              "okuma2": 14.7,
+              "not": ""
+            },
+            {
+              "oge": "bakir",
+              "deger": 0.12,
+              "birim": "ppm (mg/kg)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 0.12,
+              "okuma2": 0.12,
+              "not": ""
+            },
+            {
+              "oge": "mangan",
+              "deger": 0.08,
+              "birim": "ppm (mg/kg)",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 0.08,
+              "okuma2": 0.08,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Su/nem ayrıca verilmemiş (yalnız kuru madde). Mineral sonuçlarının bazı (yaş/kuru) makalede yazmıyor. Ca/K/Mg/Na birimi makalede mg L-1; dikkatle kullanın. Yağ asidi ve kolesterol bu makalede yok."
+        }
+      ]
+    },
+    {
+      "anahtar": "kaymak_inek",
+      "ad_tr": "Kaymak (piyasa, Erzurum; süt türü belirtilmemiş)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Ahmet Kurt, Salih Özdemir",
+            "yil": 1988,
+            "baslik": "Erzurum’da Yapılıp Satılan Kaymakların Bileşimi ve Mikrobiyolojik Kalitesi",
+            "dergi": "Gıda",
+            "cilt_sayi_sayfa": "13(3): sayfa belirtilmemiş",
+            "doi": null,
+            "url": "https://dergipark.org.tr/tr/pub/gida/article/91843"
+          },
+          "lisans": "CC BY-NC 4.0 (\"GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır.\")",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/91843",
+          "ornek": "Erzurum'da satılan 10 kaymak örneği; ortalama (Türkçe özet)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 55.02,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Türkçe özet",
+              "okuma1": 55.02,
+              "okuma2": 55.02,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 29.15,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Türkçe özet",
+              "okuma1": 29.15,
+              "okuma2": 29.15,
+              "not": ""
+            },
+            {
+              "oge": "yagsiz_kuru_madde_g",
+              "deger": 25.87,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Türkçe özet",
+              "okuma1": 25.87,
+              "okuma2": 25.87,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 2.13,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Türkçe özet",
+              "okuma1": 2.13,
+              "okuma2": 2.13,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 8.4,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Türkçe özet",
+              "okuma1": 8.4,
+              "okuma2": 8.4,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 52.96,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "Türkçe özet",
+              "okuma1": 52.96,
+              "okuma2": 52.96,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "ZAYIF KAYNAK: PDF taranmış görüntü, makine okunur metin yok; değerler yalnız DergiPark sayfasındaki Türkçe özetten iki kez okundu, tablo görülmedi. Kaymağın inek sütünden yapıldığı makalede (özette) YAZMIYOR; 'inek kaymağı' hedefi için yalnızca yaklaşık bir aday. İngilizce özet aralıkları: KM 41.99-77.08, yağ 18.00-35.50, kül 1.79-2.66, protein 5.88-12.15."
+        }
+      ]
+    },
+    {
+      "anahtar": "cokelek",
+      "ad_tr": "Çökelek (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Abdullah Dikici, Bahri Patır, Mehmet Çalıcıoğlu, Gülsüm Ateş Öksüztepe",
+            "yil": 2007,
+            "baslik": "Microbiological and chemical quality of cokelek marketed in Elazığ",
+            "dergi": "Fırat Üniversitesi Sağlık Bilimleri Dergisi",
+            "cilt_sayi_sayfa": "21(1):27-31",
+            "doi": null,
+            "url": "https://www.acarindex.com/firat-universitesi-saglik-bilimleri-dergisi/microbiological-and-chemical-quality-of-cokelek-marketed-in-elazig-654166/fulltext.pdf"
+          },
+          "lisans": "CC BY 4.0 (AcarIndex sayfasında 'Açık Erişim (CC BY 4.0)'; dergi/yayıncı sayfası okunmadı)",
+          "lisans_kaynagi": "https://www.acarindex.com/firat-universitesi-saglik-bilimleri-dergisi/microbiological-and-chemical-quality-of-cokelek-marketed-in-elazig-654166",
+          "ornek": "40 çökelek; Elazığ çarşı, AVM ve süpermarketleri; Ağustos-Ekim 2005; ortalama",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 21.43,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 3",
+              "okuma1": 21.43,
+              "okuma2": 21.43,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 1.38,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 3",
+              "okuma1": 1.38,
+              "okuma2": 1.38,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 6.94,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "Tablo 3",
+              "okuma1": 6.94,
+              "okuma2": 6.94,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 0.52,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 3",
+              "okuma1": 0.52,
+              "okuma2": 0.52,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_tuz",
+              "deger": 2.44,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "Tablo 3",
+              "okuma1": 2.44,
+              "okuma2": 2.44,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 2.14,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 3",
+              "okuma1": 2.14,
+              "okuma2": 2.14,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 17.91,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 3",
+              "okuma1": 17.91,
+              "okuma2": 17.91,
+              "not": "AOAC 1984; faktör belirtilmemiş"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Su ayrıca verilmemiş. Yağsız, düşük tuzlu tip çökelek."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Ecem Akan, Filiz Yıldız Akgül, Ayşe Demet Karaman",
+            "yil": 2024,
+            "baslik": "Aydın ilinde satılan çörek otlu Çökelek peynirlerinin genel bileşimi, yağ asidi ve uçucu bileşen kompozisyonu",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "49(5):968-980",
+            "doi": "10.15237/gida.GD24052",
+            "url": "https://dergipark.org.tr/en/download/article-file/3914329"
+          },
+          "lisans": "CC BY-NC 4.0 (\"GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır.\")",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/1480439",
+          "ornek": "40 çörek otlu çökelek; Aydın Efeler pazarları ve şarküterileri; yıl belirtilmemiş; ortalama",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 45.84,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 45.84,
+              "okuma2": 45.84,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 5.5,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 5.5,
+              "okuma2": 5.5,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 22.64,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 22.64,
+              "okuma2": 22.64,
+              "not": "faktör belirtilmemiş"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 5.52,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 5.52,
+              "okuma2": 5.52,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 4.72,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 4.72,
+              "okuma2": 4.72,
+              "not": ""
+            },
+            {
+              "oge": "doymus_yag_asitleri_SFA",
+              "deger": 65.82,
+              "birim": "% toplam YA",
+              "baz": "yağ asitleri",
+              "tablo": "Çizelge 3",
+              "okuma1": 65.82,
+              "okuma2": 65.82,
+              "not": "tablo başlığında 'mg/kg' yazıyor, metin % toplam YA diyor"
+            },
+            {
+              "oge": "tekli_doymamis_MUFA",
+              "deger": 29.32,
+              "birim": "% toplam YA",
+              "baz": "yağ asitleri",
+              "tablo": "Çizelge 3",
+              "okuma1": 29.32,
+              "okuma2": 29.32,
+              "not": ""
+            },
+            {
+              "oge": "coklu_doymamis_PUFA",
+              "deger": 12.25,
+              "birim": "% toplam YA",
+              "baz": "yağ asitleri",
+              "tablo": "Çizelge 3",
+              "okuma1": 12.25,
+              "okuma2": 12.25,
+              "not": "SFA+MUFA+PUFA toplamı 100'ü aşıyor; kaynakta böyle"
+            },
+            {
+              "oge": "C14_0",
+              "deger": 9.31,
+              "birim": "% toplam YA",
+              "baz": "yağ asitleri",
+              "tablo": "Çizelge 3",
+              "okuma1": 9.31,
+              "okuma2": 9.31,
+              "not": ""
+            },
+            {
+              "oge": "C16_0",
+              "deger": 22.21,
+              "birim": "% toplam YA",
+              "baz": "yağ asitleri",
+              "tablo": "Çizelge 3",
+              "okuma1": 22.21,
+              "okuma2": 22.21,
+              "not": ""
+            },
+            {
+              "oge": "C18_1n9c",
+              "deger": 21.06,
+              "birim": "% toplam YA",
+              "baz": "yağ asitleri",
+              "tablo": "Çizelge 3",
+              "okuma1": 21.06,
+              "okuma2": 21.06,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Ürün yayık altından (ayran) yapılan, tuz ve çörek otu katılmış yöresel çökelek (katkılı deneysel formülasyon değil, piyasa ürünü). Yağlı ve tuzlu; Elazığ tipinden çok farklı. C18:0 tabloda yok; C18:2 izomerleri ayrı (n6 0.77, n6t 3.47, n9t 3.66)."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Gülsüm Öksüztepe, Gökhan Kürşad İncili, İbrahim Alper Uysal",
+            "yil": 2013,
+            "baslik": "Elazığ'da Satılan Çökelek ve Kurutların Mineral Madde ve Ağır Metal Düzeyleri",
+            "dergi": "NWSA - Veterinary Sciences",
+            "cilt_sayi_sayfa": "8(3):1-9",
+            "doi": "10.12739/NWSA.2013.8.3.3B0022",
+            "url": "https://dergipark.org.tr/en/download/article-file/112047"
+          },
+          "lisans": "belirtilmemiş",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/nwsavet/article/130584",
+          "ornek": "25 çökelek; Elazığ kapalı çarşı, market, şarküteri ve semt pazarları; ortalama ± Sx",
+          "degerler": [
+            {
+              "oge": "kalsiyum_mg",
+              "deger": 327.76,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 327.76,
+              "okuma2": 327.76,
+              "not": "ICP-OES"
+            },
+            {
+              "oge": "fosfor_mg",
+              "deger": 67.46,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 67.46,
+              "okuma2": 67.46,
+              "not": "DİKKAT: çökelek için olağandışı düşük"
+            },
+            {
+              "oge": "magnezyum_mg",
+              "deger": 136.11,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 136.11,
+              "okuma2": 136.11,
+              "not": ""
+            },
+            {
+              "oge": "sodyum_mg",
+              "deger": 620.4,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 620.4,
+              "okuma2": 620.4,
+              "not": ""
+            },
+            {
+              "oge": "potasyum_mg",
+              "deger": 1142.24,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 1142.24,
+              "okuma2": 1142.24,
+              "not": ""
+            },
+            {
+              "oge": "bakir",
+              "deger": 1.13,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 1.13,
+              "okuma2": 1.13,
+              "not": ""
+            },
+            {
+              "oge": "cinko_mg",
+              "deger": 4.19,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 4.19,
+              "okuma2": 4.19,
+              "not": ""
+            },
+            {
+              "oge": "mangan",
+              "deger": 0.41,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 0.41,
+              "okuma2": 0.41,
+              "not": ""
+            },
+            {
+              "oge": "demir_mg",
+              "deger": 5.7,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2",
+              "okuma1": 5.7,
+              "okuma2": 5.7,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Baz (yaş/kuru) makalede yazmıyor; nem ölçülmemiş. Ca ve P değerleri peynirsi bir ürün için beklenenin çok altında; analitik sorun olabilir. Kullanmadan önce uzman değerlendirmesi önerilir."
+        }
+      ]
+    },
+    {
+      "anahtar": "lor_peyniri",
+      "ad_tr": "Lor peyniri (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Fevzi Kılıçel, Zekai Tarakçı, Hakan Sancak, Hisamettin Durmaz",
+            "yil": 2004,
+            "baslik": "Otlu Lorların Mineral Madde ve Ağır Metal İçerikleri",
+            "dergi": "Yüzüncü Yıl Üniversitesi Ziraat Fakültesi Tarım Bilimleri Dergisi",
+            "cilt_sayi_sayfa": "14(1):41-45",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/204901"
+          },
+          "lisans": "belirtilmemiş (makale sayfası bulunamadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/204901",
+          "ornek": "5 sade lor (+30 otlu lor); Van il merkezinde satışa sunulan; ortalama ± SS (yalnız sade lor alındı)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 32.62,
+              "birim": "g/100 g",
+              "baz": "yaş (kuru madde oranı)",
+              "tablo": "Çizelge 2",
+              "okuma1": 32.62,
+              "okuma2": 32.62,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 11.73,
+              "birim": "g/100 g",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 2",
+              "okuma1": 11.73,
+              "okuma2": 11.73,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 6.04,
+              "birim": "g/100 g",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 2",
+              "okuma1": 6.04,
+              "okuma2": 6.04,
+              "not": ""
+            },
+            {
+              "oge": "kalsiyum_mg",
+              "deger": 808.55,
+              "birim": "mg/100 g",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 2",
+              "okuma1": 808.55,
+              "okuma2": 808.55,
+              "not": ""
+            },
+            {
+              "oge": "sodyum_mg",
+              "deger": 1733.7,
+              "birim": "mg/100 g",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 2",
+              "okuma1": 1733.7,
+              "okuma2": 1733.7,
+              "not": ""
+            },
+            {
+              "oge": "fosfor_mg",
+              "deger": 454.58,
+              "birim": "mg/100 g",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 2",
+              "okuma1": 454.58,
+              "okuma2": 454.58,
+              "not": ""
+            },
+            {
+              "oge": "magnezyum_mg",
+              "deger": 34.65,
+              "birim": "mg/100 g",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 2",
+              "okuma1": 34.65,
+              "okuma2": 34.65,
+              "not": ""
+            },
+            {
+              "oge": "cinko_mg",
+              "deger": 26.56,
+              "birim": "mg/kg",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 4",
+              "okuma1": 26.56,
+              "okuma2": 26.56,
+              "not": ""
+            },
+            {
+              "oge": "bakir",
+              "deger": 8.01,
+              "birim": "mg/kg",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 4",
+              "okuma1": 8.01,
+              "okuma2": 8.01,
+              "not": ""
+            },
+            {
+              "oge": "demir_mg",
+              "deger": 24.2,
+              "birim": "mg/kg",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 4",
+              "okuma1": 24.2,
+              "okuma2": 24.2,
+              "not": ""
+            },
+            {
+              "oge": "mangan",
+              "deger": 6.93,
+              "birim": "mg/kg",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 4",
+              "okuma1": 6.93,
+              "okuma2": 6.93,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Çizelge dipnotu: 'Değerler kurumadde üzerindendir' (kuru madde oranı hariç). ÇEVRİLMEDİ. Van usulü tuzlu lor; yalnız 5 örnek. Yağ ve protein yok."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Gurhan Ciftcioglu, M. Emin Erkan, Aydin Vural, Harun Aksu",
+            "yil": 2008,
+            "baslik": "Assessment of some microbiological and chemical properties of Lor whey cheese",
+            "dergi": "Journal of Food, Agriculture & Environment",
+            "cilt_sayi_sayfa": "6(3-4):109-113",
+            "doi": null,
+            "url": "https://acikerisim.dicle.edu.tr/items/2c621f52-d750-4705-9fb9-5046d5fae40c/full"
+          },
+          "lisans": "kapalı erişim (repozitoride closedAccess); açık lisans yok",
+          "lisans_kaynagi": "https://acikerisim.dicle.edu.tr/items/2c621f52-d750-4705-9fb9-5046d5fae40c/full",
+          "ornek": "50 ambalajsız lor; alındığı yer repozitori kaydında belirtilmemiş; ortalama (özet)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 31.24,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "özet",
+              "okuma1": 31.24,
+              "okuma2": 31.24,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 12.69,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "özet",
+              "okuma1": 12.69,
+              "okuma2": 12.69,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 7.35,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "özet",
+              "okuma1": 7.35,
+              "okuma2": 7.35,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 2.21,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "özet",
+              "okuma1": 2.21,
+              "okuma2": 2.21,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 4.28,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "özet",
+              "okuma1": 4.28,
+              "okuma2": 4.28,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "ZAYIF: tam metin okunamadı (kapalı erişim); değerler yalnız repozitorideki özetten iki kez okundu. Bazın yaş olduğu özette açıkça yazmıyor."
+        }
+      ]
+    },
+    {
+      "anahtar": "tulum_peyniri",
+      "ad_tr": "Tulum peyniri, Erzincan (Şavak) (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Nurhan Akyüz",
+            "yil": null,
+            "baslik": "Erzincan (Şavak) Tulum Peynirinin Yapılışı ve Bileşimi",
+            "dergi": "Atatürk Üniversitesi Ziraat Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "12(1): sayfa DergiPark'ta yok (PDF 85-112)",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/34976"
+          },
+          "lisans": "CC BY-NC 4.0",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/ataunizfd/issue/2989/41425",
+          "ornek": "26 örnek; Erzincan, Tunceli ve Elazığ piyasaları; ortalama",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 37.29,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 37.29,
+              "okuma2": 37.29,
+              "not": ""
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 62.71,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 3",
+              "okuma1": 62.71,
+              "okuma2": 62.71,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 34.96,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 4",
+              "okuma1": 34.96,
+              "okuma2": 34.96,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 55.73,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 8",
+              "okuma1": 55.73,
+              "okuma2": 55.73,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 21.54,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 10",
+              "okuma1": 21.54,
+              "okuma2": 21.54,
+              "not": "Kjeldahl; faktör belirtilmemiş"
+            },
+            {
+              "oge": "kul_g",
+              "deger": 5.5,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 12",
+              "okuma1": 5.5,
+              "okuma2": 5.5,
+              "not": "'bütün kül' (tuz dahil); 'saf kül' 1.05"
+            },
+            {
+              "oge": "saf_kul_g",
+              "deger": 1.05,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 14",
+              "okuma1": 1.05,
+              "okuma2": 1.05,
+              "not": "tuzsuz kül"
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 4.68,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 16",
+              "okuma1": 4.68,
+              "okuma2": 4.68,
+              "not": "Metin/Türkçe özette 4.66; tablo ve İngilizce özette 4.68 (kaynak içi küçük tutarsızlık)"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Yıl: DergiPark kaydında 30.12.2010 (arşive yükleme tarihi olabilir); özgün basım yılı PDF'te okunamadı, doğrulanmalı. PDF OCR'lı, yazar adı bozuk okunuyor; DergiPark sayfası Nurhan Akyüz diyor. Değerler Tekinşen & Akar 2017 derlemesindeki (Atatürk Üniv Vet Bil Derg 12(2):218-226) kaynak (22) satırıyla aynı (37.29/34.96/21.54/4.66/5.50) - çapraz doğrulama. İzmir tulumu için kaynak aranmadı/bulunmadı. İstanbul piyasasından tipi belirtilmemiş 50 tulum örneği için Akkaya 2024 (mihaliç kaydında) nem 39.09, NaCl 5.04, yağ 20.39, protein 21.73 veriyor; tip belirsiz olduğu için buraya eklenmedi."
+        }
+      ]
+    },
+    {
+      "anahtar": "kasar_taze",
+      "ad_tr": "Kaşar peyniri, taze (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Onur Yaldız, Ekrem Kurdal",
+            "yil": 2003,
+            "baslik": "Kırklareli İl Merkezinde Tüketime Sunulan Taze ve Eski Kaşarların Kimyasal Bileşimlerinin ve Hijyenik Kalitesinin Belirlenmesi Üzerine Bir Araştırma",
+            "dergi": "Gıda ve Yem Bilimi-Teknolojisi",
+            "cilt_sayi_sayfa": "Sayı 3 (cilt ve sayfa okunamadı)",
+            "doi": null,
+            "url": "https://dergipark.org.tr/tr/download/article-file/44888"
+          },
+          "lisans": "belirtilmemiş (makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/44888",
+          "ornek": "24 taze kaşar (vakum paketli), 6 firma x 4 dönem; Kırklareli il merkezi satış noktaları; ortalama (metin paragraflarından)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 52.58,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "metin (sonuçlar)",
+              "okuma1": 52.58,
+              "okuma2": 52.58,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 20.32,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "metin (sonuçlar)",
+              "okuma1": 20.32,
+              "okuma2": 20.32,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 50.96,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "metin",
+              "okuma1": 50.96,
+              "okuma2": 50.96,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_tuz",
+              "deger": 4.7,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "metin",
+              "okuma1": 4.7,
+              "okuma2": 4.7,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 3.0,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "metin",
+              "okuma1": 3.0,
+              "okuma2": 3.0,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "PDF OCR'lı; ortalamalar çizelgede değil metinde. Yağ ve tuz yalnız kuru maddede verilmiş (çevrilmedi)."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Mehmet Çelebi, Bedia Şimşek",
+            "yil": 2020,
+            "baslik": "Taze ve Olgunlaşmış Kaşar Peynirlerinde Bazı Kimyasal ve Tekstürel Özelliklerin Belirlenmesi",
+            "dergi": "Yüzüncü Yıl Üniversitesi Fen Bilimleri Enstitüsü Dergisi",
+            "cilt_sayi_sayfa": "25(2):64-74",
+            "doi": null,
+            "url": "https://dergipark.org.tr/en/download/article-file/1260641"
+          },
+          "lisans": "belirtilmemiş",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/yyufbed/issue/56481/743509",
+          "ornek": "10 kaşar, Türkiye'nin farklı bölgelerindeki üreticilerden ambalajlandığı ilk gün, Ocak 2018; 1. gün ortalaması",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 53.02,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1 (1. gün)",
+              "okuma1": 53.02,
+              "okuma2": 53.02,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 28.12,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1 (1. gün)",
+              "okuma1": 28.12,
+              "okuma2": 28.12,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 53.6,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 1",
+              "okuma1": 53.6,
+              "okuma2": 53.6,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 1.79,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1 (1. gün)",
+              "okuma1": 1.79,
+              "okuma2": 1.79,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_tuz",
+              "deger": 3.41,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "Çizelge 1",
+              "okuma1": 3.41,
+              "okuma2": 3.41,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Toplam azot (TA) %3.00 verilmiş, protein olarak verilmemiş (dönüştürülmedi). 90. gün değerleri: KM 52.77, yağ 32.17, tuz 1.81. Örnekler üreticiden; perakende değil."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Hayrunnisa Özlü, Meryem Aydemir Atasever, Sevda Urçar, Mustafa Atasever",
+            "yil": 2012,
+            "baslik": "Erzurum'da Tüketime Sunulan Kaşar Peynirlerinin Mineral Madde İçeriği ve Ağır Metal Kontaminasyonu",
+            "dergi": "Kafkas Üniversitesi Veteriner Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "18(2):205-208",
+            "doi": "10.9775/kvfd.2011.5258",
+            "url": "https://vetdergikafkas.org/pdf.php?id=1080"
+          },
+          "lisans": "CC BY-NC 4.0 (dergi geneli; makale PDF'inde lisans yazmıyor)",
+          "lisans_kaynagi": "https://vetdergikafkas.org/static.php?id=8",
+          "ornek": "37 taze kaşar; Erzurum perakende satış yerleri, yerel/ulusal firmaların vakumlu ambalajlı ürünleri; ortalama ± SE",
+          "degerler": [
+            {
+              "oge": "kalsiyum_mg",
+              "deger": 2254.03,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 2254.03,
+              "okuma2": 2254.03,
+              "not": "ICP-OES"
+            },
+            {
+              "oge": "potasyum_mg",
+              "deger": 1593.76,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 1593.76,
+              "okuma2": 1593.76,
+              "not": ""
+            },
+            {
+              "oge": "sodyum_mg",
+              "deger": 4640.36,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 4640.36,
+              "okuma2": 4640.36,
+              "not": ""
+            },
+            {
+              "oge": "magnezyum_mg",
+              "deger": 130.22,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 130.22,
+              "okuma2": 130.22,
+              "not": ""
+            },
+            {
+              "oge": "demir_mg",
+              "deger": 1.71,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 1.71,
+              "okuma2": 1.71,
+              "not": ""
+            },
+            {
+              "oge": "cinko_mg",
+              "deger": 15.29,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 15.29,
+              "okuma2": 15.29,
+              "not": ""
+            },
+            {
+              "oge": "bakir",
+              "deger": 0.34,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 0.34,
+              "okuma2": 0.34,
+              "not": ""
+            },
+            {
+              "oge": "mangan",
+              "deger": 0.16,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 0.16,
+              "okuma2": 0.16,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Baz makalede yazmıyor. P ölçülmemiş."
+        }
+      ]
+    },
+    {
+      "anahtar": "kasar_eski",
+      "ad_tr": "Kaşar peyniri, eski (olgunlaşmış)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Yonca Yüceer, Muhammed Ali Doğan",
+            "yil": 2019,
+            "baslik": "Ezine Eski Kaşar Peynirinin Karakteristik Bazı Özellikleri",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "44(5):849-860",
+            "doi": "10.15237/gida.GD19052",
+            "url": "https://dergipark.org.tr/tr/download/article-file/801668"
+          },
+          "lisans": "CC BY-NC 4.0 (\"GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır.\")",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/535888",
+          "ornek": "20 Ezine eski kaşar, 5 üretici firma (Ezine ve Bayramiç mandıraları), 4-20 ay olgunlaşmış; ortalama (n=20)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 59.7,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 59.7,
+              "okuma2": 59.7,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 27.07,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 27.07,
+              "okuma2": 27.07,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 4.58,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 4.58,
+              "okuma2": 4.58,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 3.14,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 3.14,
+              "okuma2": 3.14,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 26.69,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 26.69,
+              "okuma2": 26.69,
+              "not": "AOAC 2000; faktör belirtilmemiş"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Örneklerin bir kısmı koyun-keçi-inek karışık sütten. Mandıradan alınmış, perakende olup olmadığı belirtilmemiş."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Onur Yaldız, Ekrem Kurdal",
+            "yil": 2003,
+            "baslik": "Kırklareli İl Merkezinde Tüketime Sunulan Taze ve Eski Kaşarların Kimyasal Bileşimlerinin ve Hijyenik Kalitesinin Belirlenmesi Üzerine Bir Araştırma",
+            "dergi": "Gıda ve Yem Bilimi-Teknolojisi",
+            "cilt_sayi_sayfa": "Sayı 3 (cilt ve sayfa okunamadı)",
+            "doi": null,
+            "url": "https://dergipark.org.tr/tr/download/article-file/44888"
+          },
+          "lisans": "belirtilmemiş (makale sayfası okunmadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/44888",
+          "ornek": "24 eski kaşar (kelle/dilim), 6 firma x 4 dönem; Kırklareli il merkezi satış noktaları; ortalama (metinden)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 63.54,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "metin",
+              "okuma1": 63.54,
+              "okuma2": 63.54,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 44.82,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "metin",
+              "okuma1": 44.82,
+              "okuma2": 44.82,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_tuz",
+              "deger": 6.66,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "metin",
+              "okuma1": 6.66,
+              "okuma2": 6.66,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 4.36,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "metin",
+              "okuma1": 4.36,
+              "okuma2": 4.36,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [
+            {
+              "oge": "protein_g",
+              "okuma1": "25.76 (metin gövdesi) / 25.26 (Türkçe özet)",
+              "okuma2": "25.26 (Türkçe özet) / 25.76 (sonuç bölümü, İngilizce özet)",
+              "not": "Kaynak içi tutarsızlık; değer alınmadı"
+            }
+          ],
+          "karbonhidrat_yontemi": "",
+          "not": "PDF OCR'lı."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Hayrunnisa Özlü, Meryem Aydemir Atasever, Sevda Urçar, Mustafa Atasever",
+            "yil": 2012,
+            "baslik": "Erzurum'da Tüketime Sunulan Kaşar Peynirlerinin Mineral Madde İçeriği ve Ağır Metal Kontaminasyonu",
+            "dergi": "Kafkas Üniversitesi Veteriner Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "18(2):205-208",
+            "doi": "10.9775/kvfd.2011.5258",
+            "url": "https://vetdergikafkas.org/pdf.php?id=1080"
+          },
+          "lisans": "CC BY-NC 4.0 (dergi geneli; makale PDF'inde lisans yazmıyor)",
+          "lisans_kaynagi": "https://vetdergikafkas.org/static.php?id=8",
+          "ornek": "13 olgunlaşmış kaşar; Erzurum perakende; ortalama ± SE",
+          "degerler": [
+            {
+              "oge": "kalsiyum_mg",
+              "deger": 2298.39,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 2298.39,
+              "okuma2": 2298.39,
+              "not": "ICP-OES"
+            },
+            {
+              "oge": "potasyum_mg",
+              "deger": 1446.46,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 1446.46,
+              "okuma2": 1446.46,
+              "not": ""
+            },
+            {
+              "oge": "sodyum_mg",
+              "deger": 4844.04,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 4844.04,
+              "okuma2": 4844.04,
+              "not": ""
+            },
+            {
+              "oge": "magnezyum_mg",
+              "deger": 126.84,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 126.84,
+              "okuma2": 126.84,
+              "not": ""
+            },
+            {
+              "oge": "demir_mg",
+              "deger": 1.49,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 1.49,
+              "okuma2": 1.49,
+              "not": ""
+            },
+            {
+              "oge": "cinko_mg",
+              "deger": 16.75,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 16.75,
+              "okuma2": 16.75,
+              "not": ""
+            },
+            {
+              "oge": "bakir",
+              "deger": 0.52,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 0.52,
+              "okuma2": 0.52,
+              "not": ""
+            },
+            {
+              "oge": "mangan",
+              "deger": 0.14,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 0.14,
+              "okuma2": 0.14,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Baz makalede yazmıyor; olgunlaşma süresi belirtilmemiş."
+        }
+      ]
+    },
+    {
+      "anahtar": "beyaz_peynir_tam_yagli",
+      "ad_tr": "Beyaz peynir, salamura, tam yağlı (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Mehmet Gültekin Bilgin, Ayşe Güneş Bayır, Bilge Özkan",
+            "yil": 2023,
+            "baslik": "İstanbul'da Satışa Sunulan Beyaz Peynirlerde Bazı Kimyasal Parametrelerinin Değerlendirilmesi",
+            "dergi": "Akademik Et ve Süt Kurumu Dergisi",
+            "cilt_sayi_sayfa": "Sayı 5:4-9",
+            "doi": null,
+            "url": "https://dergipark.org.tr/tr/download/article-file/2534010"
+          },
+          "lisans": "CC BY-NC 4.0 (\"Bu eser Creative Commons Atıf-GayriTicari 4.0 Uluslararası Lisansı ile lisanslanmıştır.\")",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/aeskd/article/1142703",
+          "ornek": "26 tam yağlı salamura beyaz peynir; İstanbul semt pazarları; çalışma Ocak 2019-Ocak 2022; ortalama (metinden)",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 53.7,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "metin (Tablo 1 ortalaması)",
+              "okuma1": 53.7,
+              "okuma2": 53.7,
+              "not": "rutubet % m/m"
+            },
+            {
+              "oge": "kuru_maddede_tuz",
+              "deger": 7.71,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "metin",
+              "okuma1": 7.71,
+              "okuma2": 7.71,
+              "not": ""
+            },
+            {
+              "oge": "kuru_maddede_yag",
+              "deger": 49.03,
+              "birim": "% (kuru maddede)",
+              "baz": "kuru madde",
+              "tablo": "metin",
+              "okuma1": 49.03,
+              "okuma2": 49.03,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Protein, kül, mineral yok. Süt türü belirtilmemiş. Tablo 1'de ortalama satırı yok; ortalamalar metinden."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Esra Akkaya",
+            "yil": 2024,
+            "baslik": "Characterization of Physicochemical, Colour and Textural Properties of Turkish Type Cheeses",
+            "dergi": "Dicle Üniversitesi Veteriner Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "17(2):137-142",
+            "doi": "10.47027/duvetfd.1527852",
+            "url": "https://dergipark.org.tr/en/download/article-file/4120952"
+          },
+          "lisans": "belirtilmemiş",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/duvetfd/article/1527852",
+          "ornek": "50 beyaz peynir; İstanbul market ve pazarları; Eylül 2022-Mayıs 2023; ortalama ± SE",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 42.33,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 42.33,
+              "okuma2": 42.33,
+              "not": ""
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 57.67,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 57.67,
+              "okuma2": 57.67,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 3.89,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 3.89,
+              "okuma2": 3.89,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 22.48,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 22.48,
+              "okuma2": 22.48,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 20.23,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 20.23,
+              "okuma2": 20.23,
+              "not": "6.38 x (TN - NPN); NPN çıkarılmış 'gerçek protein'"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "UYARI: Makale beyaz peynir örneklerinin yarım yağlı/az yağlı kategoride olduğunu belirtiyor; 'tam yağlı' hedefine tam uymaz. Nem %42 salamura beyaz peynir için düşük. Protein NPN düşülerek hesaplanmış."
+        }
+      ]
+    },
+    {
+      "anahtar": "otlu_peynir",
+      "ad_tr": "Van otlu peyniri (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Elvan Ocak, Şenol Köse",
+            "yil": 2015,
+            "baslik": "Van Otlu Peynirinin Üretimi ve Mineral Madde İçeriği",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "40(6):343-348",
+            "doi": "10.15237/gida.GD15024",
+            "url": "https://dergipark.org.tr/en/download/article-file/665787"
+          },
+          "lisans": "CC BY-NC 4.0 (\"GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır.\")",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/537036",
+          "ornek": "26 Van otlu peyniri; Van il merkezinde satılan (perakende); yıl belirtilmemiş; ortalama",
+          "degerler": [
+            {
+              "oge": "kalsiyum_mg",
+              "deger": 442.9,
+              "birim": "mg/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 442.9,
+              "okuma2": 442.9,
+              "not": "kuru yakma + AAS"
+            },
+            {
+              "oge": "magnezyum_mg",
+              "deger": 55.4,
+              "birim": "mg/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 55.4,
+              "okuma2": 55.4,
+              "not": ""
+            },
+            {
+              "oge": "potasyum_mg",
+              "deger": 116.1,
+              "birim": "mg/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 116.1,
+              "okuma2": 116.1,
+              "not": ""
+            },
+            {
+              "oge": "cinko_mg",
+              "deger": 15.65,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 15.65,
+              "okuma2": 15.65,
+              "not": ""
+            },
+            {
+              "oge": "mangan",
+              "deger": 1.03,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 1.03,
+              "okuma2": 1.03,
+              "not": ""
+            },
+            {
+              "oge": "demir_mg",
+              "deger": 11.2,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 11.2,
+              "okuma2": 11.2,
+              "not": ""
+            },
+            {
+              "oge": "bakir",
+              "deger": 1.06,
+              "birim": "mg/kg",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 2",
+              "okuma1": 1.06,
+              "okuma2": 1.06,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Baz makalede açıkça yazmıyor. Na ve P ölçülmemiş. Özetteki Fe üst sınırı (29.25) tablodaki (29.95) ile farklı; ortalama etkilenmiyor."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Özgür İşleyici, Nurhan Akyüz",
+            "yil": 2009,
+            "baslik": "Van İlinde Satışa Sunulan Otlu Peynirlerde Mikrofloranın ve Laktik Asit Bakterilerinin Belirlenmesi",
+            "dergi": "YYÜ Veteriner Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "20(2):59-64",
+            "doi": null,
+            "url": "https://dergipark.org.tr/tr/download/article-file/146516"
+          },
+          "lisans": "belirtilmemiş (makale sayfası bulunamadı)",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/146516",
+          "ornek": "25 otlu peynir; Van il merkezinde satışa sunulan; ortalama ± SS",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 47.78,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 47.78,
+              "okuma2": 47.78,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 5.69,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 5.69,
+              "okuma2": 5.69,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Yağ ve protein ölçülmemiş. Van otlu için yağ/protein veren piyasa çalışması bulunamadı (Tunçtürk ve ark. 2014 ve Köse & Ocak 2022 deneysel üretim, alınmadı)."
+        }
+      ]
+    },
+    {
+      "anahtar": "civil_peynir",
+      "ad_tr": "Civil peyniri (Erzurum; piyasa ve küçük üretici)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Duygu Çavuşoğlu, Enver Barış Bingöl",
+            "yil": 2025,
+            "baslik": "Determination of chemical, textural and sensorial properties of civil cheese consumed in Erzurum-Horasan region",
+            "dergi": "Food and Health",
+            "cilt_sayi_sayfa": "11(3):247-257",
+            "doi": "10.3153/FH25021",
+            "url": "https://dergipark.org.tr/en/download/article-file/4430282"
+          },
+          "lisans": "CC BY 4.0",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/jfhs/article/1599287",
+          "ornek": "120 örnek (80 küçük üretici/geleneksel, 40 endüstriyel); Erzurum-Horasan market ve küçük üreticiler; yaz ve kış, bir yıl; TOPLAM ortalaması",
+          "degerler": [
+            {
+              "oge": "protein_g",
+              "deger": 26.26,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (TOPLAM)",
+              "okuma1": 26.26,
+              "okuma2": 26.26,
+              "not": "Kjeldahl"
+            },
+            {
+              "oge": "yag_g",
+              "deger": 10.15,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (TOPLAM)",
+              "okuma1": 10.15,
+              "okuma2": 10.15,
+              "not": "Gerber"
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 49.95,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (TOPLAM)",
+              "okuma1": 49.95,
+              "okuma2": 49.95,
+              "not": ""
+            },
+            {
+              "oge": "su_g",
+              "deger": 50.05,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (TOPLAM)",
+              "okuma1": 50.05,
+              "okuma2": 50.05,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 4.98,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (TOPLAM)",
+              "okuma1": 4.98,
+              "okuma2": 4.98,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 3.7,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (TOPLAM)",
+              "okuma1": 3.7,
+              "okuma2": 3.7,
+              "not": "Mohr"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Geleneksel (n=80) alt grup: protein 27.11, yağ 4.36, KM 47.26, nem 52.74, kül 4.93, tuz 3.76. Endüstriyel (n=40): protein 24.56, yağ 21.73, KM 55.33, nem 44.67, kül 5.09, tuz 3.57. Geleneksel civil yağsız peynirdir; TOPLAM ortalaması endüstriyel yağlı örneklerle yükselmiş."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Ayla Arslaner, Mehmet Ali Salık",
+            "yil": 2020,
+            "baslik": "Bayburt Civil peynirinin bazı kimyasal, biyokimyasal ve mikrobiyolojik özellikleri ile mineral ve ağır metal içerikleri",
+            "dergi": "GIDA",
+            "cilt_sayi_sayfa": "45(3):433-447",
+            "doi": "10.15237/gida.GD19159",
+            "url": "https://dergipark.org.tr/tr/download/article-file/1076707"
+          },
+          "lisans": "CC BY-NC 4.0 (\"GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır.\")",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/655358",
+          "ornek": "20 Bayburt civil peyniri; Bayburt merkez satış noktaları; yıl belirtilmemiş; ortalama",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 50.73,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 50.73,
+              "okuma2": 50.73,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 8.66,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 8.66,
+              "okuma2": 8.66,
+              "not": "SS okumalarda 3.98 / 9.53 olarak farklı; ortalama iki okumada aynı"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 27.71,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 27.71,
+              "okuma2": 27.71,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 9.87,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 9.87,
+              "okuma2": 9.87,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 8.61,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Çizelge 1",
+              "okuma1": 8.61,
+              "okuma2": 8.61,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Erzurum değil Bayburt civili. WebFetch, PDF metin çıkarımında Çizelge 1 sütun başlıklarının karışık göründüğünü, yağ/kül eşleşmesinin orijinal tabloda kontrol edilmesini önerdi; iki okumada aynı eşleşme çıktı ama doğrulanması önerilir. Mineraller yalnız min-max (kuru ağırlık, mg/kg) verilmiş, ortalama yok; alınmadı."
+        }
+      ]
+    },
+    {
+      "anahtar": "mihalic",
+      "ad_tr": "Mihaliç (kelle) peyniri (piyasa, İstanbul)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Esra Akkaya",
+            "yil": 2024,
+            "baslik": "Characterization of Physicochemical, Colour and Textural Properties of Turkish Type Cheeses",
+            "dergi": "Dicle Üniversitesi Veteriner Fakültesi Dergisi",
+            "cilt_sayi_sayfa": "17(2):137-142",
+            "doi": "10.47027/duvetfd.1527852",
+            "url": "https://dergipark.org.tr/en/download/article-file/4120952"
+          },
+          "lisans": "belirtilmemiş",
+          "lisans_kaynagi": "https://dergipark.org.tr/en/pub/duvetfd/article/1527852",
+          "ornek": "50 mihaliç (kelle) peyniri; İstanbul market ve pazarları; Eylül 2022-Mayıs 2023; ortalama ± SE",
+          "degerler": [
+            {
+              "oge": "su_g",
+              "deger": 29.16,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 29.16,
+              "okuma2": 29.16,
+              "not": ""
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 70.84,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 70.84,
+              "okuma2": 70.84,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 6.15,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 6.15,
+              "okuma2": 6.15,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 25.62,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 25.62,
+              "okuma2": 25.62,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 22.05,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 22.05,
+              "okuma2": 22.05,
+              "not": "6.38 x (TN - NPN)"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Kül ve mineral yok. Demirci 1988 (Gıda 13(1), CC BY-NC 4.0) mihaliç dahil 5 peynirin Ca, P, Mg, Na, K değerlerini veriyor ama PDF taranmış görüntü, okunamadı. Yalman ve ark. 2026 derlemesi (IJLSB 9(2):134-148) başka iki çalışmadan ortalamalar aktarıyor (birincil kaynak değil, alınmadı)."
+        }
+      ]
+    },
+    {
+      "anahtar": "suzme_yogurt",
+      "ad_tr": "Süzme (torba/kese) yoğurt (piyasa)",
+      "durum": "cig",
+      "kaynaklar": [
+        {
+          "kunye": {
+            "yazarlar": "Mahmut Güllü, Devrim Beyaz, Hilal Demirpençe",
+            "yil": 2023,
+            "baslik": "Determination of Chemical and Microbiological Quality of Strained Yoghurt Samples Marketed in Aydın Province",
+            "dergi": "Animal Health Production and Hygiene",
+            "cilt_sayi_sayfa": "12(2):13-19",
+            "doi": "10.53913/aduveterinary.1297717",
+            "url": "https://dergipark.org.tr/en/download/article-file/3145331"
+          },
+          "lisans": "belirtilmemiş",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/aduveterinary/article/1297717",
+          "ornek": "60 süzme yoğurt (30 halk pazarı, 30 mandıra-market); Aydın; yıl belirtilmemiş; iki grubun ayrı ortalamaları (genel ortalama yok)",
+          "degerler": [
+            {
+              "oge": "kuru_madde_g",
+              "deger": 21.74,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (halk pazarı, n=30)",
+              "okuma1": 21.74,
+              "okuma2": 21.74,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 0.71,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (halk pazarı)",
+              "okuma1": 0.71,
+              "okuma2": 0.71,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 8.09,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (halk pazarı)",
+              "okuma1": 8.09,
+              "okuma2": 8.09,
+              "not": "Gerber"
+            },
+            {
+              "oge": "protein_g",
+              "deger": 11.21,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (halk pazarı)",
+              "okuma1": 11.21,
+              "okuma2": 11.21,
+              "not": "Kjeldahl"
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 1.83,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1 (halk pazarı)",
+              "okuma1": 1.83,
+              "okuma2": 1.83,
+              "not": ""
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 23.26,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2 (mandıra-market, n=30)",
+              "okuma1": 23.26,
+              "okuma2": 23.26,
+              "not": ""
+            },
+            {
+              "oge": "kul_g",
+              "deger": 0.71,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2 (mandıra-market)",
+              "okuma1": 0.71,
+              "okuma2": 0.71,
+              "not": ""
+            },
+            {
+              "oge": "yag_g",
+              "deger": 9.47,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2 (mandıra-market)",
+              "okuma1": 9.47,
+              "okuma2": 9.47,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 11.95,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2 (mandıra-market)",
+              "okuma1": 11.95,
+              "okuma2": 11.95,
+              "not": ""
+            },
+            {
+              "oge": "tuz_nacl_g",
+              "deger": 1.81,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 2 (mandıra-market)",
+              "okuma1": 1.81,
+              "okuma2": 1.81,
+              "not": ""
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Her öğe için iki grup ayrı satır olarak yazıldı (tablo alanına bakın); birleştirme yapılmadı. Süt türü belirtilmemiş."
+        },
+        {
+          "kunye": {
+            "yazarlar": "Gökhan Akarca, Oktay Tomar",
+            "yil": 2019,
+            "baslik": "Afyonkarahisar İli Semt Pazarlarında Satılan Süzme (Kese) Yoğurtların Kimyasal ve Mikrobiyolojik Özellikleri",
+            "dergi": "Akademik Gıda",
+            "cilt_sayi_sayfa": "17(2):212-216",
+            "doi": "10.24323/akademik-gida.613569",
+            "url": "https://dergipark.org.tr/en/download/article-file/797322"
+          },
+          "lisans": "CC BY-NC 4.0",
+          "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/akademik-gida/article/613569",
+          "ornek": "50 tam yağlı süzme (kese) yoğurt; Afyonkarahisar 8 semt pazarı; mart-eylül (yıl belirtilmemiş); ortalama ± SS",
+          "degerler": [
+            {
+              "oge": "yag_g",
+              "deger": 5.36,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 5.36,
+              "okuma2": 5.36,
+              "not": ""
+            },
+            {
+              "oge": "kuru_madde_g",
+              "deger": 23.88,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 23.88,
+              "okuma2": 23.88,
+              "not": ""
+            },
+            {
+              "oge": "protein_g",
+              "deger": 6.14,
+              "birim": "g/100 g",
+              "baz": "yaş ağırlık / ürün olduğu gibi (makalede açıkça yazmıyor; ürün % olarak verilmiş)",
+              "tablo": "Tablo 1",
+              "okuma1": 6.14,
+              "okuma2": 6.14,
+              "not": "AOAC; yöntem/faktör belirtilmemiş. Süzme yoğurt için düşük; Güllü 2023 ile çok farklı"
+            }
+          ],
+          "uyusmazlik": [],
+          "karbonhidrat_yontemi": "",
+          "not": "Kül ve mineral yok. Süt türü belirtilmemiş."
+        }
+      ]
+    }
+  ],
+  "bulunamayanlar": [
+    {
+      "anahtar": "kaymak_inek",
+      "aranan_yerler": "Kısmen bulundu: yalnız Kurt & Özdemir 1988 (Erzurum, süt türü belirtilmemiş, sadece özet okunabildi). DergiPark aramaları: 'kaymak piyasa inek sütü kaymağı kimyasal bileşim', Bursa (Yılsay & Bayizit 2002: yalnız mikrobiyoloji), Afyon (Tomar & Akarca 2018: yalnız mikrobiyoloji; Kara & Demirel 2016: yalnız PCR), Albay ve ark. 2021 kuru kaymak (TURJAF, CC BY 4.0, inek; farklı ürün - kurutulmuş kaymak - alınmadı). Ankara'da satılan kaymaklar YÖK tezi açılmadı."
+    },
+    {
+      "anahtar": "tulum_peyniri (İzmir tulum)",
+      "aranan_yerler": "İzmir tulumu için piyasa bileşim makalesi aranmadı/bulunmadı; Erzincan tulumu kaydedildi."
+    },
+    {
+      "anahtar": "beyaz_peynir_tam_yagli (mineral/protein)",
+      "aranan_yerler": "Tam yağlı piyasa beyaz peyniri için protein, kül ve mineral veren çalışma bulunamadı. Bakılanlar: Cami Boğazı peyniri (Çetinkaya ve ark. 2016, farklı ürün), Macit ve ark. 2023 (yalnız aralık), Harmankaya 2020 (tablolar okunamadı), Demirci 1988 (taranmış PDF), PubMed araması sonuçsuz."
+    },
+    {
+      "anahtar": "kolesterol / vitaminler (tüm grup)",
+      "aranan_yerler": "Hiçbir piyasa çalışmasında kolesterol veya vitamin değeri bulunamadı."
+    }
+  ]
+}

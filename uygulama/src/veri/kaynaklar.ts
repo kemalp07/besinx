@@ -33,11 +33,20 @@ export interface YontemKaynagi {
   readonly kullanim: string;
 }
 
+/** Hakemli Türk literatüründen alınan bir makale ve ondan gelen besinler (TR_LITERATUR) */
+export interface LiteraturKaynagi {
+  readonly atif: string;
+  readonly baglanti: string;
+  readonly lisans: string;
+  readonly besinler: readonly string[];
+}
+
 export interface KaynakVerisi {
   readonly bilesim_tablolari: readonly BilesimTablosu[];
   readonly sartnameler: readonly Sartname[];
   readonly kopya_gruplari: Readonly<Record<string, string>>;
   readonly yontem: readonly YontemKaynagi[];
+  readonly literatur?: readonly LiteraturKaynagi[];
 }
 
 export const BOS_KAYNAK_VERISI: KaynakVerisi = {
@@ -45,6 +54,7 @@ export const BOS_KAYNAK_VERISI: KaynakVerisi = {
   sartnameler: [],
   kopya_gruplari: {},
   yontem: [],
+  literatur: [],
 };
 
 /** "alanya_univ_2024" → "Alanya Üniversitesi, 2024". Listede yoksa kodu döndürür. */

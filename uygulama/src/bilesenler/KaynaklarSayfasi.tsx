@@ -66,6 +66,45 @@ export function KaynaklarSayfasi({ veri, secili }: KaynaklarSayfasiProps) {
         </table>
       </section>
 
+      {veri.literatur && veri.literatur.length > 0 && (
+        <section aria-labelledby="baslik-literatur" className={stiller.bolum}>
+          <h2 id="baslik-literatur" className={stiller.bolumBaslik}>
+            Türk literatürü
+          </h2>
+          <p className={stiller.not}>
+            Tablolarda olmayan geleneksel Türk besinleri, hakemli dergilerdeki laboratuvar
+            analizlerinden alınır. Her besin tek makaleye dayanır; makalenin ölçmediği değer boş
+            kalır.
+          </p>
+          <table className={stiller.tablo}>
+            <thead>
+              <tr>
+                <th>Makale</th>
+                <th>Besin</th>
+                <th>Lisans</th>
+              </tr>
+            </thead>
+            <tbody>
+              {veri.literatur.map((m) => (
+                <tr key={m.atif}>
+                  <td>
+                    {m.baglanti ? (
+                      <a href={m.baglanti} target="_blank" rel="noreferrer" className={stiller.atif}>
+                        {m.atif}
+                      </a>
+                    ) : (
+                      <span className={stiller.atif}>{m.atif}</span>
+                    )}
+                  </td>
+                  <td>{m.besinler.join('; ')}</td>
+                  <td>{m.lisans}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </section>
+      )}
+
       <section aria-labelledby="baslik-sartnameler" className={stiller.bolum}>
         <h2 id="baslik-sartnameler" className={stiller.bolumBaslik}>
           Kurum şartnameleri

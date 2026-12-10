@@ -215,7 +215,7 @@ export function App() {
         }
       }
     }
-    const kaynakSirasi: KaynakKodu[] = ['BLS_4_0', 'USDA_FOUNDATION', 'USDA_SR'];
+    const kaynakSirasi: KaynakKodu[] = ['BLS_4_0', 'USDA_FOUNDATION', 'USDA_SR', 'TR_LITERATUR'];
     const kaynaklar = kaynakSirasi.filter((k) => kaynakSet.has(k));
 
     return { toplam: t, makrolar: m, paylar: p, uyarilar: u, kaynaklar };
