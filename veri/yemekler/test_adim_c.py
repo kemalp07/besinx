@@ -242,6 +242,6 @@ def test_demet_birimi_grama_cevrilir():
     assert not DEMET_NOT.search("birim:det")  # OGÜ limon satırı: 'det' demet değil
     tablo = json.loads((Path(__file__).parent / "config" / "adet_gram.json").read_text(encoding="utf-8"))
     g, onaysiz, _ = gram_coz("0.05", "demet", "BLS_4_0:G250100", "MAYDANOZ", "sebze", tablo)
-    assert g == pytest.approx(5.0) and onaysiz
+    assert g == pytest.approx(5.0) and not onaysiz  # Kemal onayı 10.12.2026
     g, _, eslenmedi = gram_coz("0.1", "demet", "USDA_SR:172233", "DEREOTU", "sebze", tablo)
     assert g is None and eslenmedi

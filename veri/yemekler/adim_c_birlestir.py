@@ -1083,7 +1083,7 @@ def main():
                     uyarilar.append("kadayıf ≈ yufka hamuru (yaklaşık)")
                     kadayif_uyari_eklendi = True
             if ka in kova_adet_onaysiz and not adet_onay_uyari_eklendi:
-                uyarilar.append("adet/demet→g çevrimi onay bekliyor (limon 58 g, maydanoz demeti 100 g, yumurta sarısı 17 g)")
+                uyarilar.append("adet/demet→g çevrimi onay bekliyor")
                 adet_onay_uyari_eklendi = True
             malzemeler_cikti.append(oge)
 

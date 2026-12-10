@@ -16,14 +16,14 @@
     "BLS_4_0:E112100": {
       "ad": "Tavuk yumurtası sarısı, çiğ (1 adet)",
       "gram": 17.0,
-      "onaysiz": true,
-      "not": "Claude önerisi 10.12.2026, Kemal onayı bekliyor. Dayanak: USDA FoodData Central SR Legacy 172184 'Egg, yolk, raw, fresh' porsiyon tablosu: 1 large = 17 g (bütün yumurta 50 g yenen kısım ile aynı boy)."
+      "onaysiz": false,
+      "not": "Kemal onayı 10.12.2026 (kaynağa dayalı öneri). Dayanak: USDA FoodData Central SR Legacy 172184 'Egg, yolk, raw, fresh' porsiyon tablosu: 1 large = 17 g (bütün yumurta 50 g yenen kısım ile aynı boy)."
     },
     "BLS_4_0:F601100": {
       "ad": "Limon, çiğ (1 adet, kabuksuz yenen kısım)",
       "gram": 58.0,
-      "onaysiz": true,
-      "not": "Claude önerisi 10.12.2026, Kemal onayı bekliyor. Dayanak: USDA FoodData Central SR Legacy 167746 'Lemons, raw, without peel', porsiyon: 1 fruit (2-1/8\" dia) = 58 g (USDA SNAP-Ed mevsimlik ürün rehberinde de 1 lemon (2 1/8\") = 58 g). FDC sitesi bu ortamdan açılamadı; değer USDA'nın kendi sayfasından ve FDC'yi kaynak gösteren sitelerden."
+      "onaysiz": false,
+      "not": "Kemal onayı 10.12.2026 (kaynağa dayalı öneri). Dayanak: USDA FoodData Central SR Legacy 167746 'Lemons, raw, without peel', porsiyon: 1 fruit (2-1/8\" dia) = 58 g (USDA SNAP-Ed mevsimlik ürün rehberinde de 1 lemon (2 1/8\") = 58 g). FDC sitesi bu ortamdan açılamadı; değer USDA'nın kendi sayfasından ve FDC'yi kaynak gösteren sitelerden."
     }
   },
   "tartim_bekleyen_demetler": [
@@ -33,8 +33,8 @@
     "BLS_4_0:G250100": {
       "ad": "Maydanoz yaprağı, çiğ (1 demet)",
       "gram": 100.0,
-      "onaysiz": true,
-      "not": "Claude önerisi 10.12.2026, Kemal onayı bekliyor. Dayanak: Tokat Gaziosmanpaşa Üniversitesi 2019 kamu ihale şartnamesi (gop.edu.tr, evrak 15/02/2019-E.9498): 'Her maydanoz demetinin ağırlığı yaklaşık 100 gram olmalıdır' (birim ağırlık aralığı 100–180 g, TS 1816'ya atıf). Belgenin kendisi bu ortamdan açılamadı; cümle arama sonucundan. Kemal'in tartımı (olculer/TARTIM_LISTESI.md) gelince güncellenir."
+      "onaysiz": false,
+      "not": "Kemal onayı 10.12.2026 (kaynağa dayalı öneri). Dayanak: Tokat Gaziosmanpaşa Üniversitesi 2019 kamu ihale şartnamesi (gop.edu.tr, evrak 15/02/2019-E.9498): 'Her maydanoz demetinin ağırlığı yaklaşık 100 gram olmalıdır' (birim ağırlık aralığı 100–180 g, TS 1816'ya atıf). Belgenin kendisi bu ortamdan açılamadı; cümle arama sonucundan. Kemal'in tartımı (olculer/TARTIM_LISTESI.md) gelince güncellenir."
     }
   }
 }
