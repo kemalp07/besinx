@@ -25,3 +25,8 @@ Repo kökünde: `python research/turkish-recipes/audit.py`. Sonuç yerel olarak 
 
 119 reçete için aday girdi toplamı hesaplanabilir, 406 reçete eksiktir. 117 bağımsız tuz satırı hariç tutulmuştur; bu tuzsuz anlamına gelmez. Nihai yayımlama onayı sıfırdır.
 Telifli MEB kitapları, tez PDF'si, tarif anlatımları, TürKomp değerleri ve BLS ham tabloları bu klasöre yüklenmemiştir. Yerel inceleme için kaynakları ayrı temin edin. BLS yeniden kullanım koşullarını doğrulamadan yeni bileşim değerlerini dağıtmayın.
+
+
+## Aktif düzeltme — Denetim 02
+
+`audit.py` varsayılan olarak `corrections_v2.json` dosyasını uygular. Orijinal kayıtlarla karşılaştırmak için `python research/turkish-recipes/audit.py --baseline` çalıştırın. Güncel kapsam: 115 tam girdi, 410 kısmi, 80 tam 29 alan; hiçbir reçete yayıma hazır değildir. Ayrıntılar `AUDIT_02.md`.
