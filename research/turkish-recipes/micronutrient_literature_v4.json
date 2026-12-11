@@ -1,0 +1,56 @@
+{
+  "version": 4,
+  "policy": "Research-only literature estimates; use only missing fields; no core CSV changes. All values per 100 g edible food; no recursive imputation.",
+  "fields": {
+    "USDA_SR:172233": {
+      "vit_e_mg": {
+        "value": 3.42,
+        "unit": "mg/100g fresh",
+        "source": "Gómez-Coronado et al. 2004, J Chromatogr A 1054:227–233, Table 1",
+        "url": "https://doi.org/10.1016/j.chroma.2004.08.072",
+        "reason": "Measured alpha-tocopherol of fresh dill leaves; cross-sample estimate."
+      },
+      "vit_k_ug": {
+        "value": 784.8330000000001,
+        "unit": "µg/100g fresh",
+        "source": "Molecules 2024;29:3655, Table 1 and methods 3.1–3.3; USDA SR 172233 moisture",
+        "url": "https://doi.org/10.3390/molecules29153655",
+        "reason": "55.86 µg/g freeze-dried dill × 14.05 g dry matter/100 g fresh (85.95% water). Assumes freeze-dried basis approximates dry solids; no correction for analytical recovery or cultivar differences.",
+        "formula": "55.86*(100-85.95)",
+        "expected_water_g": 85.95
+      }
+    },
+    "USDA_SR:173475": {
+      "vit_e_mg": {
+        "value": 6.04,
+        "unit": "mg/100g fresh",
+        "source": "Gómez-Coronado et al. 2004, Table 1",
+        "url": "https://doi.org/10.1016/j.chroma.2004.08.072",
+        "reason": "Measured alpha-tocopherol in fresh spearmint leaves; cross-sample estimate."
+      }
+    },
+    "USDA_SR:172239": {
+      "vit_k_ug": {
+        "value": 3220,
+        "unit": "µg/100g dried",
+        "source": "University College Cork thesis, Table 3 p.72–73 PDF; compiled Irish composition values",
+        "url": "https://cora.ucc.ie/bitstreams/e2f10c0a-fa6f-4798-a642-dc4abcc85283/download",
+        "reason": "Generic dried culinary mint proxy for recipe inputs labelled kuru nane; species and original assay not documented for this row, medium-low confidence, not a species-specific measurement.",
+        "ingredient_names": [
+          "kuru nane",
+          "toz nane"
+        ]
+      }
+    },
+    "USDA_SR:172637": {
+      "folat_ug_dfe": {
+        "value": 1,
+        "unit": "µg DFE/100g raw",
+        "source": "UK CoFID 2021 food 18-161, raw lamb neck fillet lean and fat; LGC retail lamb 1993–94; value verified from two mirrors",
+        "url": "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+        "verification_url": "https://www.nutridex.org.uk/foods/42rfbdx/lamb-neck-fillet-raw-lean-and-fat",
+        "reason": "Same raw neck lean+fat; donor fat 17.6 vs target 17.9 g/100g. Natural food folate equals DFE, no added folic acid. CoFID record calculated from lean and fat."
+      }
+    }
+  }
+}
