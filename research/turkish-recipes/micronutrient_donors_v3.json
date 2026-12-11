@@ -1,0 +1,59 @@
+{
+  "version": 3,
+  "scope": "Recipe audit only; no core food CSV change or release approval.",
+  "policy": "Only original missing micronutrients; never overwrite a reported zero or other existing value. No recursive donors. All borrowed values are estimates, including donor zeros. Donor values resolved from repository CSV at runtime.",
+  "fields": {
+    "USDA_SR:169721": {
+      "vit_e_mg": {
+        "donor_id": "BLS_4_0:C219200",
+        "reason": "Same raw whole durum wheat; BLS donor itself is borrowed."
+      },
+      "vit_k_ug": {
+        "donor_id": "BLS_4_0:C219200",
+        "reason": "Same raw whole durum wheat; BLS donor itself is borrowed."
+      }
+    },
+    "USDA_SR:168933": {
+      "vit_e_mg": {
+        "donor_id": "BLS_4_0:C219300",
+        "reason": "Same unenriched durum semolina form; source-reported zero is not a measured target zero."
+      },
+      "vit_k_ug": {
+        "donor_id": "BLS_4_0:C219300",
+        "reason": "Same unenriched durum semolina form; source-reported zero is not a measured target zero."
+      }
+    },
+    "USDA_SR:169738": {
+      "vit_a_ug_rae": {
+        "donor_id": "BLS_4_0:E510000",
+        "reason": "Dry wholemeal egg-free pasta; source zero is an estimate for target."
+      },
+      "vit_c_mg": {
+        "donor_id": "BLS_4_0:E510000",
+        "reason": "Dry wholemeal egg-free pasta; source zero is an estimate for target."
+      }
+    },
+    "BLS_4_0:U371100": {
+      "vit_k_ug": {
+        "donor_id": "USDA_SR:173838",
+        "reason": "Raw lean veal shoulder, different subcut and fat content."
+      }
+    },
+    "USDA_SR:172508": {
+      "vit_d_ug": {
+        "donor_id": "USDA_SR:174326",
+        "reason": "Raw lean lamb shoulder proxy for mixed leg/shoulder stew meat; same fat trim."
+      },
+      "vit_k_ug": {
+        "donor_id": "USDA_SR:174326",
+        "reason": "Raw lean lamb shoulder proxy for mixed leg/shoulder stew meat; same fat trim."
+      }
+    },
+    "BLS_4_0:U727100": {
+      "vit_c_mg": {
+        "donor_id": "USDA_SR:172517",
+        "reason": "Raw lamb loin chop lean and fat, differing fat share; source-reported zero only."
+      }
+    }
+  }
+}
