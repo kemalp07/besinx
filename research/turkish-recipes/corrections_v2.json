@@ -1,0 +1,98 @@
+{
+  "version": "audit-02",
+  "scope": "research calculation only; original source rows immutable",
+  "food_replacements": {
+    "BLS_4_0:R258100": "USDA_SR:170931",
+    "BLS_4_0:G760100": "USDA_SR:170419",
+    "BLS_4_0:G490100": "USDA_SR:169230",
+    "BLS_4_0:G541100": "USDA_SR:170427",
+    "BLS_4_0:G311100": "USDA_SR:169986",
+    "BLS_4_0:C214100": "USDA_SR:169761",
+    "USDA_SR:172617": "USDA_SR:174370"
+  },
+  "blocked_food_ids": [
+    "BLS_4_0:R459000",
+    "BLS_4_0:R421100"
+  ],
+  "recipe_corrections": {
+    "MEB2-183": {
+      "servings": {
+        "min": 8,
+        "max": 12
+      },
+      "notes": [
+        "MEB cilt 2 basılı s.183; HTML 193; kaynak 8–12 kişilik. Açma nişastasının net tüketimi ve şerbet tutulumu belirsiz."
+      ]
+    },
+    "MEB3-175": {
+      "notes": [
+        "Yumurtalı-soğanlı yöresel mıkla; peynirli Karadeniz muhlaması ile eşleştirilmemeli."
+      ]
+    }
+  },
+  "reasons": {
+    "BLS_4_0:R258100": "Identical dried black pepper type; missing phosphorus in original; whole profile replacement.",
+    "BLS_4_0:G760100": "Same raw pea type; original mass closure 106.12g; replacement 99.13g.",
+    "BLS_4_0:G490100": "Same raw garlic identity, physical inconsistency; dietary fibre method difference retained as uncertainty.",
+    "BLS_4_0:G541100": "Same raw green sweet pepper proxy; not necessarily cultivar-specific.",
+    "BLS_4_0:G311100": "Same raw cauliflower identity; mass closure improves.",
+    "BLS_4_0:C214100": "Generic flour rows only; unenriched all-purpose flour candidate, not equivalent to certified type 405; retain proxy.",
+    "USDA_SR:172617": "Generic raw lamb mince; alternative may be fattier, fat class review required.",
+    "BLS_4_0:R459000": "Fresh yeast mass balance implausible; authoritative alternative not verified in CSV.",
+    "BLS_4_0:R421100": "Baking powder contains sugar greater than available carbohydrate; formulation/source mismatch; no verified replacement."
+  },
+  "metrics": {
+    "before": {
+      "full": 119,
+      "complete29": 52,
+      "partial": 406,
+      "missing": {
+        "seker_g": 28,
+        "lif_g": 2,
+        "vit_e_mg": 26,
+        "vit_k_ug": 46,
+        "vit_d_ug": 5,
+        "folat_ug_dfe": 1,
+        "fosfor_mg": 43,
+        "vit_c_mg": 8,
+        "vit_a_ug_rae": 7,
+        "vit_b12_ug": 2,
+        "doymus_yag_g": 2,
+        "tekli_doymamis_g": 2,
+        "tiamin_mg": 2,
+        "riboflavin_mg": 2,
+        "niasin_mg": 2,
+        "vit_b6_mg": 2
+      },
+      "physicalFlags": [
+        "MEB2-007",
+        "MEB2-045"
+      ],
+      "energyFlags": [],
+      "changedRows": 0,
+      "blockedRows": 0,
+      "changedRecipes": 0
+    },
+    "after": {
+      "full": 115,
+      "complete29": 80,
+      "partial": 410,
+      "missing": {
+        "seker_g": 28,
+        "lif_g": 2,
+        "vit_e_mg": 22,
+        "vit_k_ug": 32,
+        "vit_d_ug": 3,
+        "folat_ug_dfe": 1,
+        "vit_c_mg": 6,
+        "vit_a_ug_rae": 5
+      },
+      "physicalFlags": [],
+      "energyFlags": [],
+      "changedRows": 373,
+      "blockedRows": 17,
+      "changedRecipes": 287
+    }
+  },
+  "release_approved": false
+}
