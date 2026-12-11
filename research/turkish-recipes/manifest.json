@@ -35,7 +35,8 @@
     "No finished weights or nutrient retention factors; no release approved.",
     "Consult BLS reuse rights before public redistribution; existing repository table is calculation input only.",
     "Active correction overlay is applied by audit.py; --baseline uses original input records. Provisional estimates only.",
-    "V3 borrows only missing vitamin fields using reviewed food IDs. Donor zeros are estimates, not target measurements. --v2 disables V3; --baseline disables all overlays."
+    "V3 borrows only missing vitamin fields using reviewed food IDs. Donor zeros are estimates, not target measurements. --v2 disables V3; --baseline disables all overlays.",
+    "V4 uses source-specific literature estimates; --v3 disables literature. Direct measurement of source samples does not imply direct measurement of target foods. Generic dried mint K1 is only used for generic dried mint ingredient labels."
   ],
   "stats_label": "baseline immutable source snapshot",
   "active_corrections": "corrections_v2.json",
@@ -48,8 +49,11 @@
     "blocked_food_rows": 17,
     "release_approved": 0,
     "complete_29_without_new_estimates": 80,
-    "estimated_recipes": 33,
-    "estimated_fields": 59
+    "estimated_recipes": 80,
+    "estimated_fields": 125,
+    "missing_e_recipes": 13,
+    "missing_k_recipes": 7,
+    "missing_folate_recipes": 0
   },
   "effective_stats_v2": {
     "full_input": 115,
@@ -60,5 +64,18 @@
     "blocked_food_rows": 17,
     "release_approved": 0
   },
-  "active_micronutrient_donors": "micronutrient_donors_v3.json"
+  "active_micronutrient_donors": "micronutrient_donors_v3.json",
+  "effective_stats_v3": {
+    "full_input": 115,
+    "partial_input": 410,
+    "complete_29": 86,
+    "rows_requiring_review": 1356,
+    "changed_food_rows": 373,
+    "blocked_food_rows": 17,
+    "release_approved": 0,
+    "complete_29_without_new_estimates": 80,
+    "estimated_recipes": 33,
+    "estimated_fields": 59
+  },
+  "active_micronutrient_literature": "micronutrient_literature_v4.json"
 }
