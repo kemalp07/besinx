@@ -99,6 +99,7 @@ def main():
     assert [d["full_raw_input_or_scenario"] for d in scenarios.values()] == expected, "Base or inputs changed; review rather than forcing counts."
     scenarios.update(v9_scenarios(strict, broad, s))
     scenarios.update(v10_scenarios(broad, s))
+    scenarios.update(v11_scenarios(broad, s))
     return scenarios
 
 def v9_scenarios(strict, broad, s):
@@ -160,6 +161,42 @@ def v10_scenarios(broad, s):
     return out
 
 V10_EXPECTED = [144, 147, 149, 150, 156, 160]
+
+def v11_scenarios(broad, s):
+    """V11: MEB source check (AUDIT_09) applied: karbonat, flour, vine leaves, chestnut, cream alternative,
+    green-onion bunch scenario. Built on V10 paste + cheese. Research-only, raw input only."""
+    t9 = read("gap_resolution_v9.json")["tiers"]; t10 = read("gap_resolution_v10.json")["tiers"]
+    base = combine(broad, t9["strict"], t9["alternative"], t9["proxy"], t10["paste"], t10["cheese"])
+    p10 = read("supplementary_profiles_v10.json"); p11 = read("supplementary_profiles_v11.json")
+    tiers = read("gap_resolution_v11.json")["tiers"]
+    for tier, layer in tiers.items():
+        for rid, rows in layer.items():
+            assert not set(rows) & set(combine(base, t10["fincan_assumption"]).get(rid, {})), (tier, rid, "V11 row overlaps an earlier layer")
+    swaps = {p["replaces"]: pid for pid, p in p10["profiles"].items() if p.get("replaces")}
+    extra = {"rows": [p["row"] for p in list(p10["profiles"].values()) + list(p11["profiles"].values())],
+             "swaps": swaps, "unblock": list(swaps), "literature": p10["literature"]}
+    before = {r["id"]: r for r in simulate(base, extra)}
+    ref = combine(base, tiers["reference"]); cited = combine(ref, tiers["cited_by_audit09"])
+    alt = combine(cited, tiers["alternative"]); scen = combine(alt, tiers["scenario"])
+    every = combine(scen, t10["fincan_assumption"])
+    runs = {"v11_reference": simulate(ref, extra), "v11_plus_cited": simulate(cited, extra),
+            "v11_plus_alternative": simulate(alt, extra), "v11_plus_scenarios": simulate(scen, extra),
+            "v11_plus_fincan_assumption": simulate(every, extra)}
+    out = {name: metrics(res) for name, res in runs.items()}
+    out["v11_strict_seasoning_sensitivity"] = metrics(runs["v11_plus_alternative"], s["strict_rows"])
+    out["v11_broad_seasoning_sensitivity"] = metrics(runs["v11_plus_alternative"], s["rows"])
+    out["v11_everything_broad_seasoning"] = metrics(runs["v11_plus_fincan_assumption"], s["rows"])
+    for r in runs["v11_plus_fincan_assumption"]:
+        old = before[r["id"]]
+        if old["status"] == "raw_input_only":
+            for k, v in old["raw_totals"].items():
+                assert v is None or v == r["raw_totals"][k], (r["id"], k, "V11 changed an existing total")
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+    got = [d["full_raw_input_or_scenario"] for d in out.values()]
+    assert V11_EXPECTED is None or got == V11_EXPECTED, ("V11 inputs changed; review rather than forcing counts.", got)
+    return out
+
+V11_EXPECTED = [152, 153, 154, 158, 159, 161, 165, 171]
 
 if __name__ == "__main__":
     main()
