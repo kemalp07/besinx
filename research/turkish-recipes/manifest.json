@@ -36,24 +36,29 @@
     "Consult BLS reuse rights before public redistribution; existing repository table is calculation input only.",
     "Active correction overlay is applied by audit.py; --baseline uses original input records. Provisional estimates only.",
     "V3 borrows only missing vitamin fields using reviewed food IDs. Donor zeros are estimates, not target measurements. --v2 disables V3; --baseline disables all overlays.",
-    "V4 uses source-specific literature estimates; --v3 disables literature. Direct measurement of source samples does not imply direct measurement of target foods. Generic dried mint K1 is only used for generic dried mint ingredient labels."
+    "V4 uses source-specific literature estimates; --v3 disables literature. Direct measurement of source samples does not imply direct measurement of target foods. Generic dried mint K1 is only used for generic dried mint ingredient labels.",
+    "V5 (nutrient_fill_v5.json) adds sourced sugar, vitamin E/K fills, one whole-record durum wheat swap, four row matches and removal of whole spices taken out before serving; --v4 disables V5. See AUDIT_04.md."
   ],
   "stats_label": "baseline immutable source snapshot",
   "active_corrections": "corrections_v2.json",
   "effective_stats": {
-    "full_input": 115,
-    "partial_input": 410,
-    "complete_29": 86,
-    "rows_requiring_review": 1356,
-    "changed_food_rows": 373,
+    "mode": "v5",
+    "full_input": 121,
+    "partial_input": 404,
+    "complete_29": 100,
+    "rows_requiring_review": 1346,
+    "changed_food_rows": 380,
     "blocked_food_rows": 17,
     "release_approved": 0,
-    "complete_29_without_new_estimates": 80,
-    "estimated_recipes": 80,
-    "estimated_fields": 125,
+    "complete_29_without_new_estimates": 86,
+    "estimated_recipes": 79,
+    "estimated_fields": 196,
+    "missing_sugar_recipes": 3,
+    "missing_fibre_recipes": 0,
     "missing_e_recipes": 13,
-    "missing_k_recipes": 7,
-    "missing_folate_recipes": 0
+    "missing_k_recipes": 5,
+    "missing_folate_recipes": 0,
+    "import_review_candidates": 57
   },
   "effective_stats_v2": {
     "full_input": 115,
@@ -77,5 +82,21 @@
     "estimated_recipes": 33,
     "estimated_fields": 59
   },
-  "active_micronutrient_literature": "micronutrient_literature_v4.json"
+  "active_micronutrient_literature": "micronutrient_literature_v4.json",
+  "active_nutrient_fill": "nutrient_fill_v5.json",
+  "effective_stats_v4": {
+    "full_input": 115,
+    "partial_input": 410,
+    "complete_29": 86,
+    "rows_requiring_review": 1356,
+    "changed_food_rows": 373,
+    "blocked_food_rows": 17,
+    "release_approved": 0,
+    "complete_29_without_new_estimates": 80,
+    "estimated_recipes": 80,
+    "estimated_fields": 125,
+    "missing_e_recipes": 13,
+    "missing_k_recipes": 7,
+    "missing_folate_recipes": 0
+  }
 }

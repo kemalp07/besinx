@@ -23,10 +23,23 @@ Repo kökünde: `python research/turkish-recipes/audit.py`. Sonuç yerel olarak 
 
 ### Sınırlar
 
-119 reçete için aday girdi toplamı hesaplanabilir, 406 reçete eksiktir. 117 bağımsız tuz satırı hariç tutulmuştur; bu tuzsuz anlamına gelmez. Nihai yayımlama onayı sıfırdır.
+Ham kaynak verisinde (`--baseline`) 119 reçete için aday girdi toplamı hesaplanabilir, 406 reçete eksiktir. Etkin sürümde (V5) sayılar aşağıdadır. 117 bağımsız tuz satırı hariç tutulmuştur; bu tuzsuz anlamına gelmez. Nihai yayımlama onayı sıfırdır.
 Telifli MEB kitapları, tez PDF'si, tarif anlatımları, TürKomp değerleri ve BLS ham tabloları bu klasöre yüklenmemiştir. Yerel inceleme için kaynakları ayrı temin edin. BLS yeniden kullanım koşullarını doğrulamadan yeni bileşim değerlerini dağıtmayın.
 
 
 ## Aktif düzeltme — Denetim 02
 
-`audit.py` varsayılan olarak `corrections_v2.json` dosyasını uygular. Orijinal kayıtlarla karşılaştırmak için `python research/turkish-recipes/audit.py --baseline` çalıştırın. Güncel kapsam: 115 tam girdi, 410 kısmi, 80 tam 29 alan; hiçbir reçete yayıma hazır değildir. Ayrıntılar `AUDIT_02.md`.
+`audit.py` varsayılan olarak `corrections_v2.json` dosyasını uygular. Orijinal kayıtlarla karşılaştırmak için `python research/turkish-recipes/audit.py --baseline` çalıştırın. Denetim 02 kapsamı: 115 tam girdi, 410 kısmi, 80 tam 29 alan. Ayrıntılar `AUDIT_02.md`.
+
+## Katmanlar ve güncel sayılar
+
+| Sürüm | Dosya | Bayrak | Tam girdi | Kısmi | 29 alanın hepsi |
+|---|---|---|---|---|---|
+| Ham | — | `--baseline` | 119 | 406 | 52 |
+| V2 düzeltme | `corrections_v2.json` | `--v2` | 115 | 410 | 80 |
+| V3 bağışçı | `micronutrient_donors_v3.json` | `--v3` | 115 | 410 | 86 |
+| V4 literatür | `micronutrient_literature_v4.json` | `--v4` | 115 | 410 | 86 |
+| V5 kaynaklı tamamlama (varsayılan) | `nutrient_fill_v5.json` | — | 121 | 404 | 100 |
+
+V5'te tam tariflerde hâlâ eksik: şeker 3, E vitamini 13, K vitamini 5 tarif. Aktarım incelemesine hazır 57 tarif `import_candidates_v5.json` içinde; hiçbir reçete yayıma onaylı değildir. Ayrıntılar ve kaynaklar `AUDIT_04.md`.
+

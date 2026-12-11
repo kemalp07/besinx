@@ -1,0 +1,1459 @@
+{
+ "version": 5,
+ "generated_by": "audit.py V5 + suitability rules in AUDIT_04.md",
+ "note": "Candidates for review only; nothing here is imported into the app. Raw ingredient totals, no cooking yield or retention.",
+ "counts": {
+  "bekliyor": 64,
+  "hazır": 57
+ },
+ "recipes": [
+  {
+   "id": "MEB1-289",
+   "name": "TESTİ KEBABI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 6,
+    "max": 6
+   },
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 3,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-081",
+   "name": "KAŞIK HAMURU",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-181",
+   "name": "DOLAZ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 6,
+    "max": 6
+   },
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-004",
+   "name": "BAHÇIVAN KEBABI",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 1,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-005",
+   "name": "BAHÇIVAN KEBABI",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 1,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-006",
+   "name": "BAHÇIVAN KEBABI",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-007",
+   "name": "DALYAN KÖFTE (PÜRELİ)",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-008",
+   "name": "DALYAN KÖFTE (PÜRELİ)",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-009",
+   "name": "DALYAN KÖFTE (PÜRELİ)",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-010",
+   "name": "DANA ROSTO",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 1,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-011",
+   "name": "DANA ROSTO",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 1,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-012",
+   "name": "DANA ROSTO",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-013",
+   "name": "ELMA KOMPOSTOSU",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-014",
+   "name": "ELMA KOMPOSTOSU",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": [
+    {
+     "row": 4,
+     "ingredient": "Çubuk Tarçın",
+     "g": 5.0
+    }
+   ]
+  },
+  {
+   "id": "TEZ656367-015",
+   "name": "ELMA KOMPOSTOSU",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": [
+    {
+     "row": 3,
+     "ingredient": "Çubuk Tarçın",
+     "g": 5.0
+    },
+    {
+     "row": 4,
+     "ingredient": "Karanfil",
+     "g": 4.0
+    }
+   ]
+  },
+  {
+   "id": "TEZ656367-019",
+   "name": "HASANPAŞA KÖFTE (PÜRELİ)",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-020",
+   "name": "HASANPAŞA KÖFTE (PÜRELİ)",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-021",
+   "name": "HASANPAŞA KÖFTE (PÜRELİ)",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-022",
+   "name": "HAŞLAMA ET",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 1,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-023",
+   "name": "HAŞLAMA ET",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 1,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-024",
+   "name": "HAŞLAMA ET",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-025",
+   "name": "İRMİK HELVA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 3,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-026",
+   "name": "İRMİK HELVA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 3,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-027",
+   "name": "İRMİK HELVA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 3,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-040",
+   "name": "KIYMALI KABAK DOLMA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-041",
+   "name": "KIYMALI KABAK DOLMA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-042",
+   "name": "KIYMALI KABAK DOLMA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-043",
+   "name": "KIYMALI LAHANA SARMA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-044",
+   "name": "KIYMALI LAHANA SARMA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-045",
+   "name": "KIYMALI LAHANA SARMA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-049",
+   "name": "KIYMALI PIRASA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-050",
+   "name": "KIYMALI PIRASA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-051",
+   "name": "KIYMALI PIRASA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-052",
+   "name": "KIYMALI SEMİZOTU",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-053",
+   "name": "KIYMALI SEMİZOTU",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-054",
+   "name": "KIYMALI SEMİZOTU",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-058",
+   "name": "MANTAR ÇORBA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-059",
+   "name": "MANTAR ÇORBA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-060",
+   "name": "MANTAR ÇORBA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-067",
+   "name": "SEBZELİ PİRİNÇ PİLAVI",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-068",
+   "name": "SEBZELİ PİRİNÇ PİLAVI",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-069",
+   "name": "SEBZELİ PİRİNÇ PİLAVI",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-076",
+   "name": "SUPANGLE",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-077",
+   "name": "SUPANGLE",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-078",
+   "name": "SUPANGLE",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-079",
+   "name": "ŞEHRİYELİ PİRİNÇ PİLAVI",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-080",
+   "name": "ŞEHRİYELİ PİRİNÇ PİLAVI",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-081",
+   "name": "ŞEHRİYELİ PİRİNÇ PİLAVI",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-082",
+   "name": "TAVUK HAŞLAMA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-083",
+   "name": "TAVUK HAŞLAMA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-084",
+   "name": "TAVUK HAŞLAMA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-085",
+   "name": "UN HELVA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-086",
+   "name": "UN HELVA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-087",
+   "name": "UN HELVA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-088",
+   "name": "ÜZÜM HOŞAFI",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-089",
+   "name": "ÜZÜM HOŞAFI",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": [
+    {
+     "row": 3,
+     "ingredient": "Çubuk Tarçın",
+     "g": 5.0
+    }
+   ]
+  },
+  {
+   "id": "TEZ656367-090",
+   "name": "ÜZÜM HOŞAFI",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": true,
+   "blocking_reasons": [],
+   "estimated_fields": 0,
+   "removed_before_serving": [
+    {
+     "row": 2,
+     "ingredient": "Çubuk tarçın",
+     "g": 5.0
+    },
+    {
+     "row": 3,
+     "ingredient": "Karanfil",
+     "g": 4.0
+    }
+   ]
+  },
+  {
+   "id": "MEB1-009",
+   "name": "AYRAN AŞI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 12,
+    "max": 12
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-017",
+   "name": "BAKLA ÇORBASI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending",
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 4,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-021",
+   "name": "ÇALI ÇİLEĞİ ÇORBASI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 6,
+    "max": 6
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-037",
+   "name": "ERİŞTE ÇORBASI",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending",
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-041",
+   "name": "FASULYE ÇORBASI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-071",
+   "name": "OVAMAÇ ÇORBASI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending",
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-155",
+   "name": "ELİ BÖĞRÜNDE",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 3,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-179",
+   "name": "FIRIN KEŞKEĞİ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-193",
+   "name": "İÇLİ KÖFTE",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-227",
+   "name": "KESKİN TAVA",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB1-285",
+   "name": "TAVA YEMEĞİ (GÜVEÇ)",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 3,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-039",
+   "name": "ERZURUM KETESİ",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-053",
+   "name": "HANGEL",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-067",
+   "name": "KABAK BÖREĞİ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-083",
+   "name": "KAYPANCAK",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-127",
+   "name": "PERİŞKA",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-135",
+   "name": "SIRIN",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-155",
+   "name": "VELİBAĞI",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-161",
+   "name": "YOĞURT BÖREĞİ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 8,
+    "max": 8
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-191",
+   "name": "GASEFE TATLISI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-211",
+   "name": "KARS HELVASI (UMAÇ)",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-213",
+   "name": "KAŞIK HAMURU (MAMALİKA)",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-227",
+   "name": "KAYISI TATLISI (ÇİR TATLISI)",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-257",
+   "name": "PEPEÇURA",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB2-261",
+   "name": "PEYNİR SÜNDÜRMESİ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 12,
+    "max": 12
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB3-033",
+   "name": "BEZELYE DİBLESİ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB3-105",
+   "name": "HARDAL EKŞİLEMESİ",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB3-169",
+   "name": "LOR DOLMASI",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB3-175",
+   "name": "MIHLAMA (MIKLA)",
+   "variant": "source_recipe",
+   "servings": null,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "servings missing",
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "MEB3-233",
+   "name": "ŞAKŞUKA",
+   "variant": "source_recipe",
+   "servings": {
+    "min": 4,
+    "max": 4
+   },
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "explicit mass, edible basis pending"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-001",
+   "name": "ALABALIK KIZARTMA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-002",
+   "name": "ALABALIK KIZARTMA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-003",
+   "name": "ALABALIK KIZARTMA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-016",
+   "name": "EZOGELİN ÇORBA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-017",
+   "name": "EZOGELİN ÇORBA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-018",
+   "name": "EZOGELİN ÇORBA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-028",
+   "name": "KADINBUDU KÖFTE (PÜRELİ)",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-029",
+   "name": "KADINBUDU KÖFTE (PÜRELİ)",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-030",
+   "name": "KADINBUDU KÖFTE (PÜRELİ)",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-031",
+   "name": "KARIŞIK KIŞ KIZARTMA (YOĞURTLU)",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-032",
+   "name": "KARIŞIK KIŞ KIZARTMA (YOĞURTLU)",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-033",
+   "name": "KARIŞIK KIŞ KIZARTMA (YOĞURTLU)",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-034",
+   "name": "KARIŞIK YAZ KIZARTMA (YOĞURTLU)",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-035",
+   "name": "KARIŞIK YAZ KIZARTMA (YOĞURTLU)",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-036",
+   "name": "KARIŞIK YAZ KIZARTMA (YOĞURTLU)",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-037",
+   "name": "KARNIYARIK",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-038",
+   "name": "KARNIYARIK",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-039",
+   "name": "KARNIYARIK",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-046",
+   "name": "KIYMALI MAKARNA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-047",
+   "name": "KIYMALI MAKARNA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 4,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-048",
+   "name": "KIYMALI MAKARNA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 4,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-055",
+   "name": "KIYMALI YAPRAK SARMA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-056",
+   "name": "KIYMALI YAPRAK SARMA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-057",
+   "name": "KIYMALI YAPRAK SARMA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-061",
+   "name": "PEYNİRLİ MAKARNA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-063",
+   "name": "PEYNİRLİ MAKARNA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 4,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-064",
+   "name": "SEBZELİ BULGUR PİLAVI",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-065",
+   "name": "SEBZELİ BULGUR PİLAVI",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-066",
+   "name": "SEBZELİ BULGUR PİLAVI",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-070",
+   "name": "SİGARA BÖREĞİ",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-072",
+   "name": "SİGARA BÖREĞİ",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "fried component; oil absorption not modelled"
+   ],
+   "estimated_fields": 0,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-073",
+   "name": "SOSLU MAKARNA",
+   "variant": "standard",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 2,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-074",
+   "name": "SOSLU MAKARNA",
+   "variant": "modified_1",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 4,
+   "removed_before_serving": []
+  },
+  {
+   "id": "TEZ656367-075",
+   "name": "SOSLU MAKARNA",
+   "variant": "modified_2",
+   "servings": 1,
+   "ready_for_import_review": false,
+   "blocking_reasons": [
+    "at least one of 29 nutrients missing"
+   ],
+   "estimated_fields": 4,
+   "removed_before_serving": []
+  }
+ ]
+}
