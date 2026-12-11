@@ -1,0 +1,1545 @@
+{
+  "version": "v6-seasoning-sensitivity",
+  "policy": "Scenario only. No amounts assumed zero, no release approved. Omitted unquantified seasonings only. Salt notice mandatory for mixed rows. Not a full recipe nutrient result. Quantified seasonings, fresh vegetables, oils, sauces and other missing ingredients remain pending. Broader scenario includes ambiguous unqualified spice/herb labels as sensitivity only; strict scenario excludes them.",
+  "rows": {
+    "MEB1-007": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html",
+        "source_row_sha256": "04bde5363246265497c91f594bd6f5d6eaf3a926b62f2cd4edfe030a7d65751f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-013": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page23.html",
+        "source_row_sha256": "2d20e7aaa6c361b9d2b95786aa309dc19ea0fbe232115202e52ba68a089360d8",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-023": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page33.html",
+        "source_row_sha256": "b7012772bab098fa7b6894e37b78633dd138e1bddffea46405b041162c15e178",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-025": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page35.html",
+        "source_row_sha256": "7573ae72abb1109703640e3b1ea42cf29c79d98795e1e89879401415b625650a",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-027": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page37.html",
+        "source_row_sha256": "dcd30718c65d268128536e325f773b6ed176ab37b7c0ddfef1bb274361f3720b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-035": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page45.html",
+        "source_row_sha256": "73e4f3902deafa94e901c2606f393d973aee75625a0647810e39451ef9d90861",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-051": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html",
+        "source_row_sha256": "9a09c82efb3b51a09b695822078418d64ca7da83179a8dec768b5bd8100c2519",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-059": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page69.html",
+        "source_row_sha256": "854d3fe23d2d4d0101c0d8e425210de008e5461db27dc193094802390641e2af",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-073": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page83.html",
+        "source_row_sha256": "6d6efcf3ae37ed00bd8b80d22d5d3ae24e31634c70e8d7a15a98aa3077e07c74",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-075": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page85.html",
+        "source_row_sha256": "5c6e7b01b8280f5564a04141a6a023eb6188690c8082970f8c5bf4ac65880a7c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-077": {
+      "16": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html",
+        "source_row_sha256": "4dca78ef32d9ee9ebca84e16f1b9849f72fff11428cc95007c42eeec069315e5",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-081": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page91.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-087": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page97.html",
+        "source_row_sha256": "04bde5363246265497c91f594bd6f5d6eaf3a926b62f2cd4edfe030a7d65751f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-095": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page105.html",
+        "source_row_sha256": "a65a43e14cbcc7a8410e30987a78c953cda5aa1f0b3c8815708e92c80859400c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-099": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page109.html",
+        "source_row_sha256": "44dce1faec10217b1a6acb34cfb3215458125e74e7e7dd8e37043448d41dd499",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page109.html",
+        "source_row_sha256": "d12d81f25e3c214b351cbd9cd8ed407d8acda2fc6648725dbfc5fa48169de8d1",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-103": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page113.html",
+        "source_row_sha256": "014b11d33d85a66a7e80afb0c2e024466b680af86643cf25d21fb35bca2dc82a",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page113.html",
+        "source_row_sha256": "7ce4f84e4d689f3a5c82ccd91f0fdcb290ba32fb27080945c1f2484a1b3e933d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-107": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html",
+        "source_row_sha256": "9d02f8123cc2dfd4fa4cf36b8ab9a38c08d81da78f33d69a6d5f1c9ae9932aad",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-115": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "source_row_sha256": "83a36e8621a7a1a90995f15619d9cce1d44094a894caee4f7d44b017d0fe583f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-123": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page133.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-135": {
+      "10": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html",
+        "source_row_sha256": "59ed28eebcb8812de89447ad59c7caa1c9f1526dd419069f79b8406db6d23287",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-139": {
+      "12": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-141": {
+      "10": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "source_row_sha256": "97fccc22ec1716b452c1788ac087e198dd69b2b12413d48525936c8d3b06397c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-143": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html",
+        "source_row_sha256": "add4879ac39fd085ad08292d53c5dc89be486792bf0246e0c0f36b85816c4e0d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-145": {
+      "9": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-147": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+        "source_row_sha256": "b7012772bab098fa7b6894e37b78633dd138e1bddffea46405b041162c15e178",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-159": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-167": {
+      "3": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page177.html",
+        "source_row_sha256": "8762a3373c8c5fc9764cf89a83ceece216fe20d827c5ae5ae0168f6f925d3faa",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-169": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "source_row_sha256": "3522918637fa4c30965fe81f13b2c0f5c806aa7b3f7c3142d53d2a558bae5d90",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "source_row_sha256": "617dd9c0e7a2c6c3780484d47b27521cc8c0070687a32301e2dbb5b40b2744a8",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-171": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page181.html",
+        "source_row_sha256": "7ce4f84e4d689f3a5c82ccd91f0fdcb290ba32fb27080945c1f2484a1b3e933d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-175": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page185.html",
+        "source_row_sha256": "aedcaf29b0efb75e0c63ad2c822cb09c4cd8cdeaafe87266fe117ea246d2c94f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-181": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html",
+        "source_row_sha256": "46acf565ecacd119d69b9630e0c5c857ce8b0fb2b83b7e81691d0111b7cb56a8",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-183": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-195": {
+      "10": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html",
+        "source_row_sha256": "59ed28eebcb8812de89447ad59c7caa1c9f1526dd419069f79b8406db6d23287",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-201": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page211.html",
+        "source_row_sha256": "263b8acad85a0e6d6cd2aca44c5f50155de2cc93374aefd655da788e46e6ee60",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-209": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page219.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-211": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-221": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html",
+        "source_row_sha256": "ea45cf3993b8b77d125a45d48f281675fba861cdf8a1cf17627c2a081a6e0970",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-225": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page235.html",
+        "source_row_sha256": "5152aad486decdee1565befb7ac8f30a183cfcc012b1c441a1aa6cf44c57d44f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-229": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page239.html",
+        "source_row_sha256": "7c57cb11077efca40e6d2044fd85b7315ee252f7d79b378f4b2b71f8a3939636",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-231": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page241.html",
+        "source_row_sha256": "8a85483b16689f5b0fdc99e1b3098fc189ceb64f747913d9d2332a0b4acf978e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-237": {
+      "11": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page247.html",
+        "source_row_sha256": "9fe4efadc76dc7baa8bc7facb57ac67d8afee1a7e035388a558cb4e7a4e05ee4",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-257": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page267.html",
+        "source_row_sha256": "87afdea3a12d565eed8d378ff51ce68e2e5a152c8db7a9f8b6ec7e3be5e0790e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-259": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html",
+        "source_row_sha256": "5992bbd322e6d75e8d4c3385457d6b65322c8f43a3c6fdc9e7893a7153d5c2f4",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-261": {
+      "3": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html",
+        "source_row_sha256": "fa80bfcb76c75d9ab9f495b13b0a23f63984e8c55453f65b8eab327175fb81f6",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-267": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page277.html",
+        "source_row_sha256": "04b5960055a83e96b7f4f7272c8eb3824ed97bd23ae4306ea0dbcb478c1a2cbb",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-269": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page279.html",
+        "source_row_sha256": "c710577a2b4f9faa5b61101b4a471438a9c91d910398246b6e5860ef725d8866",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-273": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page283.html",
+        "source_row_sha256": "fb8e012c3be7fe1e54466e085b3fad4e524d0041ddec702c72864ab42e0fecc7",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-275": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html",
+        "source_row_sha256": "98d38cdae1933fff50e3d3ac6271a519c2ff72c34c2cee438b975ab2816ee878",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-281": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page291.html",
+        "source_row_sha256": "8e502799f02e77b0c0d032b01ad6ea09f0fd748ae567f544c6bc1e77c0212299",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-297": {
+      "15": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page307.html",
+        "source_row_sha256": "4dca78ef32d9ee9ebca84e16f1b9849f72fff11428cc95007c42eeec069315e5",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "16": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page307.html",
+        "source_row_sha256": "44dce1faec10217b1a6acb34cfb3215458125e74e7e7dd8e37043448d41dd499",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-025": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page35.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-031": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page41.html",
+        "source_row_sha256": "57ad54471f9c058fe0aab300b56a3850d009a6da7bad57a6edc5376f62b29ac3",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-041": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "source_row_sha256": "b56848e5bd3d99cd7c255feb98d3e3bc8e9e536a651b72485aceeb154700880d",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "12": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "source_row_sha256": "a7f45bf3c3dbda2b6db1a4d39eb7b7e5abecfac87d0a04d391fa218507d56993",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-057": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-063": {
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page73.html",
+        "source_row_sha256": "81ecf6800edc89da3afebd66cfd80687f4373ba85ddcd8d2efba30f224a17aa2",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-085": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html",
+        "source_row_sha256": "add4879ac39fd085ad08292d53c5dc89be486792bf0246e0c0f36b85816c4e0d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-101": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html",
+        "source_row_sha256": "261223d5959d65fcc151a96d566e0fa4521e4f72e733f019335618ee92023373",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-105": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page115.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-107": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+        "source_row_sha256": "44dce1faec10217b1a6acb34cfb3215458125e74e7e7dd8e37043448d41dd499",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-115": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page125.html",
+        "source_row_sha256": "17909724e55b2109d7518be24673d480064b4eb2191aaee7fec137dfccf5ccd7",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-119": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-129": {
+      "9": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-131": {
+      "3": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page141.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-133": {
+      "11": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+        "source_row_sha256": "94180a25bee2c4b18ab876855bd3bf76301be6aa85e319709cdcc3cdf77fa2d5",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-141": {
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-149": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page159.html",
+        "source_row_sha256": "6374336b782e774531b986c7e67f78ca8c6d6b75ee9f409217b055bac1a7191b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-151": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html",
+        "source_row_sha256": "add4879ac39fd085ad08292d53c5dc89be486792bf0246e0c0f36b85816c4e0d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-163": {
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-009": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page19.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-017": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page27.html",
+        "source_row_sha256": "b4885d0fd3debd6b80cc01035f3115bb566d5870de180385cf81b3506bf58e20",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-039": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page49.html",
+        "source_row_sha256": "56bebbb5c6fa1b4f1772c9aec58ac06c0a34afc56e8b94c42c081062012e5462",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-041": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html",
+        "source_row_sha256": "ab319614c28db7d08292ba004a878538b868b2ef759f3d25104c9bc44c5d6251",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-043": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page53.html",
+        "source_row_sha256": "ab319614c28db7d08292ba004a878538b868b2ef759f3d25104c9bc44c5d6251",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-045": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page55.html",
+        "source_row_sha256": "014b11d33d85a66a7e80afb0c2e024466b680af86643cf25d21fb35bca2dc82a",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-047": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page57.html",
+        "source_row_sha256": "56bebbb5c6fa1b4f1772c9aec58ac06c0a34afc56e8b94c42c081062012e5462",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-051": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page61.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-057": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page67.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-059": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page69.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-069": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-071": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html",
+        "source_row_sha256": "f176501da56427748bde1ba14493115623743ce7e4ae48e83e7c7100b63e9ce0",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-087": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page97.html",
+        "source_row_sha256": "e17899c7f8a3a900453e822c7a2f56bb967814d3f99b4bb700f0f00441215d56",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-089": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page99.html",
+        "source_row_sha256": "1bc4f56c6acf81a0f6701a1c008a2784e94a6a15d968dfc7cd55a7927dc39153",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-097": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page107.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-109": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html",
+        "source_row_sha256": "b23afc316189b22bd537700e50364fd14b98f7e0c7fff0422393271b9a5aadcf",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-119": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page129.html",
+        "source_row_sha256": "8bc4ec6b825890a52b25173af1d89754dcdb82c06859cd0bba7a27cbbbbb2e0b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-121": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page131.html",
+        "source_row_sha256": "ab319614c28db7d08292ba004a878538b868b2ef759f3d25104c9bc44c5d6251",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-135": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page145.html",
+        "source_row_sha256": "9e5a6db2a311d414bc758873439e880e7897cef40c78c5520845824dc9b9f5bb",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-139": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page149.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-141": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page151.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-157": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html",
+        "source_row_sha256": "308efa811c00d1f212cef7745307ab3888ef9992b5d4d4d27164d4428d7bb7a9",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-163": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page173.html",
+        "source_row_sha256": "014b11d33d85a66a7e80afb0c2e024466b680af86643cf25d21fb35bca2dc82a",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-171": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page181.html",
+        "source_row_sha256": "2df7edb5640f68cb016a57c70e7135a5ac60b8a7e251a9ce54539e016461c01e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-179": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page189.html",
+        "source_row_sha256": "8b053e5db2a7ee97e607faf01d517036c17cc463f31508ec460b0b26e7b80c9b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-183": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page193.html",
+        "source_row_sha256": "c710577a2b4f9faa5b61101b4a471438a9c91d910398246b6e5860ef725d8866",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-199": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html",
+        "source_row_sha256": "2a60c3a8a166f4d88c1bde3de51b05445802daa925724f5dc6b6de48dcef60d8",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-201": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page211.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page211.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-207": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page217.html",
+        "source_row_sha256": "8e502799f02e77b0c0d032b01ad6ea09f0fd748ae567f544c6bc1e77c0212299",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-209": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page219.html",
+        "source_row_sha256": "60580a6c9296cc20e5ea522c028083504d16fff9eb40c79e95477870d3e38269",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-219": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html",
+        "source_row_sha256": "bdad33bdca67ac1fe0019e42e6f722ad3299aa55c4416d91429ec04f84a5c1ff",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-229": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html",
+        "source_row_sha256": "33126665410dc1424f7c948163742a5e68e07181206a7c469dc8ff8697abfc3e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-231": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page241.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-247": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page257.html",
+        "source_row_sha256": "5152aad486decdee1565befb7ac8f30a183cfcc012b1c441a1aa6cf44c57d44f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-249": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "source_row_sha256": "8396fa9248e6ac2282429dfbcaede7d42a9c93c51b4cf87e568fd68b551366bb",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-251": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page261.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page261.html",
+        "source_row_sha256": "97dfba8dd79bdbc528a49b52e2da326005787126e5fc16d463c6e54b7e128bbf",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "9": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page261.html",
+        "source_row_sha256": "a1347b377469a3d7b8da4999fdcbc7efb8bcc3f8cb49375e28ae1688fd85abf4",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-259": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+        "source_row_sha256": "4dca78ef32d9ee9ebca84e16f1b9849f72fff11428cc95007c42eeec069315e5",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+        "source_row_sha256": "927020dba604fdc2591199110d207072d0072dd433ff346353daecb234ea1d8c",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+        "source_row_sha256": "927020dba604fdc2591199110d207072d0072dd433ff346353daecb234ea1d8c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-261": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page271.html",
+        "source_row_sha256": "56bebbb5c6fa1b4f1772c9aec58ac06c0a34afc56e8b94c42c081062012e5462",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-263": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-265": {
+      "3": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page275.html",
+        "source_row_sha256": "97fccc22ec1716b452c1788ac087e198dd69b2b12413d48525936c8d3b06397c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    }
+  },
+  "newly_calculable_without_unknown_seasonings": [
+    "MEB1-023",
+    "MEB1-081",
+    "MEB1-099",
+    "MEB1-103",
+    "MEB3-209"
+  ],
+  "strict_rows": {
+    "MEB1-007": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html",
+        "source_row_sha256": "04bde5363246265497c91f594bd6f5d6eaf3a926b62f2cd4edfe030a7d65751f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-023": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page33.html",
+        "source_row_sha256": "b7012772bab098fa7b6894e37b78633dd138e1bddffea46405b041162c15e178",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-051": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html",
+        "source_row_sha256": "9a09c82efb3b51a09b695822078418d64ca7da83179a8dec768b5bd8100c2519",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-059": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page69.html",
+        "source_row_sha256": "854d3fe23d2d4d0101c0d8e425210de008e5461db27dc193094802390641e2af",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-081": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page91.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-087": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page97.html",
+        "source_row_sha256": "04bde5363246265497c91f594bd6f5d6eaf3a926b62f2cd4edfe030a7d65751f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-107": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html",
+        "source_row_sha256": "9d02f8123cc2dfd4fa4cf36b8ab9a38c08d81da78f33d69a6d5f1c9ae9932aad",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-115": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "source_row_sha256": "83a36e8621a7a1a90995f15619d9cce1d44094a894caee4f7d44b017d0fe583f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-123": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page133.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-135": {
+      "10": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html",
+        "source_row_sha256": "59ed28eebcb8812de89447ad59c7caa1c9f1526dd419069f79b8406db6d23287",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-139": {
+      "12": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-141": {
+      "10": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "source_row_sha256": "97fccc22ec1716b452c1788ac087e198dd69b2b12413d48525936c8d3b06397c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-143": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html",
+        "source_row_sha256": "add4879ac39fd085ad08292d53c5dc89be486792bf0246e0c0f36b85816c4e0d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-145": {
+      "9": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-147": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+        "source_row_sha256": "b7012772bab098fa7b6894e37b78633dd138e1bddffea46405b041162c15e178",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-159": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-169": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "source_row_sha256": "3522918637fa4c30965fe81f13b2c0f5c806aa7b3f7c3142d53d2a558bae5d90",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-175": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page185.html",
+        "source_row_sha256": "aedcaf29b0efb75e0c63ad2c822cb09c4cd8cdeaafe87266fe117ea246d2c94f",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-181": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html",
+        "source_row_sha256": "46acf565ecacd119d69b9630e0c5c857ce8b0fb2b83b7e81691d0111b7cb56a8",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-183": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-195": {
+      "10": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html",
+        "source_row_sha256": "59ed28eebcb8812de89447ad59c7caa1c9f1526dd419069f79b8406db6d23287",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-209": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page219.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-211": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-221": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html",
+        "source_row_sha256": "ea45cf3993b8b77d125a45d48f281675fba861cdf8a1cf17627c2a081a6e0970",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-229": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page239.html",
+        "source_row_sha256": "7c57cb11077efca40e6d2044fd85b7315ee252f7d79b378f4b2b71f8a3939636",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-231": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page241.html",
+        "source_row_sha256": "8a85483b16689f5b0fdc99e1b3098fc189ceb64f747913d9d2332a0b4acf978e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB1-267": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page277.html",
+        "source_row_sha256": "04b5960055a83e96b7f4f7272c8eb3824ed97bd23ae4306ea0dbcb478c1a2cbb",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-025": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page35.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-057": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-085": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html",
+        "source_row_sha256": "add4879ac39fd085ad08292d53c5dc89be486792bf0246e0c0f36b85816c4e0d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-105": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page115.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-107": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-119": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-129": {
+      "9": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-131": {
+      "3": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page141.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-133": {
+      "11": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+        "source_row_sha256": "94180a25bee2c4b18ab876855bd3bf76301be6aa85e319709cdcc3cdf77fa2d5",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-141": {
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-149": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page159.html",
+        "source_row_sha256": "6374336b782e774531b986c7e67f78ca8c6d6b75ee9f409217b055bac1a7191b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-151": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html",
+        "source_row_sha256": "add4879ac39fd085ad08292d53c5dc89be486792bf0246e0c0f36b85816c4e0d",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB2-163": {
+      "10": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-009": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page19.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-039": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page49.html",
+        "source_row_sha256": "56bebbb5c6fa1b4f1772c9aec58ac06c0a34afc56e8b94c42c081062012e5462",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-041": {
+      "4": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html",
+        "source_row_sha256": "ab319614c28db7d08292ba004a878538b868b2ef759f3d25104c9bc44c5d6251",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-043": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page53.html",
+        "source_row_sha256": "ab319614c28db7d08292ba004a878538b868b2ef759f3d25104c9bc44c5d6251",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-047": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page57.html",
+        "source_row_sha256": "56bebbb5c6fa1b4f1772c9aec58ac06c0a34afc56e8b94c42c081062012e5462",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-051": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page61.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-057": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page67.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-059": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page69.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-069": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-071": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html",
+        "source_row_sha256": "f176501da56427748bde1ba14493115623743ce7e4ae48e83e7c7100b63e9ce0",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-087": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page97.html",
+        "source_row_sha256": "e17899c7f8a3a900453e822c7a2f56bb967814d3f99b4bb700f0f00441215d56",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-097": {
+      "5": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page107.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-119": {
+      "6": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page129.html",
+        "source_row_sha256": "8bc4ec6b825890a52b25173af1d89754dcdb82c06859cd0bba7a27cbbbbb2e0b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-121": {
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page131.html",
+        "source_row_sha256": "ab319614c28db7d08292ba004a878538b868b2ef759f3d25104c9bc44c5d6251",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-135": {
+      "9": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page145.html",
+        "source_row_sha256": "9e5a6db2a311d414bc758873439e880e7897cef40c78c5520845824dc9b9f5bb",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-139": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page149.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-141": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page151.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-171": {
+      "7": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page181.html",
+        "source_row_sha256": "2df7edb5640f68cb016a57c70e7135a5ac60b8a7e251a9ce54539e016461c01e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-179": {
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page189.html",
+        "source_row_sha256": "8b053e5db2a7ee97e607faf01d517036c17cc463f31508ec460b0b26e7b80c9b",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-199": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html",
+        "source_row_sha256": "2a60c3a8a166f4d88c1bde3de51b05445802daa925724f5dc6b6de48dcef60d8",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-201": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page211.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "8": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page211.html",
+        "source_row_sha256": "e4a7c523ce9ca64405a2abb776f99c97b039eef15db269f8cc7694d7c1186024",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-209": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page219.html",
+        "source_row_sha256": "60580a6c9296cc20e5ea522c028083504d16fff9eb40c79e95477870d3e38269",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-229": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html",
+        "source_row_sha256": "33126665410dc1424f7c948163742a5e68e07181206a7c469dc8ff8697abfc3e",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-231": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page241.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-249": {
+      "4": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "source_row_sha256": "8396fa9248e6ac2282429dfbcaede7d42a9c93c51b4cf87e568fd68b551366bb",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-251": {
+      "7": {
+        "category": "unknown_seasoning",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page261.html",
+        "source_row_sha256": "ea04d25acf13e3293020a3d122f0b916aab69d0f8026d0d0dffd640f7ed9aa15",
+        "uncertainty": "unknown_amount_not_zero"
+      },
+      "8": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page261.html",
+        "source_row_sha256": "97dfba8dd79bdbc528a49b52e2da326005787126e5fc16d463c6e54b7e128bbf",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-261": {
+      "5": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page271.html",
+        "source_row_sha256": "56bebbb5c6fa1b4f1772c9aec58ac06c0a34afc56e8b94c42c081062012e5462",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-263": {
+      "6": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html",
+        "source_row_sha256": "2b06a504132db142912198e9ab64e85dc2d4c49254a03f2d265be9c971e8b580",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    },
+    "MEB3-265": {
+      "3": {
+        "category": "unknown_seasoning_and_salt",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page275.html",
+        "source_row_sha256": "97fccc22ec1716b452c1788ac087e198dd69b2b12413d48525936c8d3b06397c",
+        "uncertainty": "unknown_amount_not_zero"
+      }
+    }
+  },
+  "strict_newly_calculable": [
+    "MEB1-023",
+    "MEB1-081",
+    "MEB3-209"
+  ],
+  "broader_newly_calculable": [
+    "MEB1-023",
+    "MEB1-081",
+    "MEB1-099",
+    "MEB1-103",
+    "MEB3-209"
+  ]
+}
