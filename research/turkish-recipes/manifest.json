@@ -1,1 +1,50 @@
-{"stage":"internal draft, not final nutrition records","stats":{"source_recipes":525,"full_input":119,"partial_input":406,"matched_rows":3084,"rows_requiring_review":1339,"optional_salt_rows":118,"release_approved":0,"standalone_optional_salt_rows":117,"source_ingredient_rows":4540},"inventory_count":866,"sources":{"thesis":"YÖK thesis no. 656367","meb":"Source URL and page per record"},"recipe_files":["recipes_01.json","recipes_02.json","recipes_03.json","recipes_04.json","recipes_05.json","recipes_06.json","recipes_07.json","recipes_08.json","recipes_09.json","recipes_10.json","recipes_11.json"],"limitations":["Unresolved source rows intentionally omit source wording; inspect cited page locally.","No full recipe narrative, source books, or copied nutrient profile values are published.","No finished weights or nutrient retention factors; no release approved.","Consult BLS reuse rights before public redistribution; existing repository table is calculation input only."]}
+{
+  "stage": "internal draft, not final nutrition records",
+  "stats": {
+    "source_recipes": 525,
+    "full_input": 119,
+    "partial_input": 406,
+    "matched_rows": 3084,
+    "rows_requiring_review": 1339,
+    "optional_salt_rows": 118,
+    "release_approved": 0,
+    "standalone_optional_salt_rows": 117,
+    "source_ingredient_rows": 4540
+  },
+  "inventory_count": 866,
+  "sources": {
+    "thesis": "YÖK thesis no. 656367",
+    "meb": "Source URL and page per record"
+  },
+  "recipe_files": [
+    "recipes_01.json",
+    "recipes_02.json",
+    "recipes_03.json",
+    "recipes_04.json",
+    "recipes_05.json",
+    "recipes_06.json",
+    "recipes_07.json",
+    "recipes_08.json",
+    "recipes_09.json",
+    "recipes_10.json",
+    "recipes_11.json"
+  ],
+  "limitations": [
+    "Unresolved source rows intentionally omit source wording; inspect cited page locally.",
+    "No full recipe narrative, source books, or copied nutrient profile values are published.",
+    "No finished weights or nutrient retention factors; no release approved.",
+    "Consult BLS reuse rights before public redistribution; existing repository table is calculation input only.",
+    "Active correction overlay is applied by audit.py; --baseline uses original input records. Provisional estimates only."
+  ],
+  "stats_label": "baseline immutable source snapshot",
+  "active_corrections": "corrections_v2.json",
+  "effective_stats": {
+    "full_input": 115,
+    "partial_input": 410,
+    "complete_29": 80,
+    "rows_requiring_review": 1356,
+    "changed_food_rows": 373,
+    "blocked_food_rows": 17,
+    "release_approved": 0
+  }
+}
