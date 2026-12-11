@@ -1,0 +1,2314 @@
+{
+  "version": 6,
+  "scope": "Research only; missing quantity rows only. Source text retained privately, source row fingerprint and factual quantities only. All estimates provisional.",
+  "rows": {
+    "MEB1-015": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "taze asma yaprağı",
+        "g": 500,
+        "food_id": "USDA_SR:168575",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "source_row_sha256": "297fae7bbb6291eb14d8ec4dede771a6777b8703a1fd06c6ac6584f396caadb5",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      },
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "dereotu",
+        "g": 250,
+        "food_id": "USDA_SR:172233",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "source_row_sha256": "5841151d932ce92cc37b9293a1fbffd9b4714b74b786fdca6108e58a7746e622",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-023": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 300,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page33.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page33.html",
+        "source_row_sha256": "189d455ff5ca57e594e7fb2ccb7fec6cf70317338d2ed7de467a6d375f683ba4",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-033": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 185,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page43.html",
+        "source_row_sha256": "2bdfb23cf8089e2bf3f8b4c762b65dfe0436d33b3fea184b385767d52fb63f5e",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-045": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 500,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page55.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page55.html",
+        "source_row_sha256": "22f684372c42d6bb9c5936973fc11daf1a2ae6de99caf639be44bd8dd0d72f62",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-051": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 185,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html",
+        "source_row_sha256": "2bdfb23cf8089e2bf3f8b4c762b65dfe0436d33b3fea184b385767d52fb63f5e",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-063": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 150,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page73.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page73.html",
+        "source_row_sha256": "84d2d0f2de9ffd7d3b38ee8b1948cc41fc0e7689eecbdb4caff0c1878980501c",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-069": {
+      "10": {
+        "expected_status": "missing_food_match",
+        "ingredient": "şehriye",
+        "g": 20,
+        "food_id": "USDA_SR:168927",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page79.html",
+        "source_row_sha256": "7265e38358ae3fed706f394b2bbf29518679d6db884ff9a6c3fbff769cd15801",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-073": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 200,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page83.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page83.html",
+        "source_row_sha256": "eb5ffa8d0a7c05b93445f987ccfa82f4c385c8ae8ea3a226081aefa3e7c495fa",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-079": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 185,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page89.html",
+        "source_row_sha256": "64ab3d38bf334c8a2d3d94aa1b2f3e36c403a689a7a31c57bc6e0b4e50374d0b",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-101": {
+      "13": {
+        "ingredient": "kırmızı toz biber",
+        "g": 4,
+        "food_id": "USDA_SR:171329",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "usda_portion",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html",
+        "source_row_sha256": "0252293a1ce83bfa96007c4310431d77a725530e3f169d630d7b0afd056a039a",
+        "expected_status": "missing_quantity",
+        "unit": "tk",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          4,
+          4
+        ],
+        "basis": "paprika 2 g per tsp; pul biber is coarse proxy, not exact measured value"
+      }
+    },
+    "MEB1-107": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "taze bakla",
+        "g": 400,
+        "food_id": "BLS_4_0:G730100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html",
+        "source_row_sha256": "1ec6ab05929dfc24dcfa6380bf88649985d271e25a1d417ef0a6fac6ce0a4adc",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      },
+      "4": {
+        "ingredient": "domates",
+        "g": 100,
+        "food_id": "BLS_4_0:G561100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html",
+        "source_row_sha256": "accefda80d2f5609aaf89827fffa2461eaaa404c8ad79aa2c6c74f9089717499",
+        "expected_status": "missing_quantity",
+        "unit": "adet",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          100,
+          100
+        ],
+        "basis": "medium unit mass; edible basis not explicit, provisional"
+      }
+    },
+    "MEB1-113": {
+      "4": {
+        "expected_status": "missing_food_match",
+        "ingredient": "ceviz",
+        "g": 100,
+        "food_id": "USDA_SR:170187",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "source_row_sha256": "1b61589cc69397e791bf4d71ae8c318c644ad4765bc20c3a53f399cd32e9cbb2",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-119": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "kuzu kuşbaşı",
+        "g": 200,
+        "food_id": "USDA_SR:172508",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html",
+        "source_row_sha256": "ce2924414d1775c633b8032a8ec26dde6788fa01192162b62cff85ae4fbe4c67",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      },
+      "3": {
+        "ingredient": "pekmez",
+        "g": 276,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html",
+        "source_row_sha256": "13477d7a17abc261b51f68c545fd3eeee1c0f95285a4e997ca9fa2dfdc3fb4e3",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          266,
+          286
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB1-121": {
+      "5": {
+        "ingredient": "üzüm pekmezi",
+        "g": 138,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page131.html",
+        "source_row_sha256": "71f23140f9f009f1c64eb7e91e744281ad92ba99e7e781d983df0483c7f029f6",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "cb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          133,
+          143
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB1-129": {
+      "7": {
+        "ingredient": "ceviz",
+        "g": 100,
+        "food_id": "USDA_SR:170187",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "usda_walnut",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=62",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page139.html",
+        "source_row_sha256": "d5e3cd7ede58f13282ba3fd231356c91c680dfe0fc52170eb8af2fd60ea45a7d",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          100,
+          100
+        ],
+        "basis": "chopped walnuts, 120 g per 240 mL; whole walnuts unspecified packing"
+      }
+    },
+    "MEB1-143": {
+      "2": {
+        "ingredient": "maydanoz",
+        "g": 5.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html",
+        "source_row_sha256": "7184efbe0e516672d63a865bf177d136d4f02f68b03cd6732283bbab299478a5",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          5,
+          6
+        ],
+        "mass_range_g": [
+          5,
+          6
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB1-145": {
+      "7": {
+        "ingredient": "sarımsak",
+        "g": 8.25,
+        "food_id": "BLS_4_0:G490100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "katalog",
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "source_row_sha256": "65eb4b217d562465f11c2e64b83ff288c8256036f38e8e63037e4726b479ec87",
+        "expected_status": "missing_quantity",
+        "unit": "dis",
+        "quantity_range": [
+          5,
+          6
+        ],
+        "mass_range_g": [
+          7.5,
+          9
+        ],
+        "basis": "medium clove, edible net mass"
+      }
+    },
+    "MEB1-147": {
+      "8": {
+        "ingredient": "üzüm pekmezi",
+        "g": 276,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+        "source_row_sha256": "eaa808f46cb3e4db4ffea390379ec78e03a24145b565b6ee3671c5afe9b960c8",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          266,
+          286
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB1-151": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "bulgur",
+        "g": 270,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page161.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page161.html",
+        "source_row_sha256": "86c1135fe5abda541b689ac86500e993b4a69ba29b7c5fbe4ebbdcc899f615d9",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-163": {
+      "8": {
+        "ingredient": "zeytinyağı",
+        "g": 20,
+        "food_id": "BLS_4_0:Q120000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html",
+        "source_row_sha256": "01373c1cdc665a348447120836a14f39e69e9e7e3b017bc5966ba4fbaca67096",
+        "expected_status": "missing_quantity",
+        "unit": "yk",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          20,
+          20
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB1-181": {
+      "6": {
+        "ingredient": "haşlanmış yeşil mercimek",
+        "g": 170,
+        "food_id": "USDA_SR:172421",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "fao_density",
+        "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html",
+        "source_row_sha256": "33f474f8b36b6250ada8d3c01ecc043e773f96a46d80f77539c8db6932d052a6",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          170,
+          170
+        ],
+        "basis": "small green lentils boiled"
+      }
+    },
+    "MEB1-183": {
+      "5": {
+        "expected_status": "missing_food_match",
+        "ingredient": "kaşar peyniri",
+        "g": 100,
+        "food_id": "USDA_SR:170850",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html",
+        "source_row_sha256": "8298b243127cbec28504b63f3a4901b3e96da6bf337ecbbab1c919b1ee58db3b",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-199": {
+      "7": {
+        "ingredient": "maydanoz",
+        "g": 9,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page209.html",
+        "source_row_sha256": "4582a58b062ae65c4c35f5b289cf51c32dbac17ed3e5ae02c9a83369cf1817e8",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          8,
+          10
+        ],
+        "mass_range_g": [
+          8,
+          10
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB1-205": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "bal kabağı",
+        "g": 1000,
+        "food_id": "USDA_SR:168448",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+        "source_row_sha256": "580aaa416c1a5fec586f0a5d8762641fcf197748d99e6979de5fabd04f42ea87",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      },
+      "4": {
+        "ingredient": "pekmez",
+        "g": 69,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+        "source_row_sha256": "dafa948e2bd2aaeea16c2b1855ca0509a626c9f9668fbdfe975e5b87d10df312",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "cb",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          66.5,
+          71.5
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      },
+      "5": {
+        "ingredient": "ceviz içi",
+        "g": 300,
+        "food_id": "USDA_SR:170187",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "usda_walnut",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=62",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+        "source_row_sha256": "18c12cbd3ad3c8575814fb66de5b66ae2250d5d4ef6289c7437cef6ba1c78b2f",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          3,
+          3
+        ],
+        "mass_range_g": [
+          300,
+          300
+        ],
+        "basis": "chopped walnuts, 120 g per 240 mL; whole walnuts unspecified packing"
+      }
+    },
+    "MEB1-213": {
+      "4": {
+        "ingredient": "maydanoz",
+        "g": 75,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "ibu",
+        "source_url": "https://sksdb.ibu.edu.tr/Files/ckFiles/sksdb-ibu-edu-tr/Beslenme/yemek-teknik-sartname.pdf#page=34",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html",
+        "source_row_sha256": "70a279fe6393722e76c4929cbdde524172f4e46b3d10f7677fcbaebdfb0710ac",
+        "expected_status": "missing_quantity",
+        "unit": "demet",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          75,
+          75
+        ],
+        "basis": "institutional purchase bunch mass; edible fraction pending"
+      }
+    },
+    "MEB1-217": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "arpacık soğan",
+        "g": 500,
+        "food_id": "USDA_SR:170499",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page227.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page227.html",
+        "source_row_sha256": "0b95aa248c010422f694d618bb647a909e8b89f94aaef2e61a0a6dc43dcac7cf",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-221": {
+      "4": {
+        "ingredient": "maydanoz",
+        "g": 75,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "ibu",
+        "source_url": "https://sksdb.ibu.edu.tr/Files/ckFiles/sksdb-ibu-edu-tr/Beslenme/yemek-teknik-sartname.pdf#page=34",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html",
+        "source_row_sha256": "b14d0406679cf7068ac6eadb81b22cdbc2cb62e53a9338ba0a24d98a11bf0f2a",
+        "expected_status": "missing_quantity",
+        "unit": "demet",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          75,
+          75
+        ],
+        "basis": "institutional purchase bunch mass; edible fraction pending"
+      }
+    },
+    "MEB1-233": {
+      "5": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 185,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html",
+        "source_row_sha256": "64ab3d38bf334c8a2d3d94aa1b2f3e36c403a689a7a31c57bc6e0b4e50374d0b",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-235": {
+      "3": {
+        "ingredient": "yeşil biber",
+        "g": 137.5,
+        "food_id": "BLS_4_0:G541100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "katalog",
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page245.html",
+        "source_row_sha256": "e779ec102c9ba93741c06fa842364bf6eafa62bb465280590e109984c466d5e6",
+        "expected_status": "missing_quantity",
+        "unit": "adet",
+        "quantity_range": [
+          5,
+          6
+        ],
+        "mass_range_g": [
+          125,
+          150
+        ],
+        "basis": "medium, edible net mass"
+      }
+    },
+    "MEB1-239": {
+      "11": {
+        "ingredient": "doğranmış maydanoz",
+        "g": 50,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page249.html",
+        "source_row_sha256": "9db41bff4b3f171f726112c021279b007dacfc81a21fe6c4263be5396fea2b5a",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          50,
+          50
+        ],
+        "basis": "60 g chopped per 240 mL, scaled to 200 mL"
+      }
+    },
+    "MEB1-241": {
+      "12": {
+        "ingredient": "sıcak su",
+        "g": 400,
+        "food_id": "BLS_4_0:N110000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html",
+        "source_row_sha256": "16d75b0024890dad4bfc3489c4a9cd014382757c8c5ebdf7b3d0a8ac5e710c63",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          400,
+          400
+        ],
+        "basis": "standard vessel volume, water density approx 1 g/ml"
+      }
+    },
+    "MEB1-243": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "kuzu kuşbaşı",
+        "g": 500,
+        "food_id": "USDA_SR:172508",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page253.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page253.html",
+        "source_row_sha256": "03dc1c070d3de8d2fd04e09aa78ce2d1d8dfb1e50c91b9ef659a0857f67893aa",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-251": {
+      "14": {
+        "ingredient": "maydanoz",
+        "g": 2.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page261.html",
+        "source_row_sha256": "d25745db7ad302047b31a8f0bec325cd725e753d9ef577145613b113423e1ef5",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          2,
+          3
+        ],
+        "mass_range_g": [
+          2,
+          3
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB1-255": {
+      "1": {
+        "ingredient": "kuzu kıyma",
+        "g": 1000,
+        "food_id": "USDA_SR:174370",
+        "proxy": true,
+        "quantity_method": "explicit_mass",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page265.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page265.html",
+        "source_row_sha256": "201c1d14b5ba03d61230b9c62680975301582ed6d9049b677d4f684305d11334",
+        "reason": "Source explicitly allows sheep or lamb mince; selected lamb alternative only, not a canonical value for both.",
+        "expected_status": "missing_quantity",
+        "mass_range_g": [
+          1000,
+          1000
+        ]
+      },
+      "4": {
+        "ingredient": "sivri biber",
+        "g": 500,
+        "food_id": "BLS_4_0:G553100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "katalog",
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page265.html",
+        "source_row_sha256": "4bd161284709efc065223e07f63e17f22307e7798b31bb64764092f589be1eaf",
+        "expected_status": "missing_quantity",
+        "unit": "adet",
+        "quantity_range": [
+          20,
+          20
+        ],
+        "mass_range_g": [
+          500,
+          500
+        ],
+        "basis": "medium, edible net mass"
+      }
+    },
+    "MEB1-259": {
+      "2": {
+        "ingredient": "irmik",
+        "g": 46.5,
+        "food_id": "USDA_SR:168933",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html",
+        "source_row_sha256": "5fdd1ffa570d9d47426e45ec48e6192564bb9adf3277131184a57c901767c90a",
+        "expected_status": "missing_quantity",
+        "unit": "kf",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          46.5,
+          46.5
+        ],
+        "basis": "scaled from documented 200 mL cup to assumed 60 mL coffee cup"
+      },
+      "13": {
+        "ingredient": "maydanoz",
+        "g": 1.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html",
+        "source_row_sha256": "26600aabbf3e280cc69e4091b5ed6df417ad1b4c83232c78c959c65cb72adf96",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          1,
+          2
+        ],
+        "mass_range_g": [
+          1,
+          2
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB1-273": {
+      "2": {
+        "ingredient": "köftelik bulgur",
+        "g": 232.5,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page283.html",
+        "source_row_sha256": "938226b3b86de391e562e59b77cf722ec09f89a772ce09ab2e7d837b2e1bfed5",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1.5,
+          1.5
+        ],
+        "mass_range_g": [
+          232.5,
+          232.5
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB1-279": {
+      "4": {
+        "ingredient": "ince bulgur",
+        "g": 155,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page289.html",
+        "source_row_sha256": "0061e6058d2cb3eff95c2794a5c0aa579ac0f0e428f7e99d4314a359b18aa132",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          155,
+          155
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB1-287": {
+      "6": {
+        "ingredient": "tuz",
+        "g": 5,
+        "food_id": "USDA_SR:173468",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "saglik",
+        "source_url": "https://www.saglik.gov.tr/TR-53496/tuz-ve-seker-kullaniminin-azaltilmasina-iliskin-protokol-imzalandi.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "source_row_sha256": "6adc83446355aba457e897bafba550639e98b39a7aad647282a7c999977b92fc",
+        "expected_status": "missing_quantity",
+        "unit": "ck",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          5,
+          5
+        ],
+        "basis": "approximate teaspoon; fill unspecified; alternative source values differ"
+      }
+    },
+    "MEB1-291": {
+      "3": {
+        "ingredient": "maydanoz",
+        "g": 5.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page301.html",
+        "source_row_sha256": "7184efbe0e516672d63a865bf177d136d4f02f68b03cd6732283bbab299478a5",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          5,
+          6
+        ],
+        "mass_range_g": [
+          5,
+          6
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB1-295": {
+      "11": {
+        "ingredient": "tereyağı",
+        "g": 42.9,
+        "food_id": "USDA_SR:173430",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page305.html",
+        "source_row_sha256": "1531a808b5102cea7beab1e0b63e8891cc43f97a739278d95442ee28a73aa253",
+        "expected_status": "missing_quantity",
+        "unit": "yk",
+        "quantity_range": [
+          3,
+          3
+        ],
+        "mass_range_g": [
+          42.9,
+          42.9
+        ],
+        "basis": "secondary culinary reference; provisional"
+      }
+    },
+    "MEB1-301": {
+      "8": {
+        "expected_status": "missing_food_match",
+        "ingredient": "süzme yoğurt",
+        "g": 1000,
+        "food_id": "USDA_SR:171304",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page311.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page311.html",
+        "source_row_sha256": "dff017fd556618f9bf507eea4983f9f31833895cfafc060142b92a998169981f",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-303": {
+      "7": {
+        "ingredient": "sarımsak",
+        "g": 4.5,
+        "food_id": "BLS_4_0:G490100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "katalog",
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page313.html",
+        "source_row_sha256": "cddc657e77c814a23ca3032191875bcdbcec5c9cd0c26f44b02a627553be89df",
+        "expected_status": "missing_quantity",
+        "unit": "dis",
+        "quantity_range": [
+          3,
+          3
+        ],
+        "mass_range_g": [
+          4.5,
+          4.5
+        ],
+        "basis": "medium clove, edible net mass"
+      }
+    },
+    "MEB1-307": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "aşurelik buğday",
+        "g": 1000,
+        "food_id": "USDA_SR:169721",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page317.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page317.html",
+        "source_row_sha256": "913d865843334a429ceef3117134e1ff60a8d368ff017766f47688253565073a",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB1-309": {
+      "12": {
+        "ingredient": "ceviz",
+        "g": 50,
+        "food_id": "USDA_SR:170187",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "usda_walnut",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=62",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html",
+        "source_row_sha256": "70310120779e4234a111dd47ae683af6507e82354ff7d009dcc3312752d45068",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          50,
+          50
+        ],
+        "basis": "chopped walnuts, 120 g per 240 mL; whole walnuts unspecified packing"
+      }
+    },
+    "MEB2-005": {
+      "6": {
+        "ingredient": "domates salçası",
+        "g": 5,
+        "food_id": "BLS_4_0:R160000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "source_row_sha256": "86162384177b7fa026b5f2f257e1d0e782df519c173ab615c02a8c14c323ea21",
+        "expected_status": "missing_quantity",
+        "unit": "tk",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          5,
+          5
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      },
+      "7": {
+        "expected_status": "missing_food_match",
+        "ingredient": "bulgur",
+        "g": 270,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "source_row_sha256": "1e4991e06bce63689beb44e45f793ac3aee76e1fe1a418ecab9995708824c824",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-009": {
+      "2": {
+        "ingredient": "su",
+        "g": 200,
+        "food_id": "BLS_4_0:N110000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page19.html",
+        "source_row_sha256": "17374c741931dc46d5372808a87f23a0e6cd4e4347a1e7826c8f9367f8b9224c",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          200,
+          200
+        ],
+        "basis": "standard vessel volume, water density approx 1 g/ml"
+      }
+    },
+    "MEB2-011": {
+      "6": {
+        "expected_status": "missing_food_match",
+        "ingredient": "beyaz peynir",
+        "g": 200,
+        "food_id": "USDA_SR:173420",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html",
+        "source_row_sha256": "05b27c6f9ec3bd3ea9a019d8c929ac83ebd6dca00d98b4fb6781840f64fe8fd4",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-013": {
+      "3": {
+        "ingredient": "sıvı yağ",
+        "g": 420,
+        "food_id": "BLS_4_0:Q320000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page23.html",
+        "source_row_sha256": "2de42516c873465ca4b8293ddd01a337abdd995efb2c4264bcd978572da99ed7",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          420,
+          420
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-015": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "un",
+        "g": 500,
+        "food_id": "BLS_4_0:C214100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page25.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page25.html",
+        "source_row_sha256": "df255bb58949871b1a95ea03d7e4e4951f722571caf2620181f604416c214ddd",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-027": {
+      "5": {
+        "expected_status": "missing_food_match",
+        "ingredient": "çam fıstığı",
+        "g": 200,
+        "food_id": "BLS_4_0:H320100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page37.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page37.html",
+        "source_row_sha256": "53d24d8de52c0accd150a479b3324c4ab283d59deb60944fdc1f5bf19fb94115",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-033": {
+      "3": {
+        "ingredient": "sıvı yağ",
+        "g": 172.5,
+        "food_id": "BLS_4_0:Q320000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page43.html",
+        "source_row_sha256": "58c5035edc5d6a1b812cf7669dabed345e65ff7649cd13c648721025d274d360",
+        "expected_status": "missing_quantity",
+        "unit": "cb",
+        "quantity_range": [
+          1.5,
+          1.5
+        ],
+        "mass_range_g": [
+          172.5,
+          172.5
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-035": {
+      "8": {
+        "ingredient": "sıvı yağ",
+        "g": 115,
+        "food_id": "BLS_4_0:Q320000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page45.html",
+        "source_row_sha256": "bf10a70c39b4f11feaa821909e1e51abffdf756a3c92dfeda59fbaf1d931ac3c",
+        "expected_status": "missing_quantity",
+        "unit": "cb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          115,
+          115
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-041": {
+      "1": {
+        "ingredient": "ince bulgur",
+        "g": 155,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "source_row_sha256": "1ddf21413b516e5df43c7baf01612c02746d154db4763fca5e1fbf4857ef9a12",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          155,
+          155
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-051": {
+      "8": {
+        "expected_status": "missing_food_match",
+        "ingredient": "ayçiçek yağı",
+        "g": 210,
+        "food_id": "BLS_4_0:Q320000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html",
+        "source_row_sha256": "ae806a4399f9c7e0d7b7f393d2d3a767220d27e295c68a88e127fdcc8f85fa5d",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-065": {
+      "8": {
+        "ingredient": "maydanoz",
+        "g": 7.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html",
+        "source_row_sha256": "a963aa17f6ab999337c477012bbab7ac218600c6294725e50cd2da7bc9776624",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          7,
+          8
+        ],
+        "mass_range_g": [
+          7,
+          8
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB2-069": {
+      "5": {
+        "ingredient": "bal kabağı",
+        "g": 750,
+        "food_id": "USDA_SR:168448",
+        "proxy": true,
+        "quantity_method": "explicit_mass",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html",
+        "source_row_sha256": "3ada5ef85a69545a59b61e9724a6b0cab6f8ad5c988de2e3dbba0287f31da43c",
+        "expected_status": "missing_quantity",
+        "mass_range_g": [
+          750,
+          750
+        ]
+      },
+      "8": {
+        "ingredient": "un",
+        "g": 55,
+        "food_id": "BLS_4_0:C214100",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html",
+        "source_row_sha256": "f47031ca820c40517adb6e2720f7b77fbca9f30d6f6e7ec6c76d499a86a73e9f",
+        "expected_status": "missing_quantity",
+        "unit": "kase",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          55,
+          55
+        ],
+        "basis": "derived from 110 g per assumed 200 mL vessel"
+      }
+    },
+    "MEB2-077": {
+      "7": {
+        "ingredient": "kuru soğan",
+        "g": 25,
+        "food_id": "BLS_4_0:G480100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html",
+        "source_row_sha256": "5b0e1bd5d1365144b8bf8588c8617edbc21324d0ad6315692273b362d210d0ff",
+        "expected_status": "missing_quantity",
+        "unit": "adet",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          25,
+          25
+        ],
+        "basis": "medium unit mass; edible basis not explicit, provisional"
+      }
+    },
+    "MEB2-093": {
+      "2": {
+        "ingredient": "kuru üzüm",
+        "g": 120.833,
+        "food_id": "BLS_4_0:F840100",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "raisins_sr",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=40",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page103.html",
+        "source_row_sha256": "7e1477439b0b63500ebda277e4932b5ebae2210e2f863b26ec69029a9e8c3ab3",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          120.833,
+          120.833
+        ],
+        "basis": "unpacked raisins; USDA cup scaled by volume, packing variable"
+      }
+    },
+    "MEB2-101": {
+      "9": {
+        "ingredient": "domates salçası",
+        "g": 20,
+        "food_id": "BLS_4_0:R160000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html",
+        "source_row_sha256": "b034332b228eb3114e7ca35b1a0b70ac916258edc88427a7ee69d452defa6da0",
+        "expected_status": "missing_quantity",
+        "unit": "yk",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          20,
+          20
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-121": {
+      "4": {
+        "ingredient": "kuru üzüm",
+        "g": 36.25,
+        "food_id": "BLS_4_0:F840100",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "raisins_sr",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=40",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html",
+        "source_row_sha256": "6864e8ef0de31cbeaad7df77a7c8184d955f10f4d7d9d260c153465dc0d2b4bd",
+        "expected_status": "missing_quantity",
+        "unit": "kf",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          36.25,
+          36.25
+        ],
+        "basis": "unpacked raisins; USDA cup scaled by volume, packing variable"
+      }
+    },
+    "MEB2-123": {
+      "2": {
+        "ingredient": "haşlanmış nohut",
+        "g": 136.667,
+        "food_id": "USDA_SR:173757",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "usda_portion",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page133.html",
+        "source_row_sha256": "67fb20b3950cb06f40ca439b66df11eec85364159b17a6e1a3ba5e1d6beb1941",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          136.667,
+          136.667
+        ],
+        "basis": "164 g per 240 mL cooked cup, drained edible chickpeas"
+      }
+    },
+    "MEB2-133": {
+      "2": {
+        "ingredient": "su",
+        "g": 500,
+        "food_id": "BLS_4_0:N110000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+        "source_row_sha256": "5ffed03be7fe267a8278b9236097de0e814f0a6cabd975ea0ee21c5f4abd5093",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2.5,
+          2.5
+        ],
+        "mass_range_g": [
+          500,
+          500
+        ],
+        "basis": "standard vessel volume, water density approx 1 g/ml"
+      },
+      "4": {
+        "ingredient": "un",
+        "g": 110,
+        "food_id": "BLS_4_0:C214100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+        "source_row_sha256": "35e82b8093a27b2ad3f08309a1b65ba6852364b1fb7382f59737d5caa8ca24b5",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          110,
+          110
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-169": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "bal kabağı",
+        "g": 750,
+        "food_id": "USDA_SR:168448",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page179.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page179.html",
+        "source_row_sha256": "7039fd52e5dda450b189429352ea0227219cc3a3e428315fab119b6fe2a2f3dc",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-171": {
+      "2": {
+        "ingredient": "buğday nişastası",
+        "g": 105,
+        "food_id": "BLS_4_0:C216000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page181.html",
+        "source_row_sha256": "c78031a0b3f8548fb5a34dcfe29b2e58e111df52e4e730a53b1a8616ece44d56",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          105,
+          105
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-175": {
+      "2": {
+        "ingredient": "doğal pekmez",
+        "g": 414,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page185.html",
+        "source_row_sha256": "dd21b3eca87a5ca1d3c4045ce059200d84ecd87824116c8b878e38c3398258f5",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1.5,
+          1.5
+        ],
+        "mass_range_g": [
+          399,
+          429
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB2-187": {
+      "3": {
+        "ingredient": "kuru üzüm",
+        "g": 60.417,
+        "food_id": "BLS_4_0:F840100",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "raisins_sr",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=40",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "source_row_sha256": "7e1c64af45560a4cb79a23fb184402ba95fa86233f6d81a0ea1a505a9a145c7f",
+        "expected_status": "missing_quantity",
+        "unit": "cb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          60.417,
+          60.417
+        ],
+        "basis": "unpacked raisins; USDA cup scaled by volume, packing variable"
+      }
+    },
+    "MEB2-189": {
+      "6": {
+        "ingredient": "ceviz",
+        "g": 50,
+        "food_id": "USDA_SR:170187",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "usda_walnut",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=62",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html",
+        "source_row_sha256": "e89d2e660face83ef3a436e8a816b0c5bf2ddc2d0e632edc60f7ce7066f9f593",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          50,
+          50
+        ],
+        "basis": "chopped walnuts, 120 g per 240 mL; whole walnuts unspecified packing"
+      }
+    },
+    "MEB2-193": {
+      "5": {
+        "expected_status": "missing_food_match",
+        "ingredient": "ceviz",
+        "g": 500,
+        "food_id": "USDA_SR:170187",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html",
+        "source_row_sha256": "56fe70d0bf4fb6a29e8ea18991d651fefcdb9bb948e6036ceed09f29d45dd2a9",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-215": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "un",
+        "g": 1000,
+        "food_id": "BLS_4_0:C214100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html",
+        "source_row_sha256": "183ad9910c0880f215bbc2708782cbd69e68442f9bb4602afc23907665ddd3c3",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-217": {
+      "6": {
+        "expected_status": "missing_food_match",
+        "ingredient": "nişasta",
+        "g": 150,
+        "food_id": "BLS_4_0:C446000",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html",
+        "source_row_sha256": "f39cf311ba1ee547366f39cbe0d02823c7df5d7e40cf79faa70edb400f91862f",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    },
+    "MEB2-221": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "pekmez",
+        "g": 1000,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page231.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page231.html",
+        "source_row_sha256": "2f17b0f6ad836c54a1887eeade3f4b942e87141e925a893407604726a7c276ae",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez."
+      }
+    },
+    "MEB2-223": {
+      "3": {
+        "ingredient": "pekmez",
+        "g": 138,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page233.html",
+        "source_row_sha256": "71cbb2575b637c0f7d6f5b29b1b55070c290260b4620c33a980933196155443b",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          133,
+          143
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB2-231": {
+      "2": {
+        "ingredient": "un",
+        "g": 300,
+        "food_id": "BLS_4_0:C214100",
+        "proxy": true,
+        "quantity_method": "explicit_mass",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html",
+        "source_row_sha256": "b510549b5cda856b01be5758e38e01975e3d97eb50bdeefd336e692bfa6d7534",
+        "expected_status": "missing_quantity",
+        "mass_range_g": [
+          300,
+          300
+        ]
+      },
+      "4": {
+        "ingredient": "tereyağı",
+        "g": 150,
+        "food_id": "USDA_SR:173430",
+        "proxy": true,
+        "quantity_method": "explicit_mass",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html",
+        "source_row_sha256": "760ef53aba9046841a8ee0a5a3f5637c3ce38d2ffc0cd48c8fe5a13d2aa73703",
+        "expected_status": "missing_quantity",
+        "mass_range_g": [
+          150,
+          150
+        ]
+      }
+    },
+    "MEB2-233": {
+      "6": {
+        "ingredient": "pekmez",
+        "g": 138,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page243.html",
+        "source_row_sha256": "5136242ebd3f1e453a487eedcf918b159313dd4f37cf58c8bad74f8410c7a655",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "cb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          133,
+          143
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB2-243": {
+      "4": {
+        "ingredient": "pekmez",
+        "g": 138,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page253.html",
+        "source_row_sha256": "49950ea6781fe137a3b84259646349ed33915b485b4a93079c8b9b1bc2b910cb",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          133,
+          143
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB2-247": {
+      "3": {
+        "ingredient": "su",
+        "g": 400,
+        "food_id": "BLS_4_0:N110000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page257.html",
+        "source_row_sha256": "c46a2fbbf43b8b64a22a5eaa8df7488889f325f20d6eae4586a8e06bb50b96f7",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          400,
+          400
+        ],
+        "basis": "standard vessel volume, water density approx 1 g/ml"
+      }
+    },
+    "MEB2-251": {
+      "1": {
+        "ingredient": "pekmez",
+        "g": 276,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page261.html",
+        "source_row_sha256": "13477d7a17abc261b51f68c545fd3eeee1c0f95285a4e997ca9fa2dfdc3fb4e3",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          266,
+          286
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB2-265": {
+      "2": {
+        "expected_status": "missing_food_match",
+        "ingredient": "pekmez",
+        "g": 500,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page275.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page275.html",
+        "source_row_sha256": "ed7e7a721ce006e54517815ae5e20fd593ea09414db2835576c934297bf1efa6",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez."
+      }
+    },
+    "MEB2-267": {
+      "2": {
+        "ingredient": "kuru incir",
+        "g": 190,
+        "food_id": "USDA_SR:174665",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "fig_survey",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400530/pdf/8586/csfii85_4days_codebook.pdf#page=593",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page277.html",
+        "source_row_sha256": "c5d928c24ea6096eb58a4186dd8389d01ba37c419888d2ab6a31e6a16498f756",
+        "expected_status": "missing_quantity",
+        "unit": "adet",
+        "quantity_range": [
+          10,
+          10
+        ],
+        "mass_range_g": [
+          190,
+          190
+        ],
+        "basis": "USDA survey uncooked dried fig, 19 g each; size varies"
+      },
+      "3": {
+        "ingredient": "nişasta",
+        "g": 31.5,
+        "food_id": "BLS_4_0:C446000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page277.html",
+        "source_row_sha256": "254886e11285f227045a4c14be4da66cee0366276ea2450b9461de991c6f728d",
+        "expected_status": "missing_quantity",
+        "unit": "kf",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          31.5,
+          31.5
+        ],
+        "basis": "scaled from documented 200 mL cup to assumed 60 mL coffee cup"
+      }
+    },
+    "MEB2-273": {
+      "7": {
+        "ingredient": "şeker",
+        "g": 380,
+        "food_id": "USDA_SR:169655",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page283.html",
+        "source_row_sha256": "14e9b4a9d3d7b055ba5c763673190baf8369765383e52567118557ffae8ebc11",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          380,
+          380
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-275": {
+      "2": {
+        "ingredient": "kuru üzüm",
+        "g": 362.5,
+        "food_id": "BLS_4_0:F840100",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "raisins_sr",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=40",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page285.html",
+        "source_row_sha256": "30205a5fbe227a84f93abcb71f0cbf01b8593ab82be1eb4269f3cbf513e5c121",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          3,
+          3
+        ],
+        "mass_range_g": [
+          362.5,
+          362.5
+        ],
+        "basis": "unpacked raisins; USDA cup scaled by volume, packing variable"
+      },
+      "3": {
+        "ingredient": "kuru kayısı",
+        "g": 325,
+        "food_id": "USDA_SR:173941",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "apricot_sr",
+        "source_url": "https://www.ars.usda.gov/SP2UserFiles/Place/80400525/Data/SR27/reports/sr27fg09.pdf#page=127",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page285.html",
+        "source_row_sha256": "a149542289c7a40a2a17273a317bd2754d652a59ccbae4ac3df4067b8c6a4c72",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          3,
+          3
+        ],
+        "mass_range_g": [
+          325,
+          325
+        ],
+        "basis": "dried apricot halves; USDA cup scaled by volume, packing variable"
+      }
+    },
+    "MEB2-277": {
+      "9": {
+        "ingredient": "nişasta",
+        "g": 210,
+        "food_id": "BLS_4_0:C446000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "source_row_sha256": "4d69e362abcfac6abfb5f5030a1b3eaa90c5334b46266f0da25002b957b6a425",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          210,
+          210
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB2-279": {
+      "2": {
+        "ingredient": "doğal pekmez",
+        "g": 414,
+        "food_id": "BLS_4_0:S157000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "grape_pekmez_density",
+        "source_url": "https://dergipark.org.tr/en/pub/ankutbd/article/786470",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page289.html",
+        "source_row_sha256": "dd21b3eca87a5ca1d3c4045ce059200d84ecd87824116c8b878e38c3398258f5",
+        "reason": "Grape syrup proxy; generic pekmez interpreted as grape scenario; not a laboratory profile of Turkish pekmez.",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1.5,
+          1.5
+        ],
+        "mass_range_g": [
+          399,
+          429
+        ],
+        "basis": "14 grape cultivars; midpoint of measured range. Generic pekmez represented only as grape variant; grape syrup composition proxy, not Turkish pekmez measurement."
+      }
+    },
+    "MEB2-293": {
+      "1": {
+        "ingredient": "pirinç",
+        "g": 51,
+        "food_id": "BLS_4_0:C352000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page303.html",
+        "source_row_sha256": "c3411d55c9ce352e31606663fd91d574687c4b82c4c26a9c0be5cb855ffcae03",
+        "expected_status": "missing_quantity",
+        "unit": "kf",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          51,
+          51
+        ],
+        "basis": "scaled from documented 200 mL cup to assumed 60 mL coffee cup"
+      }
+    },
+    "MEB2-295": {
+      "1": {
+        "ingredient": "pilavlık pirinç",
+        "g": 102,
+        "food_id": "BLS_4_0:C352000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page305.html",
+        "source_row_sha256": "e54d000f8fe22c91c89d5467e05c009ab5e6027398b3a01b1ec688a61f37e6fb",
+        "expected_status": "missing_quantity",
+        "unit": "kf",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          102,
+          102
+        ],
+        "basis": "scaled from documented 200 mL cup to assumed 60 mL coffee cup"
+      }
+    },
+    "MEB3-007": {
+      "4": {
+        "ingredient": "sarımsak",
+        "g": 8.25,
+        "food_id": "BLS_4_0:G490100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "katalog",
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "source_row_sha256": "e443297dc5a3122243edf3b3f4e8ae8c8ed81755d7e26e38c2cf8c56326538ca",
+        "expected_status": "missing_quantity",
+        "unit": "dis",
+        "quantity_range": [
+          5,
+          6
+        ],
+        "mass_range_g": [
+          7.5,
+          9
+        ],
+        "basis": "medium clove, edible net mass"
+      }
+    },
+    "MEB3-011": {
+      "5": {
+        "ingredient": "maydanoz",
+        "g": 9,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html",
+        "source_row_sha256": "4582a58b062ae65c4c35f5b289cf51c32dbac17ed3e5ae02c9a83369cf1817e8",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          8,
+          10
+        ],
+        "mass_range_g": [
+          8,
+          10
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB3-019": {
+      "8": {
+        "ingredient": "maydanoz",
+        "g": 1.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page29.html",
+        "source_row_sha256": "90bb932d49b66b6ff7fd4007c2029901d37f7957ffc7abf35ee11e9d7c6b4927",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          1,
+          2
+        ],
+        "mass_range_g": [
+          1,
+          2
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB3-085": {
+      "8": {
+        "ingredient": "maydanoz",
+        "g": 3.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page95.html",
+        "source_row_sha256": "bee176307e5a25914ce66fadae6f66da57eb033fbd4b4eb4a9dcc7788150c71b",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          3,
+          4
+        ],
+        "mass_range_g": [
+          3,
+          4
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB3-101": {
+      "2": {
+        "ingredient": "maydanoz",
+        "g": 2.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page111.html",
+        "source_row_sha256": "d25745db7ad302047b31a8f0bec325cd725e753d9ef577145613b113423e1ef5",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          2,
+          3
+        ],
+        "mass_range_g": [
+          2,
+          3
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB3-103": {
+      "4": {
+        "ingredient": "maydanoz",
+        "g": 5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page113.html",
+        "source_row_sha256": "86ce7966b739e978c3653618bdb0eb76765ff2b7d9591d231262a06dd1fb0037",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          5,
+          5
+        ],
+        "mass_range_g": [
+          5,
+          5
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB3-133": {
+      "5": {
+        "ingredient": "maydanoz",
+        "g": 3.5,
+        "food_id": "BLS_4_0:G250100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "parsley_sr",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg11.pdf#page=1164",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page143.html",
+        "source_row_sha256": "bee176307e5a25914ce66fadae6f66da57eb033fbd4b4eb4a9dcc7788150c71b",
+        "expected_status": "missing_quantity",
+        "unit": "dal",
+        "quantity_range": [
+          3,
+          4
+        ],
+        "mass_range_g": [
+          3,
+          4
+        ],
+        "basis": "USDA 10 fresh sprigs = 10 g; sprig size variable"
+      }
+    },
+    "MEB3-203": {
+      "2": {
+        "ingredient": "soğan",
+        "g": 200,
+        "food_id": "BLS_4_0:G480100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page213.html",
+        "source_row_sha256": "2248cef61dafdd86d694739def1226f8726d6a16412105ffcf4ebd461ecea83c",
+        "expected_status": "missing_quantity",
+        "unit": "adet",
+        "quantity_range": [
+          4,
+          4
+        ],
+        "mass_range_g": [
+          200,
+          200
+        ],
+        "basis": "medium unit mass; edible basis not explicit, provisional"
+      },
+      "3": {
+        "ingredient": "tereyağı",
+        "g": 28.6,
+        "food_id": "USDA_SR:173430",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page213.html",
+        "source_row_sha256": "113f8ca283ffa6b2c26e616816212dbf71fa90629512543e675af9a2bfb3a14b",
+        "expected_status": "missing_quantity",
+        "unit": "yk",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          28.6,
+          28.6
+        ],
+        "basis": "secondary culinary reference; provisional"
+      }
+    },
+    "MEB3-227": {
+      "1": {
+        "ingredient": "köftelik bulgur",
+        "g": 310,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html",
+        "source_row_sha256": "28fe5d92edbfdefcbac8b1387b3c18afa6a58800b87001ceebafa13066eba11b",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          310,
+          310
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB3-259": {
+      "1": {
+        "ingredient": "köftelik bulgur",
+        "g": 155,
+        "food_id": "BLS_4_0:C119100",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+        "source_row_sha256": "17b8e25bc07efc988804d7c33789fc1b11b4070902191a64a5ad131d92c618b8",
+        "expected_status": "missing_quantity",
+        "unit": "sb",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          155,
+          155
+        ],
+        "basis": "ingredient-specific reference; assumed level unless specified"
+      }
+    },
+    "MEB3-269": {
+      "1": {
+        "expected_status": "missing_food_match",
+        "ingredient": "radika",
+        "g": 1000,
+        "food_id": "USDA_SR:169226",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page279.html",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page279.html",
+        "source_row_sha256": "59a7b89a324eb8ea5bba03a3aa2b39273b6eebf7eb409cf7cee61f4ee08d4a85",
+        "reason": "existing quantity unchanged; source ingredient identity normalized; botanical identity/edible basis still pending where relevant"
+      }
+    }
+  },
+  "stats": {
+    "scanned": 1057,
+    "new_food_matches": 33,
+    "recovered": 77
+  },
+  "release_approved": false
+}
