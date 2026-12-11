@@ -1,0 +1,7 @@
+# Reference quantity estimates (V8)
+
+Research-only, not release approval. Run `python research/turkish-recipes/reference_portion_review.py` after the existing audit. The scenario applies only currently unresolved rows; known masses remain unchanged.
+
+Each row records the recipe URL and row hash, edible reference grams, assumed count, reference URLs, food ID, and Turkish display note. Whole chicken uses 1450 g (midpoint of a historical Turkish ministry carcass reference of 1300–1600 g), 68% edible meat and skin (USDA SR28 NDB 05006), hence 986 g. Not a measured Turkish market average. Vegetables use published edible portion references, so refuse is not subtracted twice. FDA medium onion 148 g and CNF large onion 150 g derive from distinct reference systems, not a size distribution. Ranges are scenario sensitivity, not confidence intervals; count ranges use midpoints. Medium tomato scenario uses small and large reference bounds. Skin and bones, cooked yield, and nutrient retention require separate handling before release. Alternative ingredients and ambiguous sizes are not silently resolved.
+
+Local V6 validation: 34 previously missing rows in 32 recipes, 126 fully specified raw input recipes before and after. No previous complete recipe totals changed. Core CSV, main branch and existing recipe data are unmodified. No recipe text reproduced. V7 remains a separate PR; combined behavior needs validation after merge.
