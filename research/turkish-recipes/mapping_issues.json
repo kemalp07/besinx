@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "note": "Known incorrect ingredient mappings. A listed mapping must not be used by any research layer; audit.py checks this. The app table itself is not edited here.",
+  "issues": [
+    {
+      "ingredient": "KARBONAT",
+      "status": "incorrect",
+      "flagged_by": "Kemal, 2026-12-12",
+      "mapped_food_id": "BLS_4_0:R421200",
+      "mapped_food_name": "Hartshorn (ammonium bicarbonate, E 503)",
+      "location": "veri/yemekler/malzeme_eslesme.csv line 156 (onay=evet, kullanim_sayisi=4); same content on main",
+      "reason": "Turkish household karbonat is sodium bicarbonate (baking soda, NaHCO3, E 500ii), not ammonium (bi)carbonate. R421200 carries 0 mg sodium per 100 g, while sodium bicarbonate is about 27.4 g sodium per 100 g by formula (Na 22.99 / NaHCO3 84.01). Recipes using this mapping understate sodium.",
+      "correct_identity": "sodium bicarbonate (baking soda)",
+      "replacement_food_id": null,
+      "replacement_note": "No sodium bicarbonate entry exists in veri/besin_veri/cikti/temel_besinler.csv. A sourced composition entry must be added before the mapping can be corrected.",
+      "research_rows_pending": ["MEB2-021/6", "MEB2-033/7", "MEB2-079/1", "MEB2-085/5", "MEB2-203/3", "MEB2-263/5", "MEB3-021/5"]
+    }
+  ]
+}

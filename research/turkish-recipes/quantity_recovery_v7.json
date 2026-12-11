@@ -1,0 +1,2450 @@
+{
+  "version": 7,
+  "scope": "Research only. Continues V6 using the handoff index rows; each row keeps the handoff source-row fingerprint. Handoff tokens were extracted by another tool from local source copies and could not be re-read here because the source host is unreachable from this environment. Rows with mixed, alternative, optional, unspecified, instruction-like or missing measures are left pending.",
+  "release_approved": false,
+  "policy": {
+    "ranges": "midpoint, with quantity_range and mass_range_g kept",
+    "size_not_stated": "medium size from katalog, method household_medium_default, with small to large range",
+    "bone_in_or_whole_fish": "left pending (no sourced yield factor)",
+    "species_not_stated": "generic et/kuşbaşı et left pending; kıyma treated as beef as in existing rows"
+  },
+  "stats": {
+    "unit_curated": 38,
+    "match_nomatch_food": 28,
+    "unit_auto": 19,
+    "match_ok_match": 7,
+    "rows": 92,
+    "recipes": 83,
+    "handoff_rows_total": 1236,
+    "handoff_rows_left_pending": 1144
+  },
+  "rows": {
+    "MEB1-015": {
+      "6": {
+        "ingredient": "yeşil nane",
+        "g": 33.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          24.0,
+          55.0
+        ],
+        "unit": "demet",
+        "food_id": "USDA_SR:173475",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog taze nane orta demet net 33 g (küçük 24, büyük 55)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "source_row_sha256": "daf4baa30cc64068e059540ca481b627a954bd8dd7c655c9147d1e91c025d066",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "handoff_label": "yeşil nane",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "demet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB1-029": {
+      "6": {
+        "ingredient": "et suyu",
+        "g": 1200.0,
+        "quantity_range": [
+          6.0,
+          6.0
+        ],
+        "mass_range_g": [
+          1200.0,
+          1200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page39.html",
+        "source_row_sha256": "bc73ccad2efe320ec95e834bac028dd2b1262779690464c1bb5e91331d9d469e",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page39.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "6",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-031": {
+      "11": {
+        "ingredient": "yağsız köftelik et",
+        "g": 250.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince proxy",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page41.html",
+        "source_row_sha256": "9062cfdf18661f6064934cc22643e59f88c4ed44f45ef16a36c34a56e3e6d01e",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page41.html",
+        "handoff_label": "yağsız köftelik et",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page41.html"
+      }
+    },
+    "MEB1-039": {
+      "7": {
+        "ingredient": "köftelik kıyma",
+        "g": 150.0,
+        "food_id": "BLS_4_0:U030100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: same food as existing kıyma rows",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page49.html",
+        "source_row_sha256": "8932bfd934b8d55e7a5f3814b13c6b53cf2f99fc93fc313fd5fe45f7ff96a9d2",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page49.html",
+        "handoff_label": "köftelik kıyma",
+        "handoff_measure": {
+          "quantity_token": "150",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page49.html"
+      }
+    },
+    "MEB1-047": {
+      "8": {
+        "ingredient": "ısırgan otu",
+        "g": 500.0,
+        "food_id": "BLS_4_0:G261100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: stinging nettle raw; edible basis pending",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html",
+        "source_row_sha256": "c8afc357e2762685d1728114ffdcd5fb77e902efa77586c720aea286efa8ae38",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html",
+        "handoff_label": "ısırgan otu",
+        "handoff_measure": {
+          "quantity_token": "500",
+          "unit_token": "gr"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html"
+      }
+    },
+    "MEB1-051": {
+      "3": {
+        "ingredient": "nohut",
+        "g": 90.0,
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          90.0,
+          90.0
+        ],
+        "unit": "sb",
+        "food_id": "USDA_SR:173756",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html",
+        "source_row_sha256": "b6dfbb64551d4741457a93075291ac98c018a279a6a371426e390399de0a792a",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html",
+        "handoff_label": "nohut",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB1-065": {
+      "7": {
+        "ingredient": "et suyu",
+        "g": 200.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          200.0,
+          200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page75.html",
+        "source_row_sha256": "2d882759f6c9e1c52ca22e761f786d3a51c19c609d1375e57722a6de8faee726",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page75.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-077": {
+      "12": {
+        "ingredient": "sıcak su",
+        "g": 400.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          400.0,
+          400.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:N110000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html",
+        "source_row_sha256": "6389d9a30e0a0e26c28492b652af82204537fa9d99ea5de4b5ed2109516d2677",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html",
+        "handoff_label": "sıcak su",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-089": {
+      "1": {
+        "ingredient": "et suyu",
+        "g": 1000.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          1000.0,
+          1000.0
+        ],
+        "unit": "lt",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "1000 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page99.html",
+        "source_row_sha256": "6d62e572babfaa8cf6213d831594fe75faecd81afc452eda7c2cf92d2d1e245f",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page99.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "litre"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-101": {
+      "2": {
+        "ingredient": "tavuk suyu",
+        "g": 600.0,
+        "quantity_range": [
+          3.0,
+          3.0
+        ],
+        "mass_range_g": [
+          600.0,
+          600.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html",
+        "source_row_sha256": "b9d8324a5243f974968cc238ce2088b45b22688094f681928c8b8fec509a2f91",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html",
+        "handoff_label": "tavuk suyu",
+        "handoff_measure": {
+          "quantity_token": "3",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-113": {
+      "1": {
+        "ingredient": "çiğ köftelik kıyma",
+        "g": 500.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince proxy",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "source_row_sha256": "fb2183aa9a77f26ff48ef35f75df97bdd785c8c8453b9edd5ffbf8b4fe5356da",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "handoff_label": "çiğ köftelik kıyma",
+        "handoff_measure": {
+          "quantity_token": "500",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html"
+      },
+      "7": {
+        "ingredient": "soğan",
+        "g": 150.0,
+        "quantity_range": [
+          3.0,
+          3.0
+        ],
+        "mass_range_g": [
+          150.0,
+          150.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G480100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "source_row_sha256": "70da01bf376f4848b96e8aaf4c97a8ee74b80da6dec3c519f7179f9873783c5d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "handoff_label": "soğan",
+        "handoff_measure": {
+          "quantity_token": "3",
+          "unit_token": "adet"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB1-115": {
+      "3": {
+        "ingredient": "et suyu",
+        "g": 400.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          400.0,
+          400.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "source_row_sha256": "86a6deffd31af2024b66a6710ed3795632df7741b019caadaddf3991be8272da",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-117": {
+      "4": {
+        "ingredient": "dövülmüş buğday",
+        "g": 555.0,
+        "quantity_range": [
+          3.0,
+          3.0
+        ],
+        "mass_range_g": [
+          555.0,
+          555.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:C111000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "whole wheat kernel measure (185 g per su bardağı)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page127.html",
+        "source_row_sha256": "50eb1e5c5f6177496facb66406cdc88386fd77c1ee1a40df5f9987b25b4c18c9",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page127.html",
+        "handoff_label": "dövülmüş buğday",
+        "handoff_measure": {
+          "quantity_token": "3",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB1-131": {
+      "3": {
+        "ingredient": "kemik suyu",
+        "g": 1000.0,
+        "quantity_range": [
+          5.0,
+          5.0
+        ],
+        "mass_range_g": [
+          1000.0,
+          1000.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html",
+        "source_row_sha256": "97c3a77bb17041200cb4d056e6403ae76aa8694c5fb2ebb016813da59c82151d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html",
+        "handoff_label": "kemik suyu",
+        "handoff_measure": {
+          "quantity_token": "5",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      },
+      "4": {
+        "ingredient": "et suyu",
+        "g": 200.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          200.0,
+          200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html",
+        "source_row_sha256": "2d882759f6c9e1c52ca22e761f786d3a51c19c609d1375e57722a6de8faee726",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-135": {
+      "7": {
+        "ingredient": "et suyu",
+        "g": 1200.0,
+        "quantity_range": [
+          6.0,
+          6.0
+        ],
+        "mass_range_g": [
+          1200.0,
+          1200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html",
+        "source_row_sha256": "bc73ccad2efe320ec95e834bac028dd2b1262779690464c1bb5e91331d9d469e",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "6",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-141": {
+      "7": {
+        "ingredient": "çam fıstığı",
+        "g": 50.0,
+        "food_id": "BLS_4_0:H320100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "source_row_sha256": "fe166b185e872b6f4ada95e2d4335610a93621645bea5a8e1b6da64533492412",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "handoff_label": "çam fıstığı",
+        "handoff_measure": {
+          "quantity_token": "50",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html"
+      }
+    },
+    "MEB1-145": {
+      "4": {
+        "ingredient": "sirke",
+        "g": 15.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          15.0,
+          15.0
+        ],
+        "unit": "yk",
+        "food_id": "BLS_4_0:R122000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "15 mL x approximate water density 1 g/mL; vinegar type proxy (approved mapping for SİRKE)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "source_row_sha256": "012c1e92ffc33341167ae566c757f4c32948a5a9096d3626e5ed96db1e839901",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "handoff_label": "sirke",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB1-147": {
+      "1": {
+        "ingredient": "nohut",
+        "g": 500.0,
+        "food_id": "USDA_SR:173756",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+        "source_row_sha256": "210d56fea0979d339d4047add1f601e65a0e757a312ce9e4ad36d8555a74d2af",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+        "handoff_label": "nohut",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html"
+      }
+    },
+    "MEB1-151": {
+      "1": {
+        "ingredient": "yağsız kıyma",
+        "g": 150.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince; species not stated, beef assumed as for other kıyma rows",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page161.html",
+        "source_row_sha256": "bd8c88da04213f609e75be82efdad7844c8224c2ffdd1462e6b5c43d54440aa8",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page161.html",
+        "handoff_label": "yağsız kıyma",
+        "handoff_measure": {
+          "quantity_token": "150",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page161.html"
+      }
+    },
+    "MEB1-157": {
+      "1": {
+        "ingredient": "sarı ekşi elma",
+        "g": 1000.0,
+        "food_id": "BLS_4_0:F110100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: apple raw; variety proxy; edible basis pending",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html",
+        "source_row_sha256": "0d77ce18846e2453199a3d30c2c1d18b4e3fb17bb3adedee261f28c9f3765663",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html",
+        "handoff_label": "sarı ekşi elma",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html"
+      },
+      "2": {
+        "ingredient": "koyun eti",
+        "g": 500.0,
+        "food_id": "BLS_4_0:U886100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: mutton leg raw; cut not stated",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html",
+        "source_row_sha256": "de0015ee1f9eeef3c957206ebd957e964dc9a35e3c176cde4c0be5e0ea33a61f",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html",
+        "handoff_label": "koyun eti",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html"
+      }
+    },
+    "MEB1-169": {
+      "2": {
+        "ingredient": "yağsız kıyma",
+        "g": 250.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince; species not stated, beef assumed as for other kıyma rows",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "source_row_sha256": "a2f9dfa14cec5396fd87cc88a8aa6db4823caac6406fe3065114a7105f96ab73",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "handoff_label": "yağsız kıyma",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html"
+      },
+      "3": {
+        "ingredient": "pazı",
+        "g": 157.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          113.0,
+          157.0
+        ],
+        "unit": "demet",
+        "food_id": "USDA_SR:169991",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog pazı orta bağ net 157 g (küçük 113); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "source_row_sha256": "a430bc8e94681adb08dddf46568a5dc0ee6162c672c1c589576150dd38fde81d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+        "handoff_label": "pazı",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "demet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB1-173": {
+      "2": {
+        "ingredient": "orta yağlı koyun eti",
+        "g": 500.0,
+        "food_id": "BLS_4_0:U886100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: mutton leg raw (18 g fat/100 g); cut not stated",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html",
+        "source_row_sha256": "ded012f38e35cce788bc8f795bcb9e0e823b7fe2c1953e1ffc02a6f28aafe900",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html",
+        "handoff_label": "orta yağlı koyun eti",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html"
+      }
+    },
+    "MEB1-185": {
+      "11": {
+        "ingredient": "yağsız kıyma",
+        "g": 250.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince; species not stated, beef assumed as for other kıyma rows",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page195.html",
+        "source_row_sha256": "a2f9dfa14cec5396fd87cc88a8aa6db4823caac6406fe3065114a7105f96ab73",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page195.html",
+        "handoff_label": "yağsız kıyma",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page195.html"
+      }
+    },
+    "MEB1-195": {
+      "7": {
+        "ingredient": "un",
+        "g": 6.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          6.0,
+          6.0
+        ],
+        "unit": "yk",
+        "food_id": "BLS_4_0:C214100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html",
+        "source_row_sha256": "3fa9af5ffd933033cde9623352516ae01ad335ee4c3c8b68974d493496ee78b7",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html",
+        "handoff_label": "un",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "çorba kaşığı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB1-203": {
+      "1": {
+        "ingredient": "yağsız dana eti",
+        "g": 250.0,
+        "food_id": "BLS_4_0:U402000",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: veal meat, fat and tendon free",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page213.html",
+        "source_row_sha256": "aeb0303696ae275e755ab3c77b50fd0a952678af2a3f4e10df7a01ce1dd0cf33",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page213.html",
+        "handoff_label": "yağsız dana eti",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page213.html"
+      }
+    },
+    "MEB1-205": {
+      "2": {
+        "ingredient": "kuşbaşı dana sırt eti",
+        "g": 200.0,
+        "food_id": "BLS_4_0:U121100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: beef loin raw proxy for dana sırt",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+        "source_row_sha256": "64502aa5c705e77e87fe60f15ddc853f09e6612a94ccccf6a09d5b3ed80ed4b5",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+        "handoff_label": "kuşbaşı dana sırt eti",
+        "handoff_measure": {
+          "quantity_token": "200",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html"
+      }
+    },
+    "MEB1-243": {
+      "3": {
+        "ingredient": "taze soğan",
+        "g": 184.0,
+        "quantity_range": [
+          8.0,
+          8.0
+        ],
+        "mass_range_g": [
+          120.0,
+          320.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G482100",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog yeşil soğan orta dal net 23 g (küçük 15, büyük 40); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page253.html",
+        "source_row_sha256": "d6b62abff6d194bba01c203fc97065a2b878f54708be99ce1826d36856ecbd6e",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page253.html",
+        "handoff_label": "taze soğan",
+        "handoff_measure": {
+          "quantity_token": "8",
+          "unit_token": "adet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB1-245": {
+      "2": {
+        "ingredient": "kuzu eti",
+        "g": 500.0,
+        "food_id": "USDA_SR:172479",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lamb composite lean and fat; cut not stated",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html",
+        "source_row_sha256": "67e468bae47b2616f6c78249c2a84c2b4e0534d28a67c1287293a927f13a09fb",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html",
+        "handoff_label": "kuzu eti",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html"
+      }
+    },
+    "MEB1-251": {
+      "1": {
+        "ingredient": "koyun kuşbaşı",
+        "g": 350.0,
+        "food_id": "BLS_4_0:U886100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: mutton leg raw; cut not stated",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page261.html",
+        "source_row_sha256": "052e2af3624b7680e2c5a2dd5ec5c80adb5579f1e8b5904f97503e479bd9251d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page261.html",
+        "handoff_label": "koyun kuşbaşı",
+        "handoff_measure": {
+          "quantity_token": "350",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page261.html"
+      }
+    },
+    "MEB1-261": {
+      "6": {
+        "ingredient": "antep fıstığı",
+        "g": 50.0,
+        "food_id": "BLS_4_0:H250100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html",
+        "source_row_sha256": "e5d6eef61131d49767b4466a6cb591ade15907a3c737fcc80b7f400ea7c21b47",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html",
+        "handoff_label": "antep fıstığı",
+        "handoff_measure": {
+          "quantity_token": "50",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html"
+      }
+    },
+    "MEB1-273": {
+      "4": {
+        "ingredient": "kuzu kıyma",
+        "g": 250.0,
+        "food_id": "USDA_SR:174370",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page283.html",
+        "source_row_sha256": "6bd4e8e42b6cad63f8f300df530a65649d21b8e12d23dec18f5eb91955c145d5",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page283.html",
+        "handoff_label": "kuzu kıyma",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page283.html"
+      }
+    },
+    "MEB1-287": {
+      "4": {
+        "ingredient": "tavuk göğsü",
+        "g": 250.0,
+        "food_id": "BLS_4_0:V4A6100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: skinless chicken breast (approved mapping)",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "source_row_sha256": "5e0af6f2ae17e91b896cfa65bdeb288285dc8453e87d41f537c6c9841e163b8e",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "handoff_label": "tavuk göğsü",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html"
+      }
+    },
+    "MEB1-303": {
+      "1": {
+        "ingredient": "çiğ köftelik kıyma",
+        "g": 200.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince proxy",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page313.html",
+        "source_row_sha256": "de16b1e0933bb33e4fd3f73a7911f690cb68587c801a751d6f26a6297cf941bb",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page313.html",
+        "handoff_label": "çiğ köftelik kıyma",
+        "handoff_measure": {
+          "quantity_token": "200",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page313.html"
+      }
+    },
+    "MEB1-305": {
+      "1": {
+        "ingredient": "kuşbaşı koyun eti",
+        "g": 500.0,
+        "food_id": "BLS_4_0:U886100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: mutton leg raw; cut not stated",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page315.html",
+        "source_row_sha256": "d4c56e602353e051efc00bbdcb5bfcde27cc3ddf5fe73bd1dfb446de0330b517",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page315.html",
+        "handoff_label": "kuşbaşı koyun eti",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page315.html"
+      }
+    },
+    "MEB1-309": {
+      "16": {
+        "ingredient": "antep fıstığı",
+        "g": 100.0,
+        "food_id": "BLS_4_0:H250100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html",
+        "source_row_sha256": "8c0cff320d1ab3568b600e54c237509d4ebb3dfcdac30a857ce925382b65c865",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html",
+        "handoff_label": "antep fıstığı",
+        "handoff_measure": {
+          "quantity_token": "100",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html"
+      }
+    },
+    "MEB2-021": {
+      "4": {
+        "ingredient": "fındık yağı",
+        "g": 105.0,
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          105.0,
+          105.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:Q140000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "liquid oil measure as for existing sıvı yağ rows (210 g per su bardağı)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page31.html",
+        "source_row_sha256": "5f068f8ea37c98e356fe3589cc96f6891cb0786cbc18ec063e3d6d87f68fee03",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page31.html",
+        "handoff_label": "fındık yağı",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB2-051": {
+      "1": {
+        "ingredient": "ayıklanmış salamura hamsi",
+        "g": 100.0,
+        "food_id": "BLS_4_0:T104400",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: cleaned salted anchovy",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html",
+        "source_row_sha256": "c42b940ff2b3b5a2b71fba00024adbcc280e6361e32aa9b72c53100e590b517d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html",
+        "handoff_label": "ayıklanmış salamura hamsi",
+        "handoff_measure": {
+          "quantity_token": "100",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html"
+      }
+    },
+    "MEB2-065": {
+      "7": {
+        "ingredient": "karabiber",
+        "g": 2.5,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          2.5,
+          2.5
+        ],
+        "unit": "ck",
+        "food_id": "BLS_4_0:R258100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "fao",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html",
+        "source_row_sha256": "a13c42c32ed11058793e259fce75363a5bf6960f31b5cb082825a78295bb1d74",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html",
+        "handoff_label": "karabiber",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "çay kaşığı"
+        },
+        "source_url": "https://www.fao.org/fileadmin/templates/inpho/documents/AE618e.pdf#page=11"
+      }
+    },
+    "MEB2-069": {
+      "4": {
+        "ingredient": "su",
+        "g": 275.0,
+        "quantity_range": [
+          2.5,
+          3.0
+        ],
+        "mass_range_g": [
+          250.0,
+          300.0
+        ],
+        "unit": "cb",
+        "food_id": "BLS_4_0:N110000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html",
+        "source_row_sha256": "f3653e982903ec5a7bfb87d8126fb9bb0239e658eea21750a65901ecbdad7526",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html",
+        "handoff_label": "su",
+        "handoff_measure": {
+          "quantity_token": "2.5-3",
+          "unit_token": "çay bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-073": {
+      "6": {
+        "ingredient": "fındık yağı",
+        "g": 420.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          420.0,
+          420.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:Q140000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "liquid oil measure as for existing sıvı yağ rows (210 g per su bardağı)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html",
+        "source_row_sha256": "062ee7d70040a0b38689dc928e2e33079dc6785c29a98ccf87f27368054f7d79",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html",
+        "handoff_label": "fındık yağı",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB2-077": {
+      "9": {
+        "ingredient": "tavuk suyu",
+        "g": 200.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          200.0,
+          200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html",
+        "source_row_sha256": "1b4dc12932aaee33f6fa40e586966bfd6ebcec0797d60522886b410cb1606350",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html",
+        "handoff_label": "tavuk suyu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-085": {
+      "6": {
+        "ingredient": "yağsız kıyma",
+        "g": 350.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince; species not stated, beef assumed as for other kıyma rows",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html",
+        "source_row_sha256": "cdd660467025dd051f0a2192040d503bc3e4534691aa6fd8ea76a08b0e34ede6",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html",
+        "handoff_label": "yağsız kıyma",
+        "handoff_measure": {
+          "quantity_token": "350",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html"
+      }
+    },
+    "MEB2-087": {
+      "9": {
+        "ingredient": "karabiber",
+        "g": 2.5,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          2.5,
+          2.5
+        ],
+        "unit": "ck",
+        "food_id": "BLS_4_0:R258100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "fao",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html",
+        "source_row_sha256": "b4046db6ddc7a25359aa8a72bc75994c7f8e1f51ef32c3bf43f748f50928edd1",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html",
+        "handoff_label": "karabiber",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "çay kaşığı"
+        },
+        "source_url": "https://www.fao.org/fileadmin/templates/inpho/documents/AE618e.pdf#page=11"
+      }
+    },
+    "MEB2-093": {
+      "3": {
+        "ingredient": "et suyu",
+        "g": 200.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          200.0,
+          200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page103.html",
+        "source_row_sha256": "2d882759f6c9e1c52ca22e761f786d3a51c19c609d1375e57722a6de8faee726",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page103.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-107": {
+      "5": {
+        "ingredient": "yeşil mercimek",
+        "g": 178.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          178.0,
+          178.0
+        ],
+        "unit": "sb",
+        "food_id": "USDA_SR:172420",
+        "proxy": false,
+        "quantity_method": "density",
+        "source": "fao_density",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+        "source_row_sha256": "9d42105284f42a35dd9913160d25c60f41d0c048e6fa51f65dea88aebd7ba333",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+        "handoff_label": "yeşil mercimek",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf"
+      }
+    },
+    "MEB2-111": {
+      "2": {
+        "ingredient": "tereyağı",
+        "g": 100.0,
+        "food_id": "USDA_SR:173430",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html",
+        "source_row_sha256": "01d936f86197d3385d80edb9f3a0d9cc5579cc0cff7ec43449a517a5c4acddec",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html",
+        "handoff_label": "tereyağı",
+        "handoff_measure": {
+          "quantity_token": "100",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html"
+      }
+    },
+    "MEB2-121": {
+      "2": {
+        "ingredient": "pazı",
+        "g": 157.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          113.0,
+          157.0
+        ],
+        "unit": "demet",
+        "food_id": "USDA_SR:169991",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog pazı orta bağ net 157 g (küçük 113); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html",
+        "source_row_sha256": "a430bc8e94681adb08dddf46568a5dc0ee6162c672c1c589576150dd38fde81d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html",
+        "handoff_label": "pazı",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "demet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB2-123": {
+      "4": {
+        "ingredient": "et suyu",
+        "g": 600.0,
+        "quantity_range": [
+          3.0,
+          3.0
+        ],
+        "mass_range_g": [
+          600.0,
+          600.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page133.html",
+        "source_row_sha256": "485dc67e4ede1f14dd5cb1e78a7cba2ccbd64b766535facc883810be7b4a56f2",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page133.html",
+        "handoff_label": "et suyu",
+        "handoff_measure": {
+          "quantity_token": "3",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-129": {
+      "7": {
+        "ingredient": "tavuk suyu",
+        "g": 1200.0,
+        "quantity_range": [
+          6.0,
+          6.0
+        ],
+        "mass_range_g": [
+          1200.0,
+          1200.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html",
+        "source_row_sha256": "3f75f246bc2ba3f9175832dddfde96aacb9d75137fa0eadbbe263e1b178af5e2",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html",
+        "handoff_label": "tavuk suyu",
+        "handoff_measure": {
+          "quantity_token": "6",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-141": {
+      "11": {
+        "ingredient": "yağsız kıyma",
+        "g": 250.0,
+        "food_id": "BLS_4_0:U070100",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: lean beef mince; species not stated, beef assumed as for other kıyma rows",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html",
+        "source_row_sha256": "a2f9dfa14cec5396fd87cc88a8aa6db4823caac6406fe3065114a7105f96ab73",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html",
+        "handoff_label": "yağsız kıyma",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html"
+      }
+    },
+    "MEB2-151": {
+      "2": {
+        "ingredient": "tavuk suyu",
+        "g": 700.0,
+        "quantity_range": [
+          3.5,
+          3.5
+        ],
+        "mass_range_g": [
+          700.0,
+          700.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:U981700",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "200 mL x approximate water density 1 g/mL; basic stock composition proxy (approved mapping for ET SUYU)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html",
+        "source_row_sha256": "101748fbb9fd5d5bff1277d633e35e7c9713cebbb59704ff86027ac176d826ef",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html",
+        "handoff_label": "tavuk suyu",
+        "handoff_measure": {
+          "quantity_token": "3,5",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-187": {
+      "6": {
+        "ingredient": "fındık yağı",
+        "g": 57.5,
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          57.5,
+          57.5
+        ],
+        "unit": "cb",
+        "food_id": "BLS_4_0:Q140000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "liquid oil measure as for existing sıvı yağ rows (115 g per çay bardağı)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "source_row_sha256": "b23bfcd2c0533faa5f94635867faa7ecaabd966a93ad41497e06049790dd8f88",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "handoff_label": "fındık yağı",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "çay bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB2-189": {
+      "1": {
+        "ingredient": "sade tahin helvası",
+        "g": 250.0,
+        "food_id": "USDA_SR:167996",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: plain halvah (approved mapping for TAHİN HELVA)",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html",
+        "source_row_sha256": "64b73cc3e60ce5ab8061a238d71bcaedcaa9fc7ac7a0216300679eb7e58805b6",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html",
+        "handoff_label": "sade tahin helvası",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html"
+      }
+    },
+    "MEB2-207": {
+      "1": {
+        "ingredient": "tel kadayıf",
+        "g": 1000.0,
+        "food_id": "USDA_SR:172791",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: phyllo dough proxy (approved mapping for TEL KADAYIF)",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page217.html",
+        "source_row_sha256": "b61bfcf1290c694fe9e933da2f470345cc624f9b1a0966994572e826c3c70c29",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page217.html",
+        "handoff_label": "tel kadayıf",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page217.html"
+      }
+    },
+    "MEB2-217": {
+      "5": {
+        "ingredient": "sirke",
+        "g": 50.0,
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          50.0,
+          50.0
+        ],
+        "unit": "cb",
+        "food_id": "BLS_4_0:R122000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "100 mL x approximate water density 1 g/mL; vinegar type proxy (approved mapping for SİRKE)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html",
+        "source_row_sha256": "37ea469c1e355d0ab4eeadf77ae433ec38d6e6fda7ce8e60db639de280dc2a16",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html",
+        "handoff_label": "sirke",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "çay bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-235": {
+      "1": {
+        "ingredient": "tel kadayıf",
+        "g": 1000.0,
+        "food_id": "USDA_SR:172791",
+        "proxy": true,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: phyllo dough proxy (approved mapping for TEL KADAYIF)",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html",
+        "source_row_sha256": "5b4d8fa965123fc82549a12e69037d56a3bbead5a2a038de9c90e35018d163b1",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html",
+        "handoff_label": "tel kadayıf",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html"
+      }
+    },
+    "MEB2-269": {
+      "1": {
+        "ingredient": "irmik",
+        "g": 1000.0,
+        "food_id": "USDA_SR:168933",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from existing dataset mapping for the same ingredient",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html",
+        "source_row_sha256": "16f9f117bbfd2668083ffdd22d9d00d1556e111abf4acb74235bc5ce8592763c",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html",
+        "handoff_label": "irmik",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html"
+      }
+    },
+    "MEB2-275": {
+      "4": {
+        "ingredient": "buğday",
+        "g": 462.5,
+        "quantity_range": [
+          2.5,
+          2.5
+        ],
+        "mass_range_g": [
+          462.5,
+          462.5
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:C111000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same whole wheat kernel measure as existing aşurelik buğday rows (185 g per su bardağı)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page285.html",
+        "source_row_sha256": "617ea16350db3099f5807875a212975d60b8d55ea7ec26be17ec76bf7a8c85a0",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page285.html",
+        "handoff_label": "buğday",
+        "handoff_measure": {
+          "quantity_token": "2,5",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB2-277": {
+      "4": {
+        "ingredient": "sirke",
+        "g": 15.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          15.0,
+          15.0
+        ],
+        "unit": "yk",
+        "food_id": "BLS_4_0:R122000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "15 mL x approximate water density 1 g/mL; vinegar type proxy (approved mapping for SİRKE)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "source_row_sha256": "012c1e92ffc33341167ae566c757f4c32948a5a9096d3626e5ed96db1e839901",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "handoff_label": "sirke",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-279": {
+      "3": {
+        "ingredient": "tereyağı",
+        "g": 21.45,
+        "quantity_range": [
+          1.5,
+          1.5
+        ],
+        "mass_range_g": [
+          21.450000000000003,
+          21.450000000000003
+        ],
+        "unit": "yk",
+        "food_id": "USDA_SR:173430",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page289.html",
+        "source_row_sha256": "a2602bbbd2324733040ae07e890f658da14b4bd81d35ba3227f50961404f811c",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page289.html",
+        "handoff_label": "tereyağı",
+        "handoff_measure": {
+          "quantity_token": "1,5",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB2-287": {
+      "6": {
+        "ingredient": "şeker",
+        "g": 100.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          100.0,
+          100.0
+        ],
+        "unit": "cb",
+        "food_id": "USDA_SR:169655",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html",
+        "source_row_sha256": "5f5e9ae3fcf5569a4555f4c2618f4812a73beb434bd87da4df5f1162e9010a4f",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html",
+        "handoff_label": "şeker",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "çay bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-007": {
+      "7": {
+        "ingredient": "sirke",
+        "g": 60.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          60.0,
+          60.0
+        ],
+        "unit": "kf",
+        "food_id": "BLS_4_0:R122000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "60 mL x approximate water density 1 g/mL; vinegar type proxy (approved mapping for SİRKE)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "source_row_sha256": "5324a44a564a6381331851f37fccbe5a98742e0ee2892a21e2ea170cbd9d813f",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "handoff_label": "sirke",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kahve fincanı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      },
+      "10": {
+        "ingredient": "haşlanmış yumurta",
+        "g": 200.0,
+        "quantity_range": [
+          4.0,
+          4.0
+        ],
+        "mass_range_g": [
+          200.0,
+          200.0
+        ],
+        "unit": "adet",
+        "food_id": "USDA_SR:171287",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "1 egg = 50 g as for existing yumurta rows; raw egg composition used for hard-cooked egg",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "source_row_sha256": "a5289cd7dea1a0e0b2cdec4dbda31e98ccadc40f912660b77a2cad2a558ab869",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "handoff_label": "haşlanmış yumurta",
+        "handoff_measure": {
+          "quantity_token": "4",
+          "unit_token": "adet"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      },
+      "13": {
+        "ingredient": "taze soğan",
+        "g": 92.0,
+        "quantity_range": [
+          4.0,
+          4.0
+        ],
+        "mass_range_g": [
+          60.0,
+          160.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G482100",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog yeşil soğan orta dal net 23 g (küçük 15, büyük 40); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "source_row_sha256": "bb6a8c2389a4cd9e089fe7e2e46b4d7bc681a2af6c60d100c71a04ba9b795eda",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+        "handoff_label": "taze soğan",
+        "handoff_measure": {
+          "quantity_token": "4",
+          "unit_token": "adet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-011": {
+      "3": {
+        "ingredient": "yeşil sivri biber",
+        "g": 112.5,
+        "quantity_range": [
+          4.0,
+          5.0
+        ],
+        "mass_range_g": [
+          68.0,
+          170.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G553100",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog sivri biber orta boy net 25 g (küçük 17, büyük 34); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html",
+        "source_row_sha256": "f505ecf2cb7005bc1b1c4f7d7d0dc6cc57d9489e23bfb6e4a51118c220e824af",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html",
+        "handoff_label": "yeşil sivri biber",
+        "handoff_measure": {
+          "quantity_token": "4-5",
+          "unit_token": "adet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-019": {
+      "1": {
+        "ingredient": "kuru bakla",
+        "g": 500.0,
+        "food_id": "BLS_4_0:H750100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: broad bean mature, dry",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page29.html",
+        "source_row_sha256": "b596a0043b4571db9ee101f02905b8dc1497aa077f461ab98401a0109a6c0768",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page29.html",
+        "handoff_label": "kuru bakla",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page29.html"
+      }
+    },
+    "MEB3-021": {
+      "8": {
+        "ingredient": "yoğurt",
+        "g": 26.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          26.0,
+          26.0
+        ],
+        "unit": "yk",
+        "food_id": "USDA_SR:171284",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page31.html",
+        "source_row_sha256": "526216033c59a3940c908d22716483acfeed531124de783943339f3b8fa87776",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page31.html",
+        "handoff_label": "yoğurt",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-027": {
+      "1": {
+        "ingredient": "ince bulgur",
+        "g": 340.0,
+        "quantity_range": [
+          4.0,
+          4.0
+        ],
+        "mass_range_g": [
+          340.0,
+          340.0
+        ],
+        "unit": "cb",
+        "food_id": "BLS_4_0:C119100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "258fb4f05a7c52d70e2b7b83c97c490460b8ca8ee61c794986d3e5168c27b155",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "handoff_label": "ince bulgur",
+        "handoff_measure": {
+          "quantity_token": "4",
+          "unit_token": "çay bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-031": {
+      "10": {
+        "ingredient": "sıvı yağ",
+        "g": 20.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          20.0,
+          20.0
+        ],
+        "unit": "yk",
+        "food_id": "BLS_4_0:Q320000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page41.html",
+        "source_row_sha256": "8c19207e4f9985dbc9fa25a7a6bad4f0c9ca0ed9b29a68fc06e5b1d6e3b63ee7",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page41.html",
+        "handoff_label": "sıvı yağ",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "çorba kaşığı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-065": {
+      "5": {
+        "ingredient": "yeşil sivri biber",
+        "g": 50.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          34.0,
+          68.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G553100",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog sivri biber orta boy net 25 g (küçük 17, büyük 34); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html",
+        "source_row_sha256": "bd99cce5a282a58bfb5c95c6f28b47ec9068251118d529e2c6c15fdf4e7a0cb5",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html",
+        "handoff_label": "yeşil sivri biber",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "adet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-077": {
+      "1": {
+        "ingredient": "ısırgan otu",
+        "g": 500.0,
+        "food_id": "BLS_4_0:G261100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: stinging nettle raw; edible basis pending",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page87.html",
+        "source_row_sha256": "6cc8192b3eb52297171017176db388655782d43e513957f66810297714458b21",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page87.html",
+        "handoff_label": "ısırgan otu",
+        "handoff_measure": {
+          "quantity_token": "500",
+          "unit_token": "gram"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page87.html"
+      }
+    },
+    "MEB3-085": {
+      "9": {
+        "ingredient": "sirke",
+        "g": 30.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          30.0,
+          30.0
+        ],
+        "unit": "yk",
+        "food_id": "BLS_4_0:R122000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "15 mL x approximate water density 1 g/mL; vinegar type proxy (approved mapping for SİRKE)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page95.html",
+        "source_row_sha256": "1d66a13c68813e2e7b3baf5f80f2dfdccfd6f093849a89e4e8e6e12655bafd16",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page95.html",
+        "handoff_label": "sirke",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB3-111": {
+      "1": {
+        "ingredient": "ısırgan otu",
+        "g": 1000.0,
+        "food_id": "BLS_4_0:G261100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: stinging nettle raw; edible basis pending",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page121.html",
+        "source_row_sha256": "8cb18f5b525af02f1ed4fa60843366f7da2486d30784b7a022fbd8d13e16a672",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page121.html",
+        "handoff_label": "ısırgan otu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page121.html"
+      }
+    },
+    "MEB3-113": {
+      "1": {
+        "ingredient": "ısırgan otu",
+        "g": 1000.0,
+        "food_id": "BLS_4_0:G261100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: stinging nettle raw; edible basis pending",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page123.html",
+        "source_row_sha256": "8cb18f5b525af02f1ed4fa60843366f7da2486d30784b7a022fbd8d13e16a672",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page123.html",
+        "handoff_label": "ısırgan otu",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "kg"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page123.html"
+      }
+    },
+    "MEB3-123": {
+      "8": {
+        "ingredient": "taze nane",
+        "g": 10.0,
+        "quantity_range": [
+          2.0,
+          3.0
+        ],
+        "mass_range_g": [
+          4.0,
+          18.0
+        ],
+        "unit": "dal",
+        "food_id": "USDA_SR:173475",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog taze nane orta dal net 4 g (küçük 2, büyük 6)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page133.html",
+        "source_row_sha256": "63c65c68a0cdc4b531fe0936938d0c10a99cb4c30e453982c05c0c5d695cbd0e",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page133.html",
+        "handoff_label": "taze nane",
+        "handoff_measure": {
+          "quantity_token": "2-3",
+          "unit_token": "dal"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-147": {
+      "1": {
+        "ingredient": "iri patlıcan",
+        "g": 558.0,
+        "quantity_range": [
+          3.0,
+          3.0
+        ],
+        "mass_range_g": [
+          558.0,
+          558.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G510100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "katalog",
+        "reason": "katalog patlıcan büyük boy net 186 g",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page157.html",
+        "source_row_sha256": "6e7e2d9a56e9ac170ef402d975749203ff3b0ebd8d5712a3e9a5718948b077a8",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page157.html",
+        "handoff_label": "iri patlıcan",
+        "handoff_measure": {
+          "quantity_token": "3",
+          "unit_token": "adet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-149": {
+      "10": {
+        "ingredient": "nane",
+        "g": 33.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          24.0,
+          55.0
+        ],
+        "unit": "demet",
+        "food_id": "USDA_SR:173475",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "bunch implies fresh mint; katalog taze nane orta demet net 33 g (küçük 24, büyük 55)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html",
+        "source_row_sha256": "152ef9c7aed00d8ecde7836cf1c0146cf332273e5062a94aa8cb9c146ae57572",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html",
+        "handoff_label": "nane",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "demet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-165": {
+      "1": {
+        "ingredient": "buğday",
+        "g": 462.5,
+        "quantity_range": [
+          2.5,
+          2.5
+        ],
+        "mass_range_g": [
+          462.5,
+          462.5
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:C111000",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same whole wheat kernel measure as existing aşurelik buğday rows (185 g per su bardağı)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html",
+        "source_row_sha256": "6eaa48932b784cc305bbba4e8f94e02b0515133dac003b36e98d21ece8bbeaaf",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html",
+        "handoff_label": "buğday",
+        "handoff_measure": {
+          "quantity_token": "2,5",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-189": {
+      "6": {
+        "ingredient": "toz şeker",
+        "g": 9.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          9.0,
+          9.0
+        ],
+        "unit": "yk",
+        "food_id": "USDA_SR:169655",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page199.html",
+        "source_row_sha256": "25b1ff4b171dab113a281f30280aaaed242c4babb9298daa708bf2458ba41ed1",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page199.html",
+        "handoff_label": "toz şeker",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      },
+      "7": {
+        "ingredient": "tereyağı",
+        "g": 14.3,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          14.3,
+          14.3
+        ],
+        "unit": "yk",
+        "food_id": "USDA_SR:173430",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tuba",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page199.html",
+        "source_row_sha256": "147964699fc6c1fdf6000a0a92d6bb02e600f068b71734a312f70f688b14c186",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page199.html",
+        "handoff_label": "tereyağı",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB3-195": {
+      "1": {
+        "ingredient": "ısırgan otu",
+        "g": 250.0,
+        "food_id": "BLS_4_0:G261100",
+        "proxy": false,
+        "quantity_method": "explicit_mass_edible_basis_pending",
+        "source": "source_recipe",
+        "reason": "existing quantity unchanged; food identity from curated V7 mapping: stinging nettle raw; edible basis pending",
+        "expected_status": "missing_food_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html",
+        "source_row_sha256": "7af47471a45f9f0916ff90ecc98eadc5a2de5918bbaf83bb6be6fbba3ad74548",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html",
+        "handoff_label": "ısırgan otu",
+        "handoff_measure": {
+          "quantity_token": "250",
+          "unit_token": "gr"
+        },
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html"
+      }
+    },
+    "MEB3-219": {
+      "3": {
+        "ingredient": "sirke",
+        "g": 100.0,
+        "quantity_range": [
+          1.0,
+          1.0
+        ],
+        "mass_range_g": [
+          100.0,
+          100.0
+        ],
+        "unit": "cb",
+        "food_id": "BLS_4_0:R122000",
+        "proxy": true,
+        "quantity_method": "density",
+        "source": "tuba",
+        "reason": "100 mL x approximate water density 1 g/mL; vinegar type proxy (approved mapping for SİRKE)",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html",
+        "source_row_sha256": "ff723aa99f09f6b673f587d99f83eee904f7c6809c29d99eda8e96c4406ba022",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html",
+        "handoff_label": "sirke",
+        "handoff_measure": {
+          "quantity_token": "1",
+          "unit_token": "çay bardağı"
+        },
+        "source_url": "https://tubayazilim.com.tr/sektor-araclar/recete-cogaltma-hesaplama"
+      }
+    },
+    "MEB3-229": {
+      "7": {
+        "ingredient": "köftelik bulgur",
+        "g": 310.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          310.0,
+          310.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:C119100",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html",
+        "source_row_sha256": "28953a3e76328fe546e437f29bf3f67505fa09301042eaf08850b3ebc06425dc",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html",
+        "handoff_label": "köftelik bulgur",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-245": {
+      "2": {
+        "ingredient": "taze soğan",
+        "g": 207.0,
+        "quantity_range": [
+          8.0,
+          10.0
+        ],
+        "mass_range_g": [
+          120.0,
+          400.0
+        ],
+        "unit": "adet",
+        "food_id": "BLS_4_0:G482100",
+        "proxy": false,
+        "quantity_method": "household_medium_default",
+        "source": "katalog",
+        "reason": "katalog yeşil soğan orta dal net 23 g (küçük 15, büyük 40); size not stated",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page255.html",
+        "source_row_sha256": "2116a6704a9bd97a030d0ae6edd2ade3c92434f9967d1b438235d0fd71363a7d",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page255.html",
+        "handoff_label": "taze soğan",
+        "handoff_measure": {
+          "quantity_token": "8-10",
+          "unit_token": "adet"
+        },
+        "source_url": "https://percdn.com/f/108382/bzR6WWFta24rcTQ4TmkwZ0g0TnI/p/yemek-ve-besin-fotograf-katalogu-olcu-ve-miktarlar-67f4ece1dbf39.pdf"
+      }
+    },
+    "MEB3-249": {
+      "2": {
+        "ingredient": "mısır unu",
+        "g": 62.0,
+        "quantity_range": [
+          0.5,
+          0.5
+        ],
+        "mass_range_g": [
+          62.0,
+          62.0
+        ],
+        "unit": "sb",
+        "food_id": "BLS_4_0:C443000",
+        "proxy": false,
+        "quantity_method": "density",
+        "source": "fao_density",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "source_row_sha256": "6258a163d1e137c715700e2d60aac314629af97d3144af3fa3be5036944f5386",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "handoff_label": "mısır unu",
+        "handoff_measure": {
+          "quantity_token": "½",
+          "unit_token": "su bardağı"
+        },
+        "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf"
+      },
+      "3": {
+        "ingredient": "yumurta",
+        "g": 100.0,
+        "quantity_range": [
+          2.0,
+          2.0
+        ],
+        "mass_range_g": [
+          100.0,
+          100.0
+        ],
+        "unit": "adet",
+        "food_id": "USDA_SR:171287",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "source_row_sha256": "33a98acc9c13af809718ce63ebb054df102bcd88dd9aa243798f28e16313097a",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "handoff_label": "yumurta",
+        "handoff_measure": {
+          "quantity_token": "2",
+          "unit_token": "adet"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      },
+      "5": {
+        "ingredient": "sıvı yağ",
+        "g": 35.0,
+        "quantity_range": [
+          3.0,
+          4.0
+        ],
+        "mass_range_g": [
+          30.0,
+          40.0
+        ],
+        "unit": "yk",
+        "food_id": "BLS_4_0:Q320000",
+        "proxy": false,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "same ingredient and household unit as existing dataset rows; factor reused",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "source_row_sha256": "f3e3bf49d65b84084c5fa7963fe3ce8af03758dff8596ca96d55b549dfaccbd3",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "handoff_label": "sıvı yağ",
+        "handoff_measure": {
+          "quantity_token": "3-4",
+          "unit_token": "yemek kaşığı"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    },
+    "MEB3-263": {
+      "1": {
+        "ingredient": "haşlanmış yumurta",
+        "g": 500.0,
+        "quantity_range": [
+          10.0,
+          10.0
+        ],
+        "mass_range_g": [
+          500.0,
+          500.0
+        ],
+        "unit": "adet",
+        "food_id": "USDA_SR:171287",
+        "proxy": true,
+        "quantity_method": "direct_measure",
+        "source": "tez",
+        "reason": "1 egg = 50 g as for existing yumurta rows; raw egg composition used for hard-cooked egg",
+        "expected_status": "missing_quantity",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html",
+        "source_row_sha256": "0d4fa8b863e8f66fcc2076deac15d7862225b728aef10e3f8ebdde02bb8af917",
+        "source_page_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html",
+        "handoff_label": "haşlanmış yumurta",
+        "handoff_measure": {
+          "quantity_token": "10",
+          "unit_token": "adet"
+        },
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114"
+      }
+    }
+  }
+}

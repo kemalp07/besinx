@@ -11,7 +11,7 @@ def value(s):
         v=float(s)
         return v if math.isfinite(v) else None
     except ValueError:return None
-def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled=True, v6_enabled=True):
+def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled=True, v6_enabled=True, v7_enabled=True):
     manifest=load("manifest.json")
     recipes=[r for f in manifest["recipe_files"] for r in load(f)]
     overlay=load("corrections_v2.json") if corrected else {}
@@ -19,6 +19,7 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
     literature=load("micronutrient_literature_v4.json")["fields"] if corrected and donors_enabled and literature_enabled else {}
     v5=load("nutrient_fill_v5.json") if corrected and donors_enabled and literature_enabled and v5_enabled else {}
     v6=load("quantity_recovery_v6.json")["rows"] if v5 and v6_enabled else {}
+    v7=load("quantity_recovery_v7.json")["rows"] if v6 and v7_enabled else {}
     swaps=dict(overlay.get("food_replacements",{}))
     for old,spec in v5.get("food_replacements",{}).items():
         assert old not in swaps
@@ -82,6 +83,23 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
             assert math.isfinite(spec["g"]) and spec["g"]>0
             assert spec["recipe_source_url"]==next(r["source"]["url"] for r in recipes if r["id"]==rid)
             assert len(spec["source_row_sha256"])==64
+    for rid,m in v7.items():
+        for row,spec in m.items():
+            line=rows_by_id[rid][int(row)]
+            assert row not in v6.get(rid,{}) and row not in row_matches.get(rid,{}) and row not in row_exclusions.get(rid,{})
+            assert line["status"]==spec["expected_status"] and line["status"] in ("missing_quantity","missing_food_match")
+            if line["status"]=="missing_food_match":assert line["g"]==spec["g"]
+            assert spec["food_id"] in foods and spec["food_id"] not in blocked
+            assert math.isfinite(spec["g"]) and spec["g"]>0
+            assert spec["recipe_source_url"]==next(r["source"]["url"] for r in recipes if r["id"]==rid)
+            assert len(spec["source_row_sha256"])==64 and spec["source_url"]
+    bad_maps={(i["ingredient"].lower(),i["mapped_food_id"]) for i in load("mapping_issues.json")["issues"] if i["status"]=="incorrect"}
+    for layer in (v6,v7,row_matches):
+        for rid,m in layer.items():
+            for row,spec in m.items():
+                ing=(spec.get("ingredient") or rows_by_id[rid][int(row)].get("ingredient") or "").strip()
+                ing=ing.replace("I","ı").replace("İ","i").lower()
+                assert (ing,spec["food_id"]) not in bad_maps, (rid,row)
     results=[]
     for r in recipes:
         sums={k:0.0 for k in keys}; coverage=collections.Counter()
@@ -91,6 +109,10 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
                 excluded+=1;continue
             if str(line["row"]) in row_exclusions.get(r["id"],{}):
                 excluded+=1; removed.append({"row":line["row"],"ingredient":line["ingredient"],"g":line["g"]});continue
+            q7=v7.get(r["id"],{}).get(str(line["row"]))
+            if q7:
+                line=dict(line,**q7); line["status"]="provisional_matched"
+                applied.append({"row":line["row"],"old":None,"new":q7["food_id"],"reason":"v7 handoff recovery","quantity_g":q7["g"],"source_url":q7["source_url"],"recipe_source_url":q7["recipe_source_url"]})
             q6=v6.get(r["id"],{}).get(str(line["row"]))
             if q6:
                 line=dict(line,**q6); line["status"]="provisional_matched"
@@ -126,6 +148,6 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
         results.append({"id":r["id"],"servings":fix.get("servings",r.get("servings")),"review_notes":fix.get("notes",[]),"applied_corrections":applied,"blocked_rows":blocked_rows,"estimated_nutrient_fields":estimated,"matched":matched,"missing_rows":missing,"salt_notice":any(x["salt_excluded"] for x in r["rows"]),"removed_before_serving":removed,"raw_totals":{k:round(v,6) if complete and coverage[k]==matched else None for k,v in sums.items()},"partial_subtotals":{k:round(v,6) if coverage[k] else None for k,v in sums.items()},"status":"raw_input_only" if complete else "partial","finished_weight":None,"release_approved":False})
     full=[x for x in results if x["status"]=="raw_input_only"]
     missing_counts={k:sum(x["raw_totals"][k] is None for x in full) for k in keys}
-    print(json.dumps({"mode":((("v6" if v6_enabled else "v5") if v5 else "v4") if literature_enabled else "v3") if corrected and donors_enabled else ("v2" if corrected else "baseline"),"recipes":len(results),"status":dict(collections.Counter(x["status"] for x in results)),"complete_29":sum(all(v is not None for v in x["raw_totals"].values()) for x in full),"complete_29_without_new_estimates":sum(all(v is not None for v in x["raw_totals"].values()) and not x["estimated_nutrient_fields"] for x in full),"estimated_recipes":sum(bool(x["estimated_nutrient_fields"]) for x in results),"estimated_fields":sum(len(x["estimated_nutrient_fields"]) for x in results),"missing_nutrients":missing_counts,"review_rows":sum(len(x["missing_rows"]) for x in results),"changed_rows":sum(len(x["applied_corrections"]) for x in results),"blocked_rows":sum(len(x["blocked_rows"]) for x in results),"note":"Raw input only; no cooked /100g or release approval."},ensure_ascii=False,indent=2))
+    print(json.dumps({"mode":(((("v7" if v7_enabled else "v6") if v6_enabled else "v5") if v5 else "v4") if literature_enabled else "v3") if corrected and donors_enabled else ("v2" if corrected else "baseline"),"recipes":len(results),"status":dict(collections.Counter(x["status"] for x in results)),"complete_29":sum(all(v is not None for v in x["raw_totals"].values()) for x in full),"complete_29_without_new_estimates":sum(all(v is not None for v in x["raw_totals"].values()) and not x["estimated_nutrient_fields"] for x in full),"estimated_recipes":sum(bool(x["estimated_nutrient_fields"]) for x in results),"estimated_fields":sum(len(x["estimated_nutrient_fields"]) for x in results),"missing_nutrients":missing_counts,"review_rows":sum(len(x["missing_rows"]) for x in results),"changed_rows":sum(len(x["applied_corrections"]) for x in results),"blocked_rows":sum(len(x["blocked_rows"]) for x in results),"note":"Raw input only; no cooked /100g or release approval."},ensure_ascii=False,indent=2))
     return results
-if __name__=="__main__":run(corrected="--baseline" not in sys.argv, donors_enabled="--v2" not in sys.argv, literature_enabled="--v3" not in sys.argv, v5_enabled="--v4" not in sys.argv, v6_enabled="--v5" not in sys.argv)
+if __name__=="__main__":run(corrected="--baseline" not in sys.argv, donors_enabled="--v2" not in sys.argv, literature_enabled="--v3" not in sys.argv, v5_enabled="--v4" not in sys.argv, v6_enabled="--v5" not in sys.argv, v7_enabled="--v6" not in sys.argv)
