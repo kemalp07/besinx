@@ -34,11 +34,24 @@
     "No full recipe narrative, source books, or copied nutrient profile values are published.",
     "No finished weights or nutrient retention factors; no release approved.",
     "Consult BLS reuse rights before public redistribution; existing repository table is calculation input only.",
-    "Active correction overlay is applied by audit.py; --baseline uses original input records. Provisional estimates only."
+    "Active correction overlay is applied by audit.py; --baseline uses original input records. Provisional estimates only.",
+    "V3 borrows only missing vitamin fields using reviewed food IDs. Donor zeros are estimates, not target measurements. --v2 disables V3; --baseline disables all overlays."
   ],
   "stats_label": "baseline immutable source snapshot",
   "active_corrections": "corrections_v2.json",
   "effective_stats": {
+    "full_input": 115,
+    "partial_input": 410,
+    "complete_29": 86,
+    "rows_requiring_review": 1356,
+    "changed_food_rows": 373,
+    "blocked_food_rows": 17,
+    "release_approved": 0,
+    "complete_29_without_new_estimates": 80,
+    "estimated_recipes": 33,
+    "estimated_fields": 59
+  },
+  "effective_stats_v2": {
     "full_input": 115,
     "partial_input": 410,
     "complete_29": 80,
@@ -46,5 +59,6 @@
     "changed_food_rows": 373,
     "blocked_food_rows": 17,
     "release_approved": 0
-  }
+  },
+  "active_micronutrient_donors": "micronutrient_donors_v3.json"
 }
