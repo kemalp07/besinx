@@ -1,0 +1,148 @@
+{
+  "version": 5,
+  "scope": "Recipe audit only; no core food CSV change or release approval.",
+  "policy": "Missing fields only; never overwrite an existing value, including a reported zero. Sugar may be filled only when the filled value is <= the target record's own available carbohydrate. No recursive donors. Every filled value is an estimate and is listed per row in the audit output. Values per 100 g edible portion of the target record.",
+  "food_replacements": {
+    "USDA_SR:169721": {
+      "new": "BLS_4_0:C219200",
+      "reason": "USDA 'Wheat, durum' reports carbohydrate by difference INCLUDING fibre and has no fibre value, so in this project (available carbohydrate, fibre separate) it overstates carbohydrate and leaves fibre blank. BLS 4.0 C219200 'Durum wheat whole grain, raw' is the same raw whole durum grain, gives available carbohydrate 60.94 g and fibre 11.76 g separately, and was already the V3 vitamin E/K donor for this record. Caveat: BLS marks this record as borrowed from a similar food ('benzer besinden alinmis')."
+    }
+  },
+  "donors": {
+    "USDA_SR:168933": {
+      "seker_g": {
+        "donor_id": "BLS_4_0:C219300",
+        "reason": "Same unenriched durum semolina; BLS value is analytical (1.062 g). Same donor as V3 vitamin E/K."
+      }
+    },
+    "USDA_SR:172508": {
+      "seker_g": {
+        "donor_id": "USDA_SR:174326",
+        "reason": "Same species and cut family (raw lamb leg/shoulder, separable lean). Target carbohydrate is 0.0, so sugar cannot exceed 0. Same donor as V3 vitamin D/K."
+      }
+    },
+    "USDA_SR:172637": {
+      "vit_k_ug": {
+        "donor_id": "USDA_SR:174370",
+        "reason": "Raw lamb with lean and fat (ground lamb, 23.4 g fat) as closest USDA lamb record with measured phylloquinone for neck chops lean+fat (17.9 g fat). Meat K1 is low (~3-4 ug); cut-level difference is an uncertainty."
+      }
+    },
+    "BLS_4_0:U727100": {
+      "vit_k_ug": {
+        "donor_id": "USDA_SR:174370",
+        "reason": "Raw lamb with lean and fat; BLS loin chop (15.9 g fat) has no K. Cross-database donor; meat K1 is low (~3-4 ug)."
+      }
+    }
+  },
+  "literature": {
+    "USDA_SR:172233": {
+      "seker_g": {
+        "value": 4.92,
+        "unit": "g/100g fresh",
+        "source": "Matvaretabellen (Norwegian Food Composition Table), food 'Dill, raw': total sugars 4.9 g, starch 0 g (University of Oslo sugar project 2021-2024), water 88 g",
+        "url": "https://www.matvaretabellen.no/en/dill-raw/",
+        "reason": "Measured starch is 0, so available carbohydrate is essentially sugars. Scaling 4.9 g by dry matter (14.05/12.0) gives 5.74 g, which exceeds the target's own available carbohydrate (4.92 g); the value is therefore capped at the target's carbohydrate.",
+        "formula": "min(4.9*(100-85.95)/(100-88), 4.92)",
+        "expected_water_g": 85.95
+      }
+    },
+    "USDA_SR:173475": {
+      "seker_g": {
+        "value": 1.61,
+        "unit": "g/100g fresh",
+        "source": "Ciqual 2020 via Matvaretabellen 'Mint, raw' (sugars 5.3 g, starch 0 g, code 430c)",
+        "url": "https://www.matvaretabellen.no/en/mint-raw/",
+        "reason": "Measured starch is 0, so sugars equal available carbohydrate. The Ciqual sugar (5.3 g) is above the USDA target's available carbohydrate (1.61 g), so the value is capped at 1.61 g to stay consistent with the target record. Treat as an upper-bounded estimate.",
+        "formula": "min(5.3, 1.61)",
+        "expected_water_g": 85.55
+      }
+    },
+    "USDA_SR:172239": {
+      "seker_g": {
+        "value": 22.2,
+        "unit": "g/100g dried",
+        "source": "Matvaretabellen 'Mint, dried': total sugars 22.2 g, carbohydrate 22.2 g, starch 0 g (all marked as estimated values)",
+        "url": "https://www.matvaretabellen.no/en/mint-dried/",
+        "reason": "Table value is itself an estimate (starch 0, carbohydrate = sugars). It is below the target's available carbohydrate (22.24 g). Low confidence; small amounts are used in recipes."
+      }
+    },
+    "BLS_4_0:G730100": {
+      "vit_e_mg": {
+        "value": 0.41,
+        "unit": "mg/100g fresh",
+        "source": "UK CoFID 2021 'Beans, broad, whole, raw': vitamin E 0.46 mg, water 80 g (read via patient.info, which reproduces CoFID)",
+        "url": "https://patient.info/nutrition/foods/beans-broad-whole-raw",
+        "reason": "Same food (raw immature broad beans). Scaled by dry matter from water 80 g to the BLS record's 82.1 g.",
+        "formula": "0.46*(100-82.1)/(100-80)",
+        "expected_water_g": 82.1
+      }
+    }
+  },
+  "left_open": {
+    "USDA_SR:173475 vit_k_ug (fresh spearmint, 4 recipes)": "No measured phylloquinone for fresh mint found in an open source (checked Damon et al. 2005 doi 10.1016/j.jfca.2004.07.004, Koivu et al. 1997 doi 10.1021/jf970357v, Molecules 2024 doi 10.3390/molecules29153655, Ciqual via Matvaretabellen). Not estimated.",
+    "USDA_SR:172239 vit_e_mg (dried spearmint, 12 recipes)": "Matvaretabellen gives 1 mg as an imputed value, while measured fresh spearmint (6.04 mg at 85.55% water) would imply far more on a dry basis; drying losses are unknown. Sources disagree too much to fill.",
+    "BLS_4_0:G730100 vit_k_ug (broad beans, 1 recipe)": "Sources disagree about six-fold: Molecules 2024 (1.56 ug/g freeze-dried, about 28 ug/100 g fresh) vs Ciqual 2020 boiled broad beans 5.52 ug/100 g. Not filled.",
+    "USDA_SR:169393 seker_g (canned grape leaves, 3 recipes)": "No composition table or paper with sugars for brined vine leaves found; upper bound is the target's carbohydrate (1.81 g). Not filled."
+  },
+  "release_approved": false,
+  "row_matches": {
+    "MEB1-021": {
+      "1": {
+        "food_id": "BLS_4_0:F413100",
+        "expected_ingredient": "çalı çileği",
+        "proxy": true,
+        "reason": "Çalı çileği is the wild blackberry (Rubus). BLS 'Wild blackberry raw'. Quantity remains explicit mass with edible basis pending, as in the source row."
+      },
+      "2": {
+        "food_id": "USDA_SR:170288",
+        "expected_ingredient": "mısır yarması",
+        "proxy": true,
+        "reason": "Mısır yarması is cracked whole maize kernels. USDA 'Corn grain, yellow' (available carbohydrate). Kernel colour is not stated; the white-corn record reports carbohydrate including fibre, so the yellow record is used. Yellow maize adds a little vitamin A."
+      }
+    },
+    "MEB1-037": {
+      "1": {
+        "food_id": "USDA_SR:169755",
+        "expected_ingredient": "kurutulmuş kesme köy eriştesi",
+        "proxy": true,
+        "reason": "Dried home-made noodles (flour and egg). USDA 'Noodles, egg, dry, unenriched' as proxy; village recipes may differ in egg and milk content."
+      }
+    },
+    "MEB3-131": {
+      "1": {
+        "food_id": "USDA_SR:169761",
+        "expected_ingredient": "beyaz un",
+        "proxy": false,
+        "reason": "Plain white wheat flour; same record the V2 correction uses for Tip 405 flour."
+      }
+    }
+  },
+  "row_exclusions": {
+    "TEZ656367-014": {
+      "4": {
+        "reason": "Whole cinnamon stick or whole cloves used to flavour compote/hoşaf and not eaten. Excluded from intake like optional salt, with a notice. Mapping 4–5 g of ground spice instead would add fibre, minerals and energy that the eater does not consume. Reverse by running --v4."
+      }
+    },
+    "TEZ656367-015": {
+      "3": {
+        "reason": "Whole cinnamon stick or whole cloves used to flavour compote/hoşaf and not eaten. Excluded from intake like optional salt, with a notice. Mapping 4–5 g of ground spice instead would add fibre, minerals and energy that the eater does not consume. Reverse by running --v4."
+      },
+      "4": {
+        "reason": "Whole cinnamon stick or whole cloves used to flavour compote/hoşaf and not eaten. Excluded from intake like optional salt, with a notice. Mapping 4–5 g of ground spice instead would add fibre, minerals and energy that the eater does not consume. Reverse by running --v4."
+      }
+    },
+    "TEZ656367-089": {
+      "3": {
+        "reason": "Whole cinnamon stick or whole cloves used to flavour compote/hoşaf and not eaten. Excluded from intake like optional salt, with a notice. Mapping 4–5 g of ground spice instead would add fibre, minerals and energy that the eater does not consume. Reverse by running --v4."
+      }
+    },
+    "TEZ656367-090": {
+      "2": {
+        "reason": "Whole cinnamon stick or whole cloves used to flavour compote/hoşaf and not eaten. Excluded from intake like optional salt, with a notice. Mapping 4–5 g of ground spice instead would add fibre, minerals and energy that the eater does not consume. Reverse by running --v4."
+      },
+      "3": {
+        "reason": "Whole cinnamon stick or whole cloves used to flavour compote/hoşaf and not eaten. Excluded from intake like optional salt, with a notice. Mapping 4–5 g of ground spice instead would add fibre, minerals and energy that the eater does not consume. Reverse by running --v4."
+      }
+    }
+  }
+}
