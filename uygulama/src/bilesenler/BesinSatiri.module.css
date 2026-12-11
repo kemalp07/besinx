@@ -179,3 +179,29 @@
   color: var(--yazi-ikincil);
   margin: 0 2px;
 }
+
+.olcuSatir {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: var(--bosluk-1);
+}
+
+.olcuDugme {
+  padding: 1px var(--bosluk-2);
+  border: 1px solid var(--cizgi);
+  border-radius: var(--yaricap-kontrol);
+  background: var(--zemin);
+  font-size: var(--boyut-xs);
+  font-variant-numeric: tabular-nums;
+  cursor: pointer;
+}
+
+.olcuDugme:hover {
+  border-color: var(--yazi-ikincil);
+}
+
+.olcuDugme[aria-pressed='true'] {
+  border-color: var(--yazi);
+  background: var(--zemin-ikincil);
+}

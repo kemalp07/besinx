@@ -32,6 +32,9 @@ MALZEME_ESLESME_CSV = KOK / "malzeme_eslesme.csv"
 ANA_MALZEME_JSON = KOK / "config" / "ad_ana_malzeme.json"
 ADET_GRAM_JSON = KOK / "config" / "adet_gram.json"
 KESIN_KIZARTMA_JSON = KOK / "config" / "kesin_kizartma.json"
+KOPYA_GRUPLARI_JSON = KOK / "config" / "kopya_gruplari.json"
+BELGE_BIRIM_JSON = KOK / "config" / "belge_birim_varsayilan.json"
+SATIR_DUZELTME_JSON = KOK / "config" / "belge_satir_duzeltme.json"
 CIKTI_DIR = KOK / "cikti"
 C1_HARIC_JSON = CIKTI_DIR / "c1_haric_yemekler.json"
 CIKTI_JSON = KOK / "yemekler_kurum.json"
@@ -39,6 +42,8 @@ KCAL_KARSILASTIRMA_CSV = KOK / "kcal_karsilastirma.csv"
 KIZARTMA_ADAY_XLSX = CIKTI_DIR / "kizartma_aday.xlsx"
 ARALIK_DISI_CSV = CIKTI_DIR / "aralik_disi.csv"
 TUTARSIZ_TARIF_CSV = CIKTI_DIR / "tutarsiz_tarif.csv"
+HESABA_GIRMEYEN_CSV = CIKTI_DIR / "hesaba_girmeyen_satirlar.csv"
+YEMEK_OLCUM_CSV = CIKTI_DIR / "yemek_olcumleri.csv"
 
 # Yalnız birbirinin yerine geçebilen sınıflarda sınıf toplamı kullanılır (C2)
 SINIF_TOPLAMI_SINIFLARI = {
@@ -191,8 +196,9 @@ def gram_coz(
             carpan = 1.0
         return v * carpan * yenilebilir_oran, False, False
 
-    if b == "adet":
-        bilgi = (adet_tablo or {}).get("besin_id_ile", {}).get(besin_id)
+    if b in ("adet", "demet"):
+        tablo = "besin_id_ile" if b == "adet" else "demet_besin_id_ile"
+        bilgi = (adet_tablo or {}).get(tablo, {}).get(besin_id)
         if bilgi and bilgi.get("gram"):
             gram = v * float(bilgi["gram"]) * yenilebilir_oran
             return gram, bool(bilgi.get("onaysiz", False)), False
@@ -400,6 +406,51 @@ def kizartilan_malzeme_isaretle(
     return f"{st_ad}: kızartılan malzeme belirlenemedi"
 
 
+# Yemek adından ana ürün sözcüğü çıkarılırken atlanan genel sözcükler
+AD_GENEL_SOZCUKLER = {
+    "corba", "corbasi", "tatli", "tatlisi", "yemegi", "yemek", "salata", "salatasi", "pilavi",
+    "pilav", "hazir", "kurum", "etli", "kuru", "dolmasi", "sebzeli", "kremali", "firin", "sicak", "soguk", "taze",
+}
+
+
+def ad_ana_sozcukleri(standart_ad: str) -> set[str]:
+    """Yemek adındaki ana ürün sözcükleri (ör. 'Tarhana çorbası' -> {'tarhana'})."""
+    return {
+        t for t in re.split(r"[^a-z0-9]+", norm(standart_ad))
+        if len(t) >= 4 and t not in AD_GENEL_SOZCUKLER
+    }
+
+
+# Hazır ürün kullanan kaynaklar ayrı bir yemek olarak çıkar (Kemal kararı, 10.12.2026):
+# "Tarhana çorbası" yalnız sıfırdan tarif veren kaynaklardan, "Tarhana çorbası (hazır ürünle)"
+# hazır ürün kullanan kaynaklardan; ikisi birbirinin değerini etkilemez.
+HAZIR_EK = " (hazır ürünle)"
+
+# Şartnamelerde demet birimi farklı kısaltmalarla yazılıyor (çıkarımda 'not' sütununa birim:<x>)
+DEMET_NOT = re.compile(r"birim:(de|demet|dm|dmt)(;|$)")
+
+# Kıyma sınıf temsilcisi: %20 yağlı dana kıyma (Kemal kararı, 10.12.2026). Yemekte açıkça yazılır.
+KIYMA_YAGLI_ID = "USDA_SR:174036"
+KIYMA_UYARI = "kıyma %20 yağlı kabul edildi (USDA SR 174036, dana kıyma 80/20)"
+
+
+def hazir_urun_kullaniyor(standart_ad: str, rec: dict) -> bool:
+    """Reçetede, yemeğin adındaki ürün (tarhana, mantı...) karşılıksız hazır ürün olarak geçiyor mu."""
+    soz = ad_ana_sozcukleri(standart_ad)
+    return any(
+        not k["besin_id"] and soz & set(re.split(r"[^a-z0-9]+", norm(k["malzeme_ham"])))
+        for k in rec["kalemler"]
+    )
+
+
+def kopya_grubu_haritasi() -> dict[str, str]:
+    """belge -> kopya grubu adı. Grupta olmayan belge kendi adını grup olarak alır."""
+    if not KOPYA_GRUPLARI_JSON.exists():
+        return {}
+    cfg = json.loads(KOPYA_GRUPLARI_JSON.read_text(encoding="utf-8"))
+    return {b: ad for ad, g in cfg.get("gruplar", {}).items() for b in g["belgeler"]}
+
+
 def zorunlu_gruplari_bul(standart_ad: str, anahtar_gruplar: dict[str, list[list[str]]]) -> list[list[str]]:
     """Yemek adına göre config/ad_ana_malzeme.json içinden zorunlu besin_id gruplarını döndürür."""
     ad_n = norm(standart_ad)
@@ -429,6 +480,16 @@ def main():
     anahtar_gruplar = json.loads(ANA_MALZEME_JSON.read_text(encoding="utf-8"))["anahtar_gruplar"]
     adet_tablo = json.loads(ADET_GRAM_JSON.read_text(encoding="utf-8")) if ADET_GRAM_JSON.exists() else {}
     kesin_kizartma_cfg = json.loads(KESIN_KIZARTMA_JSON.read_text(encoding="utf-8")) if KESIN_KIZARTMA_JSON.exists() else {}
+    kopya_harita = kopya_grubu_haritasi()
+    # PDF'e bakılarak doğrulanmış birim yazım hataları: (belge, sayfa, yemek, malzeme, miktar) -> birim
+    satir_duzeltme: dict[tuple, str] = {}
+    if SATIR_DUZELTME_JSON.exists():
+        for o in json.loads(SATIR_DUZELTME_JSON.read_text(encoding="utf-8"))["duzeltmeler"]:
+            satir_duzeltme[(o["belge"], o["sayfa"], o["yemek_adi"], o["malzeme"], o["miktar"])] = o["birim"]
+    belge_birim = (
+        json.loads(BELGE_BIRIM_JSON.read_text(encoding="utf-8")).get("belgeler", {})
+        if BELGE_BIRIM_JSON.exists() else {}
+    )
 
     # C1 uyuşmazlık hariç listesi
     c1_haric: set[tuple[str, str]] = set()
@@ -447,6 +508,7 @@ def main():
         belge = p.stem
         df = pd.read_csv(p, dtype=str, keep_default_na=False)
         df = df[df["bolum"].isin(["normal", "cocuk"]) & ~df["not"].str.contains("gida_degil", na=False)]
+        not_sutunu = df.columns.get_loc("not")  # itertuples 'not' adını _9 yapar
         for r in df.itertuples(index=False):
             kaynak_ad = r.yemek_adi.strip()
             if not kaynak_ad or r.porsiyon_basina.strip().lower() == "hayir":
@@ -462,7 +524,20 @@ def main():
                     "kalemler": [],
                 },
             )
-            kalem = malzeme_kalemi_coz(r.malzeme, r.miktar, r.birim, malzeme_harita, adet_tablo)
+            birim = r.birim
+            if birim.strip().lower() == "diger" and DEMET_NOT.search(r[not_sutunu]):
+                birim = "demet"  # belgede demet: de / demet / dm / dmt
+            duz = satir_duzeltme.get((belge, int(r.sayfa) if r.sayfa.isdigit() else 0, r.yemek_adi, r.malzeme, r.miktar))
+            if duz:
+                birim = duz  # config/belge_satir_duzeltme.json
+            elif (
+                birim.strip().lower() == "diger"
+                and "birim_belirtilmemis" in r[not_sutunu]
+                and belge in belge_birim
+            ):
+                birim = belge_birim[belge]["birim"]  # belgenin kendi kuralı (config/belge_birim_varsayilan.json)
+            kalem = malzeme_kalemi_coz(r.malzeme, r.miktar, birim, malzeme_harita, adet_tablo)
+            kalem["miktar_ham"] = r.miktar
             rec["kalemler"].append(kalem)
 
     # standart_ad bazında grupla
@@ -490,7 +565,38 @@ def main():
         if belge not in grp["belge_receteleri"] or len(rec["kalemler"]) > len(grp["belge_receteleri"][belge]["kalemler"]):
             grp["belge_receteleri"][belge] = rec
 
+    # Hazır ürün / sıfırdan tarif ayrımı
+    recete_yemek_adi: dict[tuple[str, str], str] = {}
+    for st_ad in list(standart_gruplar):
+        grp = standart_gruplar[st_ad]
+        if len({kopya_harita.get(b, b) for b in grp["belge_receteleri"]}) < 2:
+            continue  # tek kaynaklı yemek zaten listeye girmiyor; bölünmez
+        hazir = {b: r for b, r in grp["belge_receteleri"].items() if hazir_urun_kullaniyor(st_ad, r)}
+        if not hazir:
+            continue
+        sifirdan = {b: r for b, r in grp["belge_receteleri"].items() if b not in hazir}
+        if all(r["bolum"] == "cocuk" or r["belge"] == "omu_hastane_2021" for r in hazir.values()):
+            # yalnız çocuk belgesi ya da yalnız OMÜ Hastanesi hazır ürün kullanıyor: ayrı yemek açılmaz
+            # (ikisi de tek başına yemek açamaz), bu reçete hesaptan çıkar
+            grp["belge_receteleri"] = sifirdan
+            continue
+        h_ad = st_ad + HAZIR_EK
+        standart_gruplar[h_ad] = {
+            **grp, "standart_ad": h_ad, "belge_receteleri": hazir, "temel_ad": st_ad, "esi": st_ad,
+        }
+        for r in hazir.values():
+            recete_yemek_adi[(r["belge"], r["kaynak_ad"])] = h_ad
+        if sifirdan:
+            grp["belge_receteleri"] = sifirdan
+            grp["esi"] = h_ad
+            grp["bolundu"] = True
+        else:
+            del standart_gruplar[st_ad]
+        standart_gruplar[h_ad]["bolundu"] = True
+
     yemekler_cikti = []
+    hesaba_girmeyen: list[dict] = []
+    yemek_olcumleri: list[dict] = []
     kizartma_adaylari = []
     aralik_disi_satirlar = []
     tutarsiz_tarif_satirlar = []
@@ -504,17 +610,24 @@ def main():
 
     for st_ad in sorted(standart_gruplar.keys()):
         grp = standart_gruplar[st_ad]
+        temel_ad = grp.get("temel_ad", st_ad)  # ad kurallarında "(hazır ürünle)" eki yok sayılır
         receteler = list(grp["belge_receteleri"].values())
-        kaynak_sayisi = len(receteler)
-        if kaynak_sayisi < 2:
+        # Kopya grubu: aynı şablondan türeyen belgeler tek kaynak sayılır
+        rec_gruplari = [kopya_harita.get(r["belge"], r["belge"]) for r in receteler]
+        grup_uye_say = Counter(rec_gruplari)
+        kaynak_sayisi = len(grup_uye_say)
+        if kaynak_sayisi < 2 and not grp.get("bolundu"):
             if kesin_kizartma_mi(norm(st_ad), kesin_kizartma_cfg):
                 tek_kaynak_kizartmalar.append((st_ad, receteler[0]["belge"]))
             continue
         if all(r["belge"] == "omu_hastane_2021" for r in receteler):
             continue
 
-        kaynak_agirliklari = [0.5 if r["belge"] == "omu_hastane_2021" else 1.0 for r in receteler]
-        zorunlu_gruplar = zorunlu_gruplari_bul(st_ad, anahtar_gruplar)
+        kaynak_agirliklari = [
+            (0.5 if r["belge"] == "omu_hastane_2021" else 1.0) / grup_uye_say[g]
+            for r, g in zip(receteler, rec_gruplari)
+        ]
+        zorunlu_gruplar = zorunlu_gruplari_bul(temel_ad, anahtar_gruplar)
 
         # Her kalem için birleştirme anahtarı:
         # - SINIF_TOPLAMI_SINIFLARI -> ("sinif", sinif)
@@ -580,7 +693,8 @@ def main():
             continue
 
         # Her kovanın kaç kaynakta geçtiğini ve aynı yetişkin kümesindeki gramlarını topla (D1)
-        kova_kaynak_say: Counter[str] = Counter()
+        # Eşik sayımı kopya grubu bazında: aynı gruptaki iki belge bir kaynak sayılır
+        kova_gruplari: dict[str, set[str]] = defaultdict(set)
         kova_yetiskin_g: dict[str, list[tuple[float, float]]] = defaultdict(list)
 
         for i, (rec, kv, w) in enumerate(zip(receteler, kaynak_kovalari, kaynak_agirliklari)):
@@ -589,10 +703,11 @@ def main():
             for ka, g in kv.items():
                 if g <= 0:
                     continue
-                kova_kaynak_say[ka] += 1
+                kova_gruplari[ka].add(rec_gruplari[i])
                 if i in yetiskin_indeksler:
                     kova_yetiskin_g[ka].append((g, w))
 
+        kova_kaynak_say: Counter[str] = Counter({ka: len(g) for ka, g in kova_gruplari.items()})
         esik = math.ceil(kaynak_sayisi / 2)
         tum_kovalar = set(kova_kaynak_say.keys())
         dahil_kovalar: list[str] = []
@@ -651,15 +766,16 @@ def main():
                 if g_k > 0 and g_a > 0:
                     cocuk_olcekli.append(((g_k / g_a) * ana_gram, w))
 
+            # Kural (Kemal, 10 Aralık 2026): bir malzeme en az bir yetişkin kaynakta varsa
+            # değeri YALNIZ yetişkin kaynaklardan gelir. Çocuk porsiyonu yetişkinin küçültülmüş
+            # hâli değildir (bileşim de farklı: ör. çocukta 50 g fasulyeye 20 g et), bu yüzden
+            # çocuk oranı yalnız hiçbir yetişkin kaynakta bulunmayan malzemede kullanılır.
             if ka == ana_kova:
                 g_val = ana_gram
                 gerekce = "ana_malzeme_medyani"
-            elif len(yetiskin_ciftler) >= 2 or (len(yetiskin_ciftler) == 1 and not cocuk_olcekli):
+            elif yetiskin_ciftler:
                 g_val = agirlikli_ortanca(yetiskin_ciftler)
                 gerekce = "yetiskin_medyani"
-            elif len(yetiskin_ciftler) == 1 and cocuk_olcekli:
-                g_val = agirlikli_ortanca(yetiskin_ciftler + cocuk_olcekli)
-                gerekce = "cocuk_kaynak_oran_katkisi"
             elif cocuk_olcekli:
                 g_val = agirlikli_ortanca(cocuk_olcekli)
                 gerekce = "yalniz_cocuk_kaynagi_olcekli"
@@ -675,6 +791,10 @@ def main():
             dahil_kova_gram[ka] = g_val
             if yetiskin_degerler:
                 dahil_kova_aralik[ka] = [round(min(yetiskin_degerler), 1), round(max(yetiskin_degerler), 1)]
+            elif cocuk_olcekli:
+                # Aralık, değeri üreten ölçeklenmiş çocuk değerlerinden (aynı küme)
+                olc = [g for g, _ in cocuk_olcekli]
+                dahil_kova_aralik[ka] = [round(min(olc), 1), round(max(olc), 1)]
             else:
                 tum_d = [kv[ka] for kv in kaynak_kovalari if kv.get(ka, 0.0) > 0]
                 dahil_kova_aralik[ka] = [round(min(tum_d), 1), round(max(tum_d), 1)] if tum_d else [round(g_val, 1), round(g_val, 1)]
@@ -722,6 +842,16 @@ def main():
                 kcal_tutarsiz_ilk = True
                 tutarsiz_oncesi_say += 1
 
+        def yetiskin_oranlari(ka_o: str) -> list[tuple[float, float]]:
+            """Malzemenin ana malzemeye oranları, yalnız yetişkin kaynaklardan."""
+            out = []
+            for i_o in yetiskin_indeksler:
+                kv_o = kaynak_kovalari[i_o]
+                g_k, g_a = kv_o.get(ka_o, 0.0), kv_o.get(ana_kova, 0.0)
+                if g_k > 0 and g_a > 0:
+                    out.append((g_k / g_a, kaynak_agirliklari[i_o]))
+            return out
+
         # Oran tutarsızlığı kontrolü (ör. Sütlaç: süt/şeker oranı sapması > %20)
         oran_tutarsiz = False
         for ka in dahil_kovalar:
@@ -730,12 +860,7 @@ def main():
             sinif_ka = kova_temsilci[ka][2]
             if dahil_kova_gram[ka] < 10.0 and sinif_ka not in ("seker", "yag"):
                 continue
-            oranlar_ka = []
-            for i, (rec, kv, w) in enumerate(zip(receteler, kaynak_kovalari, kaynak_agirliklari)):
-                g_k = kv.get(ka, 0.0)
-                g_a = kv.get(ana_kova, 0.0)
-                if g_k > 0 and g_a > 0:
-                    oranlar_ka.append((g_k / g_a, w))
+            oranlar_ka = yetiskin_oranlari(ka)
             if len(oranlar_ka) >= 2 and ana_gram > 0:
                 med_oran = agirlikli_ortanca(oranlar_ka)
                 mevcut_oran = dahil_kova_gram[ka] / ana_gram
@@ -750,12 +875,7 @@ def main():
             for ka in dahil_kovalar:
                 if ka == ana_kova:
                     continue
-                oranlar_ka = []
-                for i, (rec, kv, w) in enumerate(zip(receteler, kaynak_kovalari, kaynak_agirliklari)):
-                    g_k = kv.get(ka, 0.0)
-                    g_a = kv.get(ana_kova, 0.0)
-                    if g_k > 0 and g_a > 0:
-                        oranlar_ka.append((g_k / g_a, w))
+                oranlar_ka = yetiskin_oranlari(ka)
                 if oranlar_ka:
                     aday_gram[ka] = agirlikli_ortanca(oranlar_ka) * ana_gram
                     aday_gerekce[ka] = "ana_malzemeye_oran_duzeltmesi"
@@ -763,20 +883,19 @@ def main():
                     aday_gram[ka] = dahil_kova_gram[ka]
                     aday_gerekce[ka] = dahil_kova_gerekce[ka]
 
-            # Aday yöntem aralığı çok bozmuyorsa veya kcal'ı iyileştiriyorsa uygula
+            # Aday yöntem yalnız TÜM malzemeler kendi yetişkin aralığında kalıyorsa uygulanır
+            # (birleştirilmiş miktar, onu üreten kaynakların aralığının dışına çıkamaz - D1).
             yeni_st_kcal = kova_harita_kcal(aday_gram)
+            hepsi_aralikta = all(
+                dahil_kova_aralik[ka][0] - 0.05 <= round(g_v, 1) <= dahil_kova_aralik[ka][1] + 0.05
+                for ka, g_v in aday_gram.items()
+            )
             kabul = False
-            if kcal_tutarsiz_ilk and yetiskin_kaynak_kcallar:
-                k_ort = sum(k for _, k in yetiskin_kaynak_kcallar) / len(yetiskin_kaynak_kcallar)
-                if abs(yeni_st_kcal - k_ort) < abs(ilk_st_kcal - k_ort):
-                    kabul = True
-            elif oran_tutarsiz:
-                # Oran düzeltmesinde malzemelerin çoğu kendi aralığında kalıyorsa kabul et
-                icinde_aday = sum(
-                    1 for ka, g_v in aday_gram.items()
-                    if dahil_kova_aralik[ka][0] - 0.05 <= round(g_v, 1) <= dahil_kova_aralik[ka][1] + 0.05
-                )
-                if icinde_aday >= len(aday_gram) - 1:
+            if hepsi_aralikta:
+                if kcal_tutarsiz_ilk and yetiskin_kaynak_kcallar:
+                    k_ort = sum(k for _, k in yetiskin_kaynak_kcallar) / len(yetiskin_kaynak_kcallar)
+                    kabul = abs(yeni_st_kcal - k_ort) < abs(ilk_st_kcal - k_ort)
+                elif oran_tutarsiz:
                     kabul = True
 
             if kabul:
@@ -809,6 +928,77 @@ def main():
                     "en_cok_sapan_malzeme": en_sapan_ad,
                 })
 
+        # Denetim için yemek başı ölçümler (JSON'a yazılmaz)
+        kcal_tutarli_mi = True
+        if yetiskin_kaynak_kcallar:
+            k_min = min(k for _, k in yetiskin_kaynak_kcallar) * 0.90
+            k_max = max(k for _, k in yetiskin_kaynak_kcallar) * 1.10
+            kcal_tutarli_mi = k_min <= son_st_kcal <= k_max
+        # Kaynak eksik reçete mi? Her yetişkin kaynağın yazmadığı (standarda giren) malzemeleri
+        # standart miktarla tamamlayıp yeniden karşılaştır. Fark yalnız eksik yazımdan geliyorsa
+        # tutarsızlık "açıklandı" sayılır; standart değişmez.
+        tamam_kcallar: list[float] = []
+        for idx_y in yetiskin_indeksler:
+            kv_y = kaynak_kovalari[idx_y]
+            kc_y, _, _ = recete_kcal_ve_gram(receteler[idx_y]["kalemler"], besin_by_id)
+            eksik_g = {ka: g for ka, g in dahil_kova_gram.items() if kv_y.get(ka, 0.0) <= 0}
+            tamam_kcallar.append(kc_y + kova_harita_kcal(eksik_g))
+        kcal_tamamla_tutarli = True
+        if tamam_kcallar:
+            kcal_tamamla_tutarli = (
+                min(tamam_kcallar) * 0.90 <= son_st_kcal <= max(tamam_kcallar) * 1.10
+            )
+        yemek_olcumleri.append({
+            "yemek": st_ad,
+            "kaynak_sayisi": kaynak_sayisi,
+            "yetiskin_kaynak_sayisi": len(yetiskin_indeksler) if any(receteler[i]["bolum"] == "normal" for i in yetiskin_indeksler) else 0,
+            "standart_kcal": round(son_st_kcal, 1),
+            "yetiskin_kaynak_kcallari": "; ".join(f"{b}:{round(k, 1)}" for b, k in yetiskin_kaynak_kcallar),
+            "kcal_tutarli": "evet" if kcal_tutarli_mi else ("aciklandi" if kcal_tamamla_tutarli else "hayir"),
+            "tamamlanmis_kaynak_kcallari": "; ".join(str(round(k, 1)) for k in tamam_kcallar),
+            "oran_yontemi": "evet" if st_ad in oran_yontemine_gecenler else "hayir",
+            "yalniz_cocuk_malzeme": "; ".join(
+                kova_temsilci[ka][1] for ka, g in dahil_kova_gerekce.items() if g.startswith("yalniz_cocuk")
+            ),
+        })
+
+        # Hesaba girmeyen kaynak satırları (eşlenmemiş ya da grama çevrilemeyen): denetim raporu için
+        for rec in receteler:
+            for k in rec["kalemler"]:
+                if k["besin_id"] and k["gram"] is not None:
+                    continue
+                if not k["besin_id"]:
+                    neden_h = "onay_bekliyor" if k.get("onaysiz_satir") else "eslesmemis"
+                else:
+                    neden_h = "birim_cevrilemedi"
+                hesaba_girmeyen.append({
+                    "yemek": st_ad,
+                    "belge": rec["belge"],
+                    "bolum": rec["bolum"],
+                    "sayfa": rec["sayfa"],
+                    "malzeme": k["malzeme_ham"],
+                    "miktar": k.get("miktar_ham", ""),
+                    "birim": k["birim"],
+                    "besin_id": k["besin_id"],
+                    "neden": neden_h,
+                })
+
+        # Ana ürün verisi yok: yemeğin adındaki ürün (tarhana, mantı, keşkül, döner...) kaynakta
+        # hazır ürün olarak geçiyor ama eşlenemiyor ya da grama çevrilemiyorsa sessizce düşmesin.
+        ad_sozcukleri = ad_ana_sozcukleri(temel_ad)
+        hazir_urun_gruplari: set[str] = set()
+        hazir_urun_adlari: list[str] = []
+        for rec, grp_ad in zip(receteler, rec_gruplari):
+            for k in rec["kalemler"]:
+                if k["besin_id"]:
+                    continue  # karşılığı var; birim sorunu ana ürün eksikliği değildir
+                m_soz = set(re.split(r"[^a-z0-9]+", norm(k["malzeme_ham"])))
+                if ad_sozcukleri & m_soz:
+                    hazir_urun_gruplari.add(grp_ad)
+                    if k["malzeme_ham"] not in hazir_urun_adlari:
+                        hazir_urun_adlari.append(k["malzeme_ham"])
+        ana_urun_verisi_yok = bool(hazir_urun_gruplari) and len(hazir_urun_gruplari) * 2 >= kaynak_sayisi
+
         # Zorunlu ana malzeme eksik kontrolü (C2)
         ana_malzeme_eksik = False
         for zi in range(len(zorunlu_gruplar)):
@@ -819,6 +1009,26 @@ def main():
         uyarilar = ["pişirme kayıpları hesaba katılmadı"]
         if ana_malzeme_eksik:
             uyarilar.append("ana malzeme eksik")
+        if temel_ad != st_ad:
+            uyarilar.append(
+                "hazır ürün verisi gelince hesaplanacak; gösterilen değer hazır ürünü içermiyor"
+            )
+        elif grp.get("esi"):
+            uyarilar.append(f"hazır ürün kullanan kaynaklar ayrı yemekte: {grp['esi']}")
+        if kaynak_sayisi < 2:
+            uyarilar.append("tek kaynak")
+        if hazir_urun_gruplari:
+            n_h = len(hazir_urun_gruplari)
+            if ana_urun_verisi_yok:
+                uyarilar.append(
+                    f"ana ürün verisi yok: {', '.join(hazir_urun_adlari[:3])} "
+                    f"({n_h}/{kaynak_sayisi} kaynak hazır ürün kullanıyor; veritabanında karşılığı yok)"
+                )
+            else:
+                uyarilar.append(
+                    f"{n_h}/{kaynak_sayisi} kaynak hazır ürün kullanıyor ({', '.join(hazir_urun_adlari[:2])}); "
+                    "değer sıfırdan tarif veren kaynaklardan"
+                )
 
         yag_toplam_g = 0.0
         kizartma_sinifi_var = False
@@ -874,15 +1084,18 @@ def main():
                     uyarilar.append("kadayıf ≈ yufka hamuru (yaklaşık)")
                     kadayif_uyari_eklendi = True
             if ka in kova_adet_onaysiz and not adet_onay_uyari_eklendi:
-                uyarilar.append("adet→g çevrimi onay bekliyor")
+                uyarilar.append("adet/demet→g çevrimi onay bekliyor")
                 adet_onay_uyari_eklendi = True
             malzemeler_cikti.append(oge)
+
+        if any(m["besin_id"] == KIYMA_YAGLI_ID for m in malzemeler_cikti):
+            uyarilar.append(KIYMA_UYARI)
 
         if adet_eslenmedi_adlar:
             uyarilar.append(f"adet→g çevrimi yok (eşlenmemiş): {', '.join(adet_eslenmedi_adlar[:4])}")
 
         # C10b: Kesin kızartma (pisirme_tipi) ve daraltılmış kizartma_secilebilir (12 yemek)
-        st_norm = norm(st_ad)
+        st_norm = norm(temel_ad)
         kesin_kizartma = kesin_kizartma_mi(st_norm, kesin_kizartma_cfg)
         secilebilir_kurallar = secilebilir_harita.get(st_norm)
         pisirme_tipi = "kizartma" if kesin_kizartma else "normal"
@@ -910,7 +1123,7 @@ def main():
         tepsi_boregi_kucuk = st_norm == "peynirli tepsi boregi" and porsiyon_cig_g < 100.0
 
         # C9: Kızartma sebebiyle taslak bırakma kuralı kaldırıldı
-        if ana_malzeme_eksik or tepsi_boregi_kucuk:
+        if ana_malzeme_eksik or tepsi_boregi_kucuk or ana_urun_verisi_yok or kaynak_sayisi < 2:
             durum = "taslak"
         elif kaynak_sayisi >= 3:
             durum = "hazir"
@@ -945,7 +1158,8 @@ def main():
             "kizartma_secilebilir": kizartma_secilebilir,
             "kaynak_sayisi": kaynak_sayisi,
             "kaynaklar": [
-                {"belge": r["belge"], "sayfa": r["sayfa"]}
+                {"belge": r["belge"], "sayfa": r["sayfa"],
+                 **({"kopya_grubu": kopya_harita[r["belge"]]} if r["belge"] in kopya_harita else {})}
                 for r in sorted(receteler, key=lambda x: x["belge"])
             ],
             "porsiyon": {
@@ -984,6 +1198,18 @@ def main():
         f"(%{icinde_yuzde:.1f}) aralık içinde | aralık dışı: {len(aralik_disi_satirlar)} -> {ARALIK_DISI_CSV}"
     )
 
+    # Denetim: hesaba girmeyen satırlar
+    with open(HESABA_GIRMEYEN_CSV, "w", encoding="utf-8-sig", newline="") as f:
+        alan_h = ["yemek", "belge", "bolum", "sayfa", "malzeme", "miktar", "birim", "besin_id", "neden"]
+        w = csv.DictWriter(f, fieldnames=alan_h)
+        w.writeheader()
+        w.writerows(sorted(hesaba_girmeyen, key=lambda x: (x["yemek"], x["belge"], x["malzeme"])))
+    print(f"Hesaba girmeyen satır: {len(hesaba_girmeyen)} -> {HESABA_GIRMEYEN_CSV}")
+    with open(YEMEK_OLCUM_CSV, "w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=list(yemek_olcumleri[0].keys()))
+        w.writeheader()
+        w.writerows(yemek_olcumleri)
+
     # Tutarlılık: tutarsiz_tarif.csv yaz
     with open(TUTARSIZ_TARIF_CSV, "w", encoding="utf-8-sig", newline="") as f:
         w = csv.DictWriter(
@@ -1016,7 +1242,7 @@ def main():
         fark_belge = ((belge_kcal - beyan_kcal) / beyan_kcal * 100.0) if beyan_kcal > 0 else 0.0
         belge_100g = (belge_kcal / belge_g * 100.0) if belge_g > 0 else None
 
-        st_ad = r["standart_ad"].strip()
+        st_ad = recete_yemek_adi.get(anahtar, r["standart_ad"].strip())
         st_100g = standart_kcal_100g_harita.get(st_ad)
         fark_100g = (
             ((belge_100g - st_100g) / st_100g * 100.0)

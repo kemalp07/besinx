@@ -2,6 +2,7 @@ import { useState, type FormEvent, type KeyboardEvent } from 'react';
 import { ogunToplami } from '../hesap';
 import type { Besin, BesinHaritasi, GrupKodu, Ogun, PisirmeYontemi, YemekHaritasi } from '../hesap/tipler';
 import { sayiBicimle } from '../veri/arama';
+import { besinOlculeri, type OlcuVerisi } from '../veri/olculer';
 import { BesinSatiri } from './BesinSatiri';
 import { YemekSatiri } from './YemekSatiri';
 import stiller from './OgunListesi.module.css';
@@ -11,6 +12,7 @@ interface OgunListesiProps {
   readonly besinHaritasi: BesinHaritasi;
   readonly yemekHaritasi: YemekHaritasi;
   readonly tumBesinler: readonly Besin[];
+  readonly olcuVerisi?: OlcuVerisi;
   readonly sevmez: readonly string[];
   readonly acikSatirAnahtari: string | null;
   readonly odaklanSatirAnahtari: string | null;
@@ -40,6 +42,7 @@ export function OgunListesi({
   besinHaritasi,
   yemekHaritasi,
   tumBesinler,
+  olcuVerisi,
   sevmez,
   acikSatirAnahtari,
   odaklanSatirAnahtari,
@@ -240,6 +243,7 @@ export function OgunListesi({
                     kalem={kalem}
                     besin={besin}
                     tumBesinler={tumBesinler}
+                    olculer={olcuVerisi ? besinOlculeri(besin.id, olcuVerisi) : undefined}
                     sevmez={sevmez}
                     acik={acikSatirAnahtari === anahtar}
                     odaklanGram={odaklanSatirAnahtari === anahtar}

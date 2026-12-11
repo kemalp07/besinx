@@ -8,7 +8,7 @@ export interface MiktarSonuc {
   readonly ham: string;
 }
 
-/** İleride ev ölçüleri ("1 su bardağı" vb.) için genişleme noktası */
+/** Ev ölçüleri: "su bardağı" → gram (veri/olculer.ts üretir) */
 export type OlcuSozlugu = Readonly<Record<string, number>>;
 
 const BIRIM_CARPANI: Record<string, { birim: MiktarBirimi; carpan: number }> = {
@@ -34,7 +34,7 @@ export function miktarAyristir(
   const temiz = girdi.trim();
   if (!temiz) return null;
 
-  const eslesme = temiz.match(/^([0-9]+(?:[.,][0-9]+)?)\s*([a-zA-ZçğıöşüÇĞİÖŞÜ\s.]*)$/);
+  const eslesme = temiz.match(/^([0-9]+(?:[.,][0-9]+)?)\s*([a-zA-ZçğıöşüÇĞİÖŞÜ\s.()]*)$/);
   if (!eslesme) return null;
 
   const sayiHam = eslesme[1];
@@ -42,7 +42,7 @@ export function miktarAyristir(
   const sayi = Number(sayiHam.replace(',', '.'));
   if (!Number.isFinite(sayi) || sayi <= 0) return null;
 
-  const birimHam = eslesme[2].trim().toLocaleLowerCase('tr-TR').replace(/\.$/, '');
+  const birimHam = eslesme[2].trim().toLocaleLowerCase('tr-TR').replace(/\.$/, '').replace(/\s+/g, ' ');
   const tanim = BIRIM_CARPANI[birimHam];
   if (tanim) {
     return {
@@ -53,7 +53,7 @@ export function miktarAyristir(
     };
   }
 
-  // İleride ev ölçüleri sözlüğü verilirse (ör. "su bardağı": 200)
+  // Ev ölçüsü (ör. "su bardağı": 156)
   if (olcuSozlugu && birimHam in olcuSozlugu) {
     const birimGram = olcuSozlugu[birimHam];
     if (Number.isFinite(birimGram) && birimGram > 0) {
@@ -144,13 +144,13 @@ export function yemekMiktarAyristir(
   const temiz = girdi.trim();
   if (!temiz) return null;
 
-  const eslesme = temiz.match(/^([0-9]+(?:[.,][0-9]+)?)\s*([a-zA-ZçğıöşüÇĞİÖŞÜ\s.]*)$/);
+  const eslesme = temiz.match(/^([0-9]+(?:[.,][0-9]+)?)\s*([a-zA-ZçğıöşüÇĞİÖŞÜ\s.()]*)$/);
   if (!eslesme) return null;
 
   const sayi = Number(eslesme[1].replace(',', '.'));
   if (!Number.isFinite(sayi) || sayi <= 0) return null;
 
-  const birimHam = eslesme[2].trim().toLocaleLowerCase('tr-TR').replace(/\.$/, '');
+  const birimHam = eslesme[2].trim().toLocaleLowerCase('tr-TR').replace(/\.$/, '').replace(/\s+/g, ' ');
   if (birimHam === '' || birimHam === 'p' || birimHam === 'pors' || birimHam === 'porsiyon') {
     return { porsiyon: sayi, birim: 'porsiyon', ham: temiz };
   }

@@ -1,0 +1,2463 @@
+{
+  "_aciklama": [
+    "Literatürden besin veritabanına alınan kayıtlar. Her değer kanit/*.json içindeki iki kez okunmuş değerden aynen kopyalanır; literatur_aktar.py her değeri kanıt dosyasıyla karşılaştırır, eşleşmezse durur.",
+    "kaynak: kanit dosyasındaki besin anahtarı + yazar adının başı. ornek: aynı kaynakta birden çok örnek/grup varsa değerin 'not' ya da 'tablo' alanında geçen metin.",
+    "baz: 'yas' = ürün olduğu gibi, 'kuru' = kuru madde bazlı (betik nemle yaşa çevirir), 'kuru_madde' = kuru madde oranı (su = 100 - KM), 'km_de' = kuru maddede yüzde (betik KM ile çarpar).",
+    "Bir kayda yalnız TEK makaleden değer girer; farklı makalelerin değerleri karıştırılmaz.",
+    "kunye_duzeltme: kanıttaki künye alanı okunaklı değilse yalnız görünen metin için kullanılır; kanıt dosyası değişmez."
+  ],
+  "besinler": [
+    {
+      "id": "sucuk_kahramanmaras",
+      "ad_tr": "Sucuk, fermente, kangal (Kahramanmaraş piyasası)",
+      "ad_en": "Sucuk, Turkish fermented sausage, kangal (Kahramanmaraş market)",
+      "grup": "et",
+      "alt_grup": "ET_KIRMIZI",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "sucuk",
+        "yazar": "Erdoğrul"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 20.78,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 22.48,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 39.2,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 5.2,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.01,
+          "baz": "yas"
+        }
+      },
+      "not": "60 örnek, farklı markalar. Nem ortalaması düşük (%20,8): kuru sucuk. Et türü makalede belirtilmemiş."
+    },
+    {
+      "id": "pastirma_sirt_kastamonu",
+      "ad_tr": "Pastırma, sırt (Kastamonu, 6 fabrika)",
+      "ad_en": "Pastirma, back cut (Kastamonu, 6 factories)",
+      "grup": "et",
+      "alt_grup": "ET_KIRMIZI",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "pastirma",
+        "yazar": "Gençcelep",
+        "ornek": "tip: sırt"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 44.44,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 34.91,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 15.12,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 5.29,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 4.85,
+          "baz": "yas"
+        }
+      },
+      "not": "Kastamonu pastırması; Kayseri pastırması için açık erişimli tam bileşim bulunamadı. Tuz çemensiz örnekte ölçülmüş; diğer değerlerde çemenin çıkarılıp çıkarılmadığı yazmıyor."
+    },
+    {
+      "id": "pastirma_kusgomu_kastamonu",
+      "ad_tr": "Pastırma, kuşgömü (Kastamonu, 6 fabrika)",
+      "ad_en": "Pastirma, eye of round (Kastamonu, 6 factories)",
+      "grup": "et",
+      "alt_grup": "ET_KIRMIZI",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "pastirma",
+        "yazar": "Gençcelep",
+        "ornek": "tip: kuşgömü"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 50.14,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 37.69,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 6.09,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 6.54,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 6.12,
+          "baz": "yas"
+        }
+      },
+      "not": "Su + protein + yağ + kül toplamı 100,46: farktan karbonhidrat eksi çıkar, 0 yazılır."
+    },
+    {
+      "id": "sizgit_geleneksel",
+      "ad_tr": "Sızgıt (kavurma benzeri geleneksel et ürünü, Kapadokya)",
+      "ad_en": "Sizgit, traditional fried meat product (Cappadocia)",
+      "grup": "et",
+      "alt_grup": "ET_KIRMIZI",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "sizgit",
+        "yazar": "Özer",
+        "ornek": "Geleneksel"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 48.9,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 26.77,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 21.44,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.87,
+          "baz": "yas"
+        },
+        "kolesterol_mg": {
+          "deger": 174.68,
+          "baz": "yas"
+        }
+      },
+      "not": "6 geleneksel örnek. Aynı makalenin ticari sızgıt değerleri (su + protein + yağ + kül = 107,96) tutarsız olduğu için alınmadı."
+    },
+    {
+      "id": "doner_tavuk_pismis",
+      "ad_tr": "Tavuk döner, pişmiş (Karaman, 20 restoran)",
+      "ad_en": "Chicken doner, cooked (Karaman, 20 restaurants)",
+      "grup": "et",
+      "alt_grup": "ET_KUMES",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "doner_tavuk",
+        "yazar": "Türkmen"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 53.4,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 27.47,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 15.9,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.02,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 2.33,
+          "baz": "yas"
+        }
+      },
+      "not": "Yalnız döner eti; ekmek ve sos yok."
+    },
+    {
+      "id": "tulum_peyniri_erzincan",
+      "ad_tr": "Tulum peyniri, Erzincan (Şavak) (piyasa, 26 örnek)",
+      "ad_en": "Tulum cheese, Erzincan (Savak) (market, 26 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "tulum_peyniri",
+        "yazar": "Nurhan",
+        "kunye_duzeltme": {
+          "cilt_sayi_sayfa": "12(1):85-112 (sayfalar PDF'ten; yayın yılı PDF'te yok)"
+        }
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 37.29,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 21.54,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 34.96,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 5.5,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 4.68,
+          "baz": "yas"
+        }
+      },
+      "not": "Erzincan, Tunceli ve Elazığ piyasası. Makalenin yayın yılı PDF'te okunamadı."
+    },
+    {
+      "id": "civil_peyniri_erzurum",
+      "ad_tr": "Civil peyniri (Erzurum-Horasan, 120 örnek)",
+      "ad_en": "Civil cheese (Erzurum-Horasan, 120 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "civil_peynir",
+        "yazar": "Duygu"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 50.05,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 26.26,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 10.15,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.98,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.7,
+          "baz": "yas"
+        }
+      },
+      "not": "80 geleneksel + 40 endüstriyel örneğin genel ortalaması. Geleneksel örneklerde yağ %4,36, endüstriyelde %21,73: ürün türüne göre çok değişir. Farktan karbonhidrat 8,6 g: peynir için yüksek, makalenin ölçmediği bileşenleri de içerir."
+    },
+    {
+      "id": "cokelek_elazig",
+      "ad_tr": "Çökelek (Elazığ piyasası, 40 örnek)",
+      "ad_en": "Cokelek, acid-heat whey cheese (Elazig market, 40 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "cokelek",
+        "yazar": "Abdullah"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 21.43,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 17.91,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 1.38,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.14,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 0.52,
+          "baz": "yas"
+        }
+      },
+      "not": "Su, makaledeki kuru madde oranından (100 - 21,43) yazıldı."
+    },
+    {
+      "id": "kasar_eski_ezine",
+      "ad_tr": "Eski kaşar, Ezine (5 üretici, 20 örnek)",
+      "ad_en": "Aged kashar cheese, Ezine (5 producers, 20 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "kasar_eski",
+        "yazar": "Yonca"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 59.7,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 26.69,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 27.07,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.58,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.14,
+          "baz": "yas"
+        }
+      },
+      "not": "4-20 ay olgunlaşmış. Su, kuru madde oranından yazıldı."
+    },
+    {
+      "id": "kasar_taze_kirklareli",
+      "ad_tr": "Taze kaşar (Kırklareli piyasası, 6 firma, 24 örnek)",
+      "ad_en": "Fresh kashar cheese (Kirklareli market, 24 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "kasar_taze",
+        "yazar": "Onur"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 52.58,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 20.32,
+          "baz": "yas"
+        },
+        "kuru_maddede_yag": {
+          "deger": 50.96,
+          "baz": "km_de",
+          "hedef": "yag_g"
+        },
+        "kul_g": {
+          "deger": 3.0,
+          "baz": "yas"
+        },
+        "kuru_maddede_tuz": {
+          "deger": 4.7,
+          "baz": "km_de",
+          "hedef": "tuz_nacl_g"
+        }
+      },
+      "not": "Yağ ve tuz makalede kuru maddede yüzde verilmiş; kuru madde oranıyla çarpılarak ürüne çevrildi. Su, kuru madde oranından yazıldı."
+    },
+    {
+      "id": "kaymak_manda",
+      "ad_tr": "Manda kaymağı (Mersin ve Adana pazarları, 20 üretici)",
+      "ad_en": "Water buffalo kaymak (clotted cream)",
+      "grup": "sut",
+      "alt_grup": "SUT_KREMA",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "kaymak_manda",
+        "yazar": "Çağla"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 85.31,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 4.01,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 78.0,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.44,
+          "baz": "yas"
+        }
+      },
+      "not": "Makalenin mineral değerleri alınmadı: Ca, K, Mg, Na katı ürün için mg/L birimiyle verilmiş, Mg olağandışı yüksek."
+    },
+    {
+      "id": "suzme_yogurt_pazar",
+      "ad_tr": "Süzme (torba) yoğurt, semt pazarı (Aydın, 30 örnek)",
+      "ad_en": "Strained yogurt, open market (Aydin, 30 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_YOGURT",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "suzme_yogurt",
+        "yazar": "Mahmut",
+        "ornek": "halk pazarı"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 21.74,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 11.21,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 8.09,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.71,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 1.83,
+          "baz": "yas"
+        }
+      }
+    },
+    {
+      "id": "suzme_yogurt_market",
+      "ad_tr": "Süzme (torba) yoğurt, mandıra ve market (Aydın, 30 örnek)",
+      "ad_en": "Strained yogurt, dairy and supermarket (Aydin, 30 samples)",
+      "grup": "sut",
+      "alt_grup": "SUT_YOGURT",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "sut",
+        "anahtar": "suzme_yogurt",
+        "yazar": "Mahmut",
+        "ornek": "mandıra-market"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 23.26,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 11.95,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 9.47,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.71,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 1.81,
+          "baz": "yas"
+        }
+      }
+    },
+    {
+      "id": "tarhana_kahramanmaras",
+      "ad_tr": "Tarhana, kuru (Kahramanmaraş, 13 işletme)",
+      "ad_en": "Tarhana, dried (Kahramanmaras, 13 producers)",
+      "grup": "tahil",
+      "alt_grup": "TAH_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tahil",
+        "anahtar": "tarhana_kuru",
+        "yazar": "Tarık"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 7.34,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 15.65,
+          "baz": "kuru"
+        },
+        "yag_g": {
+          "deger": 3.9,
+          "baz": "kuru"
+        },
+        "kul_g": {
+          "deger": 5.27,
+          "baz": "kuru"
+        },
+        "tuz_nacl_g": {
+          "deger": 4.2,
+          "baz": "kuru"
+        },
+        "enerji_kcal": {
+          "deger": 398.41,
+          "baz": "kuru"
+        }
+      },
+      "not": "Makale değerleri kuru madde üzerinden verir; nem (%7,34) ile ürüne çevrildi. Enerji makalenin kendi değeri (FAO katsayıları), kuru maddeden çevrildi. Maraş tarhanası tahıl ve yoğurt ağırlıklıdır; sebzeli tarhanalar farklıdır."
+    },
+    {
+      "id": "leblebi_sari",
+      "ad_tr": "Leblebi, sarı (piyasa, 3 üretici karışımı)",
+      "ad_en": "Leblebi, yellow roasted chickpea",
+      "grup": "baklagil",
+      "alt_grup": "BAK_NOHUT",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "leblebi_sari",
+        "yazar": "Sayaslan"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 2.9,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 20.8,
+          "baz": "kuru"
+        },
+        "yag_g": {
+          "deger": 6.4,
+          "baz": "kuru"
+        },
+        "kul_g": {
+          "deger": 2.29,
+          "baz": "kuru"
+        },
+        "lif_g": {
+          "deger": 17.1,
+          "baz": "kuru"
+        }
+      },
+      "not": "Kuru madde bazlı değerler nemle ürüne çevrildi. Diyet lifi ölçülmüş (AOAC toplam diyet lifi), kullanılabilir karbonhidrat farktan lif çıkarılarak bulundu."
+    },
+    {
+      "id": "leblebi_beyaz",
+      "ad_tr": "Leblebi, beyaz (piyasa, 3 üretici karışımı)",
+      "ad_en": "Leblebi, white roasted chickpea",
+      "grup": "baklagil",
+      "alt_grup": "BAK_NOHUT",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et",
+        "anahtar": "leblebi_beyaz",
+        "yazar": "Sayaslan"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 4.2,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 20.9,
+          "baz": "kuru"
+        },
+        "yag_g": {
+          "deger": 4.9,
+          "baz": "kuru"
+        },
+        "kul_g": {
+          "deger": 2.75,
+          "baz": "kuru"
+        },
+        "lif_g": {
+          "deger": 21.9,
+          "baz": "kuru"
+        }
+      },
+      "not": "Kuru madde bazlı değerler nemle ürüne çevrildi. Diyet lifi ölçülmüş, kullanılabilir karbonhidrat farktan lif çıkarılarak bulundu."
+    },
+    {
+      "id": "pestil_dut_gumushane",
+      "ad_tr": "Pestil, dut (Gümüşhane, geleneksel üretim)",
+      "ad_en": "Pestil, mulberry fruit leather (Gumushane)",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tatli",
+        "anahtar": "pestil",
+        "yazar": "Yıldız"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 9.78,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 4.34,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 0.98,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.2,
+          "baz": "yas"
+        },
+        "seker_g": {
+          "deger": 62.54,
+          "baz": "yas"
+        }
+      },
+      "not": "Tek fabrikanın 2011 üretimi beyaz dut pestili."
+    },
+    {
+      "id": "kome_cevizli_dut",
+      "ad_tr": "Köme (cevizli sucuk), dutlu (Gümüşhane)",
+      "ad_en": "Kome, walnut-stuffed mulberry sausage (Gumushane)",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tatli",
+        "anahtar": "kome_cevizli_sucuk",
+        "yazar": "Yıldız"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 20.06,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 5.74,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 13.24,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.66,
+          "baz": "yas"
+        },
+        "seker_g": {
+          "deger": 41.04,
+          "baz": "yas"
+        }
+      },
+      "not": "Tek fabrikanın 2011 üretimi."
+    },
+    {
+      "id": "dut_pekmezi_tortum",
+      "ad_tr": "Dut pekmezi, geleneksel (Erzurum Tortum, 15 köy örneği)",
+      "ad_en": "Mulberry pekmez, traditional (Erzurum Tortum, 15 samples)",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tatli",
+        "anahtar": "dut_pekmezi",
+        "yazar": "Karataş"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 78.23,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 1.68,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.5,
+          "baz": "yas"
+        },
+        "seker_g": {
+          "deger": 63.84,
+          "baz": "yas"
+        }
+      },
+      "not": "Yağ ölçülmemiş; farktan karbonhidrat yağı da içerir (pekmezde ihmal edilebilir düzeyde)."
+    },
+    {
+      "id": "kars_gravyeri",
+      "ad_tr": "Kars gravyeri",
+      "ad_en": "Kars gruyere cheese",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "kars_gravyeri",
+        "yazar": "Mustafa Çavuş"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 32.01,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 28.36,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 30.54,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.64,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 1.9,
+          "baz": "yas"
+        }
+      },
+      "not": "Kars piyasa örnekleri ortalaması."
+    },
+    {
+      "id": "mengen_peyniri",
+      "ad_tr": "Mengen peyniri (Bolu)",
+      "ad_en": "Mengen cheese (Bolu)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "mengen_peyniri",
+        "yazar": "Kübra Sarı"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 51.4,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 24.0,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 19.05,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.57,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 2.18,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasa örnekleri ortalaması."
+    },
+    {
+      "id": "orgu_peyniri_taze",
+      "ad_tr": "Örgü peyniri, taze (Diyarbakır)",
+      "ad_en": "Orgu cheese, fresh (Diyarbakir)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "orgu_peyniri_taze_diyarbakir",
+        "yazar": "Abdulkerim Hatipoğlu"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 52.78,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 28.06,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 21.2,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.52,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 2.66,
+          "baz": "yas"
+        }
+      },
+      "not": "10 aile işletmesi, 1 günlük."
+    },
+    {
+      "id": "orgu_peyniri_olgun",
+      "ad_tr": "Örgü peyniri, olgun salamura (Diyarbakır)",
+      "ad_en": "Orgu cheese, ripened in brine (Diyarbakir)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "orgu_peyniri_olgun_salamura_diyarbakir",
+        "yazar": "Abdulkerim Hatipoğlu"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 53.17,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 26.18,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 17.7,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 9.29,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 8.29,
+          "baz": "yas"
+        }
+      },
+      "not": "10 aile işletmesi, 90 gün salamurada; tuz yüksek."
+    },
+    {
+      "id": "kunefe_peyniri_taze",
+      "ad_tr": "Künefe peyniri, taze (Hatay)",
+      "ad_en": "Kunefe cheese, fresh (Hatay)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "kunefe_peyniri_taze_hatay",
+        "yazar": "Selma Aslan"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 40.59,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 16.34,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 20.3,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.22,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 0.21,
+          "baz": "yas"
+        }
+      },
+      "not": "Yüksek lisans tezi, piyasa örnekleri."
+    },
+    {
+      "id": "kunefe_peyniri_tuzlu",
+      "ad_tr": "Künefe peyniri, tuzlu (Hatay)",
+      "ad_en": "Kunefe cheese, salted (Hatay)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "kunefe_peyniri_tuzlu_hatay",
+        "yazar": "Selma Aslan"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 64.46,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 22.38,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 28.2,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 12.79,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 9.31,
+          "baz": "yas"
+        }
+      },
+      "not": "Yüksek lisans tezi, piyasa örnekleri; tuz yüksek."
+    },
+    {
+      "id": "kunefe_peyniri_eritme",
+      "ad_tr": "Künefe peyniri, eritme boru tipi (Hatay)",
+      "ad_en": "Kunefe cheese, pasta filata tube type (Hatay)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "kunefe_peyniri_eritme_boru_hatay",
+        "yazar": "Selma Aslan"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 43.59,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 17.02,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 22.6,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.17,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 0.1,
+          "baz": "yas"
+        }
+      },
+      "not": "Yüksek lisans tezi, piyasa örnekleri."
+    },
+    {
+      "id": "kes_bolu",
+      "ad_tr": "Keş (Bolu)",
+      "ad_en": "Kes, dried strained yogurt cheese (Bolu)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "kes_katik_bolu",
+        "yazar": "Hayri Coşkun"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 67.05,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 36.59,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 8.78,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 11.11,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 5.2,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasa örnekleri; örnekler arası fark büyük (yağ SS 5,9)."
+    },
+    {
+      "id": "divle_obruk_tulum",
+      "ad_tr": "Divle obruk tulum peyniri (Konya-Karaman)",
+      "ad_en": "Divle cave-ripened tulum cheese (Konya-Karaman)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "divle_obruk_tulum",
+        "yazar": "Fatih Morul"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 43.71,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 25.9,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 23.46,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.96,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.99,
+          "baz": "yas"
+        }
+      },
+      "not": "50 piyasa örneği. Protein tablo başlığında Azot yazıyor; özetteki protein değeri (25,90) ile aynı."
+    },
+    {
+      "id": "kandirif_peyniri",
+      "ad_tr": "Kandırıf peyniri (Erzurum)",
+      "ad_en": "Kandirif cheese (Erzurum)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "kandirif_peyniri_erzurum",
+        "yazar": "Cihat Özdemir"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 72.22,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 35.14,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 31.24,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.43,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 2.67,
+          "baz": "yas"
+        }
+      },
+      "not": "Geleneksel üretim örnekleri."
+    },
+    {
+      "id": "bitlis_tulum",
+      "ad_tr": "Bitlis tulum peyniri",
+      "ad_en": "Bitlis tulum cheese",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "bitlis_tulum_peyniri",
+        "yazar": "Hakan Sancak"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 59.349,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 22.641,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 31.231,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.771,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.351,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasa örnekleri."
+    },
+    {
+      "id": "tulum_deri_samsun",
+      "ad_tr": "Tulum peyniri, deri tulumda (Samsun piyasası)",
+      "ad_en": "Tulum cheese, skin bag (Samsun market)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "tulum_peyniri_deri_samsun_piyasa",
+        "yazar": "Mustafa Evren"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 54.47,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 22.9,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 23.68,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.91,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.89,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasa örnekleri."
+    },
+    {
+      "id": "tulum_plastik_samsun",
+      "ad_tr": "Tulum peyniri, plastik bidonda (Samsun piyasası)",
+      "ad_en": "Tulum cheese, plastic container (Samsun market)",
+      "grup": "sut",
+      "alt_grup": "SUT_PEYNIR",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "peynir2",
+        "anahtar": "tulum_peyniri_plastik_bidon_samsun_piyasa",
+        "yazar": "Mustafa Evren"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 47.95,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 20.2,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 20.88,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.28,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 3.52,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasa örnekleri."
+    },
+    {
+      "id": "istavrit_cig",
+      "ad_tr": "İstavrit, çiğ (Karadeniz)",
+      "ad_en": "Horse mackerel, raw (Black Sea)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "istavrit_cig",
+        "yazar": "Boran G"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 72.5,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 14.78,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 10.51,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.8,
+          "baz": "yas"
+        }
+      },
+      "not": "Karadeniz avı."
+    },
+    {
+      "id": "tirsi_cig",
+      "ad_tr": "Tirsi, çiğ (Karadeniz)",
+      "ad_en": "Twaite shad, raw (Black Sea)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "tirsi_cig",
+        "yazar": "Boran G"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 61.52,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 16.43,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 19.7,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.98,
+          "baz": "yas"
+        }
+      },
+      "not": "Karadeniz avı."
+    },
+    {
+      "id": "zargana_cig",
+      "ad_tr": "Zargana, çiğ (Karadeniz)",
+      "ad_en": "Garfish, raw (Black Sea)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "zargana_cig",
+        "yazar": "Boran G"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 75.98,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 16.89,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 5.04,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.73,
+          "baz": "yas"
+        }
+      },
+      "not": "Karadeniz avı."
+    },
+    {
+      "id": "altinbas_kefal_cig",
+      "ad_tr": "Altınbaş kefal, çiğ (Karadeniz)",
+      "ad_en": "Golden grey mullet, raw (Black Sea)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "altinbas_kefal_cig",
+        "yazar": "Boran G"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 76.67,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 16.19,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 4.78,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.9,
+          "baz": "yas"
+        }
+      },
+      "not": "Karadeniz avı."
+    },
+    {
+      "id": "lufer_cig",
+      "ad_tr": "Lüfer, çiğ",
+      "ad_en": "Bluefish, raw",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "lufer_cig",
+        "yazar": "Samsun S"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 67.2,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 16.39,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 13.37,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.02,
+          "baz": "yas"
+        }
+      },
+      "not": "Değerler metin ve şekilden."
+    },
+    {
+      "id": "hamsi_cig_kocatepe",
+      "ad_tr": "Hamsi, çiğ (Karadeniz)",
+      "ad_en": "Anchovy, raw (Black Sea)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "hamsi_cig",
+        "yazar": "Kocatepe D"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 62.86,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 22.71,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 10.64,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.48,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 195.88,
+          "baz": "yas"
+        }
+      },
+      "not": "Aynı makalede tava, ızgara, fırın ve mikrodalga hamsi de var."
+    },
+    {
+      "id": "hamsi_tava",
+      "ad_tr": "Hamsi tava",
+      "ad_en": "Anchovy, pan-fried",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "hamsi_tava",
+        "yazar": "Kocatepe D"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 49.55,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 24.44,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 23.3,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.02,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 310.25,
+          "baz": "yas"
+        }
+      },
+      "not": "Ayçiçek yağında kızartılmış."
+    },
+    {
+      "id": "hamsi_izgara",
+      "ad_tr": "Hamsi, ızgara",
+      "ad_en": "Anchovy, grilled",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "hamsi_izgara",
+        "yazar": "Kocatepe D"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 54.63,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 25.55,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 17.51,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.97,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 261.13,
+          "baz": "yas"
+        }
+      },
+      "not": ""
+    },
+    {
+      "id": "hamsi_firin",
+      "ad_tr": "Hamsi, fırında",
+      "ad_en": "Anchovy, oven-baked",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "hamsi_firin",
+        "yazar": "Kocatepe D"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 52.83,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 22.58,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 20.54,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.32,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 286.12,
+          "baz": "yas"
+        }
+      },
+      "not": ""
+    },
+    {
+      "id": "hamsi_mikrodalga",
+      "ad_tr": "Hamsi, mikrodalgada",
+      "ad_en": "Anchovy, microwave-cooked",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "hamsi_mikrodalga",
+        "yazar": "Kocatepe D"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 52.5,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 22.63,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 22.34,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.82,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 294.43,
+          "baz": "yas"
+        }
+      },
+      "not": ""
+    },
+    {
+      "id": "hamsi_cig_corapci",
+      "ad_tr": "Hamsi, çiğ (Karadeniz, ikinci çalışma)",
+      "ad_en": "Anchovy, raw (Black Sea, second study)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "hamsi_cig",
+        "yazar": "Çorapcı B"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 72.56,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 17.15,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 9.28,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.95,
+          "baz": "yas"
+        }
+      },
+      "not": "Yağ Bligh-Dyer yöntemiyle."
+    },
+    {
+      "id": "palamut_cig",
+      "ad_tr": "Palamut, çiğ (Karadeniz)",
+      "ad_en": "Atlantic bonito, raw (Black Sea)",
+      "grup": "et",
+      "alt_grup": "ET_BALIK",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "et2",
+        "anahtar": "palamut_cig",
+        "yazar": "Çorapcı B"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 73.01,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 19.08,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 6.88,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.02,
+          "baz": "yas"
+        }
+      },
+      "not": "Yağ Bligh-Dyer yöntemiyle."
+    },
+    {
+      "id": "kuskus_geleneksel",
+      "ad_tr": "Kuskus, geleneksel (bulgur, un, süt)",
+      "ad_en": "Turkish couscous, traditional",
+      "grup": "tahil",
+      "alt_grup": "TAH_MAKARNA",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tahil2",
+        "anahtar": "kuskus_turk",
+        "yazar": "Tekmile"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 8.83,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 12.54,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 1.31,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.08,
+          "baz": "yas"
+        }
+      },
+      "not": "Laboratuvarda geleneksel tarifle yapılmış kontrol örneği."
+    },
+    {
+      "id": "tarhana_beysehir",
+      "ad_tr": "Tarhana (Beyşehir, Konya)",
+      "ad_en": "Tarhana (Beysehir, Konya)",
+      "grup": "tahil",
+      "alt_grup": "TAH_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tahil2",
+        "anahtar": "tarhana_beysehir",
+        "yazar": "Şüheda Atar"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 7.9,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 16.9,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 12.0,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.7,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 1.7,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 423.1,
+          "baz": "yas"
+        }
+      },
+      "not": "Geleneksel yöntemle yapılmış kontrol örneği; yağ makalenin değeri."
+    },
+    {
+      "id": "tarhana_kontrol_denizli",
+      "ad_tr": "Tarhana (laboratuvar kontrolü, Denizli hammaddeleri)",
+      "ad_en": "Tarhana (laboratory control)",
+      "grup": "tahil",
+      "alt_grup": "TAH_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tahil2",
+        "anahtar": "tarhana_denizli_kontrol",
+        "yazar": "Ali Göncü"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 9.19,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 14.84,
+          "baz": "kuru"
+        },
+        "yag_g": {
+          "deger": 3.26,
+          "baz": "kuru"
+        },
+        "kul_g": {
+          "deger": 1.28,
+          "baz": "kuru"
+        }
+      },
+      "not": "Protein, yağ ve kül makalede kuru maddede verilmiş."
+    },
+    {
+      "id": "eriste_ev_tipi",
+      "ad_tr": "Erişte, yumurtalı ev tipi (kuru)",
+      "ad_en": "Eriste, homemade egg noodles (dry)",
+      "grup": "tahil",
+      "alt_grup": "TAH_MAKARNA",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tahil2",
+        "anahtar": "eriste_yumurtali_ev_tipi",
+        "yazar": "Kübra Aktaş"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 8.66,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 15.84,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 3.7,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.26,
+          "baz": "yas"
+        }
+      },
+      "not": "Laboratuvarda ev tarifiyle yapılmış kontrol örneği."
+    },
+    {
+      "id": "baklava_cevizli",
+      "ad_tr": "Baklava, cevizli",
+      "ad_en": "Baklava with walnuts",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "baklava_cevizli",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 22.4,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 5.8,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 17.8,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.4,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 398,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "baklava_fistikli",
+      "ad_tr": "Baklava, fıstıklı",
+      "ad_en": "Baklava with pistachios",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "baklava_fistikli",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 20.9,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 5.1,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 19.9,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.6,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 410,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "baklava_cevizli_fistikli",
+      "ad_tr": "Baklava, cevizli-fıstıklı",
+      "ad_en": "Baklava with walnuts and pistachios",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "baklava_cevizli_fistikli",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 20.8,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 4.2,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 22.4,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.4,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 427,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "baklava_kuru",
+      "ad_tr": "Kuru baklava",
+      "ad_en": "Dry baklava",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "baklava_kuru",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 19.8,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 4.8,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 19.6,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.5,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 416,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "sobiyet",
+      "ad_tr": "Şöbiyet",
+      "ad_en": "Sobiyet",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "sobiyet",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 28.4,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 6.2,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 14.4,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.5,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 357,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "padisah_tatlisi",
+      "ad_tr": "Padişah tatlısı",
+      "ad_en": "Padisah dessert",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "padisah_tatlisi",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 24.4,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 8.1,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 25.1,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.6,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 425,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "havuc_dilimi",
+      "ad_tr": "Havuç dilimi baklava",
+      "ad_en": "Carrot slice baklava",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "havuc_dilimi",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 22.5,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 6.0,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 18.2,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.5,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 400,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az. Tek örnek."
+    },
+    {
+      "id": "sarigi_burma",
+      "ad_tr": "Sarığı burma",
+      "ad_en": "Sarigi burma",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "sarigi_burma",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 22.4,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 9.1,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 23.2,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.7,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 424,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "fistikli_durum",
+      "ad_tr": "Fıstıklı dürüm",
+      "ad_en": "Pistachio durum",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "fistikli_durum_sarma",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 23.7,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 8.5,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 17.3,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.8,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 389,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "kadayif",
+      "ad_tr": "Kadayıf tatlısı",
+      "ad_en": "Kadayif dessert",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "kadayif_tatlisi",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 25.3,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 5.7,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 2.9,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.4,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 312,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az."
+    },
+    {
+      "id": "kunefe",
+      "ad_tr": "Künefe",
+      "ad_en": "Kunefe",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "kunefe",
+        "yazar": "Karabudak E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 37.6,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 6.9,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 4.6,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.3,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 272,
+          "baz": "yas"
+        }
+      },
+      "not": "Piyasadan alınan şerbetli tatlı; örnek sayısı az. Tek örnek."
+    },
+    {
+      "id": "maras_dondurmasi",
+      "ad_tr": "Maraş dondurması",
+      "ad_en": "Maras ice cream",
+      "grup": "seker",
+      "alt_grup": "SEK_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "maras_dondurmasi",
+        "yazar": "Fedakar F"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 38.17,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 4.79,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 5.27,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.98,
+          "baz": "yas"
+        },
+        "seker_g": {
+          "deger": 21.55,
+          "baz": "yas"
+        }
+      },
+      "not": "5 Kahramanmaraş markası; değerler makale özetinden."
+    },
+    {
+      "id": "tahin_yetkin",
+      "ad_tr": "Tahin",
+      "ad_en": "Tahini (sesame paste)",
+      "grup": "kuruyemis",
+      "alt_grup": "KY_TOHUM",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "tahin",
+        "yazar": "Yetkin E"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 0.14,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 24.24,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 51.14,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.69,
+          "baz": "yas"
+        }
+      },
+      "not": "Protein tablodan (metinde 24,7 yazıyor)."
+    },
+    {
+      "id": "sutlac",
+      "ad_tr": "Sütlaç (fırın)",
+      "ad_en": "Sutlac, Turkish rice pudding",
+      "grup": "sut",
+      "alt_grup": "SUT_DIGER",
+      "durum": "pismis",
+      "kaynak": {
+        "dosya": "tatli2",
+        "anahtar": "sutlac",
+        "yazar": "Kadağan S"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 28.6,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 4.35,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 3.47,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.5,
+          "baz": "yas"
+        }
+      },
+      "not": "Laboratuvarda yapılmış kontrol örneği."
+    },
+    {
+      "id": "findik_tombul",
+      "ad_tr": "Fındık, Tombul (Giresun)",
+      "ad_en": "Hazelnut, Tombul (Giresun)",
+      "grup": "kuruyemis",
+      "alt_grup": "KY_KURUYEMIS",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "findik_tombul_ic",
+        "yazar": "Necati Çetin"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 97.95,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 19.92,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 60.55,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 2.48,
+          "baz": "yas"
+        }
+      },
+      "not": "Makale değerlerin bazını yazmıyor; kuru madde %98 olduğu için fark çok küçük."
+    },
+    {
+      "id": "ceviz_sebin",
+      "ad_tr": "Ceviz, Şebin çeşidi (Tokat)",
+      "ad_en": "Walnut, Sebin variety (Tokat)",
+      "grup": "kuruyemis",
+      "alt_grup": "KY_KURUYEMIS",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "ceviz_sebin_ic",
+        "yazar": "Cemile Yerlikaya"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 2.95,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 14.0,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 69.35,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.75,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 728,
+          "baz": "yas"
+        }
+      },
+      "not": "Makalede baz için iç çelişki var; nem %3 olduğu için fark çok küçük."
+    },
+    {
+      "id": "borulce_kuru",
+      "ad_tr": "Börülce, kuru tane (Aydın-Muğla yerel)",
+      "ad_en": "Cowpea, dry seed (local landrace)",
+      "grup": "baklagil",
+      "alt_grup": "BAK_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "borulce_kuru",
+        "yazar": "Alev Kır"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 9.3,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 21.68,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 1.36,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.44,
+          "baz": "yas"
+        },
+        "lif_g": {
+          "deger": 33.5,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 288.9,
+          "baz": "yas"
+        }
+      },
+      "not": "Yerel pazarlardan."
+    },
+    {
+      "id": "borulce_taze",
+      "ad_tr": "Börülce, taze (Aydın-Muğla yerel)",
+      "ad_en": "Cowpea, fresh pods (local landrace)",
+      "grup": "sebze",
+      "alt_grup": "SEB_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "borulce_taze_kapsul",
+        "yazar": "Alev Kır"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 88.6,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 3.23,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 0.47,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 0.66,
+          "baz": "yas"
+        },
+        "lif_g": {
+          "deger": 3.31,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 38.8,
+          "baz": "yas"
+        }
+      },
+      "not": "Yerel pazarlardan."
+    },
+    {
+      "id": "kuru_fasulye_yenice",
+      "ad_tr": "Kuru fasulye, Yenice (Giresun)",
+      "ad_en": "Dry bean, Yenice (Giresun)",
+      "grup": "baklagil",
+      "alt_grup": "BAK_FASULYE",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "kuru_fasulye_yenice",
+        "yazar": "Malik Arsal"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 10.83,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 21.72,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 1.69,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 4.1,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 0.06,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 301.5,
+          "baz": "yas"
+        }
+      },
+      "not": "Yerel çeşit; makaledeki ham lif diyet lifi olmadığı için alınmadı."
+    },
+    {
+      "id": "kuru_fasulye_pinarli",
+      "ad_tr": "Kuru fasulye, Pınarlı (Giresun)",
+      "ad_en": "Dry bean, Pinarli (Giresun)",
+      "grup": "baklagil",
+      "alt_grup": "BAK_FASULYE",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "kuru_fasulye_pinarli",
+        "yazar": "Malik Arsal"
+      },
+      "girdiler": {
+        "su_g": {
+          "deger": 10.53,
+          "baz": "yas"
+        },
+        "protein_g": {
+          "deger": 20.54,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 1.04,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 3.9,
+          "baz": "yas"
+        },
+        "tuz_nacl_g": {
+          "deger": 0.12,
+          "baz": "yas"
+        },
+        "enerji_kcal": {
+          "deger": 296.0,
+          "baz": "yas"
+        }
+      },
+      "not": "Yerel çeşit."
+    },
+    {
+      "id": "ayran_yagsiz",
+      "ad_tr": "Ayran, yağsız (laboratuvar)",
+      "ad_en": "Ayran, skimmed (laboratory)",
+      "grup": "icecek",
+      "alt_grup": "ICE_DIGER",
+      "durum": "cig",
+      "kaynak": {
+        "dosya": "baklagil2",
+        "anahtar": "ayran_yagsiz_kontrol",
+        "yazar": "Nazlı Kanca"
+      },
+      "girdiler": {
+        "kuru_madde_g": {
+          "deger": 8.64,
+          "baz": "kuru_madde"
+        },
+        "protein_g": {
+          "deger": 3.15,
+          "baz": "yas"
+        },
+        "yag_g": {
+          "deger": 0.0,
+          "baz": "yas"
+        },
+        "kul_g": {
+          "deger": 1.12,
+          "baz": "yas"
+        }
+      },
+      "not": "Yağsız süt tozu ile yapılmış laboratuvar örneği, piyasa ürünü değil."
+    }
+  ]
+}

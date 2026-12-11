@@ -145,7 +145,36 @@ def test_d1_malzemelerin_en_az_yuzde_95i_kendi_araliginda():
                 icinde += 1
     assert toplam > 0
     oran = (icinde / toplam) * 100.0
-    assert oran >= 95.0, f"Yalnızca %{oran:.1f} ({icinde}/{toplam}) kendi aralığında (hedef >= %95)"
+    assert oran >= 99.0, f"Yalnızca %{oran:.1f} ({icinde}/{toplam}) kendi aralığında (hedef >= %99)"
+
+
+def test_cocuk_orani_yetiskin_degerini_ezemez():
+    """Yetişkin kaynağı olan malzeme, yetişkin aralığının dışına çıkamaz (Kemal, 10.12.2026).
+
+    Etli kuru fasulye: yetişkin (Alanya, Mersin) 40-50 g et, 12 g salça, 5 g soğan;
+    çocuk (MEB) oranı 0,4 et / 0,06 salça / 0,3 soğan. Eskiden salça 2,9 g, soğan 14,2 g çıkıyordu.
+    """
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    veri = json.loads(CIKTI_JSON.read_text(encoding="utf-8"))
+    y = next(y for y in veri["yemekler"] if y["ad"] == "Etli kuru fasulye")
+    g = {m["ad"]: m["g_porsiyon"] for m in y["malzemeler"]}
+    assert 40.0 <= g["Dana but, çiğ"] <= 50.0
+    assert g["Domates salçası"] == 12.0
+    assert g["Soğan, çiğ"] == 5.0
+
+
+def test_kopya_grubu_tek_kaynak_sayilir():
+    """MEB 2025 + Reyhanlı 2019 aynı şablon: bir yemekte ikisi de olsa kaynak sayısına bir kez girer."""
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    veri = json.loads(CIKTI_JSON.read_text(encoding="utf-8"))
+    for y in veri["yemekler"]:
+        gruplar = {k.get("kopya_grubu", k["belge"]) for k in y["kaynaklar"]}
+        assert y["kaynak_sayisi"] == len(gruplar), y["ad"]
+        if y["kaynak_sayisi"] < 2:
+            # yalnız hazır ürün ayrımından doğan yarılar tek kaynaklı olabilir; hep taslak
+            assert "tek kaynak" in y["uyarilar"] and y["durum"] == "taslak", y["ad"]
 
 
 def test_kcal_tutarlilik_raporu_ve_orani():
@@ -161,3 +190,70 @@ def test_kcal_tutarlilik_raporu_ve_orani():
     assert tutarli_oran >= 90.0, (
         f"Kcal tutarlılığı %{tutarli_oran:.1f} ({len(tutarsizlar)}/{toplam_yemek} tutarsız)"
     )
+
+
+def test_hazir_urun_ayri_yemek():
+    """Hazır ürün kullanan kaynaklar ayrı yemekte; sıfırdan tarif verenin değerine karışmaz."""
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    yemekler = {y["ad"]: y for y in json.loads(CIKTI_JSON.read_text(encoding="utf-8"))["yemekler"]}
+    # Keşkül: iki kaynak sıfırdan, iki kaynak hazır -> iki ayrı yemek, ortak belge yok
+    s, h = yemekler["Keşkül"], yemekler["Keşkül (hazır ürünle)"]
+    assert {k["belge"] for k in s["kaynaklar"]}.isdisjoint({k["belge"] for k in h["kaynaklar"]})
+    assert s["durum"] != "taslak" and not any("ana ürün verisi yok" in u for u in s["uyarilar"])
+    assert "hazır ürün kullanan kaynaklar ayrı yemekte: Keşkül (hazır ürünle)" in s["uyarilar"]
+    # Tarhana: sıfırdan tarif veren kaynak yok -> yalnız hazır ürünlü yemek, taslak
+    assert "Tarhana çorbası" not in yemekler
+    for ad, y in yemekler.items():
+        if ad.endswith("(hazır ürünle)"):
+            assert y["durum"] == "taslak", ad
+            assert any("hazır ürünü içermiyor" in u for u in y["uyarilar"]), ad
+
+
+def test_kiyma_yuzde_20_belirtilir():
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    for y in json.loads(CIKTI_JSON.read_text(encoding="utf-8"))["yemekler"]:
+        kiyma = any(m["besin_id"] == "USDA_SR:174036" for m in y["malzemeler"])
+        yazili = any(u.startswith("kıyma %20 yağlı kabul edildi") for u in y["uyarilar"])
+        assert kiyma == yazili, y["ad"]
+
+
+def test_satir_duzeltmeleri_belgede_var():
+    """config/belge_satir_duzeltme.json'daki her satır şartname CSV'sinde birebir bulunmalı (bayat kayıt olmasın)."""
+    import pandas as pd
+    yol = Path(__file__).parent / "config" / "belge_satir_duzeltme.json"
+    cfg = json.loads(yol.read_text(encoding="utf-8"))
+    sart = Path(__file__).parent.parent / "tarifler" / "sartnameler" / "cikti"
+    for belge in {o["belge"] for o in cfg["duzeltmeler"]}:
+        df = pd.read_csv(sart / f"{belge}.csv", dtype=str, keep_default_na=False)
+        satirlar = {(int(r.sayfa), r.yemek_adi, r.malzeme, r.miktar) for r in df.itertuples(index=False)}
+        for o in cfg["duzeltmeler"]:
+            if o["belge"] == belge:
+                assert (o["sayfa"], o["yemek_adi"], o["malzeme"], o["miktar"]) in satirlar, o
+                assert o["gerekce"] in cfg["gerekceler"], o
+
+
+def test_demet_birimi_grama_cevrilir():
+    """Şartnamelerdeki demet yazımları (de/demet/dm/dmt) maydanozda tabloyla grama çevrilir; dereotu tartım bekler."""
+    from adim_c_birlestir import DEMET_NOT, gram_coz
+    for n in ("birim:de", "birim:demet", "birim:dm;kesir:1/20", "birim:dmt"):
+        assert DEMET_NOT.search(n), n
+    assert not DEMET_NOT.search("birim:det")  # OGÜ limon satırı: 'det' demet değil
+    tablo = json.loads((Path(__file__).parent / "config" / "adet_gram.json").read_text(encoding="utf-8"))
+    g, onaysiz, _ = gram_coz("0.05", "demet", "BLS_4_0:G250100", "MAYDANOZ", "sebze", tablo)
+    assert g == pytest.approx(5.0) and not onaysiz  # Kemal onayı 10.12.2026
+    g, _, eslenmedi = gram_coz("0.1", "demet", "USDA_SR:172233", "DEREOTU", "sebze", tablo)
+    assert g is None and eslenmedi
+
+
+def test_hazir_urun_esi_var():
+    """'ayrı yemekte: X' uyarısı varsa X yemeği de çıktıda olmalı."""
+    if not CIKTI_JSON.exists():
+        pytest.skip("yemekler_kurum.json henüz üretilmedi")
+    yemekler = {y["ad"]: y for y in json.loads(CIKTI_JSON.read_text(encoding="utf-8"))["yemekler"]}
+    on_ek = "hazır ürün kullanan kaynaklar ayrı yemekte: "
+    for ad, y in yemekler.items():
+        for u in y["uyarilar"]:
+            if u.startswith(on_ek):
+                assert u[len(on_ek):] in yemekler, ad

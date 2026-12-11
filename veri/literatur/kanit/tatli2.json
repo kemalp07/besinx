@@ -1,0 +1,2086 @@
+{
+ "besinler": [
+  {
+   "anahtar": "baklava_cevizli",
+   "ad_tr": "Baklava, cevizli (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=3; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 398,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 25",
+       "okuma1": 398,
+       "okuma2": 398,
+       "not": "SS ±30.48; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 53.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 25",
+       "okuma1": 53.6,
+       "okuma2": 53.6,
+       "not": "SS ±1.19; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 17.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 25",
+       "okuma1": 17.8,
+       "okuma2": 17.8,
+       "not": "SS ±3.05; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 25",
+       "okuma1": 5.8,
+       "okuma2": 5.8,
+       "not": "SS ±0.28; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 22.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 25",
+       "okuma1": 22.4,
+       "okuma2": 22.4,
+       "not": "SS ±3.92"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 25",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": "SS ±0.06"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=3 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "baklava_fistikli",
+   "ad_tr": "Baklava, fıstıklı (Antep fıstıklı; Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=3; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 410,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 26",
+       "okuma1": 410,
+       "okuma2": 410,
+       "not": "SS ±47.45; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 52.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 26",
+       "okuma1": 52.6,
+       "okuma2": 52.6,
+       "not": "SS ±1.91; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 19.9,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 26",
+       "okuma1": 19.9,
+       "okuma2": 19.9,
+       "not": "SS ±4.48; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 26",
+       "okuma1": 5.1,
+       "okuma2": 5.1,
+       "not": "SS ±2.73; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 20.9,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 26",
+       "okuma1": 20.9,
+       "okuma2": 20.9,
+       "not": "SS ±5.33"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 26",
+       "okuma1": 1.6,
+       "okuma2": 1.6,
+       "not": "SS ±2.00"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=3 ürün (her biri farklı pastane/ürün). Fıstıklı baklavada kül SS'si (±2.00) ve protein SS'si (±2.73) çok yüksek; dikkatli kullanın. Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "baklava_cevizli_fistikli",
+   "ad_tr": "Baklava, cevizli-fıstıklı (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=2; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 427,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 27",
+       "okuma1": 427,
+       "okuma2": 427,
+       "not": "SS ±3.93; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 52.3,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 27",
+       "okuma1": 52.3,
+       "okuma2": 52.3,
+       "not": "SS ±0.84; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 22.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 27",
+       "okuma1": 22.4,
+       "okuma2": 22.4,
+       "not": "SS ±1.09; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 27",
+       "okuma1": 4.2,
+       "okuma2": 4.2,
+       "not": "SS ±2.31; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 20.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 27",
+       "okuma1": 20.8,
+       "okuma2": 20.8,
+       "not": "SS ±0.44"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 27",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": "SS ±0.06"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=2 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "baklava_kuru",
+   "ad_tr": "Kuru baklava (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=2; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 416,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 28",
+       "okuma1": 416,
+       "okuma2": 416,
+       "not": "SS ±3.62; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 55.3,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 28",
+       "okuma1": 55.3,
+       "okuma2": 55.3,
+       "not": "SS ±5.29; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 19.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 28",
+       "okuma1": 19.6,
+       "okuma2": 19.6,
+       "not": "SS ±0.72; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 28",
+       "okuma1": 4.8,
+       "okuma2": 4.8,
+       "not": "SS ±2.76; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 19.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 28",
+       "okuma1": 19.8,
+       "okuma2": 19.8,
+       "not": "SS ±1.74"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 28",
+       "okuma1": 0.5,
+       "okuma2": 0.5,
+       "not": "SS ±0.07"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=2 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "sobiyet",
+   "ad_tr": "Şöbiyet (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=3; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 357,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 29",
+       "okuma1": 357,
+       "okuma2": 357,
+       "not": "SS ±23.91; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 50.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 29",
+       "okuma1": 50.6,
+       "okuma2": 50.6,
+       "not": "SS ±9.29; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 14.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 29",
+       "okuma1": 14.4,
+       "okuma2": 14.4,
+       "not": "SS ±6.86; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 6.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 29",
+       "okuma1": 6.2,
+       "okuma2": 6.2,
+       "not": "SS ±0.33; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 28.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 29",
+       "okuma1": 28.4,
+       "okuma2": 28.4,
+       "not": "SS ±2.69"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 29",
+       "okuma1": 0.5,
+       "okuma2": 0.5,
+       "not": "SS ±0.04"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=3 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "padisah_tatlisi",
+   "ad_tr": "Padişah tatlısı (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=2; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 425,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 30",
+       "okuma1": 425,
+       "okuma2": 425,
+       "not": "SS ±1.49; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 45.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 30",
+       "okuma1": 45.8,
+       "okuma2": 45.8,
+       "not": "SS ±6.64; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 25.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 30",
+       "okuma1": 25.1,
+       "okuma2": 25.1,
+       "not": "SS ±5.68; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 8.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 30",
+       "okuma1": 8.1,
+       "okuma2": 8.1,
+       "not": "SS ±0.12; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 24.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 30",
+       "okuma1": 24.4,
+       "okuma2": 24.4,
+       "not": "SS ±6.64"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 30",
+       "okuma1": 0.6,
+       "okuma2": 0.6,
+       "not": "SS ±0.08"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=2 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "havuc_dilimi",
+   "ad_tr": "Havuç dilimi baklava (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=1; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 400,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 31",
+       "okuma1": 400,
+       "okuma2": 400,
+       "not": "SS ±0.0; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 52.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 31",
+       "okuma1": 52.8,
+       "okuma2": 52.8,
+       "not": "SS ±0.0; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 18.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 31",
+       "okuma1": 18.2,
+       "okuma2": 18.2,
+       "not": "SS ±0.0; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 6.0,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 31",
+       "okuma1": 6.0,
+       "okuma2": 6.0,
+       "not": "SS ±0.0; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 22.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 31",
+       "okuma1": 22.5,
+       "okuma2": 22.5,
+       "not": "SS ±0.0"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 31",
+       "okuma1": 0.5,
+       "okuma2": 0.5,
+       "not": "SS ±0.0"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=1 ürün (her biri farklı pastane/ürün). TEK ÖRNEK, düşük güven. Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "sarigi_burma",
+   "ad_tr": "Sarığı burma / saray burma (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=3; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 424,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 33",
+       "okuma1": 424,
+       "okuma2": 424,
+       "not": "SS ±48.79; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 44.7,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 33",
+       "okuma1": 44.7,
+       "okuma2": 44.7,
+       "not": "SS ±4.27; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 23.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 33",
+       "okuma1": 23.2,
+       "okuma2": 23.2,
+       "not": "SS ±6.74; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 9.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 33",
+       "okuma1": 9.1,
+       "okuma2": 9.1,
+       "not": "SS ±1.82; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 22.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 33",
+       "okuma1": 22.4,
+       "okuma2": 22.4,
+       "not": "SS ±3.84"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.7,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 33",
+       "okuma1": 0.7,
+       "okuma2": 0.7,
+       "not": "SS ±0.12"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=3 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "fistikli_durum_sarma",
+   "ad_tr": "Fıstıklı dürüm / fıstıklı sarma (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=7; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 389,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 34",
+       "okuma1": 389,
+       "okuma2": 389,
+       "not": "SS ±60.33; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 49.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 34",
+       "okuma1": 49.8,
+       "okuma2": 49.8,
+       "not": "SS ±4.05; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 17.3,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 34",
+       "okuma1": 17.3,
+       "okuma2": 17.3,
+       "not": "SS ±8.79; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 8.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 34",
+       "okuma1": 8.5,
+       "okuma2": 8.5,
+       "not": "SS ±4.06; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 23.7,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 34",
+       "okuma1": 23.7,
+       "okuma2": 23.7,
+       "not": "SS ±5.89"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 34",
+       "okuma1": 0.8,
+       "okuma2": 0.8,
+       "not": "SS ±0.28"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=7 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "kadayif_tatlisi",
+   "ad_tr": "Kadayıf tatlısı (şerbetli; türü -tel/ekmek- makalede belirtilmemiş; Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=2; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 312,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 36",
+       "okuma1": 312,
+       "okuma2": 312,
+       "not": "SS ±8.77; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 65.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 36",
+       "okuma1": 65.6,
+       "okuma2": 65.6,
+       "not": "SS ±0.65; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 2.9,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 36",
+       "okuma1": 2.9,
+       "okuma2": 2.9,
+       "not": "SS ±1.21; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 5.7,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 36",
+       "okuma1": 5.7,
+       "okuma2": 5.7,
+       "not": "SS ±0.13; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 25.3,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 36",
+       "okuma1": 25.3,
+       "okuma2": 25.3,
+       "not": "SS ±0.68"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 36",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": "SS ±0.01"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=2 ürün (her biri farklı pastane/ürün). Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "kunefe",
+   "ad_tr": "Künefe (Ankara pastane üretimi)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D",
+      "yil": 2013,
+      "baslik": "Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "38(4):231-238",
+      "doi": "10.5505/gida.2013.69775",
+      "url": "https://dergipark.org.tr/en/download/article-file/79029"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark sayfasındaki dergi geneli beyanı; makalenin PDF'inde lisans yazmıyor, makalenin kendi DergiPark sayfası okunmadı)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "Ankara'daki 4 büyük pastanenin kendi üretimi, toplam 89 ürün; bu satır n=1; değerler ortalama±SS; örnekleme yılı yazmıyor (makale 2013).",
+     "degerler": [
+      {
+       "oge": "enerji_kcal",
+       "deger": 272,
+       "birim": "kcal/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 37",
+       "okuma1": 272,
+       "okuma2": 272,
+       "not": "SS ±0.0; yazarlarca 9×yağ+4×KH+4×protein ile hesaplanmış"
+      },
+      {
+       "oge": "karbonhidrat_g",
+       "deger": 50.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 37",
+       "okuma1": 50.6,
+       "okuma2": 50.6,
+       "not": "SS ±0.0; farktan hesap"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 4.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 37",
+       "okuma1": 4.6,
+       "okuma2": 4.6,
+       "not": "SS ±0.0; dietil eter ekstraksiyonu"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 6.9,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 37",
+       "okuma1": 6.9,
+       "okuma2": 6.9,
+       "not": "SS ±0.0; Kjeldahl N×6.25"
+      },
+      {
+       "oge": "su_g",
+       "deger": 37.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 37",
+       "okuma1": 37.6,
+       "okuma2": 37.6,
+       "not": "SS ±0.0"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.3,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 1, satır 37",
+       "okuma1": 0.3,
+       "okuma2": 0.3,
+       "not": "SS ±0.0"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "Farktan: %KH=100-(%yağ+%protein+%kül+%nem); lif analiz edilmemiş, KH içinde (lif dahil).",
+     "not": "n=1 ürün (her biri farklı pastane/ürün). TEK ÖRNEK, düşük güven. Baz makalede açıkça yazmıyor; nem bileşen olarak ölçüldüğü için yaş ağırlık kabul edildi (okumada çıkarım)."
+    }
+   ]
+  },
+  {
+   "anahtar": "maras_dondurmasi",
+   "ad_tr": "Maraş dondurması (salepli, keçi/inek sütü; Kahramanmaraş üreticileri, piyasa)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Fedakar F, Turgay Ö",
+      "yil": 2020,
+      "baslik": "Maraş Dondurmasının Bazı Özelliklerinin İncelenmesi (Some Properties of Maras Ice Cream)",
+      "dergi": "Gıda ve Yem Bilimi - Teknolojisi Dergisi",
+      "cilt_sayi_sayfa": "23:19-24 (2020/1; PDF sayfa başlıklarında tutarsızlık var)",
+      "doi": null,
+      "url": "https://dergipark.org.tr/en/download/article-file/960603"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/960603 (PDF'te lisans beyanı yok; dergi sayfası okunmadı)",
+     "ornek": "5 farklı birinci kalite Maraş dondurması (bilinen Kahramanmaraş markaları), 3 tekrar, 2016 yazı; değerler 5 örneğin ortalaması (özette).",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 38.17,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 38.17,
+       "okuma2": 38.17,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.98,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 0.98,
+       "okuma2": 0.98,
+       "not": ""
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.79,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 4.79,
+       "okuma2": 4.79,
+       "not": "yöntem: Metin ve Öztürk (2002) atfı; faktör yazmıyor"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 5.27,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 5.27,
+       "okuma2": 5.27,
+       "not": ""
+      },
+      {
+       "oge": "seker_g",
+       "deger": 21.55,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 21.55,
+       "okuma2": 21.55,
+       "not": "toplam şeker, Lane-Eynon"
+      },
+      {
+       "oge": "titrasyon_asitligi_laktik_asit_yuzde",
+       "deger": 0.27,
+       "birim": "% laktik asit",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 0.27,
+       "okuma2": 0.27,
+       "not": ""
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 1341.0,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 1341.0,
+       "okuma2": 1341.0,
+       "not": ""
+      },
+      {
+       "oge": "fosfor_mg",
+       "deger": 1056.6,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 1056.6,
+       "okuma2": 1056.6,
+       "not": ""
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 296.6,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 296.6,
+       "okuma2": 296.6,
+       "not": ""
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 1182.0,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 1182.0,
+       "okuma2": 1182.0,
+       "not": ""
+      },
+      {
+       "oge": "cinko_mg",
+       "deger": 5.3,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 5.3,
+       "okuma2": 5.3,
+       "not": ""
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 167.7,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Özet (Türkçe ve İngilizce özet; Çizelge 1-2 hücreleri metne çıkmadı, ortalamalar özetten)",
+       "okuma1": 167.7,
+       "okuma2": 167.7,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Demir için özette 0.003 mg/kg yazıyor (iki okumada aynı) ama değer gerçekçi değil (birim/yazım hatası şüphesi); ALINMADI. Mineraller mg/kg (çevrilmedi). Aralıklar: KM 36.8-40.3, kül 0.9-1.09, protein 3.91-5.76, şeker 16-28.6, yağ 4.36-6.03."
+    }
+   ]
+  },
+  {
+   "anahtar": "cam_bali",
+   "ad_tr": "Çam balı (Muğla)",
+   "durum": "cig",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Çınar SB, Ekşi A",
+      "yil": 2012,
+      "baslik": "Türkiye'de Üretilen Çam Balının Kimyasal Profili",
+      "dergi": "GIDA",
+      "cilt_sayi_sayfa": "37(3):149-156",
+      "doi": null,
+      "url": "https://dergipark.org.tr/tr/download/article-file/78811"
+     },
+     "lisans": "CC BY-NC 4.0 (GIDA dergisinin DergiPark dergi geneli beyanı; PDF'te lisans yok)",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/pub/gida/article/335572 (aynı derginin başka bir makale sayfası; 'GIDA Dergisi Creative Commons Atıf-Gayri Ticari 4.0 (CC BY-NC 4.0) Uluslararası Lisansı ile lisanslanmıştır')",
+     "ornek": "N=100 çam balı, Muğla ilinin 9 yöresi (Muğla, Söke, Bodrum, Datça, Marmaris, Köyceğiz, Ula, Ortaca, Fethiye), 2006 (40), 2007 (30), 2008 (30) hasatları; Toplam satırı = genel ortalama ± standart hata.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 15.62,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 2, Toplam satırı",
+       "okuma1": 15.62,
+       "okuma2": 15.62,
+       "not": "X±Sx 15.62±0.09"
+      },
+      {
+       "oge": "fruktoz_g",
+       "deger": 32.57,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 2, Toplam",
+       "okuma1": 32.57,
+       "okuma2": 32.57,
+       "not": "±0.19"
+      },
+      {
+       "oge": "glikoz_g",
+       "deger": 27.36,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 2, Toplam",
+       "okuma1": 27.36,
+       "okuma2": 27.36,
+       "not": "±0.32"
+      },
+      {
+       "oge": "sakkaroz_g",
+       "deger": 1.19,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 2, Toplam",
+       "okuma1": 1.19,
+       "okuma2": 1.19,
+       "not": "±0.09"
+      },
+      {
+       "oge": "maltoz_g",
+       "deger": 2.92,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 2, Toplam",
+       "okuma1": 2.92,
+       "okuma2": 2.92,
+       "not": "±0.16"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.53,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 3, Toplam",
+       "okuma1": 0.53,
+       "okuma2": 0.53,
+       "not": "±0.01"
+      },
+      {
+       "oge": "potasyum_mg",
+       "deger": 1910,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 3, Toplam",
+       "okuma1": 1910,
+       "okuma2": 1910,
+       "not": "±30"
+      },
+      {
+       "oge": "magnezyum_mg",
+       "deger": 56.7,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 3, Toplam",
+       "okuma1": 56.7,
+       "okuma2": 56.7,
+       "not": "±1.0"
+      },
+      {
+       "oge": "kalsiyum_mg",
+       "deger": 55.0,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 3, Toplam",
+       "okuma1": 55.0,
+       "okuma2": 55.0,
+       "not": "±1.9"
+      },
+      {
+       "oge": "sodyum_mg",
+       "deger": 49.2,
+       "birim": "mg/kg",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Çizelge 3, Toplam",
+       "okuma1": 49.2,
+       "okuma2": 49.2,
+       "not": "±1.8"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Protein ve yağ bu çalışmada ölçülmemiş (metindeki %0.33-1.19 protein literatür alıntısı, alınmadı). Fruktoz aralığı tabloda 25.97-38.38, metinde 25.97-36.38 (kaynak içi tutarsızlık; ortalama etkilenmiyor). Mineraller mg/kg. Elektriksel iletkenlik 1.26 mS/cm."
+    }
+   ]
+  },
+  {
+   "anahtar": "tahin",
+   "ad_tr": "Tahin (susam ezmesi, ticari)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Yetkin E, Gençcelep H",
+      "yil": 2025,
+      "baslik": "Bazı liflerin ve lesitinin tahinde faz ayrımı ve depolama stabilitesi üzerine etkisi (The effect of some fibers and lecithin on phase separation and storage stability of tahini)",
+      "dergi": "Harran Tarım ve Gıda Bilimleri Dergisi",
+      "cilt_sayi_sayfa": "29(1):118-131",
+      "doi": "10.29050/harranziraat.1431911",
+      "url": "https://dergipark.org.tr/en/download/article-file/3707806"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/en/download/article-file/3707806 (PDF içinde: 'licensed under a Creative Commons Attribution-Non Commercial 4.0 International License')",
+     "ornek": "Tek üreticiden (PROGIDA, Samsun) alınan ticari tahin, katkı eklenmeden önceki hali; ortalama±SS, tekrar sayısı yazmıyor.",
+     "degerler": [
+      {
+       "oge": "su_g",
+       "deger": 0.14,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 1",
+       "okuma1": 0.14,
+       "okuma2": 0.14,
+       "not": "±0.028"
+      },
+      {
+       "oge": "kuru_madde_g",
+       "deger": 99.86,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 1",
+       "okuma1": 99.86,
+       "okuma2": 99.86,
+       "not": "±0.028"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 51.14,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 1",
+       "okuma1": 51.14,
+       "okuma2": 51.14,
+       "not": "±0.89; Soxhlet"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 24.24,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 1",
+       "okuma1": 24.24,
+       "okuma2": 24.24,
+       "not": "±1.28; Kjeldahl, faktör yazmıyor. METİNDE %24.7 yazıyor (kaynak içi tutarsızlık); tablo değeri alındı."
+      },
+      {
+       "oge": "kul_g",
+       "deger": 2.69,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 1",
+       "okuma1": 2.69,
+       "okuma2": 2.69,
+       "not": "±0.026; yakma"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Tam bileşim (nem+protein+yağ+kül). Tek ticari örnek; protein için tablo (24.24) ile metin (24.7) farklı."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Kilci Z, Çetin RÜ",
+      "yil": 2022,
+      "baslik": "Determination of Chemical and Microbiological Quality in Commercial Tahini Samples",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology",
+      "cilt_sayi_sayfa": "10(sp2):2977-2981",
+      "doi": "10.24925/turjaf.v10isp2.2977-2981.5683",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/5683/2792/43487"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/download/5683/2792/43487 (PDF içinde: 'licensed under Creative Commons Attribution 4.0 International License')",
+     "ornek": "10 firmadan 2'şer lot = 20 ticari tahin (Balıkesir ve Bursa üretici/market); 'Average' sütunu; örnekleme tarihi yazmıyor.",
+     "degerler": [
+      {
+       "oge": "yag_g",
+       "deger": 56.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average sütunu",
+       "okuma1": 56.8,
+       "okuma2": 56.8,
+       "not": "Soxhlet"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.14,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 1.14,
+       "okuma2": 1.14,
+       "not": "550°C"
+      },
+      {
+       "oge": "su_g",
+       "deger": 1.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 1.2,
+       "okuma2": 1.2,
+       "not": "vakum etüv"
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.0012,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 0.0012,
+       "okuma2": 0.0012,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Protein ölçülmemiş (tam bileşim değil). Aralıklar: yağ 49.76-58.7, kül 1.02-1.28, nem 1.1-1.5."
+    }
+   ]
+  },
+  {
+   "anahtar": "tahin_helvasi_sade",
+   "ad_tr": "Tahin helvası, sade (ticari)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kilci Z, Cetin RU",
+      "yil": 2022,
+      "baslik": "Determination of Chemical and Microbiological Quality in Commercial Tahini Halva Samples",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology",
+      "cilt_sayi_sayfa": "10(sp2):2982-2987",
+      "doi": "10.24925/turjaf.v10isp2.2982-2987.5684",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409 (PDF içinde: 'licensed under Creative Commons Attribution 4.0 International License')",
+     "ornek": "5 firma × 4 çeşit × 2 lot = 40 ticari helva (Balıkesir/Bursa üretici ve market); çeşit başına örnek sayısı yazmıyor; 'Average' sütunu.",
+     "degerler": [
+      {
+       "oge": "yag_g",
+       "deger": 34.7,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 34.7,
+       "okuma2": 34.7,
+       "not": "'Sesame oil content'"
+      },
+      {
+       "oge": "tahin_icerigi_g",
+       "deger": 65.9,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 65.9,
+       "okuma2": 65.9,
+       "not": ""
+      },
+      {
+       "oge": "su_g",
+       "deger": 0.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 0.1,
+       "okuma2": 0.1,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 0.8,
+       "okuma2": 0.8,
+       "not": ""
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.004,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, Average",
+       "okuma1": 0.004,
+       "okuma2": 0.004,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Protein ve şeker ölçülmemiş. Metinde sade helva en yüksek yağ 38.47, tabloda 38.87 (maksimum değer; ortalamayı etkilemiyor)."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Soydinç H, Başyiğit B, Hayoğlu İ",
+      "yil": 2016,
+      "baslik": "Meyve İlavesinin Tahin Helvası Kalite Parametrelerine Etkisi (Effect of Fruit Addition on the Quality Characteristics of Tahini Halva)",
+      "dergi": "Harran Tarım ve Gıda Bilimleri Dergisi",
+      "cilt_sayi_sayfa": "20(4):266-275",
+      "doi": null,
+      "url": "https://dergipark.org.tr/tr/download/article-file/264114"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/264114 (PDF'te lisans beyanı yok; dergi sayfası okunmadı)",
+     "ornek": "Fabrika ölçeğinde (200 kg parti) üretilmiş SADE kontrol helva (meyvesiz); üretici adı yazmıyor; Tablo 3 ve 6 değerleri depolama ayları üzerinden ortalama (oran düzeyi ortalaması), Tablo 4 tek belirleme ±.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 99.54,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş (muhtemelen yaş)",
+       "tablo": "Tablo 3, Plain",
+       "okuma1": 99.54,
+       "okuma2": 99.54,
+       "not": "±0.09"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.85,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 3, Plain",
+       "okuma1": 1.85,
+       "okuma2": 1.85,
+       "not": "±0.09"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 12.14,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 4, Plain",
+       "okuma1": 12.14,
+       "okuma2": 12.14,
+       "not": "±0.18; yöntem/faktör yazmıyor"
+      },
+      {
+       "oge": "ham_selüloz_g",
+       "deger": 0.96,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 4, Plain",
+       "okuma1": 0.96,
+       "okuma2": 0.96,
+       "not": "±0.06; 'ham lif' (diyet lifi değil)"
+      },
+      {
+       "oge": "seker_g",
+       "deger": 41.09,
+       "birim": "g/100 g",
+       "baz": "belirtilmemiş",
+       "tablo": "Tablo 6, Plain",
+       "okuma1": 41.09,
+       "okuma2": 41.09,
+       "not": "±0.17"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Yağ değeri kullanılamadı: sade helvanın yağı yalnız birimsiz Tablo 7'de (ör. 301.3) var; alınmadı. Bu yüzden tam bileşim değil (nem+protein+kül var, yağ yok)."
+    }
+   ]
+  },
+  {
+   "anahtar": "tahin_helvasi_findikli",
+   "ad_tr": "Tahin helvası, fındıklı (ticari)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kilci Z, Cetin RU",
+      "yil": 2022,
+      "baslik": "Determination of Chemical and Microbiological Quality in Commercial Tahini Halva Samples",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology",
+      "cilt_sayi_sayfa": "10(sp2):2982-2987",
+      "doi": "10.24925/turjaf.v10isp2.2982-2987.5684",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409 (PDF içinde: 'licensed under Creative Commons Attribution 4.0 International License')",
+     "ornek": "5 firma × 4 çeşit × 2 lot = 40 ticari helva (Balıkesir/Bursa üretici ve market); çeşit başına örnek sayısı yazmıyor; 'Average' sütunu.",
+     "degerler": [
+      {
+       "oge": "yag_g",
+       "deger": 29,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, Average",
+       "okuma1": 29,
+       "okuma2": 29,
+       "not": "'Sesame oil content'"
+      },
+      {
+       "oge": "tahin_icerigi_g",
+       "deger": 60.8,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, Average",
+       "okuma1": 60.8,
+       "okuma2": 60.8,
+       "not": ""
+      },
+      {
+       "oge": "su_g",
+       "deger": 0.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, Average",
+       "okuma1": 0.6,
+       "okuma2": 0.6,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, Average",
+       "okuma1": 0.2,
+       "okuma2": 0.2,
+       "not": ""
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.007,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, Average",
+       "okuma1": 0.007,
+       "okuma2": 0.007,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Protein ve şeker ölçülmemiş; tam bileşim değil."
+    }
+   ]
+  },
+  {
+   "anahtar": "tahin_helvasi_keciboynuzlu",
+   "ad_tr": "Tahin helvası, keçiboynuzlu (makalede 'with Carob'; ticari)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kilci Z, Cetin RU",
+      "yil": 2022,
+      "baslik": "Determination of Chemical and Microbiological Quality in Commercial Tahini Halva Samples",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology",
+      "cilt_sayi_sayfa": "10(sp2):2982-2987",
+      "doi": "10.24925/turjaf.v10isp2.2982-2987.5684",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409 (PDF içinde: 'licensed under Creative Commons Attribution 4.0 International License')",
+     "ornek": "5 firma × 4 çeşit × 2 lot = 40 ticari helva (Balıkesir/Bursa üretici ve market); çeşit başına örnek sayısı yazmıyor; 'Average' sütunu.",
+     "degerler": [
+      {
+       "oge": "yag_g",
+       "deger": 33.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 4, Average",
+       "okuma1": 33.4,
+       "okuma2": 33.4,
+       "not": "'Sesame oil content'"
+      },
+      {
+       "oge": "tahin_icerigi_g",
+       "deger": 63.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 4, Average",
+       "okuma1": 63.5,
+       "okuma2": 63.5,
+       "not": ""
+      },
+      {
+       "oge": "su_g",
+       "deger": 0.4,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 4, Average",
+       "okuma1": 0.4,
+       "okuma2": 0.4,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 1.3,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 4, Average",
+       "okuma1": 1.3,
+       "okuma2": 1.3,
+       "not": ""
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.009,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 4, Average",
+       "okuma1": 0.009,
+       "okuma2": 0.009,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Protein ve şeker ölçülmemiş; tam bileşim değil. Kül aralığı 0.2-3.16."
+    }
+   ]
+  },
+  {
+   "anahtar": "tahin_helvasi_vanilyali",
+   "ad_tr": "Tahin helvası, vanilyalı (ticari)",
+   "durum": "hazir_tuketime",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kilci Z, Cetin RU",
+      "yil": 2022,
+      "baslik": "Determination of Chemical and Microbiological Quality in Commercial Tahini Halva Samples",
+      "dergi": "Turkish Journal of Agriculture - Food Science and Technology",
+      "cilt_sayi_sayfa": "10(sp2):2982-2987",
+      "doi": "10.24925/turjaf.v10isp2.2982-2987.5684",
+      "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409"
+     },
+     "lisans": "CC BY 4.0",
+     "lisans_kaynagi": "https://agrifoodscience.com/index.php/TURJAF/article/download/5684/2775/43409 (PDF içinde: 'licensed under Creative Commons Attribution 4.0 International License')",
+     "ornek": "5 firma × 4 çeşit × 2 lot = 40 ticari helva (Balıkesir/Bursa üretici ve market); çeşit başına örnek sayısı yazmıyor; 'Average' sütunu.",
+     "degerler": [
+      {
+       "oge": "yag_g",
+       "deger": 28,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 5, Average",
+       "okuma1": 28,
+       "okuma2": 28,
+       "not": "'Sesame oil content'"
+      },
+      {
+       "oge": "tahin_icerigi_g",
+       "deger": 61.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 5, Average",
+       "okuma1": 61.5,
+       "okuma2": 61.5,
+       "not": ""
+      },
+      {
+       "oge": "su_g",
+       "deger": 0.2,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 5, Average",
+       "okuma1": 0.2,
+       "okuma2": 0.2,
+       "not": ""
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 5, Average",
+       "okuma1": 0.1,
+       "okuma2": 0.1,
+       "not": ""
+      },
+      {
+       "oge": "tuz_nacl_g",
+       "deger": 0.002,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 5, Average",
+       "okuma1": 0.002,
+       "okuma2": 0.002,
+       "not": ""
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Protein ve şeker ölçülmemiş; tam bileşim değil. Kül aralığı 0.09-1.34, ortalama 0.1 — geniş dağılım."
+    }
+   ]
+  },
+  {
+   "anahtar": "sutlac",
+   "ad_tr": "Sütlaç (fırınsız, ev/laboratuvar tarifi, kontrol)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Kadağan S, Arslan S",
+      "yil": 2022,
+      "baslik": "Farklı hidrokolloid kombinasyonları ve depolama süresinin sütlaç örneklerinin bazı özellikleri üzerine etkileri",
+      "dergi": "Pamukkale Üniversitesi Mühendislik Bilimleri Dergisi",
+      "cilt_sayi_sayfa": "28(7):1045-1050",
+      "doi": "10.5505/pajes.2022.38328",
+      "url": "https://dergipark.org.tr/tr/download/article-file/2863077"
+     },
+     "lisans": "belirtilmemiş",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/2863077 (PDF'te lisans beyanı yok; dergi sayfası okunmadı)",
+     "ornek": "Laboratuvarda yapılmış KONTROL sütlaç (hidrokolloidsiz): 1 L pastörize süt (%3.20 yağ), 1 L su, 100 g pirinç, 250 g şeker, 30 g pirinç unu, 1.5 g tuz, 1.5 g tarçın; 2 tekrar üretim, en az 2 paralel; ortalama±SS.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 28.6,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Tablo 2, SÇ",
+       "okuma1": 28.6,
+       "okuma2": 28.6,
+       "not": "±0.46; gravimetrik"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 3.47,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Tablo 2, SÇ",
+       "okuma1": 3.47,
+       "okuma2": 3.47,
+       "not": "±0.18; Soxhlet"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.35,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Tablo 2, SÇ",
+       "okuma1": 4.35,
+       "okuma2": 4.35,
+       "not": "±0.14; mikro-Kjeldahl, faktör yazmıyor"
+      },
+      {
+       "oge": "kul_g",
+       "deger": 0.5,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Tablo 2, SÇ",
+       "okuma1": 0.5,
+       "okuma2": 0.5,
+       "not": "±0.01"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Tam bileşim (KM+protein+yağ+kül). Tablonun hangi depolama gününe ait olduğu yazmıyor. Tek tarif (piyasa değil)."
+    },
+    {
+     "kunye": {
+      "yazarlar": "Arslan S, Odabaşı S",
+      "yil": 2026,
+      "baslik": "Çeşitli Hidrokolloid Kombinasyonlarının Geleneksel Türk Sütlü Tatlılarının Fizikokimyasal, Biyoaktif ve Mikroyapısal Özellikleri Üzerine Etkisi",
+      "dergi": "Akademik Gıda",
+      "cilt_sayi_sayfa": "24:95-106",
+      "doi": "10.24323/akademik-gida.2039921",
+      "url": "https://dergipark.org.tr/tr/download/article-file/6443330"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/6443330 (PDF içinde: 'Content of this journal is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License')",
+     "ornek": "Pamukkale Üniv. Gıda Müh. laboratuvarında Denizli yerel market malzemesiyle yapılmış KONTROL (hidrokolloidsiz) tatlı; 2 tekrar üretim, en az 2 paralel; ortalama±SS.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 29.18,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 29.18,
+       "okuma2": 29.18,
+       "not": "±0.98"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.57,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 4.57,
+       "okuma2": 4.57,
+       "not": "±0.93; mikro-Kjeldahl N×6.38"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 3.24,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 3.24,
+       "okuma2": 3.24,
+       "not": "±0.07; Folch"
+      },
+      {
+       "oge": "lif_g",
+       "deger": 1.21,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 1.21,
+       "okuma2": 1.21,
+       "not": "±0.22; toplam diyet lifi"
+      },
+      {
+       "oge": "cozunur_diyet_lifi_g",
+       "deger": 1.21,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 1.21,
+       "okuma2": 1.21,
+       "not": "±0.22"
+      },
+      {
+       "oge": "cozunmez_diyet_lifi_g",
+       "deger": null,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": null,
+       "okuma2": null,
+       "not": "tespit edilmedi (tabloda '-')"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Kül ölçülmemiş (tam bileşim değil). Kadağan & Arslan 2022 ile aynı laboratuvar grubu."
+    }
+   ]
+  },
+  {
+   "anahtar": "kazandibi",
+   "ad_tr": "Kazandibi (laboratuvar tarifi, kontrol)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Arslan S, Odabaşı S",
+      "yil": 2026,
+      "baslik": "Çeşitli Hidrokolloid Kombinasyonlarının Geleneksel Türk Sütlü Tatlılarının Fizikokimyasal, Biyoaktif ve Mikroyapısal Özellikleri Üzerine Etkisi",
+      "dergi": "Akademik Gıda",
+      "cilt_sayi_sayfa": "24:95-106",
+      "doi": "10.24323/akademik-gida.2039921",
+      "url": "https://dergipark.org.tr/tr/download/article-file/6443330"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/6443330 (PDF içinde: 'Content of this journal is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License')",
+     "ornek": "Pamukkale Üniv. Gıda Müh. laboratuvarında Denizli yerel market malzemesiyle yapılmış KONTROL (hidrokolloidsiz) tatlı; 2 tekrar üretim, en az 2 paralel; ortalama±SS.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 38.37,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 38.37,
+       "okuma2": 38.37,
+       "not": "±1.63"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 4.46,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 4.46,
+       "okuma2": 4.46,
+       "not": "±0.51; mikro-Kjeldahl N×6.38"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 3.46,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 3.46,
+       "okuma2": 3.46,
+       "not": "±0.20; Folch"
+      },
+      {
+       "oge": "lif_g",
+       "deger": 1.98,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 1.98,
+       "okuma2": 1.98,
+       "not": "±0.10; toplam diyet lifi"
+      },
+      {
+       "oge": "cozunur_diyet_lifi_g",
+       "deger": 1.56,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 1.56,
+       "okuma2": 1.56,
+       "not": "±0.06"
+      },
+      {
+       "oge": "cozunmez_diyet_lifi_g",
+       "deger": 0.42,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 0.42,
+       "okuma2": 0.42,
+       "not": "±0.04"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Kül ölçülmemiş (tam bileşim değil)."
+    }
+   ]
+  },
+  {
+   "anahtar": "keskul",
+   "ad_tr": "Keşkül (laboratuvar tarifi, kontrol)",
+   "durum": "pismis",
+   "kaynaklar": [
+    {
+     "kunye": {
+      "yazarlar": "Arslan S, Odabaşı S",
+      "yil": 2026,
+      "baslik": "Çeşitli Hidrokolloid Kombinasyonlarının Geleneksel Türk Sütlü Tatlılarının Fizikokimyasal, Biyoaktif ve Mikroyapısal Özellikleri Üzerine Etkisi",
+      "dergi": "Akademik Gıda",
+      "cilt_sayi_sayfa": "24:95-106",
+      "doi": "10.24323/akademik-gida.2039921",
+      "url": "https://dergipark.org.tr/tr/download/article-file/6443330"
+     },
+     "lisans": "CC BY-NC 4.0",
+     "lisans_kaynagi": "https://dergipark.org.tr/tr/download/article-file/6443330 (PDF içinde: 'Content of this journal is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License')",
+     "ornek": "Pamukkale Üniv. Gıda Müh. laboratuvarında Denizli yerel market malzemesiyle yapılmış KONTROL (hidrokolloidsiz) tatlı; 2 tekrar üretim, en az 2 paralel; ortalama±SS.",
+     "degerler": [
+      {
+       "oge": "kuru_madde_g",
+       "deger": 42.17,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 42.17,
+       "okuma2": 42.17,
+       "not": "±2.37"
+      },
+      {
+       "oge": "protein_g",
+       "deger": 7.01,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 7.01,
+       "okuma2": 7.01,
+       "not": "±0.06; mikro-Kjeldahl N×6.38"
+      },
+      {
+       "oge": "yag_g",
+       "deger": 4.24,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 2, kontrol satırı",
+       "okuma1": 4.24,
+       "okuma2": 4.24,
+       "not": "±0.88; Folch"
+      },
+      {
+       "oge": "lif_g",
+       "deger": 3.1,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 3.1,
+       "okuma2": 3.1,
+       "not": "±0.23; toplam diyet lifi"
+      },
+      {
+       "oge": "cozunur_diyet_lifi_g",
+       "deger": 1.35,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 1.35,
+       "okuma2": 1.35,
+       "not": "±0.35"
+      },
+      {
+       "oge": "cozunmez_diyet_lifi_g",
+       "deger": 1.75,
+       "birim": "g/100 g",
+       "baz": "yaş ağırlık (as is)",
+       "tablo": "Table 3, kontrol satırı",
+       "okuma1": 1.75,
+       "okuma2": 1.75,
+       "not": "±0.12"
+      }
+     ],
+     "uyusmazlik": [],
+     "karbonhidrat_yontemi": "",
+     "not": "Kül ölçülmemiş (tam bileşim değil). Keşkül aday listede yoktu, aynı tabloda olduğu için eklendi."
+    }
+   ]
+  }
+ ],
+ "bulunamayanlar": [
+  {
+   "anahtar": "tavukgogsu_tatli / gullac / kazandibi(piyasa)",
+   "aranan_yerler": "Seçim Y, Uçar G (2014) Atatürk Üniv Vet Bil Derg 9(2):83-87 'Konya'da ... sütlü tatlılar' (https://dergipark.org.tr/en/download/article-file/34019) okundu ama KULLANILMADI: protein yok, 'Fat' ve 'Sugar' sütun başlıkları yer değiştirmiş görünüyor, güllaç satırı sütlaç satırının birebir kopyası (yayın hatası şüphesi)."
+  },
+  {
+   "anahtar": "revani, asure, irmik_helvasi, un_helvasi, gul_receli, sekerpare/şerbetli diğerleri",
+   "aranan_yerler": "WebSearch (TR/EN), PubMed. Uygun bileşim makalesi bulunamadı. Not: bu turda WebSearch kotası (oturum geneli 200 çağrı) erken doldu; aramaya devam edilemedi."
+  },
+  {
+   "anahtar": "pismaniye, cezerye, lokum (sade/fındıklı)",
+   "aranan_yerler": "WebSearch 'pişmaniye/cezerye/lokum bileşim nem protein yağ kül', PubMed (Turkish delight/lokum: yalnız katkılı formülasyon çalışmaları). İncelenen DergiPark dosyaları (2889466, 371377, 79101, 2422430, 3851371) konu dışı çıktı."
+  },
+  {
+   "anahtar": "kofter_kouftur, bastik",
+   "aranan_yerler": "Becerikli & Başoğlu 2018 GIDA 43(2):356-363 (köftür, Nevşehir; CC BY-NC 4.0) yalnız kuru madde, şeker, HMF, fenolik, mineral veriyor, protein/yağ/kül yok (PDF okunmadı). İnce ve ark. 2025 (Eurasian J Sci Eng Tech 6(1)) derleme: başka makalelerden min-maks, alınmadı. Bastık için kaynak yok."
+  },
+  {
+   "anahtar": "orcik_cevizli_sucuk (Elazığ)",
+   "aranan_yerler": "Dicle Üniv. tezi 'Elazığ yöresel ürünlerinden cevizli sucuğun (Orcik) kimyasal ve mikrobiyolojik kalitesi' bulundu ama tam metne ulaşılamadı; Demir ve ark. 2025 (Dicle Üniv Vet Fak Derg) yalnız aflatoksin."
+  },
+  {
+   "anahtar": "uzum_pekmezi_kati, ardic_pekmezi, keciboynuzu_pekmezi (yeni)",
+   "aranan_yerler": "PubMed 'pekmez' (24 kayıt). Dilek ve ark. 2025 Food Sci Nutr 13(7):e70662 (PMC12267665; andız=ardıç, harnup, üzüm dahil 8 pekmez) yalnız SÇKM, şekerler, C vit., amino asit veriyor; nem/protein/yağ/kül yok, alınmadı. Akbulut ve ark. 2009 (çam balı, protein dahil) paywall."
+  },
+  {
+   "anahtar": "tahin_pekmez",
+   "aranan_yerler": "Tounsi ve ark. 2019 J Food Sci Technol 56(3) (Tunus, deneysel karışım) — PMC tam metin vermedi; Türk ürünü değil."
+  },
+  {
+   "anahtar": "cicek_bali (nem, protein, kül)",
+   "aranan_yerler": "Yıldız ve ark. 2016 Uludağ Arıcılık Derg 16(1) (çam, pamuk, yayla, ayçiçeği balı, 211 örnek): Tablo 1 metne çıkmadı, protein/kül yok. Çiçek balı için protein+kül veren okunabilir kaynak bulunamadı."
+  },
+  {
+   "anahtar": "pestil (başka yöre)",
+   "aranan_yerler": "Ayrı kaynak bulunamadı (Gümüşhane zaten veritabanında)."
+  }
+ ],
+ "ek_bilgi": "Karabudak ve ark. 2013 (GIDA 38(4):231-238) Çizelge 1 satır 1-24'te başka gruplara ait pastane ürünlerinin (galeta, simit, tahinli çörek, ay çöreği, kurabiyeler, poğaça, su böreği, talaş böreği, yaş pastalar vb.) tam bileşimi var (n=1-5); bu dosyaya alınmadı, hamur işi grubu için kullanılabilir. Bu turda 43 web okuması çağrısı yapıldı."
+}

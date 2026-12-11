@@ -110,12 +110,14 @@ export const KAYNAK_KISA: Record<KaynakKodu, string> = {
   BLS_4_0: 'BLS 4.0',
   USDA_FOUNDATION: 'USDA Fnd',
   USDA_SR: 'USDA SR',
+  TR_LITERATUR: 'TR literatür',
 };
 
 const KAYNAK_ONCELIK: Record<KaynakKodu, number> = {
   BLS_4_0: 0,
   USDA_FOUNDATION: 1,
   USDA_SR: 2,
+  TR_LITERATUR: 3,
 };
 
 const KOKEN_ETIKET: Record<string, string> = {

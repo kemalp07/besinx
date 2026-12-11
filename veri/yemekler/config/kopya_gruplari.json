@@ -1,0 +1,9 @@
+{
+  "_aciklama": "Aynı şablondan türeyen belgeler tek kaynak sayılır (GOREV_SARTNAME_TOPLAMA: 'Aynı şablonu kopyalayan belgeler tek kaynak sayılır'). Bir yemekte gruptan birden çok belge varsa her biri 1/n ağırlık alır; kaynak sayısına grup bir kez girer.",
+  "gruplar": {
+    "meb": {
+      "belgeler": ["meb_dhgm_2025", "reyhanli_meb_2019"],
+      "gerekce": "Reyhanlı İlçe MEB şartnamesi MEB şablonunu kullanıyor; ortak 8 yemeğin 2'sinde miktarlar birebir aynı, diğerlerinde aynı kcal beyanı ve neredeyse aynı reçete (ör. Etli kuru fasulye 296 kcal, 20 g et / 50 g fasulye / 15 g soğan / 3 g salça / 10 g yağ). Karar: Kemal, 10 Aralık 2026."
+    }
+  }
+}

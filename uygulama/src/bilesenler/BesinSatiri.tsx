@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, type KeyboardEvent } from 'react';
 import type { Besin, Kalem } from '../hesap/tipler';
 import { KAYNAK_KISA, kokenEtiketi, sayiBicimle, sevmezEslesirMi, yerineOnerileri } from '../veri/arama';
 import { miktarUrlMetni } from '../veri/miktar';
+import { type EvOlcusu, olcuGramMetni } from '../veri/olculer';
 import { besinRotaHash } from '../veri/yonlendirme';
 import { GrupIsareti } from './GrupIsareti';
 import stiller from './BesinSatiri.module.css';
@@ -10,6 +11,7 @@ interface BesinSatiriProps {
   readonly kalem: Kalem;
   readonly besin: Besin;
   readonly tumBesinler: readonly Besin[];
+  readonly olculer?: readonly EvOlcusu[];
   readonly sevmez: readonly string[];
   readonly acik: boolean;
   readonly odaklanGram: boolean;
@@ -25,6 +27,7 @@ export function BesinSatiri({
   kalem,
   besin,
   tumBesinler,
+  olculer = [],
   sevmez,
   acik,
   odaklanGram,
@@ -156,6 +159,24 @@ export function BesinSatiri({
               </button>
             </div>
           </div>
+
+          {olculer.length > 0 && (
+            <div className={stiller.olcuSatir}>
+              <span className={stiller.yerineBaslik}>Ölçü:</span>
+              {olculer.slice(0, 6).map((o) => (
+                <button
+                  key={o.ad}
+                  type="button"
+                  className={stiller.olcuDugme}
+                  title={o.kaynak}
+                  aria-pressed={kalem.gram === o.g}
+                  onClick={() => onGramDegistir(o.g)}
+                >
+                  {o.ad} · {olcuGramMetni(o.g)} g
+                </button>
+              ))}
+            </div>
+          )}
 
           {oneriler.length > 0 && (
             <div className={stiller.yerineSatir}>

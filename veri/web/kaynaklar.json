@@ -1,0 +1,524 @@
+{
+ "bilesim_tablolari": [
+  {
+   "kod": "BLS_4_0",
+   "ad": "Bundeslebensmittelschlüssel (BLS) 4.0",
+   "kurum": "Max Rubner-Institut, Almanya",
+   "yil": "2025",
+   "ne": "Alman ulusal besin bileşim tablosu",
+   "lisans": "Ücretsiz kullanım",
+   "atif": "Max Rubner-Institut (2025): Bundeslebensmittelschlüssel (BLS), Version 4.0. DOI: 10.25826/Data20251217-134202-0",
+   "baglanti": "https://doi.org/10.25826/Data20251217-134202-0",
+   "besin_sayisi": 3814
+  },
+  {
+   "kod": "USDA_FOUNDATION",
+   "ad": "FoodData Central, Foundation Foods",
+   "kurum": "ABD Tarım Bakanlığı (USDA), Agricultural Research Service",
+   "yil": "2026",
+   "ne": "Laboratuvar analizli temel besinler",
+   "lisans": "Kamuya açık (CC0)",
+   "atif": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: Foundation Foods (29.10.2026).",
+   "baglanti": "https://fdc.nal.usda.gov/",
+   "besin_sayisi": 392
+  },
+  {
+   "kod": "USDA_SR",
+   "ad": "FoodData Central, SR Legacy",
+   "kurum": "ABD Tarım Bakanlığı (USDA), Agricultural Research Service",
+   "yil": "2018",
+   "ne": "Klasik ABD besin bileşim tablosu",
+   "lisans": "Kamuya açık (CC0)",
+   "atif": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central: SR Legacy (2018).",
+   "baglanti": "https://fdc.nal.usda.gov/",
+   "besin_sayisi": 4870
+  }
+ ],
+ "sartnameler": [
+  {
+   "kod": "mersin_univ_hastane_2026",
+   "kurum": "Mersin Üniversitesi Hastanesi",
+   "il": "Mersin",
+   "yil": "2026",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 102,
+   "baglanti": "https://hastane.mersin.edu.tr/media/procurement_announcements/TEKN%C4%B0K_%C5%9EARTNAME_VE_TEKL%C4%B0F_CETVEL%C4%B0.pdf"
+  },
+  {
+   "kod": "uludag_glutensiz_2024",
+   "kurum": "Bursa Uludağ Üniversitesi SKS",
+   "il": "Bursa",
+   "yil": "2024",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 100,
+   "baglanti": "https://uludag.edu.tr/dosyalar/saglikkultur/glutensiz_menu_teknik_sartname_v1.pdf"
+  },
+  {
+   "kod": "ogu_yemek_2019",
+   "kurum": "Eskişehir Osmangazi Üniversitesi",
+   "il": "Eskişehir",
+   "yil": "2019",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 92,
+   "baglanti": "https://ogu.edu.tr/files/duyuru/a4706877-aa2c-41a8-86da-10cdbc8896e0/YEMEKTEKNIKSARTNAME2019.pdf"
+  },
+  {
+   "kod": "alanya_univ_2024",
+   "kurum": "Alanya Üniversitesi",
+   "il": "Antalya",
+   "yil": "2024",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 79,
+   "baglanti": "https://3fcampus.alanyahep.edu.tr/uploads/cms/webadmin.ahep/6781_5.pdf"
+  },
+  {
+   "kod": "meb_dhgm_2025",
+   "kurum": "Millî Eğitim Bakanlığı Destek Hizmetleri Genel Müdürlüğü",
+   "il": "Türkiye geneli",
+   "yil": "2026",
+   "porsiyon": "çocuk/ergen (yalnız oran için)",
+   "kopya_grubu": "meb",
+   "yemek_sayisi": 28,
+   "baglanti": "https://dhgm.meb.gov.tr/meb_iys_dosyalar/2026_01/20142153_20252026yemekhizmetalimitekniksartname_guncel.pdf"
+  },
+  {
+   "kod": "omu_sks_2020",
+   "kurum": "Ondokuz Mayıs Üniversitesi SKS",
+   "il": "Samsun",
+   "yil": "2020",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 26,
+   "baglanti": "https://portal.omu.edu.tr/upload/ihale/10010800/2020/06/files/YEMEKHIZMETIALIMITEKNIKSARTNAME.pdf"
+  },
+  {
+   "kod": "reyhanli_meb_2019",
+   "kurum": "Reyhanlı İlçe Millî Eğitim Müdürlüğü",
+   "il": "Hatay",
+   "yil": "2019",
+   "porsiyon": "çocuk/ergen (yalnız oran için)",
+   "kopya_grubu": "meb",
+   "yemek_sayisi": 9,
+   "baglanti": "https://reyhanli.meb.gov.tr/meb_iys_dosyalar/2019_01/30104731_5-ORTAYYRETYM_VE_YMAM_HATYP_ORTAOKULU_YYRENCYLERYNE_YYLE_YEMEYY_DAYITIMI_YYY_TEKNYK_YARTNAMESY.pdf"
+  },
+  {
+   "kod": "omu_hastane_2021",
+   "kurum": "Ondokuz Mayıs Üniversitesi Hastanesi",
+   "il": "Samsun",
+   "yil": "2021",
+   "porsiyon": "yetişkin",
+   "kopya_grubu": "",
+   "yemek_sayisi": 7,
+   "baglanti": "https://portal.omu.edu.tr/upload/ihale/10011200/2021/07/files/yakla%C5%9F%C4%B1k%20maliyet%20istemi.pdf"
+  }
+ ],
+ "kopya_gruplari": {
+  "meb": "Reyhanlı İlçe MEB şartnamesi MEB şablonunu kullanıyor; ortak 8 yemeğin 2'sinde miktarlar birebir aynı, diğerlerinde aynı kcal beyanı ve neredeyse aynı reçete (ör. Etli kuru fasulye 296 kcal, 20 g et / 50 g fasulye / 15 g soğan / 3 g salça / 10 g yağ). Karar: Kemal, 10 Aralık 2026."
+ },
+ "yontem": [
+  {
+   "kod": "usda_sr_food_portion",
+   "konu": "Ev ölçüleri (bardak, kaşık, adet, dilim)",
+   "atif": "U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, SR Legacy (2018), food_portion.csv. CC0.",
+   "kullanim": "USDA'nın cup/tbsp/tsp gramından yoğunluk (g/ml) çıkarılır, Türk ölçüsünün hacmiyle çarpılır; adet, dilim, diş gibi doğal birimler olduğu gibi alınır. BLS çekirdek besinlerine elle kontrol edilmiş benzer USDA besininden ödünç verilir."
+  },
+  {
+   "kod": "turk_olcu_hacimleri",
+   "konu": "Türk mutfak ölçülerinin hacmi",
+   "atif": "Paşabahçe mutfak ölçü tablosu (su bardağı ~200 ml); yemek.com mutfak ölçü birimleri (çay bardağı 100 ml, yemek kaşığı 15 ml, çay kaşığı 5 ml). Tatlı kaşığı 10 ml yaklaşık.",
+   "kullanim": "veri/olculer/turk_olculeri.json; tartım gelince yalnız ml değişir."
+  },
+  {
+   "kod": "bognar_2002",
+   "konu": "Kızartmada yağ emilimi",
+   "atif": "Bognár, A. (2002). Tables on weight yield of food and retention factors of food constituents for the calculation of nutrient composition of cooked foods (dishes). BFE-R-02-03, Bundesforschungsanstalt für Ernährung, Karlsruhe.",
+   "kullanim": "Kızartma seçildiğinde emilim tahmini (tablo 10–13, 21, 23, 31); her zaman 'tahmini' etiketiyle gösterilir."
+  },
+  {
+   "kod": "tgk_yumurta_2014",
+   "konu": "Yumurta adedinin grama çevrilmesi",
+   "atif": "Türk Gıda Kodeksi Yumurta Tebliği (Tebliğ No: 2014/55), M boy 53–63 g; FAO besin tablosu kabuk atığı %11.",
+   "kullanim": "1 yumurta = 50 g yenen kısım (Kemal onayı, 10.12.2026)."
+  },
+  {
+   "kod": "usda_sr_172184",
+   "konu": "Yumurta sarısı adedinin grama çevrilmesi",
+   "atif": "USDA FoodData Central SR Legacy 172184, 'Egg, yolk, raw, fresh', porsiyon: 1 large = 17 g.",
+   "kullanim": "1 yumurta sarısı = 17 g (Kemal onayı, 10.12.2026)."
+  },
+  {
+   "kod": "usda_sr_167746",
+   "konu": "Limon adedinin grama çevrilmesi",
+   "atif": "USDA FoodData Central SR Legacy 167746, 'Lemons, raw, without peel', porsiyon: 1 fruit (2-1/8\" dia) = 58 g.",
+   "kullanim": "1 limon = 58 g yenen kısım (Kemal onayı, 10.12.2026)."
+  },
+  {
+   "kod": "gop_sartname_2019",
+   "konu": "Maydanoz demetinin grama çevrilmesi",
+   "atif": "Tokat Gaziosmanpaşa Üniversitesi kamu ihale şartnamesi (2019): 'Her maydanoz demetinin ağırlığı yaklaşık 100 gram olmalıdır' (birim ağırlık 100–180 g; TS 1816'ya atıf).",
+   "kullanim": "1 demet maydanoz = 100 g (Kemal onayı, 10.12.2026; dereotu demeti için kaynak yok, tartım bekliyor)."
+  }
+ ],
+ "literatur": [
+  {
+   "atif": "Erdoğrul Ö, Ergün Ö (2005). Kahramanmaraş Piyasasında Tüketilen Sucukların Bazı Fiziksel, Kimyasal, Duyusal ve Mikrobiyolojik Özellikleri. İstanbul Üniversitesi Veteriner Fakültesi Dergisi, 31(1):55-65.",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/173359",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Sucuk, fermente, kangal (Kahramanmaraş piyasası)"
+   ]
+  },
+  {
+   "atif": "Gençcelep H, İhtiyar B, Yüzer MO (2022). Determination of quality properties of Kastamonu pastırma: A dry-cured meat product. Harran Tarım ve Gıda Bilimleri Dergisi, 26(4):491-500.",
+   "baglanti": "https://doi.org/10.29050/harranziraat.1082192",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Pastırma, sırt (Kastamonu, 6 fabrika)",
+    "Pastırma, kuşgömü (Kastamonu, 6 fabrika)"
+   ]
+  },
+  {
+   "atif": "Özer CO, Zorlugenç B, Seçen SM, Demir Özer E (2019). Sızgıt as a Traditional Food of Cappadocia: Differences in Traditional and Commercial Production (Geleneksel Bir Kapadokya Ürünü Sızgıt: Geleneksel ve Ticari Üretimdeki Farklılıklar). Türk Tarım ve Doğa Bilimleri Dergisi, 6(3):457-461.",
+   "baglanti": "https://doi.org/10.30910/turkjans.595348",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Sızgıt (kavurma benzeri geleneksel et ürünü, Kapadokya)"
+   ]
+  },
+  {
+   "atif": "Türkmen H, Tiske İnan SS (2025). Microbiological and Some Physicochemical Properties of Chicken Döner Kebabs Consumed in Karaman. Selcuk Journal of Agriculture and Food Sciences, 39(3):539-549.",
+   "baglanti": "https://doi.org/10.15316/selcukjafsci.1640278",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Tavuk döner, pişmiş (Karaman, 20 restoran)"
+   ]
+  },
+  {
+   "atif": "Nurhan Akyüz (t.y.). Erzincan (Şavak) Tulum Peynirinin Yapılışı ve Bileşimi. Atatürk Üniversitesi Ziraat Fakültesi Dergisi, 12(1):85-112 (sayfalar PDF'ten; yayın yılı PDF'te yok).",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/34976",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Tulum peyniri, Erzincan (Şavak) (piyasa, 26 örnek)"
+   ]
+  },
+  {
+   "atif": "Duygu Çavuşoğlu, Enver Barış Bingöl (2025). Determination of chemical, textural and sensorial properties of civil cheese consumed in Erzurum-Horasan region. Food and Health, 11(3):247-257.",
+   "baglanti": "https://doi.org/10.3153/FH25021",
+   "lisans": "CC BY 4.0",
+   "besinler": [
+    "Civil peyniri (Erzurum-Horasan, 120 örnek)"
+   ]
+  },
+  {
+   "atif": "Abdullah Dikici, Bahri Patır, Mehmet Çalıcıoğlu, Gülsüm Ateş Öksüztepe (2007). Microbiological and chemical quality of cokelek marketed in Elazığ. Fırat Üniversitesi Sağlık Bilimleri Dergisi, 21(1):27-31.",
+   "baglanti": "https://www.acarindex.com/firat-universitesi-saglik-bilimleri-dergisi/microbiological-and-chemical-quality-of-cokelek-marketed-in-elazig-654166/fulltext.pdf",
+   "lisans": "CC BY 4.0",
+   "besinler": [
+    "Çökelek (Elazığ piyasası, 40 örnek)"
+   ]
+  },
+  {
+   "atif": "Yonca Yüceer, Muhammed Ali Doğan (2019). Ezine Eski Kaşar Peynirinin Karakteristik Bazı Özellikleri. GIDA, 44(5):849-860.",
+   "baglanti": "https://doi.org/10.15237/gida.GD19052",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Eski kaşar, Ezine (5 üretici, 20 örnek)"
+   ]
+  },
+  {
+   "atif": "Onur Yaldız, Ekrem Kurdal (2003). Kırklareli İl Merkezinde Tüketime Sunulan Taze ve Eski Kaşarların Kimyasal Bileşimlerinin ve Hijyenik Kalitesinin Belirlenmesi Üzerine Bir Araştırma. Gıda ve Yem Bilimi-Teknolojisi, Sayı 3 (cilt ve sayfa okunamadı).",
+   "baglanti": "https://dergipark.org.tr/tr/download/article-file/44888",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Taze kaşar (Kırklareli piyasası, 6 firma, 24 örnek)"
+   ]
+  },
+  {
+   "atif": "Çağla Özbek, Nuray Güzeler, Murat Kalender (2021). Aroma profiles and mineral composition of Buffalo kaymak collected from markets in the Çukurova region of Turkey. International Journal of Agriculture, Environment and Food Sciences, 5(4):666-674.",
+   "baglanti": "https://doi.org/10.31015/jaefs.2021.4.28",
+   "lisans": "CC BY 4.0",
+   "besinler": [
+    "Manda kaymağı (Mersin ve Adana pazarları, 20 üretici)"
+   ]
+  },
+  {
+   "atif": "Mahmut Güllü, Devrim Beyaz, Hilal Demirpençe (2023). Determination of Chemical and Microbiological Quality of Strained Yoghurt Samples Marketed in Aydın Province. Animal Health Production and Hygiene, 12(2):13-19.",
+   "baglanti": "https://doi.org/10.53913/aduveterinary.1297717",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Süzme (torba) yoğurt, semt pazarı (Aydın, 30 örnek)",
+    "Süzme (torba) yoğurt, mandıra ve market (Aydın, 30 örnek)"
+   ]
+  },
+  {
+   "atif": "Tarık Yörükoğlu, Kenan Sinan Dayısoylu (2016). Yöresel Maraş Tarhanasının Fonksiyonel ve Kimyasal Bazı Özellikleri. Atatürk Üniversitesi Ziraat Fakültesi Dergisi, 47(1):53-63.",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/278068",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Tarhana, kuru (Kahramanmaraş, 13 işletme)"
+   ]
+  },
+  {
+   "atif": "Sayaslan A, Akarçay E, Tokatlı M (2016). Kavrulmuş Mısır, Buğday ve Nohut (Leblebi) Çerezlerinin Beslenme Açısından Önemli Karbonhidrat Fraksiyonları. Akademik Gıda, 14(3):284-292.",
+   "baglanti": "https://dergipark.org.tr/tr/download/article-file/1186212",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Leblebi, sarı (piyasa, 3 üretici karışımı)",
+    "Leblebi, beyaz (piyasa, 3 üretici karışımı)"
+   ]
+  },
+  {
+   "atif": "Yıldız O (2013). Physicochemical and sensory properties of mulberry products: Gümüşhane pestil and köme. Turkish Journal of Agriculture and Forestry, 37(6):762-771.",
+   "baglanti": "https://doi.org/10.3906/tar-1301-41",
+   "lisans": "belirsiz",
+   "besinler": [
+    "Pestil, dut (Gümüşhane, geleneksel üretim)",
+    "Köme (cevizli sucuk), dutlu (Gümüşhane)"
+   ]
+  },
+  {
+   "atif": "Karataş N, Şengül M (2018). Dut Pekmezinin Bazı Kimyasal ve Fiziksel Özellikleri ile Antioksidan Aktivitesi Üzerine Depolamanın Etkisi. Türk Tarım ve Doğa Bilimleri Dergisi, 5(1):34-43.",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/407853",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Dut pekmezi, geleneksel (Erzurum Tortum, 15 köy örneği)"
+   ]
+  },
+  {
+   "atif": "Mustafa Çavuş, Mehmet Beykaya (2022). Investigation of Some Quality Properties of Kars Gravyer, Gruyere, and Emmental Cheese. Avrupa Bilim ve Teknoloji Dergisi (European Journal of Science and Technology, EJOSAT), (35):187-194.",
+   "baglanti": "https://doi.org/10.31590/ejosat.1067172",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Kars gravyeri"
+   ]
+  },
+  {
+   "atif": "Kübra Sarı, Hülya Yaman, Hayri Coşkun, Aylin Akoğlu (2018). Geleneksel Mengen peynirinin mikrobiyal kalitesi, uçucu bileşen profili, tekstürel ve bazı kimyasal özellikleri (Microbial quality, volatile compounds profile, textural and some chemical properties of traditional Mengen cheese). Gıda (The Journal of Food), 43(2):185-196.",
+   "baglanti": "https://doi.org/10.15237/gida.GD17089",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Mengen peyniri (Bolu)"
+   ]
+  },
+  {
+   "atif": "Abdulkerim Hatipoğlu, Şerafettin Çelik (2021). Küçük Aile İşletmelerinde Üretilen Diyarbakır Örgü Peynirinin Bileşim ve Bazı Biyokimyasal Özellikleri. Afyon Kocatepe Üniversitesi Fen ve Mühendislik Bilimleri Dergisi, 21(4):829-836 (makale no 045401).",
+   "baglanti": "https://doi.org/10.35414/akufemubid.870324",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Örgü peyniri, taze (Diyarbakır)",
+    "Örgü peyniri, olgun salamura (Diyarbakır)"
+   ]
+  },
+  {
+   "atif": "Selma Aslan Günay (danışman: Yahya Kemal Avşar) (2019). Hatay ilinde farklı yöntemler ile üretilen künefe peynirlerinin kalite özellikleri (Yüksek Lisans Tezi, Hatay Mustafa Kemal Üniversitesi Fen Bilimleri Enstitüsü, Gıda Mühendisliği ABD). Yüksek lisans tezi (hakemli dergi değil), 54 s.",
+   "baglanti": "https://openaccess.mku.edu.tr/bitstreams/0dcb30ec-d7ec-42a5-8779-cb73f09bf8c2/download",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Künefe peyniri, taze (Hatay)",
+    "Künefe peyniri, tuzlu (Hatay)",
+    "Künefe peyniri, eritme boru tipi (Hatay)"
+   ]
+  },
+  {
+   "atif": "Hayri Coşkun, Ercan Sarıca, Büşranur Büyüktanır, Nizamettin Baş, Emine Tanrıkulu, Kübra Nur Bıçak, Cansu Güzel, Burcu Emecen (2020). Some characteristics of \"Katık Keş\" a traditional Turkish dairy product. Gıda (The Journal of Food), 45(3):564-571.",
+   "baglanti": "https://doi.org/10.15237/gida.GD20033",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Keş (Bolu)"
+   ]
+  },
+  {
+   "atif": "Fatih Morul, Özgür İşleyici (2012). Divle Tulum Peynirinin Kimyasal ve Mikrobiyolojik Özellikleri. Yüzüncü Yıl Üniversitesi Veteriner Fakültesi Dergisi, 23(2):71-76.",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/146400",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Divle obruk tulum peyniri (Konya-Karaman)"
+   ]
+  },
+  {
+   "atif": "Cihat Özdemir, Mehmet Murat Karaoğlu, Fatih Öz, Salih Özdemir, Abdolhadi Tajer (2022). Geleneksel Olarak Aile İşletmelerinde Üretilen Kandirif Peynirinin Yapılışı ile Bazı Fiziksel ve Kimyasal Özelliklerinin Belirlenmesi. Avrupa Bilim ve Teknoloji Dergisi (EJOSAT), (35):573-578.",
+   "baglanti": "https://doi.org/10.31590/ejosat.1091243",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Kandırıf peyniri (Erzurum)"
+   ]
+  },
+  {
+   "atif": "Hakan Sancak, Özgür İşleyici, Rabia Mehtap Tuncay, Yakup Can Sancak (2018). Geleneksel Olarak Üretilen Bitlis Tulum Peyniri ve Bazı Kimyasal Kalite Özellikleri. Bitlis Eren Üniversitesi Fen Bilimleri Dergisi (BEÜ Fen Bilimleri Dergisi), 7(2):380-389.",
+   "baglanti": "https://dergipark.org.tr/tr/download/article-file/609217",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Bitlis tulum peyniri"
+   ]
+  },
+  {
+   "atif": "Mustafa Evren, Esra Tutkun Şıvgın (2021). Samsun Piyasasında Deri ve Plastik Bidonda Satışa Sunulan Tulum Peynirlerinin Bazı Kalite Özellikleri. Anadolu Tarım Bilimleri Dergisi (Anadolu Journal of Agricultural Sciences), 36:334-345.",
+   "baglanti": "https://doi.org/10.7161/omuanajas.905733",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Tulum peyniri, deri tulumda (Samsun piyasası)",
+    "Tulum peyniri, plastik bidonda (Samsun piyasası)"
+   ]
+  },
+  {
+   "atif": "Boran G, Karaçam H (2011). Seasonal Changes in Proximate Composition of Some Fish Species from the Black Sea. Turkish Journal of Fisheries and Aquatic Sciences, 11(1):01-05.",
+   "baglanti": "https://doi.org/10.4194/trjfas.2011.0101",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "İstavrit, çiğ (Karadeniz)",
+    "Tirsi, çiğ (Karadeniz)",
+    "Zargana, çiğ (Karadeniz)",
+    "Altınbaş kefal, çiğ (Karadeniz)"
+   ]
+  },
+  {
+   "atif": "Samsun S (2017). Orta Karadeniz'de Avlanan Lüfer (Pomatamus saltatrix L., 1766) Balığının Et Verimi ve Kimyasal Kompozisyonu. Süleyman Demirel Üniversitesi Eğirdir Su Ürünleri Fakültesi Dergisi, 13(2):110-118.",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/359747",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Lüfer, çiğ"
+   ]
+  },
+  {
+   "atif": "Kocatepe D, Turan H, Taşkaya G, Kaya Y, Erden R, Erdoğdu F (2011). Effects of Cooking Methods on the Proximate Composition of Black Sea Anchovy (Engraulis encrasicolus, Linnaeus 1758). GIDA, 36(2):71-75.",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/78568",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Hamsi, çiğ (Karadeniz)",
+    "Hamsi tava",
+    "Hamsi, ızgara",
+    "Hamsi, fırında",
+    "Hamsi, mikrodalgada"
+   ]
+  },
+  {
+   "atif": "Çorapcı B (2018). Ön işlemsiz donmuş depolanan (-22±1 ºC) hamsi (Engraulis encrasicolus, Linnaeus 1758) ve palamut (Sarda sarda, Bloch 1793) balıklarının duyusal, besinsel, kimyasal ve mikrobiyolojik özellikleri. GIDA, 43(6):1075-1090.",
+   "baglanti": "https://doi.org/10.15237/gida.GD18068",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Hamsi, çiğ (Karadeniz, ikinci çalışma)",
+    "Palamut, çiğ (Karadeniz)"
+   ]
+  },
+  {
+   "atif": "Tekmile Cankurtaran Kömürcü (2025). Use of different protein and antioxidant sources in couscous production to improve chemical and functional properties. Food Science and Technology International, 32(4):400-410.",
+   "baglanti": "https://doi.org/10.1177/10820132241307416",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Kuskus, geleneksel (bulgur, un, süt)"
+   ]
+  },
+  {
+   "atif": "Şüheda Atar, Bahri Özsisli (2022). Determination of Some Characteristics of Traditional Beyşehir Tarhana Production with Poppy Seed Substitution (Haşhaş tohumu ikameli geleneksel Beyşehir tarhanası). Turkish Journal of Agriculture - Food Science and Technology (TURJAF), 10(7):1293-1299.",
+   "baglanti": "https://doi.org/10.24925/turjaf.v10i7.1293-1299.5140",
+   "lisans": "CC BY 4.0",
+   "besinler": [
+    "Tarhana (Beyşehir, Konya)"
+   ]
+  },
+  {
+   "atif": "Ali Göncü (2024). The effect of using sour cherry (Prunus cerasus L.) puree in tarhana formulations on nutritional value and functional properties of tarhana. Food Science & Nutrition, 12(8):5412-5425.",
+   "baglanti": "https://doi.org/10.1002/fsn3.4191",
+   "lisans": "CC BY 4.0",
+   "besinler": [
+    "Tarhana (laboratuvar kontrolü, Denizli hammaddeleri)"
+   ]
+  },
+  {
+   "atif": "Kübra Aktaş, Nermin Bilgiçli, Hacer Levent (2015). Influence of wheat germ and β-glucan on some chemical and sensory properties of Turkish noodle. Journal of Food Science and Technology, 52(9):6055-6060.",
+   "baglanti": "https://doi.org/10.1007/s13197-014-1677-z",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Erişte, yumurtalı ev tipi (kuru)"
+   ]
+  },
+  {
+   "atif": "Karabudak E, Başoğlu S, Turnagöl H, Özbay Bedir G, Türközü D (2013). Pastacılık Ürünlerinin Enerji ve Besin Değerleri ile Diyet Değişim Listelerindeki Karşılıklarının Değerlendirilmesi. GIDA, 38(4):231-238.",
+   "baglanti": "https://doi.org/10.5505/gida.2013.69775",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Baklava, cevizli",
+    "Baklava, fıstıklı",
+    "Baklava, cevizli-fıstıklı",
+    "Kuru baklava",
+    "Şöbiyet",
+    "Padişah tatlısı",
+    "Havuç dilimi baklava",
+    "Sarığı burma",
+    "Fıstıklı dürüm",
+    "Kadayıf tatlısı",
+    "Künefe"
+   ]
+  },
+  {
+   "atif": "Fedakar F, Turgay Ö (2020). Maraş Dondurmasının Bazı Özelliklerinin İncelenmesi (Some Properties of Maras Ice Cream). Gıda ve Yem Bilimi - Teknolojisi Dergisi, 23:19-24 (2020/1; PDF sayfa başlıklarında tutarsızlık var).",
+   "baglanti": "https://dergipark.org.tr/en/download/article-file/960603",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Maraş dondurması"
+   ]
+  },
+  {
+   "atif": "Yetkin E, Gençcelep H (2025). Bazı liflerin ve lesitinin tahinde faz ayrımı ve depolama stabilitesi üzerine etkisi (The effect of some fibers and lecithin on phase separation and storage stability of tahini). Harran Tarım ve Gıda Bilimleri Dergisi, 29(1):118-131.",
+   "baglanti": "https://doi.org/10.29050/harranziraat.1431911",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Tahin"
+   ]
+  },
+  {
+   "atif": "Kadağan S, Arslan S (2022). Farklı hidrokolloid kombinasyonları ve depolama süresinin sütlaç örneklerinin bazı özellikleri üzerine etkileri. Pamukkale Üniversitesi Mühendislik Bilimleri Dergisi, 28(7):1045-1050.",
+   "baglanti": "https://doi.org/10.5505/pajes.2022.38328",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Sütlaç (fırın)"
+   ]
+  },
+  {
+   "atif": "Necati Çetin, Mehmet Yaman, Kevser Karaman, Bünyamin Demir (2020). Determination of some physicomechanical and biochemical parameters of hazelnut (Corylus avellana L.) cultivars. Turkish Journal of Agriculture and Forestry, 44:439-450.",
+   "baglanti": "https://doi.org/10.3906/tar-1905-115",
+   "lisans": "CC BY 4.0",
+   "besinler": [
+    "Fındık, Tombul (Giresun)"
+   ]
+  },
+  {
+   "atif": "Cemile Yerlikaya, Sevil Yucel, Ümran Erturk, Mihriban Korukluoğlu (2012). Proximate composition, minerals and fatty acid composition of Juglans regia L. genotypes and cultivars grown in Turkey. Brazilian Archives of Biology and Technology, 55(5):677-683.",
+   "baglanti": "https://doi.org/10.1590/S1516-89132012000500006",
+   "lisans": "CC BY-NC 4.0",
+   "besinler": [
+    "Ceviz, Şebin çeşidi (Tokat)"
+   ]
+  },
+  {
+   "atif": "Alev Kır, Ayfer Tan, Neşe Adanacıoğlu, Sevinç Karabak, Nurcan Aysar Güzelsoy (2017). A Traditional Underutilized Crop of Turkey: Cowpea [Vigna unguiculata (L.) Walp.] Landraces. Anadolu, Journal of AARI (Ege Tarımsal Araştırma Enstitüsü), 27(2):62-68.",
+   "baglanti": "https://dergipark.org.tr/download/article-file/401881",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Börülce, kuru tane (Aydın-Muğla yerel)",
+    "Börülce, taze (Aydın-Muğla yerel)"
+   ]
+  },
+  {
+   "atif": "Malik Arsal Köse, Ercan Ekbiç, Yeliz Kaşko Arıcı (2019). Determination of protein, vitamins, amino acids and mineral element content of Yenice and Pınarlı bean (Phaseolus vulgaris L.) genotypes. Turkish Journal of Food and Agriculture Sciences, 1(1):6-11.",
+   "baglanti": "https://dergipark.org.tr/tr/download/article-file/822792",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Kuru fasulye, Yenice (Giresun)",
+    "Kuru fasulye, Pınarlı (Giresun)"
+   ]
+  },
+  {
+   "atif": "Nazlı Kanca (2024). Yoğurt suyu kullanımının yağsız ayranın bazı özellikleri üzerine etkisi (Effect of yoghurt whey use on some properties of nonfat ayran). GIDA (The Journal of Food), 49(6):1126-1137.",
+   "baglanti": "https://doi.org/10.15237/gida.GD24097",
+   "lisans": "belirtilmemiş",
+   "besinler": [
+    "Ayran, yağsız (laboratuvar)"
+   ]
+  }
+ ]
+}

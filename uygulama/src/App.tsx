@@ -13,6 +13,7 @@ import {
   type Yemek,
 } from './hesap';
 import { besinVerisiniYukle, type YukluBesinVerisi } from './veri/besinVerisi';
+import { besinOlculeri } from './veri/olculer';
 import { ORNEK_DANISAN, ORNEK_KURALLAR, ornekGunOlustur } from './veri/ornekGun';
 import { rotaCoz, type Rota } from './veri/yonlendirme';
 import { BesinArama } from './bilesenler/BesinArama';
@@ -23,6 +24,7 @@ import { UstBaslik, type KuralEtkinlik } from './bilesenler/UstBaslik';
 import { UstCubuk } from './bilesenler/UstCubuk';
 import { VeritabaniListe } from './bilesenler/VeritabaniListe';
 import { YemekSayfasi } from './bilesenler/YemekSayfasi';
+import { KaynaklarSayfasi } from './bilesenler/KaynaklarSayfasi';
 import stiller from './App.module.css';
 
 interface GeriAlBildirimi {
@@ -213,7 +215,7 @@ export function App() {
         }
       }
     }
-    const kaynakSirasi: KaynakKodu[] = ['BLS_4_0', 'USDA_FOUNDATION', 'USDA_SR'];
+    const kaynakSirasi: KaynakKodu[] = ['BLS_4_0', 'USDA_FOUNDATION', 'USDA_SR', 'TR_LITERATUR'];
     const kaynaklar = kaynakSirasi.filter((k) => kaynakSet.has(k));
 
     return { toplam: t, makrolar: m, paylar: p, uyarilar: u, kaynaklar };
@@ -451,6 +453,15 @@ export function App() {
     return null;
   }
 
+  if (rota.bolum === 'kaynaklar') {
+    return (
+      <div className={stiller.sayfa}>
+        <UstCubuk aktifBolum="kaynaklar" />
+        <KaynaklarSayfasi veri={veri.kaynaklar} secili={rota.secili} />
+      </div>
+    );
+  }
+
   if (rota.bolum === 'veritabani') {
     const seciliBesin =
       rota.sayfa === 'besin' ? veri.harita.get(rota.besinId) ?? null : null;
@@ -466,6 +477,7 @@ export function App() {
               besin={seciliBesin}
               tumBesinler={veri.veri.besinler}
               miktarParam={rota.miktarParam}
+              olculer={besinOlculeri(seciliBesin.id, veri.olculer)}
               onDiyeteEkle={veritabanindanDiyeteEkle}
             />
           ) : (
@@ -478,6 +490,7 @@ export function App() {
           seciliYemek ? (
             <YemekSayfasi
               yemek={seciliYemek}
+              kaynaklar={veri.kaynaklar}
               besinHaritasi={veri.harita}
               miktarParam={rota.miktarParam}
               onDiyeteYemekEkle={veritabanindanDiyeteYemekEkle}
@@ -493,6 +506,7 @@ export function App() {
             besinler={veri.veri.besinler}
             yemekler={veri.yemekler}
             besinHaritasi={veri.harita}
+            olcuVerisi={veri.olculer}
             onDiyeteEkle={veritabanindanDiyeteEkle}
             onDiyeteYemekEkle={veritabanindanDiyeteYemekEkle}
           />
@@ -529,6 +543,7 @@ export function App() {
           besinHaritasi={veri.harita}
           yemekHaritasi={veri.yemekHaritasi}
           tumBesinler={veri.veri.besinler}
+          olcuVerisi={veri.olculer}
           sevmez={etkinKurallar.sevmez ?? []}
           acikSatirAnahtari={acikSatirAnahtari}
           odaklanSatirAnahtari={odaklanSatirAnahtari}

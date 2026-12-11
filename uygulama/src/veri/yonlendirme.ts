@@ -12,7 +12,8 @@ export type Rota =
       readonly yemekId: string;
       readonly miktarParam?: string;
     }
-  | { readonly bolum: 'diyet' };
+  | { readonly bolum: 'diyet' }
+  | { readonly bolum: 'kaynaklar'; readonly secili?: string };
 
 /**
  * Hash tabanlı basit yönlendirici (kütüphane yok).
@@ -23,6 +24,8 @@ export type Rota =
  *   #/veritabani/yemek/<id>
  *   #/veritabani/yemek/<id>?m=1.5p
  *   #/diyet
+ *   #/kaynaklar
+ *   #/kaynaklar/<belge kodu>   (o kaynağı seçili gösterir)
  */
 export function rotaCoz(hash: string): Rota {
   const temiz = hash.replace(/^#/, '').trim();
@@ -31,6 +34,18 @@ export function rotaCoz(hash: string): Rota {
 
   if (yol === '/diyet') {
     return { bolum: 'diyet' };
+  }
+
+  const kaynakEslesme = yol.match(/^\/kaynaklar(?:\/(.+))?$/);
+  if (kaynakEslesme) {
+    if (!kaynakEslesme[1]) return { bolum: 'kaynaklar' };
+    let secili = kaynakEslesme[1];
+    try {
+      secili = decodeURIComponent(secili);
+    } catch {
+      // bozuk encode varsa ham bırak
+    }
+    return { bolum: 'kaynaklar', secili };
   }
 
   const yemekEslesme = yol.match(/^\/veritabani\/yemek\/(.+)$/);

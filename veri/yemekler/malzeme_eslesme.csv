@@ -104,7 +104,7 @@ TARÇIN,9,USDA_SR:171320,"Baharat, tarçın, öğütülmüş",USDA_SR,kuru,,baha
 SUSAM,9,BLS_4_0:H420100,Susam,BLS_4_0,cig,,kuruyemis,,,evet
 ÇAM FISTIĞI,9,BLS_4_0:H320100,Çam fıstığı,BLS_4_0,cig,,kuruyemis,,,evet
 TAVUK BONFİLE DERİSİZ,9,BLS_4_0:V4A6100,"Tavuk göğsü, derisiz, çiğ",BLS_4_0,cig,,tavuk,,,evet
-ZEYTİN,9,BLS_4_0:H510802,"Yeşil zeytin, salamura, süzülmüş",BLS_4_0,cig,,yag,,,evet
+ZEYTİN,9,BLS_4_0:H510802,"Yeşil zeytin, salamura, süzülmüş",BLS_4_0,cig,,diger,,Claude 10.12b: sınıf yag→diger (zeytin yağ değildir),evet
 Su (200 cc),9,BLS_4_0:N110000,İçme suyu,BLS_4_0,cig,,sivi,,,evet
 Ekmek (50 gr),9,BLS_4_0:B311000,Buğday ekmeği/beyaz ekmek,BLS_4_0,kuru,,tahil,,,evet
 MANTAR,8,BLS_4_0:K701100,"Kültür mantarı, çiğ",BLS_4_0,cig,,sebze,,,evet
@@ -146,10 +146,10 @@ AYVA,5,BLS_4_0:F140100,"Ayva, çiğ",BLS_4_0,cig,,meyve,,,evet
 ÇİLEK,5,BLS_4_0:F301100,"Çilek, çiğ",BLS_4_0,cig,,meyve,,,evet
 LOR PEYNİRİ,5,USDA_SR:173417,"Az yağlı lor peyniri, %1 süt yağı",USDA_SR,cig,,sut_urunu,,,evet
 TURP,5,BLS_4_0:G680100,"Turp, çiğ",BLS_4_0,cig,,sebze,,,evet
-ZEYTİN (SİYAH),5,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,cig,,yag,,,evet
+ZEYTİN (SİYAH),5,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,cig,,diger,,Claude 10.12b: sınıf yag→diger (zeytin yağ değildir),evet
 BİBER ÇARLİSTON,5,BLS_4_0:G541100,"Dolmalık biber, yeşil, çiğ",BLS_4_0,cig,,sebze,,,evet
 KEREVİZ,5,BLS_4_0:G660100,"Kereviz kökü, çiğ",BLS_4_0,cig,,sebze,,,evet
-YUMURTA SARISI,5,BLS_4_0:E112100,"Tavuk yumurtası sarısı, çiğ",BLS_4_0,cig,,yumurta,,,
+YUMURTA SARISI,5,BLS_4_0:E112100,"Tavuk yumurtası sarısı, çiğ",BLS_4_0,cig,,yumurta,,Claude 10.12b: onay (adet→g tablosunda sarı yok; adetli satırlar eşlenmemiş kalır),evet
 KIRMIZI PUL BİBER,5,USDA_SR:171329,"Baharat, kırmızı toz biber",USDA_SR,kuru,,baharat,,Claude 10.12 onay,evet
 LİMON SUYU,5,BLS_4_0:F601600,Limon suyu,BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
 KIZARTMAK İÇİN SIVI YAĞ,5,BLS_4_0:Q320000,Ayçiçek yağı,BLS_4_0,cig,,yag_kizartma,,Claude 10.12 onay,evet
@@ -160,7 +160,7 @@ Zeytin Yağı,4,BLS_4_0:Q120000,Zeytinyağı,BLS_4_0,cig,,yag,,Claude 10.12 onay
 FINDIK İÇİ,4,BLS_4_0:H130100,Fındık,BLS_4_0,kuru,,kuruyemis,,Claude 10.12 onay,evet
 KURU KAYISI,4,BLS_4_0:F201400,"Kayısı, kurutulmuş",BLS_4_0,kuru,,meyve,,Claude 10.12 onay,evet
 AŞURELİK BUĞDAY,4,BLS_4_0:C111000,"Buğday, tam tane, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12:,evet
-DEFNE YAPRAĞI,4,USDA_SR:170917,"Baharatlar, defne yaprağı",USDA_SR,kuru,,baharat,,,
+DEFNE YAPRAĞI,4,USDA_SR:170917,"Baharatlar, defne yaprağı",USDA_SR,kuru,,baharat,,Claude 10.12b: onay,evet
 TAVUK BUT,4,USDA_FOUNDATION:2646171,"Tavuk, but, kemiksiz, derisiz, çiğ",USDA_FOUNDATION,cig,,tavuk,,Claude 10.12 onay,evet
 TEL ŞEHRİYE,4,BLS_4_0:E401000,"Yumurtasız makarna, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12:,evet
 BUĞDAY,4,BLS_4_0:C111000,"Buğday, tam tane, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12 onay,evet
@@ -189,9 +189,9 @@ BAMYA,3,BLS_4_0:G530100,"Bamya, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,eve
 YEŞİL SOĞAN,3,BLS_4_0:G482100,"Taze soğan, çiğ",BLS_4_0,cig,,sebze,,,
 Ceviz,3,BLS_4_0:H120100,Ceviz,BLS_4_0,kuru,,kuruyemis,,Claude 10.12 onay,evet
 AYÇİÇEKYAĞI,3,BLS_4_0:Q320000,Ayçiçek yağı,BLS_4_0,cig,,yag,,Claude 10.12:,evet
-ÜZÜM (KURU),3,BLS_4_0:F310100,"Üzüm, çiğ",BLS_4_0,kuru,,meyve,,,
+ÜZÜM (KURU),3,BLS_4_0:F840100,"Kuru üzüm/sultaniye (üzüm, kurutulmuş)",BLS_4_0,kuru,,meyve,,Claude 10.12b: düzeltildi: öneri taze üzümdü (61 kcal); doğrusu kuru üzüm,evet
 DOLMA BİBER,3,BLS_4_0:G541100,"Dolmalık biber, yeşil, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
-LAHANA,3,USDA_SR:169975,"Lahana, çiğ",USDA_SR,cig,,sebze,,,
+LAHANA,3,USDA_SR:169975,"Lahana, çiğ",USDA_SR,cig,,sebze,,Claude 10.12b: onay,evet
 TAHİN,3,USDA_SR:169406,"Susam ezmesi, tahin, kavrulmamış çekirdekten",USDA_SR,kuru,,kuruyemis,,Claude 10.12:,evet
 SOSİS,3,USDA_SR:174269,Etsiz sosis,USDA_SR,kuru,,baklagil,,,
 TAVUK PİRZOLA,3,BLS_4_0:V4A5100,"Tavuk but, derili, çiğ",BLS_4_0,cig,,tavuk,,,
@@ -202,7 +202,7 @@ MANTAR TAZE,3,BLS_4_0:K701100,"Kültür mantarı, çiğ",BLS_4_0,cig,,sebze,,Cla
 BULGUR PİLAVLIK,3,BLS_4_0:C119100,"Bulgur (durum buğdayı), çiğ",BLS_4_0,kuru,,un,,Claude 10.12 onay,evet
 KARNABAHAR,3,BLS_4_0:G311100,"Karnabahar, çiğ",BLS_4_0,cig,,sebze,,,
 MEVSİM BALIK,3,BLS_4_0:T422100,"Alabalık, çiğ",BLS_4_0,cig,,balik,,,
-YENİBAHAR,3,USDA_SR:171315,"Baharatlar, yenibahar, öğütülmüş",USDA_SR,kuru,,baharat,,,
+YENİBAHAR,3,USDA_SR:171315,"Baharatlar, yenibahar, öğütülmüş",USDA_SR,kuru,,baharat,,Claude 10.12b: onay,evet
 MİLFÖY,3,BLS_4_0:D072000,"Milföy hamuru, yumurtasız, çiğ",BLS_4_0,cig,,tahil,hazır/yarı mamul ürün,C8a öneri (Claude onayı bekliyor) | Claude 10.12 onay,evet
 NİŞASTA MISIR,3,BLS_4_0:C446000,Mısır nişastası,BLS_4_0,kuru,,un,,Claude 10.12 onay,evet
 ALBA YAĞ,3,BLS_4_0:Q320000,Ayçiçek yağı,BLS_4_0,cig,,yag,,Claude 10.12 onay,evet
@@ -218,19 +218,19 @@ BİTTER ÇİKOLATA,2,BLS_4_0:S570000,Bitter çikolata,BLS_4_0,kuru,,seker,,Claud
 KADAYIF,2,USDA_SR:172791,Yufka (phyllo hamuru),USDA_SR,cig,,tahil,hazır/yarı mamul ürün,"C8a öneri: yaklasik=true, kadayıf ≈ yufka hamuru (Claude onayı bekliyor) | Claude 10.12 onay",evet
 KARPUZ,2,BLS_4_0:F535100,"Karpuz, çiğ",BLS_4_0,cig,,meyve,,,
 Kabak-Biber,2,BLS_4_0:G582100,"Kabak, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
-İNCİR (KURU),2,BLS_4_0:F505100,"İncir, çiğ",BLS_4_0,kuru,,meyve,,,
-KİVİ,2,BLS_4_0:F514100,"Kivi, çiğ",BLS_4_0,cig,,meyve,,,
+İNCİR (KURU),2,BLS_4_0:F505400,"İncir, kurutulmuş",BLS_4_0,kuru,,meyve,,Claude 10.12b: düzeltildi: öneri taze incirdi,evet
+KİVİ,2,BLS_4_0:F514100,"Kivi, çiğ",BLS_4_0,cig,,meyve,,Claude 10.12b: onay,evet
 LİMON TUZU,2,BLS_4_0:F601600,Limon suyu,BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
 TAVUK DÖNER (PİŞMİŞ-DİLİMLİ),2,BLS_4_0:V413142,"Tavuk eti, derisiz, yağsız, kısık ateşte pişmiş",BLS_4_0,hazir_urun,,tavuk,hazır/yarı mamul ürün,,
 UN(TİP I),2,BLS_4_0:C214200,"Buğday unu, tip 550",BLS_4_0,kuru,,un,,Claude 10.12 onay,evet
-MISIR (DONDURULMUŞ),2,BLS_4_0:G570200,"Mısır, dondurulmuş",BLS_4_0,cig,,sebze,,,
+MISIR (DONDURULMUŞ),2,BLS_4_0:G570200,"Mısır, dondurulmuş",BLS_4_0,cig,,sebze,,Claude 10.12b: onay,evet
 BAMYA (DONDURULMUŞ-TOMBUL),2,BLS_4_0:G530100,"Bamya, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 MERCİMEK (KIRMIZI),2,BLS_4_0:H730000,"Kırmızı mercimek, kuru",BLS_4_0,kuru,,baklagil,,Claude 10.12:,evet
 REVANİ,2,,,,cig,,diger,,veritabanında uygun aday yok | Claude 10.12 onay,evet
 SAKIZLI MUHALLEBİ,2,,,,hazir_urun,,diger,hazır tatlı tozu,hazır tatlı tozu | Claude 10.12 onay,evet
 KEŞKÜL,2,,,,cig,,diger,,veritabanında uygun aday yok | Claude 10.12 onay,evet
 KARNABAHAR (DONDURULMUŞ),2,BLS_4_0:G311200,"Karnabahar, dondurulmuş",BLS_4_0,cig,,sebze,,,
-YOĞURT(SÜZME),2,USDA_SR:171284,"Yoğurt, sade, tam yağlı sütlü",USDA_SR,cig,,sut_urunu,,,
+YOĞURT(SÜZME),2,BLS_4_0:M121500,"Yoğurt (koyu kıvamlı), en az %10 yağlı",BLS_4_0,cig,,sut_urunu,,Claude 10.12b: düzeltildi: öneri sade yoğurttu; süzme ≈ koyu kıvamlı %10 yağlı,evet
 TEL KADAYIF,2,USDA_SR:172791,Yufka (phyllo hamuru),USDA_SR,cig,,tahil,hazır/yarı mamul ürün,"C8a öneri: yaklasik=true, kadayıf ≈ yufka hamuru (Claude onayı bekliyor) | Claude 10.12 onay",evet
 PEYNİR KAŞAR TAZE,2,BLS_4_0:M524500,Halloumi ızgara peyniri,BLS_4_0,cig,,sut_urunu,,,
 BROKOLİ,2,BLS_4_0:G312100,"Brokoli, çiğ",BLS_4_0,cig,,sebze,,,
@@ -252,10 +252,10 @@ ENGİNAR,2,BLS_4_0:G410100,"Enginar, çiğ",BLS_4_0,cig,,sebze,,,
 DANA BUT,2,BLS_4_0:U482100,"Dana but, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12 onay,evet
 PİLAVLIK PİRİNÇ,2,BLS_4_0:C352000,"Pirinç, beyaz, cilalı, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12 onay,evet
 KUSKUS,2,BLS_4_0:C119200,"Kuskus (durum buğdayı), çiğ",BLS_4_0,kuru,,tahil,,,
-DANA KIYMA,2,USDA_SR:174036,"Dana kıyma, %20 yağlı, çiğ",USDA_SR,cig,,kirmizi_et,,,
-SOĞAN YEŞİL,2,BLS_4_0:G482100,"Taze soğan, çiğ",BLS_4_0,cig,,sebze,,,
+DANA KIYMA,2,USDA_SR:174036,"Dana kıyma, %20 yağlı, çiğ",USDA_SR,cig,,kirmizi_et,,Claude 10.12b: onay; KIYMA ile aynı kayıt,evet
+SOĞAN YEŞİL,2,BLS_4_0:G482100,"Taze soğan, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12b: onay (demet birimi tartım bekliyor),evet
 LAHANA KIRMIZI,2,BLS_4_0:G341100,"Kırmızı lahana, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
-ZEYTİN SİYAH,2,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,cig,,yag,,,
+ZEYTİN SİYAH,2,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,cig,,diger,,Claude 10.12b: onay; sınıf diger (yağ değil),evet
 PRALİN,2,BLS_4_0:S610000,Pralin,BLS_4_0,kuru,,seker,,,
 UN PASTALIK,2,BLS_4_0:C214200,"Buğday unu, tip 550",BLS_4_0,kuru,,un,,Claude 10.12 onay,evet
 KURU ÜZÜM,2,BLS_4_0:F840100,"Kuru üzüm/sultaniye (üzüm, kurutulmuş)",BLS_4_0,kuru,,meyve,,Claude 10.12 onay,evet
@@ -268,21 +268,21 @@ Lavaş,2,BLS_4_0:B782100,Buğday yassı ekmeği,BLS_4_0,kuru,,tahil,,Claude 10.1
 Marul (kıvırcık),2,BLS_4_0:G103100,"Göbek marul, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 Şehriye (tel),2,BLS_4_0:E401000,"Yumurtasız makarna, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12 onay,evet
 Kuru nohut,2,BLS_4_0:G770400,"Nohut, kuru",BLS_4_0,kuru,,baklagil,,Claude 10.12 onay,evet
-Slglr Eti,2,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,,
-Sigrr Eti,2,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,,
+Slglr Eti,2,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12b: OCR: Sığır eti; onay,evet
+Sigrr Eti,2,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12b: OCR: Sığır eti; onay,evet
 Vag,2,BLS_4_0:Q320000,Ayçiçek yağı,BLS_4_0,cig,,yag,,"Claude 10.12: OCR ""Yağ""",evet
 Salcasi,2,BLS_4_0:R160000,Domates salçası,BLS_4_0,hazir_urun,,salca,,Claude 10.12 onay,evet
 PİLİÇ KUŞBAŞI (ÇİĞ) FLETO,2,USDA_SR:171052,"Tavuk, piliç, sadece et, çiğ",USDA_SR,cig,,tavuk,,,
 TAVUK(FLETO YADA KEMİKSİZ BUT),2,USDA_FOUNDATION:2646171,"Tavuk, but, kemiksiz, derisiz, çiğ",USDA_FOUNDATION,cig,,tavuk,,Claude 10.12 onay,evet
 PİLİÇ ETİ (ÇİĞ) FLETO,2,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,,
-PİLİÇ BİFTEK,2,,,,cig,,tavuk,,Dana biftek | Claude 10.12 onay,evet
+PİLİÇ BİFTEK,2,BLS_4_0:V413000,"Tavuk eti, derisiz, çiğ",BLS_4_0,cig,,tavuk,,"Claude 10.12b: düzeltildi: not ""Dana biftek"" yazıyordu ve kimlik boştu; genel tavuk eti (but/göğüs belirsiz)",evet
 K. TOZ BİBER,2,USDA_SR:171329,"Baharat, kırmızı toz biber",USDA_SR,kuru,,baharat,,Claude 10.12 onay,evet
 DANA ETİ-KIYMA(ÇİĞ),2,USDA_SR:174030,"Dana kıyma, %10 yağlı, çiğ",USDA_SR,cig,,kirmizi_et,,,
 KARABİBER TUZ,2,,,,kuru,,diger,,Claude 10.12: iki malzeme birleşik satır — C1 gibi ayrıştır,evet
 SU+SÜT,2,BLS_4_0:M113200,"Süt, az yağlı, %1,5 yağlı, UHT",BLS_4_0,cig,,sivi,,,
 AŞ. BUĞDAY,2,BLS_4_0:C117000,Buğday yarması,BLS_4_0,kuru,,tahil,,,
 KURU SOĞ.,2,BLS_4_0:G480100,"Soğan, çiğ",BLS_4_0,kuru,,sebze,,Claude 10.12 onay,evet
-KARNABAHAR(DONUK),2,BLS_4_0:G311100,"Karnabahar, çiğ",BLS_4_0,cig,,sebze,,,
+KARNABAHAR(DONUK),2,BLS_4_0:G311200,"Karnabahar, dondurulmuş",BLS_4_0,cig,,sebze,,Claude 10.12b: düzeltildi: dondurulmuş karnabahar,evet
 DOMATES(YAZ),2,BLS_4_0:G561100,"Domates, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 MAYA,2,BLS_4_0:R459000,"Maya, taze, preslenmiş",BLS_4_0,kuru,,baharat,,Claude 10.12 onay,evet
 ŞERBETİ İÇİN; SU,2,BLS_4_0:N110000,İçme suyu,BLS_4_0,cig,,sivi,,Claude 10.12 onay,evet
@@ -297,10 +297,10 @@ SİYAH ZETİN,1,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,c
 BİNALİN,1,,,,cig,,diger,,veritabanında uygun aday yok | Claude 10.12 onay,evet
 ÇİKOLATA(BİTTER),1,BLS_4_0:S570000,Bitter çikolata,BLS_4_0,kuru,,seker,,Claude 10.12 onay,evet
 KEMALPAŞA TATLISI,1,,,,hazir_urun,,diger,hazır/yarı mamul ürün,Claude 10.12: hazır ürün,evet
-TOZ KAKAO,1,BLS_4_0:S711000,"Kakao tozu, az yağlı",BLS_4_0,kuru,,seker,,,
+TOZ KAKAO,1,BLS_4_0:S711000,"Kakao tozu, az yağlı",BLS_4_0,kuru,,seker,,Claude 10.12b: onay,evet
 YAŞ MAYA,1,BLS_4_0:R459000,"Maya, taze, preslenmiş",BLS_4_0,kuru,,baharat,,Claude 10.12 onay,evet
 DAMLA SAKIZI,1,,,,cig,,diger,,veritabanında uygun aday yok | Claude 10.12 onay,evet
-FISTIK,1,BLS_4_0:H880200,Fıstık ezmesi,BLS_4_0,kuru,,kuruyemis,,,
+FISTIK,1,BLS_4_0:H250100,Antep fıstığı,BLS_4_0,kuru,,kuruyemis,,Claude 10.12b: düzeltildi: öneri fıstık ezmesiydi; tatlıda Antep fıstığı,evet
 ÜZÜM,1,BLS_4_0:F310100,"Üzüm, çiğ",BLS_4_0,cig,,meyve,,,
 KAVUN,1,BLS_4_0:F532100,"Kavun/Cantaloupe, çiğ",BLS_4_0,cig,,meyve,,,
 Y.DÜNYA,1,BLS_4_0:F529100,"Yeni dünya, çiğ",BLS_4_0,cig,,meyve,,,
@@ -311,8 +311,8 @@ Baharatlar,1,USDA_SR:171319,"Baharatlar, acı biber tozu",USDA_SR,kuru,,baharat,
 Yaz Kabağı,1,BLS_4_0:G582100,"Kabak, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12:,evet
 Taze Biber,1,BLS_4_0:G541100,"Dolmalık biber, yeşil, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 Tereyağı,1,BLS_4_0:Q611000,"Tereyağı, hafif ekşitilmiş",BLS_4_0,cig,,yag,,Claude 10.12 onay,evet
-Kemiksiz dana eti(kıyma),1,USDA_SR:174030,"Dana kıyma, %10 yağlı, çiğ",USDA_SR,cig,,kirmizi_et,,,
-Çökelek,1,BLS_4_0:M730100,"Ekşi süt peyniri, <%10 yağ KM'de",BLS_4_0,cig,,sut_urunu,,,
+Kemiksiz dana eti(kıyma),1,USDA_SR:174036,"Dana kıyma, %20 yağlı, çiğ",USDA_SR,cig,,kirmizi_et,,Claude 10.12b: KIYMA ile aynı kayıt (öneri %10 yağlıydı),evet
+Çökelek,1,BLS_4_0:M730100,"Ekşi süt peyniri, <%10 yağ KM'de",BLS_4_0,cig,,sut_urunu,,"Claude 10.12b: onay (ekşi süt peyniri, az yağlı)",evet
 Zeytin Yağ,1,BLS_4_0:Q120000,Zeytinyağı,BLS_4_0,cig,,yag,,Claude 10.12 onay,evet
 Erik-Vişne-Ayva-Elma,1,BLS_4_0:F110100,"Elma, çiğ",BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
 Şekerpare,1,,,,kuru,,seker,,veritabanında uygun aday yok | Claude 10.12 onay,evet
@@ -321,7 +321,7 @@ Ayran,1,BLS_4_0:M2S8300,"Ayran, yoğurt içeceği, tuzlu",BLS_4_0,cig,,sut_urunu
 ALABALIK,1,BLS_4_0:T422100,"Alabalık, çiğ",BLS_4_0,cig,,balik,,,
 MISIR UNU,1,BLS_4_0:C443000,Mısır unu,BLS_4_0,kuru,,un,,,
 KARACİĞER (DANA),1,BLS_4_0:V532100,"Dana karaciğeri, çiğ",BLS_4_0,cig,,kirmizi_et,,,
-FISTIK İÇİ,1,BLS_4_0:H170100,Kaju fıstığı,BLS_4_0,kuru,,kuruyemis,,,
+FISTIK İÇİ,1,BLS_4_0:H250100,Antep fıstığı,BLS_4_0,kuru,,kuruyemis,,Claude 10.12b: düzeltildi: öneri kajuydu; Antep fıstığı,evet
 GÜL SUYU,1,BLS_4_0:N110000,İçme suyu,BLS_4_0,cig,,sivi,,Claude 10.12 onay,evet
 KURU BAMYA,1,BLS_4_0:G530100,"Bamya, çiğ",BLS_4_0,kuru,,sebze,,Claude 10.12 onay,evet
 TOZ ŞEER,1,BLS_4_0:S111000,Beyaz şeker (rafine şeker),BLS_4_0,cig,,seker,,Claude 10.12:,evet
@@ -342,9 +342,9 @@ DONDURULMUŞ HİNDİ DÖNERİ,1,BLS_4_0:V481200,"Hindi eti, derisiz, dondurulmu�
 İŞKEMBE ÇORBASI,1,BLS_4_0:V551100,"Dana işkembe, çiğ",BLS_4_0,cig,,kirmizi_et,,,
 KABAK (HELVACI),1,BLS_4_0:G581100,"Balkabağı (C. pepo), çiğ",BLS_4_0,cig,,sebze,,Claude 10.12:,evet
 KAKAOLU PUDİNG,1,,,,hazir_urun,,seker,paket puding tozu,paket puding tozu | Claude 10.12 onay,evet
-KARNIBAHAR (DONDURULMUŞ),1,BLS_4_0:G620200,"Havuç, dondurulmuş",BLS_4_0,cig,,sebze,,,
+KARNIBAHAR (DONDURULMUŞ),1,BLS_4_0:G311200,"Karnabahar, dondurulmuş",BLS_4_0,cig,,sebze,,Claude 10.12b: düzeltildi: öneri dondurulmuş havuçtu,evet
 DOMATEKS,1,BLS_4_0:G561100,"Domates, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12:,evet
-TURŞU (KARIŞIK),1,BLS_4_0:G890702,"Salatalık turşusu, laktik asit fermente, süzülmüş",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
+TURŞU (KARIŞIK),1,BLS_4_0:G880602,"Karışık turşu, süzülmüş",BLS_4_0,cig,,sebze,,Claude 10.12b: düzeltildi: KARIŞIK TURŞU ile aynı kayıt (salatalık turşusuna gidiyordu),evet
 KAZANDİBİ TOZU,1,,,,hazir_urun,,diger,hazır tatlı tozu,hazır tatlı tozu | Claude 10.12 onay,evet
 KEMAL PAŞA TATLISI,1,,,,cig,,diger,,Claude 10.12: hazır ürün,evet
 TURŞU (SALATALIK),1,BLS_4_0:G890702,"Salatalık turşusu, laktik asit fermente, süzülmüş",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
@@ -362,7 +362,7 @@ PEYNİRLİ SU BÖREĞİ (DONDURULMUŞ),1,,,,cig,,diger,,Claude 10.12: hazır ür
 ET DÖNER (PİŞMİŞ-DİLİMLİ),1,BLS_4_0:U255142,"Dana döş eti, yağsız, kısık ateşte pişmiş",BLS_4_0,hazir_urun,,kirmizi_et,hazır/yarı mamul ürün,,
 DANA ETİ (KEMİKLİ),1,BLS_4_0:U101400,"Dana eti, (but) kurutulmuş",BLS_4_0,cig,,kirmizi_et,,,
 TURŞU (BİBERİYE),1,BLS_4_0:G890702,"Salatalık turşusu, laktik asit fermente, süzülmüş",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
-DANA ETİ(KEMİKSİZ),1,BLS_4_0:U101400,"Dana eti, (but) kurutulmuş",BLS_4_0,cig,,kirmizi_et,,,
+DANA ETİ(KEMİKSİZ),1,BLS_4_0:U482100,"Dana but, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12b: düzeltildi: öneri kurutulmuş dana etiydi; DANA ETİ (KEMİKSİZ) ile aynı,evet
 SUPANGLE TOZU,1,,,,hazir_urun,,diger,hazır tatlı tozu,hazır tatlı tozu | Claude 10.12 onay,evet
 ŞAMBABA TATLISI,1,,,,cig,,diger,,Claude 10.12: hazır ürün,evet
 UN(TİP II),1,BLS_4_0:C214200,"Buğday unu, tip 550",BLS_4_0,kuru,,un,,Claude 10.12 onay,evet
@@ -379,10 +379,10 @@ BULGUR (İNCE),1,BLS_4_0:C119100,"Bulgur (durum buğdayı), çiğ",BLS_4_0,kuru,
 TUTMAÇ ÇORBA,1,BLS_4_0:R821000,"Sebze bulyon/et suyu/çorba (bulyon küpü, toz)",BLS_4_0,kuru,,baharat,,,
 VANİLYALI PUDİNG,1,BLS_4_0:R481100,"Puding tozu, vanilyalı, şekersiz",BLS_4_0,kuru,,baharat,,,
 VİŞNE (TAZE),1,BLS_4_0:F212100,"Vişne, çiğ",BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
-VİŞNE (DONDURULMUŞ),1,USDA_SR:171718,"Vişne, kırmızı, dondurulmuş, şekersiz",USDA_SR,cig,,meyve,,,
+VİŞNE (DONDURULMUŞ),1,USDA_SR:171718,"Vişne, kırmızı, dondurulmuş, şekersiz",USDA_SR,cig,,meyve,,Claude 10.12b: onay,evet
 YÜKSÜK ÇORBA,1,BLS_4_0:R821000,"Sebze bulyon/et suyu/çorba (bulyon küpü, toz)",BLS_4_0,kuru,,baharat,,,
 DANA TRANÇ,1,BLS_4_0:U482100,"Dana but, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12 onay,evet
-ET SUYU DANA,1,BLS_4_0:U401000,"Dana kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,,
+ET SUYU DANA,1,BLS_4_0:R811000,"Et suyu bulyon, et suyu, çorba, küp bulyon, toz",BLS_4_0,cig,,baharat,,"Claude 10.12b: düzeltildi: öneri dana kas etiydi; 0,5 g toz bulyon",evet
 İNCE BULGUR,1,BLS_4_0:C119100,"Bulgur (durum buğdayı), çiğ",BLS_4_0,kuru,,un,,Claude 10.12 onay,evet
 ET SUYU TAVUK,1,BLS_4_0:N110000,İçme suyu,BLS_4_0,cig,,sivi,,Claude 10.12: tavuk suyu ≈ su (yaklaşık),evet
 TARHANA HAZIR,1,,,,cig,,diger,,hazır ürün | Claude 10.12 onay,evet
@@ -390,10 +390,10 @@ ERİŞTE VEYA PİRİNÇ,1,BLS_4_0:C352000,"Pirinç, beyaz, cilalı, çiğ",BLS_4
 SALÇA DOMATES,1,BLS_4_0:R160000,Domates salçası,BLS_4_0,hazir_urun,,salca,,Claude 10.12 onay,evet
 TAVUK ETİ BONFİLE,1,BLS_4_0:V4A6100,"Tavuk göğsü, derisiz, çiğ",BLS_4_0,cig,,tavuk,,Claude 10.12 onay,evet
 ET SUYU (DANA VEYA TAVUK,1,BLS_4_0:U401000,"Dana kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,,
-TAZE FASAULYE,1,BLS_4_0:G482100,"Taze soğan, çiğ",BLS_4_0,cig,,sebze,,,
+TAZE FASAULYE,1,BLS_4_0:G710100,"Yeşil fasulye, çiğ",BLS_4_0,cig,,sebze,,"Claude 10.12b: düzeltildi: öneri taze soğandı; yazım hatası, yeşil fasulye",evet
 PATATES (ELMA DİLİM VEYA BOTANNET),1,BLS_4_0:K110100,"Patates, soyulmuş, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 YUMURTA (HAŞLANMIŞ),1,BLS_4_0:E111132,"Tavuk yumurtası, haşlanmış",BLS_4_0,cig,,yumurta,,,
-KETÇAP,1,BLS_4_0:R141100,Domates ketçabı,BLS_4_0,kuru,,baharat,,,
+KETÇAP,1,BLS_4_0:R141100,Domates ketçabı,BLS_4_0,kuru,,baharat,,Claude 10.12b: onay,evet
 PİRİNÇ YEMEKLİK,1,BLS_4_0:C352000,"Pirinç, beyaz, cilalı, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12 onay,evet
 BROKOLİ DONDURULMUŞ,1,BLS_4_0:G312200,"Brokoli, dondurulmuş",BLS_4_0,cig,,sebze,,,
 TAVUK ETİ (KALÇA),1,BLS_4_0:V413000,"Tavuk eti, derisiz, çiğ",BLS_4_0,cig,,tavuk,,Claude 10.12 onay,evet
@@ -435,7 +435,7 @@ YOĞURT SÜZME,1,USDA_SR:171304,"Yoğurt, süzme, sade, tam yağlı sütlü",USD
 FASULYE KURU,1,BLS_4_0:H739400,Kuru fasulye,BLS_4_0,kuru,,baklagil,,Claude 10.12 onay,evet
 BUĞDAY AŞURELİK,1,BLS_4_0:C111000,"Buğday, tam tane, çiğ",BLS_4_0,kuru,,tahil,,Claude 10.12:,evet
 KAYISI KURU,1,BLS_4_0:F201400,"Kayısı, kurutulmuş",BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
-İNCİR KURU,1,BLS_4_0:F505400,"İncir, kurutulmuş",BLS_4_0,cig,,meyve,,,
+İNCİR KURU,1,BLS_4_0:F505400,"İncir, kurutulmuş",BLS_4_0,cig,,meyve,,Claude 10.12b: onay,evet
 ÜZÜM KURU,1,BLS_4_0:F840100,"Kuru üzüm/sultaniye (üzüm, kurutulmuş)",BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
 BADEM BEYAZ,1,BLS_4_0:H210100,"Badem, tatlı",BLS_4_0,kuru,,kuruyemis,,Claude 10.12 onay,evet
 BİSKİN YAĞ BAKLAVALIK,1,BLS_4_0:Q683000,Sade yağ,BLS_4_0,hazir_urun,,yag,hazır/yarı mamul ürün,Claude 10.12 onay,evet
@@ -445,7 +445,7 @@ KEŞKÜL HAZIR,1,,,,cig,,diger,,hazır ürün veritabanında yok | Claude 10.12 
 KUVERTÜR BİTTER,1,BLS_4_0:S570000,Bitter çikolata,BLS_4_0,kuru,,seker,,Claude 10.12 onay,evet
 PUDİNG HAZIR,1,BLS_4_0:R481132,"Toz, %3,5 yağlı süt ve şekerden hazırlanmış vanilyalı puding",BLS_4_0,kuru,,baharat,,,
 KUVERTİR BİTTER,1,BLS_4_0:S570000,Bitter çikolata,BLS_4_0,kuru,,seker,,Claude 10.12 onay,evet
-ŞEKER PUDRA,1,BLS_4_0:S111100,Pudra şekeri,BLS_4_0,kuru,,seker,,,
+ŞEKER PUDRA,1,BLS_4_0:S111100,Pudra şekeri,BLS_4_0,kuru,,seker,,Claude 10.12b: onay,evet
 TAHİN HELVASI(HAZIR),1,USDA_SR:167996,"Şekerleme, helva, sade",USDA_SR,kuru,,seker,,Claude 10.12 onay,evet
 TOZ ANTEP FISTIĞI,1,BLS_4_0:H250100,Antep fıstığı,BLS_4_0,kuru,,kuruyemis,,,
 HAMUR KABARTMA TOZU,1,BLS_4_0:R421100,Kabartma tozu,BLS_4_0,kuru,,baharat,,Claude 10.12 onay,evet
@@ -478,8 +478,8 @@ Buğday unu,1,BLS_4_0:C214200,"Buğday unu, tip 550",BLS_4_0,kuru,,un,,Claude 10
 Mısır,1,USDA_SR:169998,"Mısır, tatlı, sarı, çiğ",USDA_SR,cig,,sebze,,,
 Taze fasulye turşusu,1,BLS_4_0:G710100,"Yeşil fasulye, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 Pathcan,1,BLS_4_0:G510100,"Patlıcan, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12:,evet
-Sigtr Eti,1,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,,
-Kemiksiz sigir eti (kiyma),1,BLS_4_0:U010100,"Sığır kıyma, çiğ",BLS_4_0,cig,,kirmizi_et,,,
+Sigtr Eti,1,BLS_4_0:U201000,"Sığır kas eti, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12b: OCR: Sığır eti; onay,evet
+Kemiksiz sigir eti (kiyma),1,USDA_SR:174036,"Dana kıyma, %20 yağlı, çiğ",USDA_SR,cig,,kirmizi_et,,Claude 10.12b: KIYMA ile aynı kayıt (tutarlılık),evet
 Kiyrna,1,BLS_4_0:U482100,"Dana but, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12:,evet
 Ye~il Biber,1,BLS_4_0:G553100,"Acı biber, yeşil, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 Peyniri,1,BLS_4_0:M012200,"Feta peyniri, en az %45 yağ KM'de",BLS_4_0,cig,,sut_urunu,,,
@@ -525,7 +525,7 @@ HİNDİ VEYA DANA CİĞERİ (ÇİĞ),1,BLS_4_0:V531100,"Dana ciğeri, çiğ",BLS
 YAPRAK(SALAMURA),1,USDA_SR:169393,"Asma yaprağı, konserve",USDA_SR,cig,,sebze,,Claude 10.12: salamura asma yaprağı ≈ konserve,evet
 YAPRAK(SALAM URA),1,USDA_SR:169393,"Asma yaprağı, konserve",USDA_SR,cig,,sebze,,Claude 10.12: salamura asma yaprağı ≈ konserve,evet
 DANA ETİ (KEMİKSİZ-ÇİĞ,1,USDA_SR:169565,"Dana eti, gerdan rosto, kemiksiz, yağsız, 0"" yağ, çiğ",USDA_SR,cig,,kirmizi_et,,,
-DANA ETİ (KEMİKSİ-ÇİĞ),1,BLS_4_0:U101400,"Dana eti, (but) kurutulmuş",BLS_4_0,cig,,kirmizi_et,,,
+DANA ETİ (KEMİKSİ-ÇİĞ),1,BLS_4_0:U482100,"Dana but, çiğ",BLS_4_0,cig,,kirmizi_et,,Claude 10.12b: düzeltildi: öneri kurutulmuş dana etiydi; DANA ETİ (KEMİKSİZ) ile aynı,evet
 SEMİZOTU (DONDURULMUŞ),1,BLS_4_0:G460100,"Semizotu, çiğ",BLS_4_0,cig,,sebze,,,
 BAMYA (DONDURULMUŞ),1,BLS_4_0:G530100,"Bamya, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 KEREVİZ ( DONDURULMUŞ ),1,BLS_4_0:G660100,"Kereviz kökü, çiğ",BLS_4_0,cig,,sebze,,,
@@ -535,7 +535,7 @@ ISPANAK(DONDURULMUŞ),1,BLS_4_0:G211200,"Ispanak, dondurulmuş",BLS_4_0,cig,,seb
 SIVI YAĞ TUZ,1,,,,kuru,,diger,,Claude 10.12: iki malzeme birleşik satır — C1 gibi ayrıştır,evet
 PİLİÇ (ÇİĞ),1,BLS_4_0:V444100,"Piliç eti, derili, çiğ",BLS_4_0,cig,,tavuk,,Claude 10.12:,evet
 LİMON+ SİRKE,1,,,,cig,,diger,,Claude 10.12: iki malzeme birleşik satır — C1 gibi ayrıştır,evet
-ET SUY,1,BLS_4_0:R811000,"Et suyu bulyon, et suyu, çorba, küp bulyon, toz",BLS_4_0,kuru,,baharat,,,
+ET SUY,1,BLS_4_0:R811000,"Et suyu bulyon, et suyu, çorba, küp bulyon, toz",BLS_4_0,kuru,,baharat,,"Claude 10.12b: onay (0,5 g toz bulyon)",evet
 K. NANE,1,USDA_SR:172239,"Bahçe nanesi, kurutulmuş",USDA_SR,kuru,,baharat,,Claude 10.12 onay,evet
 K. PUL BİBER,1,USDA_SR:171329,"Baharat, kırmızı toz biber",USDA_SR,kuru,,baharat,,Claude 10.12 onay,evet
 K. LAHANA,1,BLS_4_0:G341100,"Kırmızı lahana, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
@@ -546,7 +546,7 @@ TAZE NANE,1,USDA_SR:173475,"Bahçe nanesi, taze",USDA_SR,kuru,,baharat,,Claude 1
 TARHANA (TOZ),1,,,,cig,,diger,,veritabanında yok | Claude 10.12 onay,evet
 K. MERCİMEK,1,BLS_4_0:H730000,"Kırmızı mercimek, kuru",BLS_4_0,kuru,,baklagil,,Claude 10.12:,evet
 HİNDİ ETİ,1,BLS_4_0:V484100,"Hindi eti, derili, çiğ",BLS_4_0,cig,,tavuk,,,
-PİLİÇ CİĞER,1,BLS_4_0:V634100,"Tavuk ciğeri, çiğ",BLS_4_0,cig,,kirmizi_et,,,
+PİLİÇ CİĞER,1,BLS_4_0:V634100,"Tavuk ciğeri, çiğ",BLS_4_0,cig,,diger,,Claude 10.12b: onay; sınıf diger (kırmızı et toplamına karışmasın),evet
 NANE (TAZE) PUL BİBER,1,,,,kuru,,diger,,Claude 10.12: iki malzeme birleşik satır — C1 gibi ayrıştır,evet
 TOZ TARÇIN,1,USDA_SR:171320,"Baharat, tarçın, öğütülmüş",USDA_SR,kuru,,baharat,,Claude 10.12 onay,evet
 TOZ BİBER,1,USDA_SR:171329,"Baharat, kırmızı toz biber",USDA_SR,kuru,,baharat,,Claude 10.12 onay,evet
@@ -566,13 +566,13 @@ SALATALIK (YAZ),1,BLS_4_0:G520100,"Salatalık, çiğ",BLS_4_0,cig,,sebze,,Claude
 MARUL(GÖBEK/KIVIRCIK),1,BLS_4_0:G103100,"Göbek marul, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 YAĞ BİBER,1,BLS_4_0:G543100,"Dolmalık biber, kırmızı, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 B. LAHANA,1,BLS_4_0:G342100,"Beyaz lahana, çiğ",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
-SİYAH ZEYTİN,1,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,cig,,yag,,,
+SİYAH ZEYTİN,1,BLS_4_0:H520800,"Siyah zeytin, salamura, süzülmüş",BLS_4_0,cig,,diger,,Claude 10.12b: onay; sınıf diger (yağ değil),evet
 BİBERTURŞU,1,,,,cig,,diger,,veritabanında uygun aday yok | Claude 10.12 onay,evet
 SALATALIK TURŞU,1,BLS_4_0:G890702,"Salatalık turşusu, laktik asit fermente, süzülmüş",BLS_4_0,cig,,sebze,,Claude 10.12 onay,evet
 MEYVE SUYU,1,BLS_4_0:F110600,Elma suyu,BLS_4_0,cig,,meyve,,Claude 10.12 onay,evet
 KURU İNCİR,1,BLS_4_0:F505400,"İncir, kurutulmuş",BLS_4_0,kuru,,meyve,,,
 YEŞİL FISTIK,1,BLS_4_0:H170100,Kaju fıstığı,BLS_4_0,kuru,,kuruyemis,,,
-NAR,1,BLS_4_0:F506100,"Nar, çiğ",BLS_4_0,cig,,meyve,,,
+NAR,1,BLS_4_0:F506100,"Nar, çiğ",BLS_4_0,cig,,meyve,,Claude 10.12b: onay,evet
 GÜLLAÇ,1,,,,cig,,diger,,veritabanında uygun aday yok | Claude 10.12 onay,evet
 NAR VEYA ÜZÜM,1,BLS_4_0:F506100,"Nar, çiğ",BLS_4_0,cig,,meyve,,,
 ŞERBETİ İÇİN; SU TOZ ŞEKER,1,,,,kuru,,diger,,Claude 10.12: iki malzeme birleşik satır — C1 gibi ayrıştır,evet
