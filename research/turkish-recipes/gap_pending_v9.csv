@@ -1,0 +1,298 @@
+recipe_id,row,recipe_missing_before_v9,category,handoff_label,measure_tokens,pending_reason
+MEB1-011,3,1,MIXED,yarpuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-013,2,2,MEASURE,erişte,1 kâse,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-013,6,2,MIXED,nane|kırmızıbiber|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-015,8,1,MIXED,kırmızı pul biber|tuz,1 tatlı kaşığı,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-019,1,2,MATCH,balık,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-019,2,2,MIXED,dereotu|maydanoz|taze nane|kereviz yaprağı|havuç,½ demet;2 dal;1,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-023,7,1,SPICE,tuz|baharat,,ölçüsüz baharat; sıfır sayılmadı
+MEB1-029,8,1,MEASURE,pul biber,bir tutam,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-031,16,2,MIXED,iç yağı|tereyağı,100 gram,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-031,18,2,MEASURE,kıyılmış maydanoz,bir tutam,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-033,4,2,MEASURE,yaprak pancar,6,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-033,13,2,PROFILE,biber salçası,1 tatlı kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB1-047,7,1,MEASURE,yaprak taze yeşil sarımsak,7,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-051,4,2,SPICE,tuz|pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB1-051,7,2,AMOUNT,sıvı yağ,,kaynakta miktar yok
+MEB1-053,9,1,MEASURE,tarhun otu,2 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-055,1,2,MEASURE,kızılcık,5 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-055,8,2,MEASURE,su,1 litre;5 su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-067,1,2,MEASURE,kırık mısır,1 kâse,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-067,2,2,MEASURE,fasulye,½ kâse,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-079,3,2,MEASURE,asma yaprağı,6-7 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-079,4,2,MEASURE,kuru börülce,1 çay bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-081,4,1,SPICE,tuz|karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB1-085,1,1,MATCH,kurutulmuş yaprak tarhana,300 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-095,2,2,EDIBLE,kemikli kuzu eti,1 kg,kemikli; yenen kısım oranı kaynaksız
+MEB1-095,4,2,AMOUNT,baharatlar,,kaynakta miktar yok
+MEB1-099,7,2,AMOUNT,kırmızıbiber,,kaynakta miktar yok
+MEB1-099,8,2,MIXED,nane|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-103,4,2,MIXED,karabiber|kırmızıbiber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-103,5,2,MIXED,nane|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-111,1,2,MATCH,et,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-111,2,2,MEASURE,bayat ekmek içi,1 su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-117,1,2,PROFILE,biber salçası,2 yemek kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB1-117,2,2,MATCH,incik,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-119,6,1,MEASURE,ayva,2-3 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-121,1,2,MEASURE,orta boy ayva,6 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-121,4,2,MIXED,tuz|kırmızıbiber,bir tutam,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-127,2,2,MEASURE,küçük boy tavuk,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-127,4,2,MEASURE,büyük boy patates,4,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-131,2,2,MATCH,haşlanmış et,100 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-131,11,2,MEASURE,yağ,1 çay bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-133,9,1,AMOUNT,sıvı yağ,,kaynakta miktar yok
+MEB1-137,1,2,MIXED,kuzu|keçi eti,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-137,3,2,WATER,su,,su miktarı yok
+MEB1-149,1,2,MATCH,kuzu but,150 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-149,4,2,MEASURE,lavaş ekmeği,3 dilim,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-157,5,1,PROFILE,biber salçası,1 yemek kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB1-165,1,1,MEASURE,karalâhana,1 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-167,1,2,AMOUNT,orta boy lahana,,kaynakta miktar yok
+MEB1-167,3,2,MIXED,kuru nane|karabiber|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-173,3,2,MEASURE,taze sarımsak,2 baş,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-173,6,2,PROFILE,biber salçası,1 yemekkaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB1-177,1,2,MIXED,koyun eti,1 kg,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-177,3,2,MEASURE,tandır ekmeği,1 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-185,1,2,MATCH,küçük küçük doğranmış kuşbaşı et,250 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-185,6,2,MEASURE,reyhan,1 tutam,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-195,5,2,MEASURE,bayat ekmek,4-5 dilim,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-195,10,2,SPICE,tuz|karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB1-197,2,1,MATCH,et,"1,5 kilo",çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-199,1,1,MEASURE,koyun işkembesi,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-203,3,1,MIXED,kuzu işkembe|bağırsağı,2 adet,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-205,7,2,MATCH,?,50 gram;1 yemek kaşığı,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-215,8,2,MIXED,taze biber,2 adet,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-215,10,2,MIXED,taze biber,2 adet,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-217,1,2,MIXED,dana kuzu eti,1 kg,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-217,3,2,MEASURE,güvey otu,1 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-219,1,2,MEASURE,karalahana,2 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-219,9,2,AMOUNT,sarımsaklı yoğurt,,kaynakta miktar yok
+MEB1-223,1,2,MEASURE,büyük kaz,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-223,7,2,MEASURE,tirit yufkası,6 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-231,1,2,MATCH,keme,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-231,5,2,SPICE,tuz|karabiber|pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB1-241,1,2,MATCH,kuru kara kabak,200 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-241,15,2,MIXED,tereyağı|pul biber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-245,1,1,MATCH,şevketi bostan,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB1-257,7,2,MIXED,kırmızıbiber|kekik|karabiber|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-265,4,1,MIXED,nohut,1 kase,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-271,6,1,MEASURE,ıslatılmış nohut,1 çay bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-273,3,2,MEASURE,sumak suyu,½ litre,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-273,7,2,MIXED,tuz|kırmızıbiber|pul biber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-279,7,2,MIXED,karabiber|pul biber,1 tutam,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB1-287,1,2,MEASURE,tilkişen otu,1 demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-287,3,2,MEASURE,biber kurusu,6-7 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-291,4,2,ALT,yeşil biber|toz biber,3 adet;1 tatlı kaşığı,kaynak iki farklı besini seçenek olarak veriyor
+MEB1-291,11,2,MEASURE,taze biber,3-4,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB1-293,9,1,AMOUNT,sıvı yağ,,kaynakta miktar yok
+MEB1-305,3,1,MEASURE,akşamdan ıslatılmış nohut,1 su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-007,3,1,BLOCKED,yaş maya,1,yaş maya / kabartma tozu profili tutarsız; açılmadı
+MEB2-009,6,1,MEASURE,büyük kâse yoğurt,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-011,2,2,MEASURE,sıvı yağ,1 fincan,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-011,3,2,AMOUNT,su,,kaynakta miktar yok
+MEB2-013,4,1,MEASURE,küçük yaş maya,1;42 gr,42 g verilmiş ama yaş maya profili bloklu
+MEB2-015,9,1,MEASURE,tereyağı,1 fincan,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-017,7,1,AMOUNT,su,,kaynakta miktar yok
+MEB2-019,1,2,MATCH,cincineli mantarı,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-019,5,2,MATCH,süt çiği,250 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-021,6,2,PROFILE,karbonat,1 çay kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB2-021,8,2,AMOUNT,un,,kaynakta miktar yok
+MEB2-023,3,1,WATER,su,,su miktarı yok
+MEB2-025,5,2,MEASURE,çiğdem,2 kök,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-025,6,2,SPICE,tuz|karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB2-035,3,1,AMOUNT,su,,kaynakta miktar yok
+MEB2-043,3,1,MEASURE,kuru maya,3 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-045,2,1,BLOCKED,yaş maya,10 gram,yaş maya / kabartma tozu profili tutarsız; açılmadı
+MEB2-049,4,2,MEASURE,dolmalık fıstık,1 çorba kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-051,4,2,MEASURE,pırasa,2 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-051,6,2,MEASURE,çarliston biber,2 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-059,3,2,MEASURE,çorba kâsesi yoğurt,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-059,6,2,AMOUNT,su,,kaynakta miktar yok
+MEB2-061,1,1,MATCH,ıslamalık yufka,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-065,4,2,AMOUNT,su,,kaynakta miktar yok
+MEB2-065,13,2,MEASURE,küçükbaş sarımsak,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-069,1,2,AMOUNT,?,,kaynakta miktar yok
+MEB2-069,10,2,AMOUNT,tuz|biber|pul biber,,kaynakta miktar yok
+MEB2-073,8,1,MIXED,su|limon,2 su bardağı,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-079,1,2,PROFILE,karbonat,1 yemek kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB2-079,2,2,AMOUNT,un,,kaynakta miktar yok
+MEB2-089,1,2,MATCH,kiraz yaprağı,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-089,5,2,MEASURE,erik ekşisi,1 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-091,1,2,MEASURE,un,4 su bardağı;1 bardak,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-091,8,2,MIXED,et suyu|nohut yemeğinin suyu,3 su bardağı,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-095,2,1,MATCH,trabzon ovma peynir,350 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-099,3,1,AMOUNT,su,,kaynakta miktar yok
+MEB2-103,4,1,ALT,su|et suyu,4 su bardağı,kaynak iki farklı besini seçenek olarak veriyor
+MEB2-111,3,1,MEASURE,muhaşer,yarım su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-113,4,1,MEASURE,kuru maya,1 tatlı kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-117,2,2,MEASURE,bazlama,4 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-117,5,2,MIXED,garnitür olarak zeytin,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-119,6,2,SPICE,pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB2-119,7,2,SPICE,karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB2-121,1,1,MEASURE,yufka,4,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-123,6,2,MATCH,pehlilik et,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-123,8,2,FRY,tereyağı,,kızartma yağı emilimi bilinmiyor
+MEB2-137,4,2,MEASURE,yağlı çökelek,8-10 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-137,5,2,AMOUNT,kaynar su,,kaynakta miktar yok
+MEB2-139,4,1,AMOUNT,su|tuz,,kaynakta miktar yok
+MEB2-141,3,2,BLOCKED,yaş maya,10 gram,yaş maya / kabartma tozu profili tutarsız; açılmadı
+MEB2-141,10,2,SPICE,karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB2-143,3,2,MEASURE,sıvı yağ,1 fincan,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-143,6,2,MEASURE,pişmiş yumuşak yufka,4 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-145,2,1,MEASURE,arpacık soğan,12 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-147,5,1,BLOCKED,kabartma tozu,bir paket,yaş maya / kabartma tozu profili tutarsız; açılmadı
+MEB2-153,11,1,AMOUNT,su,,kaynakta miktar yok
+MEB2-165,3,2,AMOUNT,su,,kaynakta miktar yok
+MEB2-165,8,2,AMOUNT,sıvı yağ,,kaynakta miktar yok
+MEB2-169,4,1,AMOUNT,tahin,,kaynakta miktar yok
+MEB2-175,4,1,MEASURE,haşhaş tohumu,"1,5 su bardağı","kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-177,4,2,MEASURE,damla limon suyu,1-2,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-179,1,1,MATCH,kuru dut,120 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-183,3,1,BLOCKED,kabartma tozu,1 paket,yaş maya / kabartma tozu profili tutarsız; açılmadı
+MEB2-185,1,2,MEASURE,küçük boy ekmek kadayıfı,1 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-185,6,2,MEASURE,lüle kaymak,2,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-197,3,1,AMOUNT,kahve fincanı dut pekmezi,,kaynakta miktar yok
+MEB2-201,1,2,MEASURE,sütün çiği,500 gram,"""sütün çiği"" kimliği belirsiz (kaymak olabilir)"
+MEB2-201,6,2,ALT,şeker|bal,1 su bardağı,kaynak iki farklı besini seçenek olarak veriyor
+MEB2-203,3,1,PROFILE,karbonat,1 çay kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB2-217,8,1,BLOCKED,kabartma tozu,1 paket,yaş maya / kabartma tozu profili tutarsız; açılmadı
+MEB2-219,1,1,MATCH,kavşak yapılmış kestane,500 gram,kestane kabuklu; yenen kısım oranı gerekli
+MEB2-221,3,1,ALT,fındık|iri kıyılmış ceviz,250 gram,kaynak iki farklı besini seçenek olarak veriyor
+MEB2-225,7,1,MATCH,kaymak,250 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-231,5,1,MIXED,toz şeker,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-233,7,1,ALT,tereyağı|magarin,2 yemek kaşığı,kaynak iki farklı besini seçenek olarak veriyor
+MEB2-237,2,2,MEASURE,küllü su,1 su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-237,5,2,AMOUNT,alabildiğince un,,kaynakta miktar yok
+MEB2-239,4,2,AMOUNT,su,,kaynakta miktar yok
+MEB2-239,5,2,MIXED,ince kıyılmış fındık|ceviz içi,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-241,3,2,SPOON,yoğurt,1 kaşık,kaşık türü belirsiz
+MEB2-241,7,2,AMOUNT,hindistan cevizi,,kaynakta miktar yok
+MEB2-245,6,1,AMOUNT,zeytinyağı,,kaynakta miktar yok
+MEB2-247,4,1,AMOUNT,un,,kaynakta miktar yok
+MEB2-249,1,1,MIXED,üzüm|keçi boynuzu pekmezi,bir su bardağı,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-253,3,2,MEASURE,dut pekmezi,2 su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-253,4,2,AMOUNT,ceviz süslemek için,,kaynakta miktar yok
+MEB2-255,1,2,MATCH,pestil,450 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-259,2,1,MATCH,tuzsuz dil peyniri,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-263,1,2,MATCH,tuzsuz taze peynir,1/2 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-263,5,2,PROFILE,karbonat,"1,5 çay kaşığı",izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB2-265,4,1,MIXED,süt|kaymak,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-267,5,1,MIXED,dövülmüş fındık|ceviz içi,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB2-273,6,1,MEASURE,yağ,5 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-275,1,2,MATCH,kuru kuşburnu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-275,6,2,MEASURE,iç fındık,"2,5 su bardağı","kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-279,4,2,MEASURE,+ yemek kaşık un,2 su bardağı;1,"etiket ayrıştırması belirsiz (""+ yemek kaşık un""); MEB sayfasından kontrol"
+MEB2-281,4,2,MEASURE,pudra şekeri,1 paket,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-281,5,2,MATCH,vanilya,1 paket,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB2-289,3,2,MEASURE,damla gül yağı,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-289,4,2,MEASURE,haspir çiçeği,1 tutam,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-291,5,2,AMOUNT,gül suyu,,kaynakta miktar yok
+MEB2-293,4,2,MEASURE,safran,½ çay kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-295,4,2,MEASURE,safran,2 tutam,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB2-295,6,2,MIXED,kuş üzümü|dolmalık fıstık|fındık|antep fıstığı|nar taneleri süsleme için kullanılabilir,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-003,1,2,MATCH,adık,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-003,4,2,ALT,limon|sirke,1 adet,kaynak iki farklı besini seçenek olarak veriyor
+MEB3-007,1,2,MATCH,çandır fasulyesi,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-007,2,2,MEASURE,haşlanmış kuru fasulye,3 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-011,6,2,MEASURE,nar ekşisi,2-3 çorba kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-011,7,2,MIXED,zeytinyağı|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-031,7,2,MEASURE,yeşil soğan,1 demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-037,3,2,AMOUNT,acı biber,,kaynakta miktar yok
+MEB3-037,4,2,AMOUNT,kaya tuzu,,kaynakta miktar yok
+MEB3-039,1,2,MATCH,kurutulmuş etli biber,200 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-039,5,2,SPICE,tuz|pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-051,4,2,MATCH,asma yaprağı,250 gram,asma yaprağı: taze mi salamura mı belli değil (MEB sayfasından kontrol)
+MEB3-051,5,2,SPICE,tuz|karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-053,2,1,MATCH,cibez otu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-055,1,2,MATCH,çıntar,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-055,3,2,MEASURE,çarliston biber,5 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-059,1,2,MIXED,çiriş|körmen otu,½ kg,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-059,5,2,SPICE,tuz|karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-061,1,1,MATCH,şalgam turşusu,250 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-063,1,2,MATCH,çökelek,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-063,3,2,AMOUNT,maydanoz,,kaynakta miktar yok
+MEB3-065,6,2,AMOUNT,yarı pişmiş kuru yufka,,kaynakta miktar yok
+MEB3-065,9,2,MEASURE,sıvı yağ,1 fincan,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-067,1,2,MATCH,deve pancarı,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-067,3,2,ALT,kıyma|pastırma,100 g;100 g,kaynak iki farklı besini seçenek olarak veriyor
+MEB3-073,1,1,MATCH,dikenucu otu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-075,4,2,MEASURE,çarliston biber,2 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-075,6,2,MEASURE,taze fesleğen,2 dal,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-077,4,1,MEASURE,zeytinyağı,½,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-085,3,1,MEASURE,çarliston biber,4- 5 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-093,11,1,PROFILE,biber salçası,1 çorba kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB3-095,1,2,MEASURE,ebegümeci,1 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-095,4,2,MIXED,tuz|toz kımızı biber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-101,9,1,MEASURE,\ yeşil soğan,1;2 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-111,3,1,MEASURE,yeşil soğan,½ demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-113,7,1,MEASURE,süt kaymağı,1 kase,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-115,7,2,PROFILE,biber salçası,1 yemek kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB3-115,9,2,AMOUNT,su,,kaynakta miktar yok
+MEB3-117,1,2,MATCH,ıspanak kökü,yarım kilo,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-117,5,2,MEASURE,nar ekşisi,3 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-121,1,2,MATCH,ıştır otu,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-121,8,2,SPICE,kırmızı pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-125,1,2,MATCH,kabalak turşusu,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-125,4,2,MEASURE,fındık yağı,1 fincan,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-129,1,1,MATCH,kaldirek otu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-131,8,1,MATCH,kaldirik yaprağı,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-137,1,1,MEASURE,kaya koruğu,1 demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-143,1,2,MATCH,kazayağı otu,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-143,3,2,MEASURE,nar ekşisi,1 yemek kaşığı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-147,3,1,MATCH,kelle peyniri,200 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-149,1,2,MEASURE,kenger bitkisi,4 kök,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-149,2,2,MEASURE,mutfak ipi,1,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-155,1,1,MEASURE,tuzlu kiraz,4 kase,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-159,1,2,MATCH,kurutulmuş patlıcan,500 gr,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-159,3,2,MEASURE,kurutulmuş kırmızı çarliston biber,2 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-163,1,2,MIXED,’er adet kofik,25,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-163,6,2,MIXED,karabiber|kırmızıbiber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-173,1,1,MATCH,madımak,350 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-177,1,2,MEASURE,mercimek,1 kâse,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-177,7,2,MIXED,karabiber|pul biber|kimyon,1,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-181,1,1,MATCH,merevcen otu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-185,1,2,MATCH,merevcen otu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-185,3,2,MIXED,kaya tuzu|kırmızı acı biber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-187,1,2,MATCH,merevcen otu,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-187,5,2,MIXED,maydanoz|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-195,2,2,MATCH,kaldirik,250 gr,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-197,1,2,MEASURE,sac ekmeği,3 adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-197,2,2,MATCH,tulum peyniri,500 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-199,1,2,MEASURE,özek,2 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-199,4,2,SPICE,tuz|kırmızı pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-203,1,2,MEASURE,pancar çiçeği,iki bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-203,5,2,MEASURE,kırmızı köy biberi,bir adet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-205,1,2,MIXED,pancar,1 kg,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-205,4,2,ALT,kıyma|pastırma,300 gr;100 gr,kaynak iki farklı besini seçenek olarak veriyor
+MEB3-209,5,1,SPICE,tuz|pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-215,1,2,MEASURE,pezik,1 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-215,5,2,MEASURE,fındık yağı,1 fincan,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-217,1,2,MEASURE,pezik,1 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-217,5,2,MIXED,tereyağı|fındık yağı,1 yemek kaşığı,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-219,1,2,MATCH,pezik kökü,1 kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-219,4,2,MIXED,kırmızı biber|kaya tuzu,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-223,1,1,MEASURE,sakarca,1 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-225,1,2,MEASURE,sakarca,1 bağ,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-225,5,2,MIXED,fındık yağı|tuz,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-227,4,2,AMOUNT,sarımsak,,kaynakta miktar yok
+MEB3-227,5,2,AMOUNT,kışlık dondurulmuş kavurma,,kaynakta miktar yok
+MEB3-229,5,2,PROFILE,biber salçası,1 yemek kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB3-229,6,2,SPICE,tuz|karabiber|kimyon,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-231,7,1,SPICE,karabiber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-235,2,2,MEASURE,kaya tuzu,1 su bardağı,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-235,3,2,WATER,su,,su miktarı yok
+MEB3-237,1,2,MATCH,taflan,½ kg,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-237,5,2,AMOUNT,fındık yağı,,kaynakta miktar yok
+MEB3-241,4,1,MIXED,tarhana otu,bir tutam,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-243,7,2,PROFILE,biber salçası,1 yemek kaşığı,izinli besin profili yok (biber salçası / sodyum bikarbonat)
+MEB3-247,1,2,MEASURE,ebegümeci,2 demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-247,5,2,MIXED,tuz|kırmızıbiber,,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-249,1,2,MIXED,tomara,1 bağ;15-20,"birden fazla malzeme tek satırda, miktar paylaşımı belirsiz"
+MEB3-249,4,2,SPICE,tuz|baharatlar,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-257,1,1,MATCH,asma yaprağı,500 gram,asma yaprağı: taze mi salamura mı belli değil; sodyum farkı çok büyük (MEB sayfasından kontrol)
+MEB3-261,1,2,MATCH,fasulye,250 gram,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+MEB3-261,5,2,SPICE,tuz|pul biber,,ölçüsüz baharat; sıfır sayılmadı
+MEB3-273,1,2,MEASURE,zılbıt,1 demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+MEB3-273,2,2,MEASURE,yeşil soğan,1 demet,"kaynaklı birim/ağırlık dönüşümü yok (demet, bağ, adet, fincan, kase, tutam vb.)"
+TEZ656367-062,4,1,MATCH,Az Yağlı Beyaz Peynir,,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz
+TEZ656367-071,2,1,MATCH,Az yağlı beyaz peynir,,çekirdek veride güvenilir besin profili yok veya kimlik/kemik/işlem durumu belirsiz

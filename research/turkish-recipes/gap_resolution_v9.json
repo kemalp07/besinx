@@ -1,0 +1,418 @@
+{
+  "version": 9,
+  "release_approved": false,
+  "note": "Research-only overlay on top of V7+V8+formula existing_rule_and_food. Raw input only. Tiers: strict = catalog rule/density or explicit source mass with direct food; alternative = source-listed alternative with a profile; proxy = documented proxy density or food.",
+  "tiers": {
+    "strict": {
+      "MEB3-103": {
+        "3": {
+          "ingredient": "sıvı yağ",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "kf",
+          "food_id": "BLS_4_0:Q320000",
+          "proxy": true,
+          "quantity_method": "volume_x_density",
+          "source": "fao_density",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "1 kahve fincanı = 60 mL (catalog volumes; same factor as approved V7 sirke row MEB3-007/7) x 0.92 g/mL vegetable oil density (catalog, FAO); oil type unspecified -> catalog alias sıvı yağ=ayçiçek yağı",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page113.html",
+          "source_row_sha256": "f523217d369203d2294a00701fcdec0aa04612c8d9a3e8769e33e66557964b2b",
+          "handoff_label": [
+            "kahve fincan sıvı yağ"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              null
+            ]
+          ]
+        }
+      },
+      "MEB3-243": {
+        "5": {
+          "ingredient": "kırılmış ceviz",
+          "g": 50.0,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            50.0,
+            50.0
+          ],
+          "unit": "cb",
+          "food_id": "USDA_SR:170187",
+          "proxy": true,
+          "quantity_method": "volume_x_density",
+          "source": "usda_walnut",
+          "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=62",
+          "reason": "1 çay bardağı = 100 mL x 0.5 g/mL chopped walnuts (catalog: 120 g per 240 mL); shelled kernels",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page253.html",
+          "source_row_sha256": "8f1b8de7d7656bda86b3066a2db3e99393226a2d860325c08b8fc8add3760af1",
+          "handoff_label": [
+            "kırılmış ceviz"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "çay bardağı"
+            ]
+          ]
+        }
+      },
+      "MEB2-279": {
+        "1": {
+          "ingredient": "iri dövülmüş ceviz",
+          "g": 250.0,
+          "quantity_range": [
+            2.5,
+            2.5
+          ],
+          "mass_range_g": [
+            250.0,
+            250.0
+          ],
+          "unit": "sb",
+          "food_id": "USDA_SR:170187",
+          "proxy": true,
+          "quantity_method": "volume_x_density",
+          "source": "usda_walnut",
+          "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf#page=62",
+          "reason": "2,5 su bardağı = 500.0 mL x 0.5 g/mL (catalog density entry 'iri dövülmüş ceviz içi'); shelled kernels",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page289.html",
+          "source_row_sha256": "1fb3924492243b74eb1279cc424ec23be89b743d328402c4ef4bfc79e5d5a9df",
+          "handoff_label": [
+            "iri dövülmüş ceviz"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "2,5",
+              "su bardağı"
+            ]
+          ]
+        }
+      },
+      "MEB1-205": {
+        "6": {
+          "ingredient": "kırmızı toz biber",
+          "g": 4.0,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            4.0,
+            4.0
+          ],
+          "unit": "tk",
+          "food_id": "USDA_SR:171329",
+          "proxy": false,
+          "quantity_method": "volume_x_density",
+          "source": "usda_portion",
+          "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+          "reason": "1 tatlı kaşığı = 10 mL x 0.4 g/mL (catalog: paprika 2 g per tsp); regional red pepper powder mapped to catalog kırmızı toz biber=paprika",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+          "source_row_sha256": "cc00a8e9aa99a36da5809b17aabcf6ae4336b78da1a0d03fb9b66edc67654421",
+          "handoff_label": [
+            "kırmızı aydın toz biberi"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "tatlı kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-195": {
+        "6": {
+          "ingredient": "pul biber",
+          "g": 4.0,
+          "quantity_range": [
+            2,
+            2
+          ],
+          "mass_range_g": [
+            4.0,
+            4.0
+          ],
+          "unit": "ck",
+          "food_id": "USDA_SR:170932",
+          "proxy": true,
+          "quantity_method": "volume_x_density",
+          "source": "usda_portion",
+          "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+          "reason": "2 çay kaşığı = 10 mL x 0.4 g/mL (catalog pul biber density, paprika-based coarse proxy); food per catalog pul biber mapping (proxy_review)",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html",
+          "source_row_sha256": "07c0dbb6b54142455e20bdf546cceb13d5b14367f468a4e3f46dcbb13fe47338",
+          "handoff_label": [
+            "çay kaşı pul biber"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "2",
+              null
+            ]
+          ]
+        }
+      },
+      "MEB2-177": {
+        "2": {
+          "ingredient": "bal",
+          "g": 150.0,
+          "quantity_range": [
+            150,
+            150
+          ],
+          "mass_range_g": [
+            150.0,
+            150.0
+          ],
+          "unit": "g",
+          "food_id": "USDA_SR:169640",
+          "proxy": false,
+          "quantity_method": "direct_mass_in_source",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page187.html",
+          "reason": "source row gives both ½ su bardağı and 150 gram; the explicit 150 g mass is used. Food: USDA SR 'Honey' (single-ingredient, direct match)",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page187.html",
+          "source_row_sha256": "3ac1527a16d22cc527458c45e5dcb5c5f99b9da7fc3226e4f2b863d31b291f2b",
+          "handoff_label": [
+            "bal"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "½",
+              "su bardağı"
+            ],
+            [
+              "150",
+              "gram"
+            ]
+          ]
+        }
+      },
+      "MEB2-291": {
+        "4": {
+          "ingredient": "dövülmüş antep fıstığı",
+          "g": 250.0,
+          "quantity_range": [
+            250,
+            250
+          ],
+          "mass_range_g": [
+            250.0,
+            250.0
+          ],
+          "unit": "g",
+          "food_id": "USDA_SR:170184",
+          "proxy": false,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html",
+          "reason": "explicit 250 g in source; crushed pistachio implies shelled kernels; USDA SR 'Nuts, pistachio nuts, raw' (BLS pistachio row skipped because its sodium 291 mg suggests a salted product)",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html",
+          "source_row_sha256": "e8360e0328d7984399a63d48ec4ad794d887f70dc0dbfff54951de6838f4f4c3",
+          "handoff_label": [
+            "dövülmüş antep fıstığı"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "250",
+              "gram"
+            ]
+          ]
+        }
+      }
+    },
+    "alternative": {
+      "MEB1-257": {
+        "4": {
+          "ingredient": "kültür mantarı",
+          "g": 300.0,
+          "quantity_range": [
+            300,
+            300
+          ],
+          "mass_range_g": [
+            300.0,
+            300.0
+          ],
+          "unit": "g",
+          "food_id": "USDA_SR:169251",
+          "proxy": true,
+          "quantity_method": "explicit_mass_source_alternative",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page267.html",
+          "reason": "source lists kanlıca mantarı or kültür mantarı, 300 g; kanlıca (wild) has no profile, so the source's own second option is used: USDA SR 'Mushrooms, white, raw'",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page267.html",
+          "source_row_sha256": "c5a9a068490176b54ef2d2e45715606fd2aec148de40f45ea3c5b0d9d5281a33",
+          "handoff_label": [
+            "kanlıca mantarı",
+            "kültür mantarı"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "300",
+              "gram"
+            ]
+          ]
+        }
+      }
+    },
+    "proxy": {
+      "MEB1-279": {
+        "1": {
+          "ingredient": "kıyma",
+          "g": 500.0,
+          "quantity_range": [
+            500,
+            500
+          ],
+          "mass_range_g": [
+            500.0,
+            500.0
+          ],
+          "unit": "g",
+          "food_id": "BLS_4_0:U030100",
+          "proxy": true,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page289.html",
+          "reason": "explicit ½ kilo (500 g) in source; catalog alias kıyma -> dana kıyma -> BLS 'Veal mince, raw' (proxy_review); species and fat level of kıyma not stated",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page289.html",
+          "source_row_sha256": "0d15e7360fcdeb27b70ee1e219beeeac3f1ba642843130c9bdff45e15a0556d5",
+          "handoff_label": [
+            "kıyma"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "½",
+              "kilo"
+            ],
+            [
+              "500",
+              "gram"
+            ]
+          ]
+        }
+      },
+      "MEB3-031": {
+        "9": {
+          "ingredient": "salça",
+          "g": 7.5,
+          "quantity_range": [
+            3,
+            3
+          ],
+          "mass_range_g": [
+            7.5,
+            7.5
+          ],
+          "unit": "ck",
+          "food_id": "BLS_4_0:R160000",
+          "proxy": true,
+          "quantity_method": "rule_reuse",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "catalog domates salçası ck 2.5 g (tez, half of dessert spoon) x 3; label is bare 'salça', mapped per catalog salça -> tomato paste (proxy_review); could be pepper paste regionally",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page41.html",
+          "source_row_sha256": "f0ef3e29039f50b318e038bee6123b0ed319145bdb94ef31d37e2f31581027c7",
+          "handoff_label": [
+            "salça"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "3",
+              "çay kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-049": {
+        "5": {
+          "ingredient": "kuş üzümü",
+          "g": 9.1932,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            9.1932,
+            9.1932
+          ],
+          "unit": "yk",
+          "food_id": "USDA_SR:171724",
+          "proxy": true,
+          "quantity_method": "volume_x_proxy_density",
+          "source": "usda_portion",
+          "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+          "reason": "1 yemek kaşığı = 15 mL x 0.6129 g/mL; density of seedless raisins (USDA NVF Table 9 item 366: 145 g per cup, not packed) used as proxy for currants; food USDA SR 'Currants, zante, dried'",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page59.html",
+          "source_row_sha256": "92f4e55ce3eece91dc8055cab307cdb28f0112d4ad78312870c8a0668dc3761d",
+          "handoff_label": [
+            "kuş üzümü"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "çorba kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-293": {
+        "5": {
+          "ingredient": "kuş üzümü",
+          "g": 36.7728,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            36.7728,
+            36.7728
+          ],
+          "unit": "kf",
+          "food_id": "USDA_SR:171724",
+          "proxy": true,
+          "quantity_method": "volume_x_proxy_density",
+          "source": "usda_portion",
+          "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+          "reason": "1 kahve fincanı = 60 mL x 0.6129 g/mL raisin density proxy (USDA NVF item 366); food USDA SR 'Currants, zante, dried'",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page303.html",
+          "source_row_sha256": "d6e203487147fd112779d34d94d27e1d523edad7ba92dd85ac849dd9fd89fe96",
+          "handoff_label": [
+            "kuş üzümü"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "kahve fincanı"
+            ]
+          ]
+        }
+      }
+    }
+  }
+}

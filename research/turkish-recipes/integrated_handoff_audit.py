@@ -66,7 +66,30 @@ def main():
     print(json.dumps(scenarios,ensure_ascii=False,indent=2))
     expected = [126,129,129,135,138,143,146]
     assert [d["full_raw_input_or_scenario"] for d in scenarios.values()] == expected, "Base or inputs changed; review rather than forcing counts."
+    scenarios.update(v9_scenarios(strict, broad, s))
     return scenarios
+
+def v9_scenarios(strict, broad, s):
+    """V9 gap-resolution overlay (gap_resolution_v9.json); research-only, raw input only."""
+    tiers = read("gap_resolution_v9.json")["tiers"]
+    every = combine(broad)
+    for tier, layer in tiers.items():
+        for rid, rows in layer.items():
+            assert not set(rows) & set(every.get(rid, {})), (tier, rid, "V9 row overlaps an earlier layer")
+            every = combine(every, {rid: rows})
+    v9_all = combine(tiers["strict"], tiers["alternative"], tiers["proxy"])
+    expanded = simulate(combine(broad, v9_all))
+    out = {
+        "v9_strict": metrics(simulate(combine(strict, tiers["strict"]))),
+        "v9_all_tiers": metrics(simulate(combine(strict, v9_all))),
+        "v9_spoon_alternative": metrics(expanded),
+        "v9_strict_seasoning_sensitivity": metrics(expanded, s["strict_rows"]),
+        "v9_broad_seasoning_sensitivity": metrics(expanded, s["rows"]),
+    }
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+    expected = [136, 136, 139, 144, 148]
+    assert [d["full_raw_input_or_scenario"] for d in out.values()] == expected, "V9 inputs changed; review rather than forcing counts."
+    return out
 
 if __name__ == "__main__":
     main()
