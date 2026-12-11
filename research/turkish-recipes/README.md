@@ -48,4 +48,4 @@ V5'te tam tariflerde hâlâ eksik: şeker 3, E vitamini 13, K vitamini 5 tarif. 
 
 V6: 96 tarifte 77 miktar ve 33 besin eşleştirmesi tamamlandı. 57 aktarım adayı V5'e aittir; yeni tarifler onaylanmadı. Kaynak ve sınırlamalar: `AUDIT_05.md`.
 
-V7: ChatGPT'nin handoff dosyalarındaki 1.236 açık satırdan 92'si (83 tarif) kaynaklı gramaj veya besin eşleştirmesiyle tamamlandı: 57 miktar, 35 eşleştirme. 1.144 satır bilerek bekletildi. Ayrıntılar: `AUDIT_06.md`. V7 olmadan çalıştırmak için `--v6`.
+V7: ChatGPT'nin handoff dosyalarındaki 1.236 açık satırdan 92'si (83 tarif) kaynaklı gramaj veya besin eşleştirmesiyle tamamlandı: 57 miktar, 35 eşleştirme. 1.144 satır bilerek bekletildi. Ayrıntılar: `AUDIT_06.md`. V7 olmadan çalıştırmak için `--v6`. 92 satırın kaynak ve dönüşüm kaydı `quantity_recovery_v7_provenance.csv` içinde. KARBONAT → amonyum karbonat eşleştirmesi hatalı olarak işaretlendi (`mapping_issues.json`); yemek karbonatı sodyum bikarbonattır.

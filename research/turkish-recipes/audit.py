@@ -93,6 +93,13 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
             assert math.isfinite(spec["g"]) and spec["g"]>0
             assert spec["recipe_source_url"]==next(r["source"]["url"] for r in recipes if r["id"]==rid)
             assert len(spec["source_row_sha256"])==64 and spec["source_url"]
+    bad_maps={(i["ingredient"].lower(),i["mapped_food_id"]) for i in load("mapping_issues.json")["issues"] if i["status"]=="incorrect"}
+    for layer in (v6,v7,row_matches):
+        for rid,m in layer.items():
+            for row,spec in m.items():
+                ing=(spec.get("ingredient") or rows_by_id[rid][int(row)].get("ingredient") or "").strip()
+                ing=ing.replace("I","ı").replace("İ","i").lower()
+                assert (ing,spec["food_id"]) not in bad_maps, (rid,row)
     results=[]
     for r in recipes:
         sums={k:0.0 for k in keys}; coverage=collections.Counter()
