@@ -23,7 +23,7 @@ Repo kökünde: `python research/turkish-recipes/audit.py`. Sonuç yerel olarak 
 
 ### Sınırlar
 
-Ham kaynak verisinde (`--baseline`) 119 reçete için aday girdi toplamı hesaplanabilir, 406 reçete eksiktir. Etkin sürümde (V5) sayılar aşağıdadır. 117 bağımsız tuz satırı hariç tutulmuştur; bu tuzsuz anlamına gelmez. Nihai yayımlama onayı sıfırdır.
+Ham kaynak verisinde (`--baseline`) 119 reçete için aday girdi toplamı hesaplanabilir, 406 reçete eksiktir. Etkin sürümde (V6) sayılar aşağıdadır. 117 bağımsız tuz satırı hariç tutulmuştur; bu tuzsuz anlamına gelmez. Nihai yayımlama onayı sıfırdır.
 Telifli MEB kitapları, tez PDF'si, tarif anlatımları, TürKomp değerleri ve BLS ham tabloları bu klasöre yüklenmemiştir. Yerel inceleme için kaynakları ayrı temin edin. BLS yeniden kullanım koşullarını doğrulamadan yeni bileşim değerlerini dağıtmayın.
 
 
@@ -39,7 +39,10 @@ Telifli MEB kitapları, tez PDF'si, tarif anlatımları, TürKomp değerleri ve 
 | V2 düzeltme | `corrections_v2.json` | `--v2` | 115 | 410 | 80 |
 | V3 bağışçı | `micronutrient_donors_v3.json` | `--v3` | 115 | 410 | 86 |
 | V4 literatür | `micronutrient_literature_v4.json` | `--v4` | 115 | 410 | 86 |
-| V5 kaynaklı tamamlama (varsayılan) | `nutrient_fill_v5.json` | — | 121 | 404 | 100 |
+| V5 kaynaklı tamamlama | `nutrient_fill_v5.json` | `--v5` | 121 | 404 | 100 |
+| V6 kaynak satırı kurtarma (varsayılan) | `quantity_recovery_v6.json` | — | 126 | 399 | 105 |
 
 V5'te tam tariflerde hâlâ eksik: şeker 3, E vitamini 13, K vitamini 5 tarif. Aktarım incelemesine hazır 57 tarif `import_candidates_v5.json` içinde; hiçbir reçete yayıma onaylı değildir. Ayrıntılar ve kaynaklar `AUDIT_04.md`.
 
+
+V6: 96 tarifte 77 miktar ve 33 besin eşleştirmesi tamamlandı. 57 aktarım adayı V5'e aittir; yeni tarifler onaylanmadı. Kaynak ve sınırlamalar: `AUDIT_05.md`.
