@@ -1,0 +1,19 @@
+# Independent verification of V30
+
+Reviewed branch research/full-recipe-gap-audit at a17dd855fd9c22aa3b0df17ccc532290d8310264 (no later commits at audit start). Local cooking_pipeline_v30.py matched the remote content exactly. Re-ran pipeline and independently evaluated the 482 result records, 3873 ingredient rows.
+
+## Arithmetic
+- 482 unique IDs; V30 baseline checks against V26 pass. V26 energy-macro consistency: 479/482 within 5%, all 482 within 10%.
+- No negative/nonfinite reported numerical nutrients; no sugar > carbohydrate or fatty-acid sum > fat at 0.1 g tolerance. No row aggregation mismatch above 0.002 in any non-null retained result. No evaluable dry macro sum >100.1 g/100g.
+- Water-based mass closure cannot be tested universally (raw water missing for MEB3-015; cooked water unknown for 34/38 yield scenarios). Only 3 dishes have all 29 retained nutrients (OVMAC, HIBES, OVELEMEC; assembly cases). No release approval.
+
+## Findings requiring V31 correction
+1. HIGH: legacy blockers not enforced. In cooking_pipeline_v30.py the condition requires confidence ending with _v30. Six old blockers still emit whole-dish macro totals: MEB1-251 Manisa kebabi (strained mixture); MEB2-083 Kaypancak (missing mince/paste topping); MEB2-191 Gasefe (syrup fate); MEB2-207 Kadayif dolmasi (fry absorption); MEB2-257 Pepecura (strained pulp); MEB3-233 Saksuka (unlisted oil). Apply blocker semantics across versions and regression-test. Withholding these alone reduces provisional macro count from 476 to 470. Further review can reduce it again.
+2. HIGH: 476 output energy values equal raw input energy exactly. Macro conservation is explicitly provisional, not cooking-adjusted macro analysis. 23 recipes explicitly warn about unknown frying absorption, 14 syrup retention, 68 drained water; overlap possible. Need mass/transfer model, with separate known ingredient subtotal and estimates, no false precision.
+3. HIGH: 333 source serving counts, 331 non-null provisional energy per serving, 38 >1000 kcal and 19 >1500. Examples Gerebic 6416.625, Kabak boregi 2916.57, Kayisi musakkasi 2693.23. Outlier signals only (not proof of error); source yield/serving definitions and all discarded cooking media must be checked. Do not publish unreviewed portions.
+4. HIGH: 208 sodium scope notices; 125 nevertheless have non-null retained total sodium. This can be valid as known ingredient subtotal (omitted unspecified added salt), but must not be exposed as whole-dish sodium without explicit scope. 29/38 yield scenarios have numeric sodium per 100g; the current per100 suppression is more conservative than total/portion. Preserve intrinsic sodium and known salt, distinguish unknown brine/added salt, align V24 policy. Never claim salt-free.
+5. MEDIUM: 187 recipes carry multi_stage_analogue flag; 377 raw rows, 1487 heated rows without a retention code, some legitimately no specific factor. Need appropriate sequential cooking factors and discard/transfer where supported; avoid double applying to precooked ingredients. EuroFIR guideline: https://www.eurofir.org/wp-admin/wp-content/uploads/2015/12/EUROFIR-RECIPE-GUIDELINE_FINAL.pdf (step 8); recipe-level yield with ingredient-level retention. No blanket 100% for unsupported nonzero vitamins. 38 estimated final masses (34 analogue yield, 4 raw assembly), no measured finished mass. 
+6. MEDIUM: legacy MEB3-015 Bakla retains a QC-failed flag in V26 (water missing). Report as not mass-evaluable, not passed.
+7. Scope: 43 input-incomplete recipes remain; source method review does not establish ingredient identity/quantity verification for every row. Only partial source method scenarios flagged for four new dishes.
+
+No main/core changes. This document is an audit, not corrected data. Prioritize blockers, sodium scope, source portion/physical transfer, then yield and vitamin coverage.
