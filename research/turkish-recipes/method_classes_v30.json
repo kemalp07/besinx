@@ -1,0 +1,5217 @@
+{
+  "version": 30,
+  "recipes": {
+    "MEB1-007": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "4": "saute",
+        "10": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Separate corn dough and poultry soup; onion/paste saute then simmer, finishing oil",
+      "warnings": [
+        "water_amount_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html"
+    },
+    "MEB1-011": {
+      "default": "simmer",
+      "rows": {
+        "1": "pilaf",
+        "3": "raw",
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bulgur cooked and cooled; yogurt and mint added cold",
+      "warnings": [
+        "unlisted_cooking_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page21.html"
+    },
+    "MEB1-013": {
+      "default": "simmer",
+      "rows": {
+        "3": "simmer",
+        "4": "saute",
+        "5": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Lentil and noodle soup; onion/paste saute before soup",
+      "warnings": [
+        "unlisted_cooking_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page23.html"
+    },
+    "MEB1-015": {
+      "default": "simmer",
+      "rows": {
+        "3": "simmer",
+        "4": "simmer",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Leaf, dill and mint simmered; final lemon immediately before removing heat",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html"
+    },
+    "MEB1-019": {
+      "default": "simmer",
+      "rows": {
+        "3": "simmer",
+        "4": "heat",
+        "5": "heat",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Fish boiled separately, deboned then simmered; greens saute before soup, egg and lemon tempering after heat",
+      "warnings": [
+        "broth_allocation_uncertain",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page29.html"
+    },
+    "MEB1-023": {
+      "default": "simmer",
+      "rows": {
+        "3": "heat",
+        "4": "simmer",
+        "5": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Onion saute then added; legumes/grain cooked in retained water; heated mint topping",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page33.html"
+    },
+    "MEB1-025": {
+      "default": "simmer",
+      "rows": {
+        "3": "simmer",
+        "4": "heat",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Soaked beans/maize simmer, onion saute and optional yogurt garnish",
+      "warnings": [
+        "unlisted_water",
+        "optional_yogurt"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page35.html"
+    },
+    "MEB1-027": {
+      "default": "simmer",
+      "rows": {
+        "4": "raw",
+        "8": "heat",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Vegetables and yogurt/flour simmer; dill and optional cream at serving",
+      "warnings": [
+        "optional_cream"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page37.html"
+    },
+    "MEB1-029": {
+      "default": "simmer",
+      "rows": {
+        "7": "heat",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Lamb broth strained into soup, egg/yogurt/lemon cooked; heated butter garnish",
+      "warnings": [
+        "broth_reused",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page39.html"
+    },
+    "MEB1-031": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Tomato broth and stuffed bulgur meat patties simmer; onion garlic saute first",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page41.html"
+    },
+    "MEB1-033": {
+      "default": "simmer",
+      "rows": {
+        "6": "heat",
+        "7": "saute",
+        "8": "saute",
+        "9": "heat",
+        "10": "simmer",
+        "11": "simmer",
+        "12": "simmer",
+        "13": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Legume/grain/chard simmer, sauteed sauce mixed in, heated spice topping",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page43.html"
+    },
+    "MEB1-035": {
+      "default": "simmer",
+      "rows": {
+        "2": "simmer",
+        "3": "heat",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Onion saute, noodles simmer, mint at removal from heat",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page45.html"
+    },
+    "MEB1-039": {
+      "default": "simmer",
+      "rows": {
+        "2": "heat",
+        "5": "heat",
+        "10": "raw",
+        "13": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Meatballs/noodles simmer; saute topping and tempered yogurt/egg late; parsley garnish",
+      "warnings": [
+        "multi_stage_analogue",
+        "parsley_split_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page49.html"
+    },
+    "MEB1-043": {
+      "default": "simmer",
+      "rows": {
+        "3": "simmer",
+        "6": "heat",
+        "9": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Beans/maize/pumpkin boiled; leek/paste sauce saute and combined",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html"
+    },
+    "MEB1-045": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "boil_drained",
+        "3": "simmer",
+        "4": "simmer",
+        "7": "heat",
+        "8": "saute",
+        "9": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Legumes/grain boiled separately; yogurt base simmer, meat saute and added; spice oil topping",
+      "warnings": [
+        "separate_legume_broth_fate_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page55.html"
+    },
+    "MEB1-047": {
+      "default": "simmer",
+      "rows": {
+        "1": "simmer",
+        "2": "simmer",
+        "4": "heat",
+        "5": "heat",
+        "10": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Nettle, garlic and rice simmer, flour/onion saute first",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html"
+    },
+    "MEB1-049": {
+      "default": "simmer",
+      "rows": {
+        "2": "simmer",
+        "3": "simmer",
+        "4": "simmer",
+        "5": "heat",
+        "6": "heat",
+        "8": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Kale and meal simmer; preboiled beans/maize added, onions saute and added",
+      "warnings": [
+        "unlisted_water",
+        "separate_broth_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page59.html"
+    },
+    "MEB1-051": {
+      "default": "simmer",
+      "rows": {
+        "5": "simmer",
+        "6": "simmer",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Legumes simmer; onion/paste saute and mixed",
+      "warnings": [
+        "unlisted_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html"
+    },
+    "MEB1-053": {
+      "default": "simmer",
+      "rows": {
+        "5": "boil_drained",
+        "6": "simmer",
+        "7": "heat",
+        "8": "simmer",
+        "9": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Lentil first water discarded, then simmer with homemade pasta; onion sauce mixed",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html"
+    },
+    "MEB1-055": {
+      "default": "simmer",
+      "rows": {
+        "2": "simmer",
+        "3": "simmer",
+        "4": "heat",
+        "5": "simmer",
+        "6": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Tarhana soup after sauteing mince/onions; same cooking liquid",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page65.html"
+    },
+    "MEB1-057": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "4": "heat",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Tarhana simmer; walnuts and pepper saute and then briefly simmer",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page67.html"
+    },
+    "MEB1-059": {
+      "default": "simmer",
+      "rows": {
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Kale, cornmeal and precooked beans simmer; rendered tail fat late",
+      "warnings": [
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page69.html"
+    },
+    "MEB1-061": {
+      "default": "simmer",
+      "rows": {
+        "1": "simmer",
+        "2": "simmer",
+        "3": "simmer",
+        "4": "heat",
+        "5": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Tomato/pepper/onion saute then bulgur simmers in liquid",
+      "warnings": [
+        "multi_stage_analogue",
+        "unlisted_salt"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page71.html"
+    },
+    "MEB1-063": {
+      "default": "simmer",
+      "rows": {
+        "8": "heat",
+        "10": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mixed legumes and wheat simmer; husks skimmed, sauteed sauce added",
+      "warnings": [
+        "removed_husks_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page73.html"
+    },
+    "MEB1-067": {
+      "default": "simmer",
+      "rows": {
+        "3": "raw",
+        "5": "heat",
+        "6": "raw",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Maize/beans soaked cooked, cooled a little; yogurt and mince mixed, oil and mint at serving",
+      "warnings": [
+        "unlisted_water",
+        "separate_broth_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page77.html"
+    },
+    "MEB1-069": {
+      "default": "simmer",
+      "rows": {
+        "15": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Chicken and vegetables saute then simmer; yogurt egg temper cooked 10 min",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page79.html"
+    },
+    "MEB1-075": {
+      "default": "simmer",
+      "rows": {
+        "4": "heat",
+        "6": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Preboiled lentils and noodles simmer with sauteed onion/flour",
+      "warnings": [
+        "unlisted_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page85.html"
+    },
+    "MEB1-079": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "raw",
+        "3": "boil_drained",
+        "4": "boil_drained",
+        "5": "raw",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Grain beans and leaves cooked, drained then mixed with cold yogurt",
+      "warnings": [
+        "unlisted_cooking_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page89.html"
+    },
+    "MEB1-081": {
+      "default": "simmer",
+      "rows": {
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Milk/rice soup, rice washed; pepper served last",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page91.html"
+    },
+    "MEB1-083": {
+      "default": "simmer",
+      "rows": {
+        "7": "heat",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Soaked tarhana and beans simmer with meat; butter/paste topping",
+      "warnings": [
+        "unlisted_extra_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page93.html"
+    },
+    "MEB1-085": {
+      "default": "simmer",
+      "rows": {
+        "5": "heat",
+        "6": "saute",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Tarhana reheated with cooked chickpeas, garlic; hot oil spice topping",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page95.html"
+    },
+    "MEB1-087": {
+      "default": "simmer",
+      "rows": {
+        "7": "heat",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Boiled wheat/yogurt soup; butter/paprika topping; tahrin split",
+      "warnings": [
+        "tahrin_split_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page97.html"
+    },
+    "MEB1-091": {
+      "default": "simmer",
+      "rows": {
+        "2": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Vegetables simmer with cooked lamb; flour/egg/yogurt temper cooked",
+      "warnings": [
+        "unlisted_extra_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page101.html"
+    },
+    "MEB1-093": {
+      "default": "simmer",
+      "rows": {
+        "1": "heat",
+        "2": "simmer",
+        "3": "simmer",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mince and egg saute then simmer; stale bread served with soup",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page103.html"
+    },
+    "MEB1-095": {
+      "default": "simmer",
+      "rows": {
+        "9": "heat",
+        "10": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Meat/bulgur patties simmer; separately boiled chickpeas; sauce saute",
+      "warnings": [
+        "separate_broth_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page105.html"
+    },
+    "MEB1-097": {
+      "default": "simmer",
+      "rows": {
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Yogurt egg wheat chickpea soup, heated butter/mint topping",
+      "warnings": [
+        "egg_yolk_only_in_method"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page107.html"
+    },
+    "MEB1-099": {
+      "default": "simmer",
+      "rows": {
+        "6": "heat",
+        "7": "saute",
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Wheat/chickpea yogurt soup, flour butter saute, pepper/mint garnish",
+      "warnings": [
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page109.html"
+    },
+    "MEB1-101": {
+      "default": "simmer",
+      "rows": {
+        "5": "heat",
+        "12": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Chicken broth reused, noodle/legume soup, sauteed spice topping",
+      "warnings": [
+        "broth_reused",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html"
+    },
+    "MEB1-103": {
+      "default": "simmer",
+      "rows": {
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bulgur/flour patties simmer, paste listed only in method",
+      "warnings": [
+        "unlisted_water_and_paste",
+        "egg_not_in_method"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page113.html"
+    },
+    "MEB1-105": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "5": "heat",
+        "7": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Wheat boiled and drained, ayran simmer; garlic saute then briefly simmer; mint garnish",
+      "warnings": [
+        "separate_broth_discarded"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page115.html"
+    },
+    "MEB1-107": {
+      "default": "simmer",
+      "rows": {
+        "2": "heat",
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Beans saute then simmer, yogurt/flour temper cooked, dill briefly heated",
+      "warnings": [
+        "unlisted_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html"
+    },
+    "MEB2-117": {
+      "default": "raw",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Cooked flatbread crumbled with oil; garnish omitted",
+      "warnings": [
+        "assembly_base_only"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page127.html"
+    },
+    "MEB2-179": {
+      "default": "raw",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Dried fruit and nuts crushed and pressed without heat",
+      "warnings": [
+        "assembly_base_only"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page189.html"
+    },
+    "MEB3-107": {
+      "default": "raw",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Tahini lemon oil mixed without heat; garnish omitted",
+      "warnings": [
+        "assembly_base_only"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page117.html"
+    },
+    "MEB3-197": {
+      "default": "raw",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bread cheese and raw veg mixed; optional salt omitted",
+      "warnings": [
+        "assembly_base_only"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page207.html"
+    },
+    "MEB3-053": {
+      "default": "raw",
+      "rows": {
+        "2": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Cabbage shoots boil and drain, dressed with oil",
+      "warnings": [
+        "water_discarded"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page63.html"
+    },
+    "MEB3-071": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Wild shoots boiled/drained then saute; dominant drain factor, additional heat not fully captured",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html"
+    },
+    "MEB3-119": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained",
+        "7": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Ispit boiled/drained then saute, garlic yogurt served",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page129.html"
+    },
+    "MEB3-111": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained",
+        "2": "raw",
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Nettle boiled/drained/squeezed then saute, cold yogurt; water row discarded",
+      "warnings": [
+        "discard_water_row_2",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page121.html"
+    },
+    "TEZ656367-062": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained",
+        "2": "boil_drained",
+        "3": "boil_drained",
+        "4": "heat",
+        "5": "heat",
+        "6": "heat",
+        "7": "heat",
+        "8": "heat",
+        "9": "heat",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "thesis_page_read_v27",
+      "note": "Pasta boiled and drained; cheese oil seasoning mixed briefly; parsley raw served",
+      "warnings": [
+        "discard_water_row_1",
+        "salt_in_drained_water_row_3"
+      ],
+      "blockers": [],
+      "source_url": "https://tezara.org/theses/656367",
+      "pdf_page": 155
+    },
+    "TEZ656367-071": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "thesis_page_read_v27",
+      "note": "Parsley and low-fat cheese filling wrapped in yufka and brushed with oil then baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://tezara.org/theses/656367",
+      "pdf_page": 164
+    },
+    "MEB3-005": {
+      "default": "braise",
+      "rows": {
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Chicken and onion saute, greens and water then simmer; optional flour-lemon temper heated",
+      "warnings": [
+        "multi_stage_analogue",
+        "optional_temper"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page15.html"
+    },
+    "MEB3-009": {
+      "default": "saute",
+      "rows": {
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Onion and fennel greens saute then eggs cook in pan",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page19.html"
+    },
+    "MEB3-011": {
+      "default": "raw",
+      "rows": {
+        "1": "grill",
+        "2": "grill",
+        "3": "grill"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Eggplant tomato pepper roasted on grill, raw garlic parsley and sour/oil dressing",
+      "warnings": [
+        "peel_loss_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html"
+    },
+    "MEB3-013": {
+      "default": "raw",
+      "rows": {
+        "1": "grill",
+        "2": "saute",
+        "3": "saute",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Roasted peeled eggplant and sauteed onion/pepper in flatbread with raw lemon and sour juice",
+      "warnings": [
+        "peel_loss_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page23.html"
+    },
+    "MEB3-015": {
+      "default": "braise",
+      "rows": {
+        "2": "raw",
+        "3": "raw",
+        "9": "heat",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Flour water soaking bath: retention unknown; beans onion saute then braise; garnish raw",
+      "warnings": [
+        "soaking_bath_fate_unknown",
+        "unlisted_water",
+        "qc_failed"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page25.html"
+    },
+    "MEB3-017": {
+      "default": "braise",
+      "rows": {
+        "11": "saute",
+        "12": "saute",
+        "13": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Soaked peeled dry fava and grain filling wrapped in grape leaves, simmer; saute sauce served hot",
+      "warnings": [
+        "unlisted_water",
+        "separate_soak_loss"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page27.html"
+    },
+    "MEB3-023": {
+      "default": "raw",
+      "rows": {
+        "1": "heat",
+        "11": "pilaf",
+        "14": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Cooked lentils and bulgur cooled; all vegetables and nuts raw; boiled grape leaves and bread served",
+      "warnings": [
+        "unlisted_water",
+        "side_component"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page33.html"
+    },
+    "MEB3-025": {
+      "default": "raw",
+      "rows": {
+        "1": "heat",
+        "4": "heat",
+        "5": "heat",
+        "6": "saute",
+        "10": "boil_drained",
+        "15": "boil_drained",
+        "17": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bulgur softened with produce; dry tomato soaked; one onion boiled and other raw, peppers and leaves boiled; toasted sesame; raw dressing",
+      "warnings": [
+        "onion_split_unknown",
+        "unlisted_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html"
+    },
+    "MEB3-027": {
+      "default": "raw",
+      "rows": {
+        "1": "heat",
+        "2": "heat",
+        "7": "raw",
+        "15": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bulgur and nuts hydrated with hot water, raw salad, cooked cabbage garnish",
+      "warnings": [
+        "duplicate_garnish_uncertainty",
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html"
+    },
+    "MEB3-029": {
+      "default": "raw",
+      "rows": {
+        "1": "heat",
+        "4": "saute",
+        "5": "saute",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bulgur softened with warm onion broth; sesame and nuts toasted; remaining vegetables raw",
+      "warnings": [
+        "onion_split_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html"
+    },
+    "MEB3-031": {
+      "default": "raw",
+      "rows": {
+        "1": "heat",
+        "2": "simmer",
+        "3": "raw",
+        "9": "saute",
+        "10": "heat",
+        "11": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mercimek cooked until water absorbed; bulgur softened in hot lentils; onion/paste saute; raw greens",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page41.html"
+    },
+    "MEB3-035": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Peas boiled drained, then pan fried with eggs/flour; dominant drain retention approximation",
+      "warnings": [
+        "multi_stage_analogue",
+        "oil_absorption_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page45.html"
+    },
+    "MEB3-037": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Peas boiled then pickled with raw garlic/pepper/salt; salt uptake unknown",
+      "warnings": [
+        "pickling_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page47.html"
+    },
+    "MEB3-039": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained",
+        "4": "heat",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Dried peppers boiled drained, seeds removed and sauteed; cold garlic yogurt; hot butter topping",
+      "warnings": [
+        "seed_loss_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page49.html"
+    },
+    "MEB3-041": {
+      "default": "raw",
+      "rows": {
+        "1": "saute",
+        "2": "heat",
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Pickled peppers saute, acidic curd mixed briefly, raw pepper garnish",
+      "warnings": [
+        "brined_product_sodium_variable"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html"
+    },
+    "MEB3-043": {
+      "default": "raw",
+      "rows": {
+        "1": "fry",
+        "2": "fry",
+        "3": "fry",
+        "4": "fry",
+        "5": "heat",
+        "8": "saute",
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Four vegetables separately fried and served with cold garlic yogurt and hot pepper butter",
+      "warnings": [
+        "oil_absorption_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page53.html"
+    },
+    "MEB3-047": {
+      "default": "saute",
+      "rows": {
+        "2": "boil_drained",
+        "4": "heat",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Cowpeas boiled, onion and bread sauteed, beans mixed briefly; spice finish",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page57.html"
+    },
+    "MEB3-049": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Cowpeas soaked and boiled, cold raw greens and dressing",
+      "warnings": [
+        "boiling_water_not_listed"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page59.html"
+    },
+    "MEB3-051": {
+      "default": "braise",
+      "rows": {
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Rice onion saute, walnuts added, leaves wrapped then simmer; possible brined leaves rinsed",
+      "warnings": [
+        "brine_retention_unknown",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page61.html"
+    },
+    "MEB3-055": {
+      "default": "saute",
+      "rows": {
+        "5": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mushrooms cooked until water evaporates, onions peppers garlic saute",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page65.html"
+    },
+    "MEB3-057": {
+      "default": "fry",
+      "rows": {
+        "1": "fry_coated",
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mushroom soaked in vinegar then coated egg/flour and fried",
+      "warnings": [
+        "oil_absorption_uncertain",
+        "soaking_liquid_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page67.html"
+    },
+    "MEB3-059": {
+      "default": "braise",
+      "rows": {
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Onion tomato paste saute; ciris cooks in own juices",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page69.html"
+    },
+    "MEB3-063": {
+      "default": "fry",
+      "rows": {
+        "4": "simmer",
+        "5": "heat",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Stuffed peppers fried; tomato split between closing and separate sauce, garlic sauce saute",
+      "warnings": [
+        "tomato_split_unknown",
+        "oil_absorption_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page73.html"
+    },
+    "MEB3-065": {
+      "default": "simmer",
+      "rows": {
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Eggs and vegetables saute then water and yufka simmer",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html"
+    },
+    "MEB3-069": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained",
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Potato boiled peeled then mashed and pan fried with cooked bulgur egg seasoning",
+      "warnings": [
+        "multi_stage_analogue",
+        "oil_absorption_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html"
+    },
+    "MEB3-073": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained",
+        "2": "raw",
+        "4": "raw",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Wild shoots boiled drained then sauteed; walnuts at end; water discarded",
+      "warnings": [
+        "discard_water_row_2",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page83.html"
+    },
+    "MEB3-075": {
+      "default": "pilaf",
+      "rows": {
+        "2": "simmer",
+        "3": "simmer",
+        "4": "simmer",
+        "5": "simmer",
+        "6": "simmer",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Vegetables saute then bulgur simmer with water and basil",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page85.html"
+    },
+    "MEB3-077": {
+      "default": "fry",
+      "rows": {
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Nettle egg and flour mixed, pan fried both sides",
+      "warnings": [
+        "optional_yogurt",
+        "oil_absorption_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page87.html"
+    },
+    "MEB3-079": {
+      "default": "braise",
+      "rows": {
+        "5": "heat",
+        "9": "heat",
+        "11": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Bulgur filling saute then stuffed mallow leaves simmer; yogurt served cold",
+      "warnings": [
+        "unlisted_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page89.html"
+    },
+    "MEB3-081": {
+      "default": "braise",
+      "rows": {
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mallow and veg saute then bulgur simmer; optional yogurt side",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page91.html"
+    },
+    "MEB3-085": {
+      "default": "braise",
+      "rows": {
+        "1": "fry",
+        "5": "heat",
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Eggplant fried then vegetables braised, parsley at service; garlic use unclear",
+      "warnings": [
+        "garlic_method_unclear",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page95.html"
+    },
+    "MEB3-087": {
+      "default": "braise",
+      "rows": {
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Artichoke stuffed with rice herbs and simmered; edible leaf stripping and water uncertain",
+      "warnings": [
+        "edible_leaf_loss_unknown",
+        "water_discrepancy"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page97.html"
+    },
+    "MEB3-089": {
+      "default": "braise",
+      "rows": {
+        "8": "heat",
+        "9": "raw",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Stuffed artichoke wrapped in leaf, simmer with potato/carrot; dill lemon garnish",
+      "warnings": [
+        "unlisted_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page99.html"
+    },
+    "MEB3-095": {
+      "default": "saute",
+      "rows": {
+        "3": "heat",
+        "5": "raw",
+        "6": "raw",
+        "7": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v27",
+      "note": "Mallow onions saute, cold garlic yogurt dressing",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page105.html"
+    },
+    "MEB1-003": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "3": "saute",
+        "4": "heat",
+        "5": "heat",
+        "7": "heat",
+        "8": "heat",
+        "9": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Separate cooked dough and chicken soup; roux before simmer",
+      "warnings": [
+        "multi_stage_analogue",
+        "possible_duplicate_fat_listing"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page13.html"
+    },
+    "MEB1-005": {
+      "default": "simmer",
+      "rows": {
+        "5": "saute",
+        "6": "saute",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Separate boiled dough; roux and chicken soup",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page15.html"
+    },
+    "MEB1-077": {
+      "default": "simmer",
+      "rows": {
+        "8": "saute",
+        "9": "heat",
+        "10": "saute",
+        "11": "saute",
+        "13": "raw",
+        "14": "raw",
+        "15": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Bulgur balls in soup, cold garlic yogurt and heated butter",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html"
+    },
+    "MEB1-111": {
+      "default": "grill",
+      "rows": {
+        "1": "grill_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Ground meat and bread grilled",
+      "warnings": [
+        "fat_drip_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page121.html"
+    },
+    "MEB1-113": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "saute",
+        "4": "saute",
+        "6": "boil_drained",
+        "10": "heat",
+        "11": "raw",
+        "12": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed and plain balls separately boiled, broth and lemon finishing",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_cooking_water",
+        "split_onion"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html"
+    },
+    "MEB1-115": {
+      "default": "simmer",
+      "rows": {
+        "2": "pilaf",
+        "5": "bake",
+        "6": "bake",
+        "9": "heat",
+        "10": "heat",
+        "11": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Shank simmered then oven finished, rice separately cooked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html"
+    },
+    "MEB1-117": {
+      "default": "simmer",
+      "rows": {
+        "7": "heat",
+        "8": "saute",
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Pressure cooked wheat and meat; butter walnut cumin finish",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page127.html"
+    },
+    "MEB1-119": {
+      "default": "braise",
+      "rows": {
+        "1": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat braised, quince and molasses added",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html"
+    },
+    "MEB1-121": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed quince simmered",
+      "warnings": [
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page131.html"
+    },
+    "MEB1-123": {
+      "default": "braise",
+      "rows": {
+        "3": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat onion then quince braised",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page133.html"
+    },
+    "MEB1-125": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "3": "saute",
+        "5": "heat",
+        "6": "heat",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Okra separately boiled, meat broth retained",
+      "warnings": [
+        "multi_stage_analogue",
+        "okra_water_fate_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page135.html"
+    },
+    "MEB1-127": {
+      "default": "simmer",
+      "rows": {
+        "1": "pilaf",
+        "9": "heat",
+        "10": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Bulgur separately cooked; chicken potato soup, butter spice finish",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page137.html"
+    },
+    "MEB1-131": {
+      "default": "bake",
+      "rows": {
+        "1": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Covered casserole with rice and broth",
+      "warnings": [
+        "moist_oven_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html"
+    },
+    "MEB1-133": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "saute",
+        "3": "saute",
+        "7": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Onion blanched then stuffed, filling optionally sauteed",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page143.html"
+    },
+    "MEB1-135": {
+      "default": "bake",
+      "rows": {
+        "1": "pilaf",
+        "2": "saute",
+        "3": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Pressure cooked lamb, pilaf finished in oven",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html"
+    },
+    "MEB1-137": {
+      "default": "steam",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Pit cooked lamb with steam and indirect heat; no exact factor",
+      "warnings": [
+        "fat_drip_unknown",
+        "method_analogue_unavailable"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page147.html"
+    },
+    "MEB1-139": {
+      "default": "bake",
+      "rows": {
+        "1": "saute",
+        "3": "saute",
+        "4": "pilaf",
+        "5": "pilaf",
+        "6": "pilaf",
+        "7": "pilaf",
+        "8": "pilaf",
+        "9": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Offal pilaf wrapped in fat then oven baked",
+      "warnings": [
+        "multi_stage_analogue",
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html"
+    },
+    "MEB1-141": {
+      "default": "bake",
+      "rows": {
+        "1": "simmer",
+        "3": "pilaf",
+        "5": "saute",
+        "6": "pilaf",
+        "7": "saute",
+        "9": "bake"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Offal boiled then rice stuffing baked in fat wrap",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html"
+    },
+    "MEB1-143": {
+      "default": "saute",
+      "rows": {
+        "3": "heat",
+        "4": "simmer",
+        "9": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Liver sauteed then brief simmer",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html"
+    },
+    "MEB1-145": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Marinated chicken grilled or oven cooked; oven scenario",
+      "warnings": [
+        "marinade_retention_unknown",
+        "alternate_grill"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html"
+    },
+    "MEB1-147": {
+      "default": "simmer",
+      "rows": {
+        "2": "heat",
+        "3": "saute",
+        "4": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat saute then simmer with chickpeas and fruit",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html"
+    },
+    "MEB1-149": {
+      "default": "grill",
+      "rows": {
+        "2": "heat",
+        "3": "raw",
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Grilled lamb and pepper; warmed bread, tomato served",
+      "warnings": [
+        "fat_drip_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page159.html"
+    },
+    "MEB1-159": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed leaves cooked in pot; alternative brined leaves soaked",
+      "warnings": [
+        "brine_alternative",
+        "drained_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html"
+    },
+    "MEB1-161": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "3": "saute",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Mallow stew, meat onions saute first",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page171.html"
+    },
+    "MEB1-163": {
+      "default": "simmer",
+      "rows": {
+        "6": "saute",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Taro and cooked chickpeas in meat stew",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html"
+    },
+    "MEB1-165": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Blanched kale stuffed then simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page175.html"
+    },
+    "MEB1-167": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Whole stuffed cabbage simmered",
+      "warnings": [
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page177.html"
+    },
+    "MEB1-169": {
+      "default": "simmer",
+      "rows": {
+        "2": "fry",
+        "5": "fry",
+        "6": "fry",
+        "10": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat chickpea and chard stew with separately fried bulgur meatballs",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html"
+    },
+    "MEB1-171": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Blanched fresh leaves or soaked brined leaves; stuffed and simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "brine_alternative",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page181.html"
+    },
+    "MEB1-173": {
+      "default": "braise",
+      "rows": {
+        "2": "saute",
+        "4": "saute",
+        "5": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat stew, plums and garlic added later",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html"
+    },
+    "MEB1-175": {
+      "default": "bake",
+      "rows": {
+        "1": "braise"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat preliminarily braised then covered oven casserole",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page185.html"
+    },
+    "MEB1-177": {
+      "default": "bake",
+      "rows": {
+        "2": "raw",
+        "3": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Oven lamb served with raw onion and bread",
+      "warnings": [
+        "fat_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page187.html"
+    },
+    "MEB1-181": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "6": "saute",
+        "9": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Bulgur and meat balls in lentil broth",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html"
+    },
+    "MEB1-183": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat vegetables and cheese baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html"
+    },
+    "MEB1-185": {
+      "default": "boil_drained",
+      "rows": {
+        "1": "saute",
+        "2": "heat",
+        "3": "saute",
+        "4": "saute",
+        "5": "heat",
+        "7": "heat",
+        "16": "heat",
+        "17": "simmer",
+        "18": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Filled meatballs boiled in sauce; sauce optional",
+      "warnings": [
+        "multi_stage_analogue",
+        "optional_broth_discard"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page195.html"
+    },
+    "MEB1-187": {
+      "default": "bake",
+      "rows": {
+        "1": "saute",
+        "10": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Leek and paste sauteed then baked batter",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html"
+    },
+    "MEB1-189": {
+      "default": "braise",
+      "rows": {
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat fried in butter removed then simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_fat_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page199.html"
+    },
+    "MEB1-191": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Fresh leaf stuffing simmered",
+      "warnings": [
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page201.html"
+    },
+    "MEB1-195": {
+      "default": "bake",
+      "rows": {
+        "1": "bake_mince",
+        "2": "bake",
+        "11": "heat",
+        "12": "saute",
+        "13": "fry",
+        "14": "saute",
+        "15": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Oven meatballs with fried potatoes and cooked sauce",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html"
+    },
+    "MEB1-197": {
+      "default": "steam",
+      "rows": {
+        "1": "pilaf",
+        "2": "braise",
+        "3": "heat",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Rice steamed above meat in sealed pot; pre-saute",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "brine_wash"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page207.html"
+    },
+    "MEB1-199": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed tripe simmered, broth poured over",
+      "warnings": [
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page209.html"
+    },
+    "MEB1-201": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed tripe boiled, broth optional",
+      "warnings": [
+        "optional_broth_discard"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page211.html"
+    },
+    "MEB1-205": {
+      "default": "simmer",
+      "rows": {
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Pumpkin and meat simmered, raw walnuts",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html"
+    },
+    "MEB1-207": {
+      "default": "simmer",
+      "rows": {
+        "3": "boil_drained",
+        "4": "heat",
+        "5": "heat",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Chickpeas separately drained, yogurt broth and mint butter finish",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page217.html"
+    },
+    "MEB1-211": {
+      "default": "simmer",
+      "rows": {
+        "2": "pilaf",
+        "5": "heat",
+        "6": "heat",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat boiled, broth used in layered pilaf",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html"
+    },
+    "MEB1-213": {
+      "default": "bake",
+      "rows": {
+        "1": "pilaf",
+        "2": "heat",
+        "3": "saute",
+        "5": "simmer",
+        "10": "boil_drained",
+        "11": "heat",
+        "13": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed rib boiled then baked; rice stuffing",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html"
+    },
+    "MEB1-215": {
+      "default": "bake",
+      "rows": {
+        "1": "bake_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Minced meat and vegetables baked on paper",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page225.html"
+    },
+    "MEB1-217": {
+      "default": "steam",
+      "rows": {
+        "7": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Inverted pot steams meat; rice cooked in surrounding liquid",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_rice_soak"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page227.html"
+    },
+    "MEB1-219": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "9": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Blanched leafy rolls and cold yogurt",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page229.html"
+    },
+    "MEB1-221": {
+      "default": "bake",
+      "rows": {
+        "4": "raw",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Covered tile baked meat, parsley and herb garnish",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html"
+    },
+    "MEB1-223": {
+      "default": "simmer",
+      "rows": {
+        "2": "heat",
+        "3": "pilaf",
+        "4": "saute",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Goose boiled, bulgur cooked in broth, bread fat finish",
+      "warnings": [
+        "multi_stage_analogue",
+        "removed_fat_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html"
+    },
+    "MEB1-229": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Long simmer wheat chickpeas meat, optional oven",
+      "warnings": [
+        "alternate_oven"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page239.html"
+    },
+    "MEB1-233": {
+      "default": "simmer",
+      "rows": {
+        "9": "saute",
+        "10": "saute",
+        "11": "heat",
+        "12": "heat",
+        "13": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Pressure cooked stew and dough balls, sauteed onion sauce",
+      "warnings": [
+        "multi_stage_analogue",
+        "alternate_oven"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html"
+    },
+    "MEB1-235": {
+      "default": "bake",
+      "rows": {
+        "1": "bake_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Ground meat and vegetable tray baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page245.html"
+    },
+    "MEB1-237": {
+      "default": "boil_drained",
+      "rows": {
+        "5": "saute",
+        "6": "saute",
+        "7": "saute",
+        "12": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Stuffed bulgur balls boiled after filling sauteed",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page247.html"
+    },
+    "MEB1-239": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Leaf blanch water discarded, stuffed rolls simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "salt_in_drained_water_row_2"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page249.html"
+    },
+    "MEB1-241": {
+      "default": "simmer",
+      "rows": {
+        "13": "raw",
+        "14": "raw",
+        "15": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Rehydrated squash stuffed and simmered; cold yogurt garlic and butter",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html"
+    },
+    "MEB1-245": {
+      "default": "braise",
+      "rows": {
+        "1": "boil_drained",
+        "2": "saute",
+        "4": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Thistle drained then simmered with lamb",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html"
+    },
+    "MEB1-247": {
+      "default": "bake",
+      "rows": {
+        "1": "braise",
+        "2": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Lamb stew finished in oven",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html"
+    },
+    "MEB1-249": {
+      "default": "simmer",
+      "rows": {
+        "1": "fry",
+        "2": "braise",
+        "3": "pilaf",
+        "10": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Fried eggplant drained then layered with rice; toasted pine nuts",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown",
+        "brine_wash"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page259.html"
+    },
+    "MEB1-257": {
+      "default": "braise",
+      "rows": {
+        "4": "boil_drained",
+        "5": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Meat braised, mushrooms separately boiled and sauteed",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page267.html"
+    },
+    "MEB1-259": {
+      "default": "grill",
+      "rows": {
+        "1": "grill_mince",
+        "6": "heat",
+        "7": "heat",
+        "12": "raw",
+        "13": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Grilled meat and vegetables, butter bread sauce",
+      "warnings": [
+        "fat_drip_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html"
+    },
+    "MEB1-261": {
+      "default": "bake",
+      "rows": {
+        "1": "bake_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Bulgur meat nut mixture baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html"
+    },
+    "MEB1-265": {
+      "default": "simmer",
+      "rows": {
+        "1": "fry",
+        "3": "saute",
+        "4": "boil_drained",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Fried eggplant, drained chickpeas and meat simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown",
+        "drained_water",
+        "brine_wash"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page275.html"
+    },
+    "MEB1-267": {
+      "default": "simmer",
+      "rows": {
+        "2": "boil_drained",
+        "3": "pilaf",
+        "5": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v28",
+      "note": "Leeks blanched, filling pre-cooked then rolled and simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page277.html"
+    },
+    "MEB1-269": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Blanched leek stuffed and simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page279.html"
+    },
+    "MEB1-271": {
+      "default": "simmer",
+      "rows": {
+        "1": "saute",
+        "2": "saute",
+        "3": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Leek and meat separately sauteed then simmered with chickpeas",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page281.html"
+    },
+    "MEB1-275": {
+      "default": "bake",
+      "rows": {
+        "2": "saute",
+        "3": "pilaf",
+        "5": "heat",
+        "6": "saute",
+        "10": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Fish stuffed with roe bulgur pilaf and oven baked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html"
+    },
+    "MEB1-279": {
+      "default": "simmer",
+      "rows": {
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Bulgur meatballs cooked in tomato broth",
+      "warnings": [
+        "multi_stage_analogue",
+        "split_onion_paste"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page289.html"
+    },
+    "MEB1-281": {
+      "default": "simmer",
+      "rows": {
+        "1": "fry",
+        "2": "saute",
+        "3": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Lightly fried cucumber shells with sauteed meat filling simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page291.html"
+    },
+    "MEB1-287": {
+      "default": "saute",
+      "rows": {
+        "5": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Chicken and wild asparagus sauteed with onion",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html"
+    },
+    "MEB1-291": {
+      "default": "bake",
+      "rows": {
+        "1": "bake_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Mince vegetable tray kebab baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page301.html"
+    },
+    "MEB1-293": {
+      "default": "saute",
+      "rows": {
+        "2": "bake"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Meat and vegetables sauteed then egg topping baked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page303.html"
+    },
+    "MEB1-295": {
+      "default": "boil_drained",
+      "rows": {
+        "11": "heat",
+        "12": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Stuffed bulgur meatballs boiled, optional butter paste topping",
+      "warnings": [
+        "multi_stage_analogue",
+        "optional_broth_discard"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page305.html"
+    },
+    "MEB1-297": {
+      "default": "simmer",
+      "rows": {
+        "7": "saute",
+        "8": "heat",
+        "11": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Meatballs simmered in potato tomato broth",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page307.html"
+    },
+    "MEB1-301": {
+      "default": "simmer",
+      "rows": {
+        "1": "steam",
+        "2": "steam",
+        "3": "steam",
+        "4": "steam",
+        "8": "heat",
+        "9": "heat",
+        "10": "heat",
+        "12": "heat",
+        "13": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Steamed tiny meatballs then simmered, heated yogurt mixture and mint oil",
+      "warnings": [
+        "multi_stage_analogue",
+        "steam_factor_unavailable"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page311.html"
+    },
+    "MEB1-305": {
+      "default": "simmer",
+      "rows": {
+        "4": "heat",
+        "5": "heat",
+        "7": "heat",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Pressure cooked lamb and chickpeas, heated yogurt egg and mint finish",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page315.html"
+    },
+    "MEB1-307": {
+      "default": "bake",
+      "rows": {
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Covered long moist oven cooking; excess fat used in optional sauce",
+      "warnings": [
+        "fat_retention_unknown",
+        "moist_oven_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page317.html"
+    },
+    "MEB1-309": {
+      "default": "bake",
+      "rows": {
+        "1": "bake_mince",
+        "9": "saute",
+        "10": "saute",
+        "11": "heat",
+        "16": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Layered baked bulgur meat mixture, sauteed filling, pistachio topping",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html"
+    },
+    "MEB2-003": {
+      "default": "bake",
+      "rows": {
+        "6": "saute",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Yeast bread enclosing sauteed filling and cheese",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html"
+    },
+    "MEB2-005": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "4": "saute",
+        "5": "saute",
+        "6": "saute",
+        "7": "pilaf",
+        "9": "raw",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Bulgur cooked with sauteed vegetables, fresh herbs at service",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html"
+    },
+    "MEB2-009": {
+      "default": "boil_drained",
+      "rows": {
+        "5": "raw",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Bow shaped dough boiled, served with cold garlic yogurt",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page19.html"
+    },
+    "MEB2-011": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Rolled pastry stuffed with cheese and parsley, egg glaze",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html"
+    },
+    "MEB2-013": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Yeasted walnut pastry glazed with egg",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page23.html"
+    },
+    "MEB2-015": {
+      "default": "boil_drained",
+      "rows": {
+        "7": "raw",
+        "8": "raw",
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Boiled drained pasta, cold garlic yogurt, butter finish",
+      "warnings": [
+        "drained_water",
+        "discard_water_row_5",
+        "salt_in_drained_water_row_6"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page25.html"
+    },
+    "MEB2-019": {
+      "default": "bake",
+      "rows": {
+        "1": "saute",
+        "2": "boil_drained",
+        "3": "boil_drained",
+        "4": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Blanched dough sheets baked with sauteed mushrooms and dairy sauce",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page29.html"
+    },
+    "MEB2-021": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Sweet braided dough baked after egg glaze",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page31.html"
+    },
+    "MEB2-023": {
+      "default": "fry",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Filled pastry deep fried and drained",
+      "warnings": [
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page33.html"
+    },
+    "MEB2-027": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "10": "heat",
+        "11": "pilaf",
+        "14": "raw",
+        "15": "raw",
+        "16": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Meat and fruit cooked separately from bulgur pilaf, fresh garnish",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page37.html"
+    },
+    "MEB2-029": {
+      "default": "boil_drained",
+      "rows": {
+        "3": "saute",
+        "5": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Pasta boiled, tarhana toasted in butter topping",
+      "warnings": [
+        "drained_water",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page39.html"
+    },
+    "MEB2-031": {
+      "default": "simmer",
+      "rows": {
+        "1": "pilaf",
+        "2": "saute",
+        "3": "saute",
+        "4": "saute",
+        "5": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Vegetables sauteed then bulgur cooked with water",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page41.html"
+    },
+    "MEB2-033": {
+      "default": "fry",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Cheese filled dough deep fried",
+      "warnings": [
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page43.html"
+    },
+    "MEB2-035": {
+      "default": "grill",
+      "rows": {
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Filled flatbread dry griddled, surface oiled",
+      "warnings": [
+        "griddle_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page45.html"
+    },
+    "MEB2-037": {
+      "default": "bake",
+      "rows": {
+        "2": "bake_mince",
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Flatbread with mince and vegetable baked, lemon on side",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page47.html"
+    },
+    "MEB2-041": {
+      "default": "boil_drained",
+      "rows": {
+        "7": "raw",
+        "8": "raw",
+        "9": "raw",
+        "10": "raw",
+        "11": "raw",
+        "13": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Bulgur balls boiled and mixed with unheated dressing and spinach",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html"
+    },
+    "MEB2-043": {
+      "default": "bake",
+      "rows": {
+        "6": "bake_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Yeasted dough with raw minced meat filling baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page53.html"
+    },
+    "MEB2-047": {
+      "default": "boil_drained",
+      "rows": {
+        "11": "raw",
+        "12": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Filled dough boiled and rinsed, yogurt and hot butter",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html"
+    },
+    "MEB2-049": {
+      "default": "bake",
+      "rows": {
+        "2": "pilaf",
+        "4": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Anchovy wrapped around cooked rice filling, baked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page59.html"
+    },
+    "MEB2-051": {
+      "default": "bake",
+      "rows": {
+        "4": "saute",
+        "9": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Salted anchovy and vegetable corn bread baked",
+      "warnings": [
+        "multi_stage_analogue",
+        "brine_ingredient"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html"
+    },
+    "MEB2-055": {
+      "default": "bake",
+      "rows": {
+        "5": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Poppy seed toasted then layered yeasted bread baked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page65.html"
+    },
+    "MEB2-057": {
+      "default": "bake",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Boiled lamb and rice layered with onions and oven finished",
+      "warnings": [
+        "multi_stage_analogue",
+        "broth_fate_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html"
+    },
+    "MEB2-059": {
+      "default": "boil_drained",
+      "rows": {
+        "2": "heat",
+        "3": "raw",
+        "4": "heat",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Griddled dough boiled and drained, yogurt mint butter",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page69.html"
+    },
+    "MEB2-061": {
+      "default": "simmer",
+      "rows": {
+        "1": "heat",
+        "3": "heat",
+        "4": "saute",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Flatbread soaked in hot chicken broth, onion walnut and chicken layered",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page71.html"
+    },
+    "MEB2-063": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Spinach squeezed with seasoning, rolled pastry baked with yogurt egg topping",
+      "warnings": [
+        "squeezed_liquid_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page73.html"
+    },
+    "MEB2-065": {
+      "default": "boil_drained",
+      "rows": {
+        "10": "raw",
+        "11": "heat",
+        "12": "heat",
+        "13": "raw",
+        "15": "heat",
+        "16": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Boiled stuffed dough; alternative yogurt or walnut toppings",
+      "warnings": [
+        "drained_water",
+        "alternative_toppings"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html"
+    },
+    "MEB2-069": {
+      "default": "grill",
+      "rows": {
+        "5": "braise",
+        "6": "heat",
+        "7": "braise",
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Pumpkin filling simmered before dry griddled pastry",
+      "warnings": [
+        "multi_stage_analogue",
+        "griddle_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html"
+    },
+    "MEB2-071": {
+      "default": "simmer",
+      "rows": {
+        "5": "heat",
+        "6": "raw",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Cornmeal boiled, butter and molasses topping",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page81.html"
+    },
+    "MEB2-073": {
+      "default": "fry",
+      "rows": {
+        "4": "simmer",
+        "7": "simmer",
+        "8": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Fried dough dipped in cooked sugar lemon syrup",
+      "warnings": [
+        "frying_oil_absorption_unknown",
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html"
+    },
+    "MEB2-077": {
+      "default": "bake",
+      "rows": {
+        "6": "pilaf",
+        "7": "saute",
+        "8": "saute",
+        "11": "simmer",
+        "12": "simmer",
+        "13": "simmer",
+        "14": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Rice filled pastry baked, boiled chicken and broth added then baked again",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html"
+    },
+    "MEB2-085": {
+      "default": "bake",
+      "rows": {
+        "6": "bake_mince"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Meat topping on folded dough baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html"
+    },
+    "MEB2-087": {
+      "default": "bake",
+      "rows": {
+        "6": "saute",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Yeast rolls filled with sauteed mince",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html"
+    },
+    "MEB2-091": {
+      "default": "fry",
+      "rows": {
+        "5": "heat",
+        "8": "simmer",
+        "9": "raw",
+        "10": "raw",
+        "11": "raw",
+        "12": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Chickpea stuffed dough fried then briefly boiled and drained; yogurt garnish",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page101.html"
+    },
+    "MEB2-095": {
+      "default": "simmer",
+      "rows": {
+        "1": "heat",
+        "2": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Cornmeal cheese butter mixture heated in pan",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page105.html"
+    },
+    "MEB2-097": {
+      "default": "simmer",
+      "rows": {
+        "1": "saute",
+        "2": "pilaf",
+        "3": "saute",
+        "4": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Mallow sauteed with onion and paste, then bulgur cooked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page107.html"
+    },
+    "MEB2-099": {
+      "default": "boil_drained",
+      "rows": {
+        "7": "saute",
+        "8": "heat",
+        "9": "heat",
+        "10": "heat",
+        "11": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Boiled rinsed pasta with sauteed minced meat",
+      "warnings": [
+        "drained_water",
+        "discard_water_row_5",
+        "salt_in_drained_water_row_6"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page109.html"
+    },
+    "MEB2-101": {
+      "default": "simmer",
+      "rows": {
+        "8": "heat",
+        "9": "saute",
+        "10": "saute",
+        "11": "raw",
+        "12": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Meat filled pasta boiled, served with some broth, cold yogurt and cooked sauce",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html"
+    },
+    "MEB2-105": {
+      "default": "bake",
+      "rows": {
+        "7": "heat",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Lentil filled pastry baked, cooked lentils and onion",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page115.html"
+    },
+    "MEB2-107": {
+      "default": "boil_drained",
+      "rows": {
+        "5": "boil_drained",
+        "7": "raw",
+        "8": "raw",
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Lentil stuffed dough baked then boiled, yogurt and oil topping",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html"
+    },
+    "MEB2-111": {
+      "default": "pilaf",
+      "rows": {
+        "2": "heat",
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v29",
+      "note": "Bulgur toasted in butter then boiled with preboiled legumes",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html"
+    },
+    "MEB2-017": {
+      "default": "boil_drained",
+      "rows": {
+        "4": "heat",
+        "5": "raw",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_partial_method_scenario_v30",
+      "note": "Cimcik cooking omitted; boiling inferred from MEB2-015",
+      "warnings": [
+        "inferred_method",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page27.html"
+    },
+    "MEB2-113": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Yeasted walnut raisin layers baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page123.html"
+    },
+    "MEB2-119": {
+      "default": "boil_drained",
+      "rows": {
+        "4": "saute",
+        "5": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Filled dough boiled after onion egg filling cooked",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html"
+    },
+    "MEB2-121": {
+      "default": "bake",
+      "rows": {
+        "2": "boil_drained",
+        "3": "boil_drained",
+        "5": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Chard squeezed and rice boiled, wrapped pastry baked",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html"
+    },
+    "MEB2-123": {
+      "default": "simmer",
+      "rows": {
+        "1": "pilaf",
+        "3": "heat",
+        "6": "braise",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Yogurt marinated meat fried then simmered, broth used in rice",
+      "warnings": [
+        "multi_stage_analogue",
+        "marinade_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page133.html"
+    },
+    "MEB2-125": {
+      "default": "bake",
+      "rows": {
+        "1": "fry",
+        "2": "pilaf",
+        "3": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Chicken and rice stuffing in baked dough, nuts toasted",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html"
+    },
+    "MEB2-129": {
+      "default": "bake",
+      "rows": {
+        "5": "heat",
+        "6": "heat",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Toasted dough strips baked with cooked chicken and chickpea broth",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html"
+    },
+    "MEB2-131": {
+      "default": "pilaf",
+      "rows": {
+        "2": "fry",
+        "5": "heat",
+        "6": "simmer",
+        "7": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Chicken boiled then fried, broth used in bulgur, garlic sauce",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page141.html"
+    },
+    "MEB2-133": {
+      "default": "fry",
+      "rows": {
+        "5": "saute",
+        "6": "boil_drained",
+        "7": "saute",
+        "8": "saute",
+        "9": "saute",
+        "10": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Filled pastry fried after rice boiled and meat sauteed",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html"
+    },
+    "MEB2-137": {
+      "default": "bake",
+      "rows": {
+        "4": "heat",
+        "7": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Griddled and oven dried dough soaked in hot cheese sauce",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page147.html"
+    },
+    "MEB2-139": {
+      "default": "bake",
+      "rows": {
+        "1": "boil_drained",
+        "2": "boil_drained",
+        "3": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Dough sheets boiled and cooled before layered baking",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page149.html"
+    },
+    "MEB2-141": {
+      "default": "saute",
+      "rows": {
+        "9": "boil_drained",
+        "11": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Rice meat filled dough cooked on oiled griddle",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "griddle_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html"
+    },
+    "MEB2-143": {
+      "default": "pilaf",
+      "rows": {
+        "5": "heat",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Bulgur lentil pilaf served on flatbread with butter",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page153.html"
+    },
+    "MEB2-145": {
+      "default": "steam",
+      "rows": {
+        "8": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Meat steams in inverted pot then liquid used for rice",
+      "warnings": [
+        "multi_stage_analogue",
+        "steam_factor_unavailable"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page155.html"
+    },
+    "MEB2-149": {
+      "default": "bake",
+      "rows": {
+        "6": "saute",
+        "7": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Layered baked dough with cooked meat rice filling",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page159.html"
+    },
+    "MEB2-151": {
+      "default": "bake",
+      "rows": {
+        "3": "pilaf",
+        "4": "simmer",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Boiled chicken and toasted bulgur layered in flatbread and baked",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html"
+    },
+    "MEB2-153": {
+      "default": "boil_drained",
+      "rows": {
+        "4": "heat",
+        "5": "saute",
+        "6": "saute",
+        "7": "saute",
+        "8": "saute",
+        "9": "raw",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Boiled drained pasta, sauteed mince sauce and cold yogurt",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page163.html"
+    },
+    "MEB2-157": {
+      "default": "grill",
+      "rows": {
+        "6": "braise",
+        "7": "braise",
+        "8": "saute",
+        "9": "saute",
+        "10": "saute",
+        "11": "heat",
+        "12": "heat",
+        "13": "heat",
+        "15": "raw",
+        "16": "raw",
+        "17": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_partial_method_scenario_v30",
+      "note": "Sauce explicit; bread griddle inferred, source omits bread cooking",
+      "warnings": [
+        "inferred_method",
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page167.html"
+    },
+    "MEB2-163": {
+      "default": "bake",
+      "rows": {
+        "6": "heat",
+        "7": "raw",
+        "8": "raw",
+        "9": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Griddled dough baked then served with yogurt and hot butter",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html"
+    },
+    "MEB2-165": {
+      "default": "fry",
+      "rows": {
+        "4": "raw",
+        "5": "raw",
+        "6": "saute",
+        "7": "raw",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fried dough subsequently boiled drained, cold yogurt and sauce",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page175.html"
+    },
+    "MEB2-169": {
+      "default": "bake",
+      "rows": {
+        "4": "raw",
+        "5": "raw",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Pumpkin baked in sugar, tahini walnuts added cold",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page179.html"
+    },
+    "MEB2-171": {
+      "default": "simmer",
+      "rows": {
+        "3": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Starch pudding cooked, sugar ice added cold",
+      "warnings": [
+        "unlisted_serving_ice"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page181.html"
+    },
+    "MEB2-173": {
+      "default": "fry",
+      "rows": {
+        "6": "simmer",
+        "7": "simmer",
+        "9": "raw",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fried dough dipped in syrup, cream walnut finish",
+      "warnings": [
+        "frying_oil_absorption_unknown",
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html"
+    },
+    "MEB2-175": {
+      "default": "saute",
+      "rows": {
+        "2": "simmer",
+        "3": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Poppy walnut toasted then molasses and flour heated",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page185.html"
+    },
+    "MEB2-177": {
+      "default": "heat",
+      "rows": {
+        "1": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Sesame toasted then honey sugar heated",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page187.html"
+    },
+    "MEB2-187": {
+      "default": "saute",
+      "rows": {
+        "8": "simmer",
+        "9": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Filled flatbread pan cooked, syrup added",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html"
+    },
+    "MEB2-189": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Tahini halva fruit mixture briefly baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html"
+    },
+    "MEB2-193": {
+      "default": "bake",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Walnut filled semolina cookies baked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html"
+    },
+    "MEB2-195": {
+      "default": "bake",
+      "rows": {
+        "5": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Layered dry flatbread baked then syrup added",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html"
+    },
+    "MEB2-197": {
+      "default": "saute",
+      "rows": {
+        "3": "raw",
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Flour toasted then kneaded with molasses and sugar",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page207.html"
+    },
+    "MEB2-199": {
+      "default": "saute",
+      "rows": {
+        "1": "heat",
+        "3": "heat",
+        "5": "raw",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Cream milk flour mixture cooked then fried in butter, sugar nuts topping",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page209.html"
+    },
+    "MEB2-205": {
+      "default": "fry",
+      "rows": {
+        "6": "simmer",
+        "7": "simmer",
+        "8": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Yeast dough fried, drained and dipped in syrup",
+      "warnings": [
+        "frying_oil_absorption_unknown",
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page215.html"
+    },
+    "MEB2-209": {
+      "default": "bake",
+      "rows": {
+        "7": "simmer",
+        "8": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Cheese dough baked then simmered in syrup",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html"
+    },
+    "MEB2-215": {
+      "default": "saute",
+      "rows": {
+        "6": "simmer",
+        "7": "simmer",
+        "8": "raw",
+        "9": "raw",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Cream filled pastry pan cooked, syrup and pistachio topping",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html"
+    },
+    "MEB2-225": {
+      "default": "simmer",
+      "rows": {
+        "2": "boil_drained",
+        "3": "raw",
+        "4": "raw",
+        "5": "heat",
+        "6": "saute",
+        "7": "raw",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fruit meat stew with soaked stuffed figs and raw nut garnish",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page235.html"
+    },
+    "MEB2-229": {
+      "default": "simmer",
+      "rows": {
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Dried plum simmered in syrup, butter finish",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page239.html"
+    },
+    "MEB2-231": {
+      "default": "simmer",
+      "rows": {
+        "4": "heat",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Milk flour cooked, layered with melted butter and sugar",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html"
+    },
+    "MEB2-235": {
+      "default": "saute",
+      "rows": {
+        "4": "simmer",
+        "5": "simmer",
+        "6": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Kadayıf cheese pan cooked, cold cooked syrup added",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html"
+    },
+    "MEB2-237": {
+      "default": "fry",
+      "rows": {
+        "6": "saute",
+        "7": "raw",
+        "8": "raw",
+        "10": "simmer",
+        "11": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fried dough dipped and drained in syrup, sesame walnut topping",
+      "warnings": [
+        "frying_oil_absorption_unknown",
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page247.html"
+    },
+    "MEB2-239": {
+      "default": "bake",
+      "rows": {
+        "6": "simmer",
+        "7": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Griddled dough cut into strips and baked with nuts, syrup",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page249.html"
+    },
+    "MEB2-241": {
+      "default": "fry",
+      "rows": {
+        "4": "simmer",
+        "5": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fried dough dipped in syrup",
+      "warnings": [
+        "frying_oil_absorption_unknown",
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page251.html"
+    },
+    "MEB2-245": {
+      "default": "simmer",
+      "rows": {
+        "3": "raw",
+        "5": "heat",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Cornmeal cooked with water, hot pepper oil and sugar topping",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page255.html"
+    },
+    "MEB2-247": {
+      "default": "bake",
+      "rows": {
+        "7": "simmer",
+        "8": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Peanut filled dough baked and syrup added",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page257.html"
+    },
+    "MEB2-249": {
+      "default": "simmer",
+      "rows": {
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Molasses flour cooked, butter finish",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page259.html"
+    },
+    "MEB2-253": {
+      "default": "saute",
+      "rows": {
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Flour toasted in butter then briefly heated with molasses",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page263.html"
+    },
+    "MEB2-255": {
+      "default": "saute",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fruit leather soaked squeezed and sauteed with eggs",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page265.html"
+    },
+    "MEB2-265": {
+      "default": "simmer",
+      "rows": {
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Molasses cornmeal pudding, cold milk optional",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page275.html"
+    },
+    "MEB2-267": {
+      "default": "simmer",
+      "rows": {
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Milk fig pudding cooked, nuts added cold",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page277.html"
+    },
+    "MEB2-269": {
+      "default": "bake",
+      "rows": {
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Baked semolina cookies dipped in rosewater",
+      "warnings": [
+        "ash_water_composition_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html"
+    },
+    "MEB2-271": {
+      "default": "bake",
+      "rows": {
+        "9": "simmer",
+        "10": "simmer",
+        "11": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_partial_method_scenario_v30",
+      "note": "Cookie cooking method not specified; baking inferred, syrup explicit",
+      "warnings": [
+        "inferred_method",
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page281.html"
+    },
+    "MEB2-273": {
+      "default": "saute",
+      "rows": {
+        "5": "raw",
+        "7": "simmer",
+        "8": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Pan cooked crepes, walnut filling and cooked syrup",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page283.html"
+    },
+    "MEB2-277": {
+      "default": "bake",
+      "rows": {
+        "10": "simmer",
+        "11": "simmer",
+        "12": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Walnut pastry baked then syrup added",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html"
+    },
+    "MEB2-281": {
+      "default": "saute",
+      "rows": {
+        "2": "heat",
+        "3": "heat",
+        "4": "raw",
+        "5": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Flour toasted, sugar and melted fats added after heat",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page291.html"
+    },
+    "MEB2-283": {
+      "default": "saute",
+      "rows": {
+        "5": "simmer",
+        "6": "simmer",
+        "7": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Milk soaked nut flatbread pan cooked then syrup",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html"
+    },
+    "MEB2-285": {
+      "default": "simmer",
+      "rows": {
+        "5": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Milk egg flour semolina pudding cooked until thick",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page295.html"
+    },
+    "MEB2-287": {
+      "default": "bake",
+      "rows": {
+        "9": "simmer",
+        "10": "simmer",
+        "11": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Egg semolina dough baked and two cooked syrups poured over",
+      "warnings": [
+        "syrup_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html"
+    },
+    "MEB2-289": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Rice pudding with strained safflower infusion",
+      "warnings": [
+        "infusion_transfer_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page299.html"
+    },
+    "MEB2-291": {
+      "default": "simmer",
+      "rows": {
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Rice sugar boiled, pistachio topping",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html"
+    },
+    "MEB2-293": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Rice sugar raisins simmered, saffron added near end",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page303.html"
+    },
+    "MEB2-295": {
+      "default": "simmer",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Rice sugar starch and saffron water cooked",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page305.html"
+    },
+    "MEB3-007": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Beans boiled in salted water then cold dressing and preboiled egg",
+      "warnings": [
+        "drained_water",
+        "brine_wash",
+        "possible_duplicate_beans"
+      ],
+      "blockers": [
+        "possible_duplicate_beans"
+      ],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html"
+    },
+    "MEB3-021": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained",
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Fresh fava beans boiled then coated and fried, yogurt sauce",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page31.html"
+    },
+    "MEB3-097": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pilaf",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Galdirik blanched drained then rice cooked, butter finish",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page107.html"
+    },
+    "MEB3-099": {
+      "default": "pickle_storage",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pickle_storage"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched herb pickled in salted brine, transfer unknown",
+      "warnings": [
+        "brine_unknown",
+        "pickling_transfer_unmodeled"
+      ],
+      "blockers": [
+        "pickling_transfer_unmodeled"
+      ],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page109.html"
+    },
+    "MEB3-101": {
+      "default": "fry",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Anchovy vegetable cornmeal egg patties fried",
+      "warnings": [
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page111.html"
+    },
+    "MEB3-109": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "boil_drained",
+        "3": "saute",
+        "4": "saute",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Nettle and chard boiled drained, cornmeal and herbs cooked",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html"
+    },
+    "MEB3-113": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "5": "heat",
+        "7": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Nettle boiled strained and cooked with flour, cream finish",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page123.html"
+    },
+    "MEB3-115": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "3": "saute",
+        "4": "heat",
+        "5": "heat",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Spinach roots simmered with preboiled legumes and tomato",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page125.html"
+    },
+    "MEB3-117": {
+      "default": "raw",
+      "rows": {
+        "1": "simmer"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Spinach boiled; cooking water reused for dressing with walnut oil garlic",
+      "warnings": [
+        "storage_retention_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page127.html"
+    },
+    "MEB3-123": {
+      "default": "saute",
+      "rows": {
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Zucchini onion tomato and egg sauteed, mint added at end",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page133.html"
+    },
+    "MEB3-127": {
+      "default": "simmer",
+      "rows": {
+        "2": "raw",
+        "3": "saute",
+        "4": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_partial_method_scenario_v30",
+      "note": "Squid stuffed with cooked rice, final heat type unspecified",
+      "warnings": [
+        "method_analogue_uncertain"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html"
+    },
+    "MEB3-129": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained",
+        "2": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched drained herb sauteed with onion egg",
+      "warnings": [
+        "multi_stage_analogue",
+        "discard_water_row_2",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page139.html"
+    },
+    "MEB3-131": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "4": "saute",
+        "8": "boil_drained",
+        "9": "raw",
+        "10": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched herb wrapped around cornmeal then simmered, yogurt garnish",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page141.html"
+    },
+    "MEB3-133": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herb stems boiled then sauteed with onion herbs",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page143.html"
+    },
+    "MEB3-137": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained",
+        "5": "heat",
+        "6": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Sea fennel boiled drained and rinsed, cold yogurt and hot butter",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page147.html"
+    },
+    "MEB3-139": {
+      "default": "bake",
+      "rows": {
+        "2": "boil_drained",
+        "10": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Eggplant boiled then stuffed and baked",
+      "warnings": [
+        "multi_stage_analogue",
+        "discard_water_row_10"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page149.html"
+    },
+    "MEB3-145": {
+      "default": "simmer",
+      "rows": {
+        "2": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched cabbage stuffed and simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page155.html"
+    },
+    "MEB3-149": {
+      "default": "fry",
+      "rows": {
+        "9": "saute",
+        "11": "pilaf",
+        "12": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Thistle stuffed with rice then coated and fried",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html"
+    },
+    "MEB3-151": {
+      "default": "raw",
+      "rows": {
+        "1": "heat",
+        "2": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Bulgur soaked warm, raw herbs and dressing mixed",
+      "warnings": [
+        "hydration_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page161.html"
+    },
+    "MEB3-153": {
+      "default": "raw",
+      "rows": {
+        "1": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Bulgur soaked hot then mixed with raw vegetables",
+      "warnings": [
+        "hydration_analogue",
+        "unlisted_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html"
+    },
+    "MEB3-157": {
+      "default": "fry",
+      "rows": {
+        "3": "raw",
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Soaked dried peppers fried drained and topped with garlic yogurt",
+      "warnings": [
+        "drained_water",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html"
+    },
+    "MEB3-159": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "saute",
+        "3": "boil_drained",
+        "4": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Dried vegetables preboiled then sauteed and simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html"
+    },
+    "MEB3-161": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "4": "saute",
+        "7": "raw",
+        "8": "raw",
+        "9": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herb stew with optional raw sides and yogurt",
+      "warnings": [
+        "plant_identity_uncertain"
+      ],
+      "blockers": [
+        "plant_identity_uncertain"
+      ],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html"
+    },
+    "MEB3-163": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pilaf",
+        "3": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Dried vegetable shells boiled, rice filling precooked then simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page173.html"
+    },
+    "MEB3-165": {
+      "default": "simmer",
+      "rows": {
+        "4": "boil_drained",
+        "8": "raw",
+        "9": "raw",
+        "10": "raw",
+        "11": "raw",
+        "12": "raw",
+        "13": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Mixed grains and beans boiled, black beans separately drained; raw toppings",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html"
+    },
+    "MEB3-167": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "11": "raw",
+        "12": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched dock stuffed and simmered, garlic yogurt topping",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html"
+    },
+    "MEB3-171": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "4": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Madimak bulgur stew with sauteed pastirma and onion",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page181.html"
+    },
+    "MEB3-173": {
+      "default": "simmer",
+      "rows": {
+        "2": "raw",
+        "3": "raw",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herb bulgur stew, cold garlic yogurt optional",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page183.html"
+    },
+    "MEB3-177": {
+      "default": "simmer",
+      "rows": {
+        "2": "heat",
+        "3": "saute",
+        "4": "heat",
+        "5": "saute",
+        "6": "raw",
+        "7": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Boiled lentils hydrate bulgur, sauteed sauce and fresh parsley",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page187.html"
+    },
+    "MEB3-179": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "4": "boil_drained",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Precooked lentil bulgur filling in leaves, simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "brine_alternative"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page189.html"
+    },
+    "MEB3-181": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pilaf",
+        "4": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Smilax boiled drained soaked then cooked with rice onion",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page191.html"
+    },
+    "MEB3-183": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained",
+        "3": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Smilax and rice preboiled then pan fried egg patties",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page193.html"
+    },
+    "MEB3-185": {
+      "default": "pickle_storage",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pickle_storage"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Smilax blanched then stored in brine",
+      "warnings": [
+        "brine_unknown",
+        "pickling_transfer_unmodeled"
+      ],
+      "blockers": [
+        "pickling_transfer_unmodeled"
+      ],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html"
+    },
+    "MEB3-187": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Smilax boiled squeezed then sauteed with onion",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page197.html"
+    },
+    "MEB3-191": {
+      "default": "simmer",
+      "rows": {
+        "1": "saute",
+        "2": "saute",
+        "3": "saute",
+        "4": "pilaf",
+        "6": "saute",
+        "7": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herbs sauteed then bulgur simmered",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html"
+    },
+    "MEB3-193": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "3": "saute",
+        "4": "saute",
+        "6": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Artichoke boiled and filled with sauteed rice herbs, simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html"
+    },
+    "MEB3-195": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained",
+        "2": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herbs blanched then pan fried with egg",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html"
+    },
+    "MEB3-199": {
+      "default": "saute",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herb and eggs sauteed",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html"
+    },
+    "MEB3-205": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "4": "saute",
+        "6": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Greens soaked then simmered with bulgur and meat",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page215.html"
+    },
+    "MEB3-207": {
+      "default": "boil_drained",
+      "rows": {
+        "5": "boil_drained",
+        "6": "saute",
+        "7": "saute",
+        "9": "heat",
+        "10": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Potato meat filled bulgur balls boiled, butter topping",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page217.html"
+    },
+    "MEB3-209": {
+      "default": "saute",
+      "rows": {
+        "1": "boil_drained",
+        "2": "raw",
+        "3": "heat",
+        "4": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Eggplant boiled drained sauteed and topped with garlic yogurt",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page219.html"
+    },
+    "MEB3-211": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "6": "saute",
+        "8": "pilaf",
+        "10": "raw",
+        "11": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Eggplant rice stew with raw mint basil garnish",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page221.html"
+    },
+    "MEB3-213": {
+      "default": "bake",
+      "rows": {
+        "1": "boil_drained",
+        "2": "saute",
+        "3": "pilaf",
+        "4": "saute",
+        "5": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Leeks blanched stuffed with cooked rice and baked",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page223.html"
+    },
+    "MEB3-215": {
+      "default": "saute",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Greens and onions sauteed, eggs cooked on top",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page225.html"
+    },
+    "MEB3-217": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "saute",
+        "3": "saute",
+        "4": "pilaf"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Greens blanched then simmered with rice and sauteed onion",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html"
+    },
+    "MEB3-219": {
+      "default": "pickle_storage",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pickle_storage",
+        "3": "pickle_storage"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched roots stored with vinegar salt garlic",
+      "warnings": [
+        "brine_unknown",
+        "pickling_transfer_unmodeled"
+      ],
+      "blockers": [
+        "pickling_transfer_unmodeled"
+      ],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html"
+    },
+    "MEB3-221": {
+      "default": "simmer",
+      "rows": {
+        "2": "pilaf",
+        "3": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Purslane and rice simmered with onion",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page231.html"
+    },
+    "MEB3-223": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Sakarca boiled drained then cornmeal egg fritter",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page233.html"
+    },
+    "MEB3-225": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Sakarca boiled then pan fried with egg and cornmeal",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page235.html"
+    },
+    "MEB3-227": {
+      "default": "boil_drained",
+      "rows": {
+        "4": "heat",
+        "5": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Bulgur patties boiled drained, reheated meat garlic sauce",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html"
+    },
+    "MEB3-229": {
+      "default": "saute",
+      "rows": {
+        "7": "heat",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Sauteed vegetable sauce hydrates bulgur off heat",
+      "warnings": [
+        "hydration_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html"
+    },
+    "MEB3-231": {
+      "default": "simmer",
+      "rows": {
+        "1": "saute",
+        "5": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Onion paste sauteed then simmered with eggs",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page241.html"
+    },
+    "MEB3-239": {
+      "default": "raw",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Preboiled beans and eggs assembled with uncooked dressing",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html"
+    },
+    "MEB3-241": {
+      "default": "simmer",
+      "rows": {
+        "5": "raw",
+        "6": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Vegetables simmered, preboiled chickpea and yogurt garnish",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page251.html"
+    },
+    "MEB3-247": {
+      "default": "saute",
+      "rows": {
+        "2": "fry"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Mallow sauteed and separately fried eggs mixed",
+      "warnings": [
+        "multi_stage_analogue"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page257.html"
+    },
+    "MEB3-249": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herb boiled drained rinsed then pan fried with cornmeal egg",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html"
+    },
+    "MEB3-255": {
+      "default": "simmer",
+      "rows": {
+        "2": "saute",
+        "9": "saute",
+        "10": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Dried eggplant stuffed and simmered but shells absent from ingredient list",
+      "warnings": [
+        "missing_major_ingredient"
+      ],
+      "blockers": [
+        "missing_major_ingredient"
+      ],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page265.html"
+    },
+    "MEB3-257": {
+      "default": "simmer",
+      "rows": {
+        "1": "boil_drained",
+        "2": "pilaf",
+        "3": "saute",
+        "8": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Blanched grape leaves filled with cooked rice and simmered",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page267.html"
+    },
+    "MEB3-259": {
+      "default": "boil_drained",
+      "rows": {
+        "2": "raw",
+        "6": "heat",
+        "8": "raw"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Bulgur patties boiled drained, cold yogurt and hot oil",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html"
+    },
+    "MEB3-261": {
+      "default": "raw",
+      "rows": {
+        "1": "boil_drained",
+        "3": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Green beans boiled drained, cold garlic yogurt, butter topping",
+      "warnings": [
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page271.html"
+    },
+    "MEB3-263": {
+      "default": "fry",
+      "rows": {},
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Preboiled eggs stuffed and dipped in fresh egg then fried",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html"
+    },
+    "MEB3-267": {
+      "default": "simmer",
+      "rows": {
+        "9": "saute"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Artichoke and vegetables simmered, flour roux",
+      "warnings": [],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page277.html"
+    },
+    "MEB3-271": {
+      "default": "simmer",
+      "rows": {
+        "3": "saute",
+        "5": "fry",
+        "6": "pilaf",
+        "8": "heat"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Stuffed zucchini simmered, separately fried potatoes",
+      "warnings": [
+        "multi_stage_analogue",
+        "frying_oil_absorption_unknown"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page281.html"
+    },
+    "MEB3-273": {
+      "default": "fry",
+      "rows": {
+        "1": "boil_drained"
+      },
+      "groups": {},
+      "confidence": "meb_page_read_v30",
+      "note": "Herb boiled drained then egg cornmeal pan fried",
+      "warnings": [
+        "multi_stage_analogue",
+        "drained_water"
+      ],
+      "blockers": [],
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page283.html"
+    }
+  }
+}
