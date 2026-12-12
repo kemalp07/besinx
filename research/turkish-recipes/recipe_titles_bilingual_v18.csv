@@ -1,0 +1,526 @@
+id,name_tr,name_en,source_url
+MEB1-003,ARABAŞI ÇORBASI,Arabasi soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page13.html
+MEB1-005,ARABAŞI ÇORBASI,Arabasi soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page15.html
+MEB1-007,ARABAŞI,Arabasi dumpling and soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html
+MEB1-009,AYRAN AŞI,Ayran soup with grains,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page19.html
+MEB1-011,AYRAN ÇORBASI,Yogurt drink soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page21.html
+MEB1-013,BACAKLI ÇORBA,Bacakli soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page23.html
+MEB1-015,BAĞ YAPRAĞI ÇORBASI,Grape leaf soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html
+MEB1-017,BAKLA ÇORBASI,Broad bean soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page27.html
+MEB1-019,BALIK ÇORBASI,Fish soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page29.html
+MEB1-021,ÇALI ÇİLEĞİ ÇORBASI,Wild strawberry soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page31.html
+MEB1-023,ÇATAL AŞI ÇORBASI,Catal asi grain soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page33.html
+MEB1-025,DARI (MISIR) ÇORBASI,Corn soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page35.html
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,Celeriac and dill soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page37.html
+MEB1-029,DÜĞÜN ÇORBASI,Wedding soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page39.html
+MEB1-031,EKŞİ AŞI,Sour stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page41.html
+MEB1-033,EKŞİLİ ÇORBA,Sour soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page43.html
+MEB1-035,ERİŞTE ÇORBASI,Noodle soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page45.html
+MEB1-037,ERİŞTE ÇORBASI,Noodle soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page47.html
+MEB1-039,ERZİNCAN UN ÇORBASI,Erzincan flour soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page49.html
+MEB1-041,FASULYE ÇORBASI,Bean soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page51.html
+MEB1-043,FASULYELİ KARA KABAK ÇORBASI,Bean and winter squash soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html
+MEB1-045,HARPUT ÇORBASI,Harput soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page55.html
+MEB1-047,ISIRGAN OTU ÇORBASI,Stinging nettle soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html
+MEB1-049,KARALAHANA (PANCAR) ÇORBASI,Collard greens soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page59.html
+MEB1-051,KARA ÇORBA,Kara soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html
+MEB1-053,KESME ÇORBASI,Cut noodle soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html
+MEB1-055,KIZILCIK TARHANASI ÇORBASI,Cornelian cherry tarhana soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page65.html
+MEB1-057,KIZILCIK TARHANASI,Cornelian cherry tarhana,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page67.html
+MEB1-059,KARA LAHANA ÇORBASI,Collard greens soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page69.html
+MEB1-061,LEPE,Lepe,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page71.html
+MEB1-063,MAŞ ÇORBASI,Mung bean soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page73.html
+MEB1-065,MENDEK ÇORBASI,Mendek herb soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page75.html
+MEB1-067,MISIR ÇORBASI,Corn soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page77.html
+MEB1-069,MURADİYE ÇORBASI,Muradiye soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page79.html
+MEB1-071,OVAMAÇ ÇORBASI,Ovamac soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page81.html
+MEB1-073,PESKÜTAN ÇORBASI,Peskutan fermented dairy soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page83.html
+MEB1-075,SAKALA ÇARPAN ÇORBA,Sakala carpan soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page85.html
+MEB1-077,SIKICIK ÇORBASI,Sikicik soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html
+MEB1-079,SOĞUK YOĞURT ÇORBASI,Cold yogurt soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page89.html
+MEB1-081,SÜT ÇORBASI,Milk soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page91.html
+MEB1-083,TARHANA AŞI,Tarhana stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page93.html
+MEB1-085,TARHANA ÇORBASI,Tarhana soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page95.html
+MEB1-087,TAHRİNLİ ÇORBA,Tahrinli soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page97.html
+MEB1-089,TAZE FASULYE ÇORBASI,Green bean soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page99.html
+MEB1-091,TERMAL ÇORBASI,Termal soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page101.html
+MEB1-093,TİRİT,Tirit,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page103.html
+MEB1-095,TOPALAK ÇORBA,Topalak dumpling soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page105.html
+MEB1-097,TOYGA ÇORBA,Toyga soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page107.html
+MEB1-099,TOYGA ÇORBASI,Toyga soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page109.html
+MEB1-101,TUTMAÇ ÇORBASI,Tutmac soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html
+MEB1-103,YALANCI TOPALAK,Mock topalak,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page113.html
+MEB1-105,YARMA ÇORBASI,Cracked wheat soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page115.html
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,Broad bean and yogurt soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page117.html
+MEB1-111,AKÇAABAT KÖFTESİ,Akcaabat meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page121.html
+MEB1-113,ANALIKIZLI KÖFTE,Analikizli meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html
+MEB1-115,ANKARA TAVA,Ankara casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html
+MEB1-117,AŞUR,Asur,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page127.html
+MEB1-119,AYVA BORANİSİ,Quince borani,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html
+MEB1-121,AYVA DOLMASI,Stuffed quinces,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page131.html
+MEB1-123,AYVALI ET YEMEĞİ,Meat and quince stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page133.html
+MEB1-125,BAMYA,Okra stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page135.html
+MEB1-127,BASDA,Basda,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page137.html
+MEB1-129,BAYRAMORUĞU,Festive oruk kibbeh,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page139.html
+MEB1-131,BEYPAZARI GÜVECİ,Beypazari casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html
+MEB1-133,BULAK SOĞAN DOLMASI,Bulak stuffed onions,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page143.html
+MEB1-135,BÜRYAN,Buryan roasted meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html
+MEB1-137,BÜRYAN (PERİVE),Buryan (Perive),https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page147.html
+MEB1-139,CİĞER SARMA,Wrapped liver,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html
+MEB1-141,CİĞER SARMA,Wrapped liver,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html
+MEB1-143,CİĞER SOTE,Sauteed liver,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,Chicken with grape molasses,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html
+MEB1-147,ÇİRLEME,Cirleme stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html
+MEB1-149,ÇÖP ŞİŞ,Skewered meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page159.html
+MEB1-151,DİLİM DOLMA,Sliced dolma,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page161.html
+MEB1-153,EKMEK DOLMASI,Stuffed bread,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page163.html
+MEB1-155,ELİ BÖĞRÜNDE,Eli bogrunde tray bake,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page165.html
+MEB1-157,ELMA AŞI,Apple stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html
+MEB1-159,ETLİ ARMUT YAPRAK SARMASI,Pear leaf rolls with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,Sauteed mallow with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page171.html
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,Taro stew with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,Collard green rolls with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page175.html
+MEB1-167,ETLİ LAHANA DOLMASI,Stuffed cabbage with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page177.html
+MEB1-169,ETLİ PAZI BORANİ,Chard borani with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html
+MEB1-171,ETLİ ÜZÜM YAPRAĞI SARMASI,Grape leaf rolls with meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page181.html
+MEB1-173,ERİK TAVASI,Plum casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,Oven-baked Cankiri casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page185.html
+MEB1-177,FIRIN KEBABI,Oven kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page187.html
+MEB1-179,FIRIN KEŞKEĞİ,Oven-baked keskek,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page189.html
+MEB1-181,GILORİK,Gilorik,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html
+MEB1-183,GÜVEÇTE ET,Meat casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html
+MEB1-185,HARPUT KÖFTE,Harput meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page195.html
+MEB1-187,HAŞUL,Hasul,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html
+MEB1-189,HOMAÇA,Homaca,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page199.html
+MEB1-191,ITIR YAPRAKLI TAZE ASMA YAPRAĞI SARMASI,Fresh grape leaf rolls with scented geranium,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page201.html
+MEB1-193,İÇLİ KÖFTE,Stuffed bulgur meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page203.html
+MEB1-195,İZMİR KÖFTE,Izmir meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html
+MEB1-197,İSKİLİP KEBABI,Iskilip kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page207.html
+MEB1-199,İŞKEMBE (PART) DOLMASI,Stuffed tripe (Part),https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page209.html
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),Stuffed tripe (Kibbe),https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page211.html
+MEB1-203,İŞKEMBE VE MUMBAR DOLMASI,Stuffed tripe and intestines,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page213.html
+MEB1-205,KABAK BASTI,Squash basti,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html
+MEB1-207,KABAK BORANİYESİ,Squash borani,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page217.html
+MEB1-209,KABAK MEFTÜNESİ,Squash meftune,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page219.html
+MEB1-211,KABUNE,Kabune,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html
+MEB1-213,KABURGA DOLMASI,Stuffed ribs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html
+MEB1-215,KÂĞIT KEBABI,Paper-wrapped kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page225.html
+MEB1-217,KAPAMA (ÇÖMLEK KAPAMASI),Clay-pot kapama,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page227.html
+MEB1-219,KARALAHANA SARMASI,Collard green rolls,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page229.html
+MEB1-221,KAYSERİ TAVA,Kayseri casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html
+MEB1-223,KAZ TİRİDİ,Goose tirit,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html
+MEB1-225,KENGER MEFTÜNESİ,Kenger meftune,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page235.html
+MEB1-227,KESKİN TAVA,Keskin casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page237.html
+MEB1-229,KEŞKEK,Keskek wheat and meat dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page239.html
+MEB1-231,KIYMALI KEME,Desert truffles with minced meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page241.html
+MEB1-233,KİFTİK,Kiftik,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html
+MEB1-235,KİLİS TAVA,Kilis tray kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page245.html
+MEB1-237,KİTEL (SİİRT KÖFTESİ),Kitel (Siirt meatballs),https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page247.html
+MEB1-239,KORKOTİLİ (LAHANA) SARMASI,Cabbage rolls with cracked maize,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page249.html
+MEB1-241,KURU KARAKABAK SARMASI,Dried winter squash rolls,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html
+MEB1-243,KUZU ETLİ ARAPSAÇI,Wild fennel with lamb,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page253.html
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,Golden thistle with lamb,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html
+MEB1-247,KUZU GÜVEÇ,Lamb casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html
+MEB1-249,MAKLUBE (ÇEVİRME),Makluba upside-down rice,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page259.html
+MEB1-251,MANİSA KEBABI,Manisa kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page261.html
+MEB1-253,MUMBAR DOLMASI,Stuffed intestines,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page263.html
+MEB1-255,ODUN KÖFTE,Odun meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page265.html
+MEB1-257,ORMAN KEBABI,Forest kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page267.html
+MEB1-259,ÖDEMİŞ KEBABI (KÖFTESİ),Odemis meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html
+MEB1-261,ORUK,Oruk kibbeh,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html
+MEB1-263,PASTIRMALI VE SUCUKLU ZILBIT,Zilbit with cured beef and sucuk,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page273.html
+MEB1-265,PATLICAN (BADILCAN) MUSAKKASI,Eggplant moussaka,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page275.html
+MEB1-267,PIRASA DOLMASI,Stuffed leeks,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page277.html
+MEB1-269,PIRASA DOLMA,Stuffed leeks,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page279.html
+MEB1-271,PIRASA MUSAKKA,Leek moussaka,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page281.html
+MEB1-273,PİÇIK (HILORİK AŞI),Picik (Hilorik stew),https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page283.html
+MEB1-275,SAZAN DOLMASI,Stuffed carp,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html
+MEB1-277,SİVAS KÖFTESİ,Sivas meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page287.html
+MEB1-279,SULU KÖFTE,Meatball stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page289.html
+MEB1-281,ŞEYH EL MAHŞE,Sheikh el mahshi,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page291.html
+MEB1-283,ŞIRDAN DOLMASI,Stuffed abomasum,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page293.html
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),Casserole,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page295.html
+MEB1-287,TAVUKLU TİLKİŞEN KAVURMA,Wild asparagus and chicken saute,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html
+MEB1-289,TESTİ KEBABI,Pottery kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page299.html
+MEB1-291,TEPSİ KEBABI,Tray kebab,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page301.html
+MEB1-293,TEPSİ KIYMA,Tray-baked minced meat,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page303.html
+MEB1-295,TONUS KÖFTESİ,Tonus meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page305.html
+MEB1-297,TOPALAK,Topalak meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page307.html
+MEB1-299,USLU KENKER,Uslu kenger,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page309.html
+MEB1-301,YUVALAMA,Yuvalama,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page311.html
+MEB1-303,YOĞURTLU KÖFTE,Meatballs with yogurt,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page313.html
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,Onion stew with yogurt,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page315.html
+MEB1-307,YÖRESEL KEŞKEK,Regional keskek,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page317.html
+MEB1-309,ZEYTİNYAĞLI TEPSİ ORUĞU,Tray oruk kibbeh with olive oil,https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html
+MEB2-003,BASMA PİDE,Basma flatbread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html
+MEB2-005,BATMA,Batma,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html
+MEB2-007,BAZLAMA,Bazlama flatbread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page17.html
+MEB2-009,BİDELEME,Bideleme,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page19.html
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),Bosnian borek (pita),https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html
+MEB2-013,CEVİZLİ GÖMEÇ,Walnut gomec,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page23.html
+MEB2-015,CİMCİK,Cimcik pasta,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page25.html
+MEB2-017,CİMCİK,Cimcik pasta,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page27.html
+MEB2-019,CİNCİNELİ SU BÖREĞİ,Cincine water borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page29.html
+MEB2-021,ÇAKMAK,Cakmak,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page31.html
+MEB2-023,Çİ BÖREK,Fried meat pastry (Ci borek),https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page33.html
+MEB2-025,ÇİĞDEM PİLAVI,Cigdem pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page35.html
+MEB2-027,ÇİLLİ,Cilli,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page37.html
+MEB2-029,ÇINGILLI PİLAV,Cingilli pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page39.html
+MEB2-031,DOLMA İÇİ,Dolma stuffing,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page41.html
+MEB2-033,EL KÖFTESİ,El kofte,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page43.html
+MEB2-035,ETLİ EKMEK,Meat flatbread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page45.html
+MEB2-037,ETLİ EKMEK,Meat flatbread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page47.html
+MEB2-039,ERZURUM KETESİ,Erzurum kete pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page49.html
+MEB2-041,FELLAH KÖFTESİ,Fellah bulgur balls,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html
+MEB2-043,GÖBETE BÖREĞİ,Gobete pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page53.html
+MEB2-045,GÖZLEME (YAĞLI EKMEK),Gozleme flatbread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page55.html
+MEB2-047,HALUŞKA,Haluska,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html
+MEB2-049,HAMSİLİ PİLAV,Anchovy pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page59.html
+MEB2-051,HAMSİLİ EKMEK,Anchovy bread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html
+MEB2-053,HANGEL,Hangel,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page63.html
+MEB2-055,HAŞHAŞLI KÖMBE,Poppy seed kombe,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page65.html
+MEB2-057,HIDIRELLEZ PİLAVI,Hidirellez pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html
+MEB2-059,HINGAL,Hingal dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page69.html
+MEB2-061,ISLAMA,Islama,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page71.html
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),Spinach borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page73.html
+MEB2-065,İÇ ETLİ HAMUR,Meat-filled dough,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html
+MEB2-067,KABAK BÖREĞİ,Squash borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page77.html
+MEB2-069,KABAKLI GÖZLEME,Squash gozleme,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html
+MEB2-071,KAÇAMAK,Kacamak cornmeal dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page81.html
+MEB2-073,KAHA,Kaha,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html
+MEB2-075,KALIN KIYI,Kalin kiyi,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page85.html
+MEB2-077,KANDİLLİ MANTI,Kandilli dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html
+MEB2-079,KANGIRLI POĞACASI,Kangirli savoury buns,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page89.html
+MEB2-081,KAŞIK HAMURU,Spoon dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page91.html
+MEB2-083,KAYPANCAK,Kaypancak,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page93.html
+MEB2-085,KAYTAZ BÖREĞİ,Kaytaz pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html
+MEB2-087,KIYMALI NOKUL,Minced meat nokul,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html
+MEB2-089,KİRAZ YAPRAĞI,Cherry leaf rolls,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page99.html
+MEB2-091,KOZA KABUĞU,Koza kabugu pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page101.html
+MEB2-093,KURU ÜZÜMLÜ PİLAV,Raisin pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page103.html
+MEB2-095,KUYMAK (KAZI KALDIRAN),Kuymak,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page105.html
+MEB2-097,LEPE,Lepe,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page107.html
+MEB2-099,LOKUM PİLAVI,Lokum pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page109.html
+MEB2-101,MANTI,Manti dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,Bulgur pilaf with lentils,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page113.html
+MEB2-105,MERCİMEKLİ BÜKME,Lentil bukme pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page115.html
+MEB2-107,MERCİMEKLİ MANTI,Lentil dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html
+MEB2-109,MOR HAVUÇ PİLAVI,Purple carrot pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page119.html
+MEB2-111,MUHAŞERLİ PİLAVI,Black chickpea pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html
+MEB2-113,NOKUL,Nokul pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page123.html
+MEB2-115,OTLU GÖZLEME (OTLU BÖREK),Herb gozleme,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page125.html
+MEB2-117,OVMAÇ,Ovmac,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page127.html
+MEB2-119,PAT PAT,Pat pat,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html
+MEB2-121,PAZILI BURMALI BÖREK,Twisted chard borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html
+MEB2-123,PEHLİLİ PİLAV,Pehli pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page133.html
+MEB2-125,PERDE PİLAVI,Perde (pastry-crusted) pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html
+MEB2-127,PERİŞKA,Periska,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page137.html
+MEB2-129,SAÇAKLI MANTI,Sacakli manti,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html
+MEB2-131,SARIMSAKLI TAVUK BULGURU,Garlic chicken bulgur,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page141.html
+MEB2-133,SEMSEK,Semsek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html
+MEB2-135,SIRIN,Sirin,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page145.html
+MEB2-137,SİRON,Siron,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page147.html
+MEB2-139,SU BÖREĞİ,Water borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page149.html
+MEB2-141,ŞAM BÖREĞİ,Damascus borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html
+MEB2-143,TAN PİLAVI,Tan pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page153.html
+MEB2-145,TAS PİLAVI,Tas pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page155.html
+MEB2-147,TAŞ EKMEĞİ,Tas ekmegi,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page157.html
+MEB2-149,TATAR GÖBETESİ,Tatar gobete,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page159.html
+MEB2-151,TAVŞAN İÇLİ PİLAV,Rabbit-stuffed pilaf,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html
+MEB2-153,TIK TIK MANTI,Tik tik dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page163.html
+MEB2-155,VELİBAĞI,Velibagi,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page165.html
+MEB2-157,YAĞLAMA,Yaglama layered flatbread,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page167.html
+MEB2-159,YAĞLI PİDE,Oiled pide,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page169.html
+MEB2-161,YOĞURT BÖREĞİ,Yogurt borek,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page171.html
+MEB2-163,YOĞURTLU KÂA,Yogurt kaa,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html
+MEB2-165,YUMRU MANTI,Yumru dumplings,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page175.html
+MEB2-169,ANTALYA USULÜ TAHİNLİ KABAK TATLISI,Antalya pumpkin dessert with tahini,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page179.html
+MEB2-171,BİCİ BİCİ,Bici bici dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page181.html
+MEB2-173,CENNET KÜNKÜ,Cennet kunku,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html
+MEB2-175,ÇAKAL HELVA,Cakal halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page185.html
+MEB2-177,ÇITIRMAK,Citirmak,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page187.html
+MEB2-179,DUT UNU,Mulberry flour dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page189.html
+MEB2-181,DOLAZ,Dolaz,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page191.html
+MEB2-183,EV BAKLAVASI,Homemade baklava,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page193.html
+MEB2-185,EKMEK KADAYIFI,Bread kadayif dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page195.html
+MEB2-187,FINDIKLI YUFKA TATLISI,Hazelnut yufka dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html
+MEB2-189,FIRINDA PORTAKALLI VE ELMALI TAHİN HELVA,Baked tahini halva with orange and apple,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html
+MEB2-191,GASEFE TATLISI,Gasefe dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page201.html
+MEB2-193,GEREBİÇ,Gerebic cookies,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html
+MEB2-195,HAMURSUZ TATLISI,Hamursuz dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html
+MEB2-197,HELVA,Halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page207.html
+MEB2-199,HÖŞMERİM,Hosmerim,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page209.html
+MEB2-201,HÖŞMERİM,Hosmerim,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page211.html
+MEB2-203,HÖŞMERİM TATLISI,Hosmerim dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page213.html
+MEB2-205,İZMİR LOKMA,Izmir lokma fritters,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page215.html
+MEB2-207,KADAYIF DOLMASI,Stuffed kadayif,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page217.html
+MEB2-209,KADI GÖBEĞİ,Kadi gobegi dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html
+MEB2-211,KARS HELVASI (UMAÇ),Kars umac halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page221.html
+MEB2-213,KAŞIK HAMURU (MAMALİKA),Spoon dough dessert (Mamalika),https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page223.html
+MEB2-215,KATMER,Katmer pastry,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html
+MEB2-217,KATMER TATLISI,Sweet katmer,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html
+MEB2-219,KAVŞAK TATLISI,Kavsak dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page229.html
+MEB2-221,"KAVUT (PIHTI, HELVA)",Kavut halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page231.html
+MEB2-223,KAYGANA,Kaygana,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page233.html
+MEB2-225,KAYISI MUSAKKASI,Apricot moussaka,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page235.html
+MEB2-227,KAYISI TATLISI (ÇİR TATLISI),Apricot dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page237.html
+MEB2-229,KAYSEFE,Kaysefe,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page239.html
+MEB2-231,KEDİ BATMAZ,Kedi batmaz,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html
+MEB2-233,KEDİ BATMAZ,Kedi batmaz,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page243.html
+MEB2-235,KÜNEFE,Kunefe,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html
+MEB2-237,KURU TAVA TATLISI,Kuru tava dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page247.html
+MEB2-239,KÖY USULÜ TEL KADAYIF,Village-style shredded kadayif,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page249.html
+MEB2-241,MAFİŞ,Mafis fritters,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page251.html
+MEB2-243,MALAK,Malak,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page253.html
+MEB2-245,MAMALİNGA,Mamalinga,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page255.html
+MEB2-247,OKLAVA ÇEKMESİ,Oklava cekmesi,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page257.html
+MEB2-249,ÖKSÜZ HELVASI,Oksuz halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page259.html
+MEB2-251,PEKMEZ BULAMACI (ÇAKAL ÇÖKTÜ),Molasses porridge,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page261.html
+MEB2-253,PEKMEZ HELVASI,Molasses halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page263.html
+MEB2-255,PESTİLLİ YUMURTA,Eggs with fruit leather,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page265.html
+MEB2-257,PEPEÇURA,Pepecura,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page267.html
+MEB2-259,PEYNİR HELVASI,Cheese halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page269.html
+MEB2-261,PEYNİR SÜNDÜRMESİ,Melted cheese dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page271.html
+MEB2-263,PEYNİR TOPAĞI,Cheese balls,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page273.html
+MEB2-265,SAMAKSA,Samaksa,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page275.html
+MEB2-267,SÜTLÜ İNCİR TATLISI,Fig dessert with milk,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page277.html
+MEB2-269,ŞEKER İŞİ,Seker isi,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html
+MEB2-271,ŞEKERPARE,Sekerpare cookies,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page281.html
+MEB2-273,ŞILLIK,Sillik dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page283.html
+MEB2-275,TATLI ÇORBA,Sweet soup,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page285.html
+MEB2-277,TIRTIL TATLISI,Tirtil cookies,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html
+MEB2-279,TOSMANKARA,Tosmankara,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page289.html
+MEB2-281,UN HELVASI,Flour halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page291.html
+MEB2-283,YUFKA TATLISI,Yufka dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html
+MEB2-285,YUMURTA HELVASI,Egg halva,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page295.html
+MEB2-287,YUMURTA TATLISI,Egg dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html
+MEB2-289,ZERDE,Zerde rice pudding,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page299.html
+MEB2-291,ZERDE,Zerde rice pudding,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html
+MEB2-293,ZERDE,Zerde rice pudding,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page303.html
+MEB2-295,ZERDE TATLISI,Zerde dessert,https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page305.html
+MEB3-003,ADIK SALATASI (KAZAYAĞI),Adik wild herb salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page13.html
+MEB3-005,AKKIZ,Akkiz,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page15.html
+MEB3-007,ANTALYA PİYAZI,Antalya bean salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html
+MEB3-009,ARAPSAÇI KAVURMASI,Wild fennel saute,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page19.html
+MEB3-011,BABAGANNUŞ,Baba ghanoush,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html
+MEB3-013,BALCAN SOĞAN,Eggplant and onion,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page23.html
+MEB3-015,BAKLA,Broad beans,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page25.html
+MEB3-017,BAKLA DOLMASI,Stuffed broad beans,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page27.html
+MEB3-019,BAKLA EZMESİ,Broad bean puree,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page29.html
+MEB3-021,BAKLA KIZARTMASI (YALANCI BALIK KIZARTMASI),Fried broad beans,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page31.html
+MEB3-023,BAT,Bat lentil dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page33.html
+MEB3-025,BATIRIK,Batirik,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html
+MEB3-027,BATIRIK,Batirik,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html
+MEB3-029,BATIRMA (BATIRIK),Batirma,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html
+MEB3-031,BELLO (MERCİMEKLİ KÖFTE),Bello lentil balls,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page41.html
+MEB3-033,BEZELYE DİBLESİ,Pea diblesi,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page43.html
+MEB3-035,BEZELYE KIZARTMASI,Fried peas,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page45.html
+MEB3-037,BEZELYE TURŞUSU,Pickled peas,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page47.html
+MEB3-039,BİBER TATARI,Pepper tatari,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page49.html
+MEB3-041,BİBER TURŞUSU KAVURMASI,Sauteed pickled peppers,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html
+MEB3-043,BORANA,Borana,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page53.html
+MEB3-045,BORANİ,Borani,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page55.html
+MEB3-047,BÖRÜLCE GEVREĞİ,Crispy cowpeas,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page57.html
+MEB3-049,BÖRÜLCE SALATASI,Cowpea salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page59.html
+MEB3-051,CEVİZLİ YAPRAK SARMA,Grape leaf rolls with walnuts,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page61.html
+MEB3-053,CİBEZ SALATASI,Cibez greens salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page63.html
+MEB3-055,ÇINTAR KAVURMASI,Sauteed saffron milkcap mushrooms,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page65.html
+MEB3-057,ÇINTAR KIZARTMASI,Fried saffron milkcap mushrooms,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page67.html
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,Sauteed ciris or wild allium,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page69.html
+MEB3-061,ÇORTUTU PANCARI,Cortutu pickled turnip dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page71.html
+MEB3-063,ÇÖKELEKLİ BİBER DOLMASI,Peppers stuffed with cokelek cheese,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page73.html
+MEB3-065,ÇÜRÜTME,Curutme,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html
+MEB3-067,DEVE PANCARI KAVURMASI,Sauteed deve pancari greens,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page77.html
+MEB3-069,DIVIL,Divil,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html
+MEB3-071,DİKENUCU KAVURMASI,Sauteed thorn shoots,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html
+MEB3-073,DİKENUCU SALATASI (KASİKE),Thorn shoot salad (Kasike),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page83.html
+MEB3-075,DOMATESLİ BULGUR YEMEĞİ,Bulgur with tomatoes,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page85.html
+MEB3-077,DÖNDERME (ISIRGAN OTU),Nettle donderme,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page87.html
+MEB3-079,EBEGÜMECİ SARMASI,Stuffed mallow leaves,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page89.html
+MEB3-081,EBEGÜMECİ YEMEĞİ,Mallow stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page91.html
+MEB3-083,EKŞİLİ BAKLA YAPRAĞI SALATASI,Sour broad bean leaf salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page93.html
+MEB3-085,EKŞİLİ PATLICAN,Sour eggplant,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page95.html
+MEB3-087,ENGİNAR DOLMASI,Stuffed artichokes,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page97.html
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),Artichokes wrapped in grape leaves,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page99.html
+MEB3-091,FASULYE TURŞUSU,Pickled green beans,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page101.html
+MEB3-093,FELLAH KÖFTESİ,Fellah bulgur balls,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page103.html
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,Sauteed mallow (Gaba),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page105.html
+MEB3-097,GALDİRİK DİBLESİ,Galdirik diblesi,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page107.html
+MEB3-099,GALDİRİK TURŞUSU,Pickled galdirik,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page109.html
+MEB3-101,HAMSİ KUŞU,Anchovy patties,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page111.html
+MEB3-103,HARŞO,Harso,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page113.html
+MEB3-105,HARDAL EKŞİLEMESİ,Sour mustard greens,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page115.html
+MEB3-107,HİBEŞ,Hibes tahini dip,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page117.html
+MEB3-109,ISIRGAN KUYMAĞI,Nettle kuymak,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html
+MEB3-111,ISIRGAN SIZBALI,Nettle sizbali,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page121.html
+MEB3-113,ISIRGAN YAĞLACI,Nettle yaglaci,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page123.html
+MEB3-115,ISPANAK BAŞI YEMEĞİ,Spinach crown stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page125.html
+MEB3-117,ISPANAK KÖKÜ TURŞUSU,Pickled spinach roots,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page127.html
+MEB3-119,ISPIT KAVURMASI,Sauteed ispit,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page129.html
+MEB3-121,IŞTIR YEMEĞİ,Istir herb stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page131.html
+MEB3-123,KABAK MANTARI,Kabak mantari,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page133.html
+MEB3-125,KABALAK TURŞUSU KAVURMASI,Sauteed pickled kabalak,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page135.html
+MEB3-127,KALAMAR DOLMASI,Stuffed squid,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html
+MEB3-129,KALDİREK (HODAN),Kaldirek greens,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page139.html
+MEB3-131,KALDİRİK DOLMASI,Stuffed kaldirik leaves,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page141.html
+MEB3-133,KALDİRİK KAVURMASI,Sauteed kaldirik,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page143.html
+MEB3-135,KAPAMA (YAPRAK BUĞULAMASI),Steamed leafy greens,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page145.html
+MEB3-137,KAYA KORUĞU YOĞURTLAMASI,Rock samphire with yogurt,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page147.html
+MEB3-139,KAYIK,Kayik,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page149.html
+MEB3-141,KAZAYAĞI KAVURMASI,Sauteed kazayagi greens,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page151.html
+MEB3-143,KAZ AYAĞI SALATASI,Kazayagi salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page153.html
+MEB3-145,KELEM (LAHANA) DOLMASI,Stuffed cabbage,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page155.html
+MEB3-147,KELLE PEYNİRLİ PATLICAN,Eggplant with kelle cheese,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page157.html
+MEB3-149,KENGER DOLMASI,Stuffed kenger,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html
+MEB3-151,KISIR,Kisir bulgur salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page161.html
+MEB3-153,KISIR,Kisir bulgur salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html
+MEB3-155,KİRAZ TUZLUSU KAVURMASI,Sauteed salted cherries,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page165.html
+MEB3-157,KURU BİBER KIZARTMASI,Fried dried peppers,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html
+MEB3-159,KURUTULMUŞ PATLICAN YEMEĞİ,Dried eggplant stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),Sorrel dish (Madimak),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html
+MEB3-163,KOFİK DOLMA,Stuffed dried vegetables,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page173.html
+MEB3-165,KÖLLE,Kolle,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),Stuffed dock leaves,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html
+MEB3-169,LOR DOLMASI,Lor-stuffed dolma,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page179.html
+MEB3-171,MADIMAK,Madimak knotweed,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page181.html
+MEB3-173,MADIMAK,Madimak knotweed,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page183.html
+MEB3-175,MIHLAMA (MIKLA),Mihlama,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page185.html
+MEB3-177,MERCİMEKLİ KÖFTE,Lentil balls,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page187.html
+MEB3-179,MERCİMEKLİ YAPRAK SARMA,Grape leaf rolls with lentils,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page189.html
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,Merevcen thorn shoot diblesi,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page191.html
+MEB3-183,MEREVCEN MÜCVERİ,Merevcen fritters,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page193.html
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,Pickled merevcen,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,Sauteed merevcen,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page197.html
+MEB3-189,NİVİK,Nivik,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page199.html
+MEB3-191,OT BULGURLAMASI,Wild greens with bulgur,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html
+MEB3-193,OTLU ENGİNAR DOLMASI,Artichokes stuffed with herbs,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html
+MEB3-195,OTLU KAYGANA,Herb kaygana,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html
+MEB3-197,ÖVELEMEÇ,Ovelemec,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page207.html
+MEB3-199,ÖZEK KAVURMA,Sauteed ozek onion shoots,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html
+MEB3-201,PANCAR ÇIRPMASI,Pancar cirpmasi,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page211.html
+MEB3-203,PANCAR ÇİÇEĞİ KAVURMASI,Sauteed beet greens,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page213.html
+MEB3-205,PANCAR YEMEĞİ,Pancar stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page215.html
+MEB3-207,PATATESLİ İÇLİ KÖFTE,Stuffed bulgur balls with potatoes,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page217.html
+MEB3-209,PATLICAN BORANA,Eggplant borana,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page219.html
+MEB3-211,PATLICANLI CİVE,Eggplant cive,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page221.html
+MEB3-213,PIRASA DOLMASI,Stuffed leeks,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page223.html
+MEB3-215,PEZİK MIHLAMASI,Pezik mihlama,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page225.html
+MEB3-217,PEZİK DÖŞEMESİ,Pezik layered dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html
+MEB3-219,PEZİK KÖKÜ TURŞUSU,Pickled pezik root,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html
+MEB3-221,PİRİNÇLİ SEMİZOTU,Purslane with rice,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page231.html
+MEB3-223,SAKARCA KIZARTMASI,Fried sakarca,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page233.html
+MEB3-225,SAKARCA TAVA,Sakarca pan dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page235.html
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),Garlic meatballs (Kitel fum),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html
+MEB3-229,SETİK KÖFTE,Setik meatballs,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html
+MEB3-231,SOĞAN AŞI,Onion stew,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page241.html
+MEB3-233,ŞAKŞUKA,Saksuka,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page243.html
+MEB3-235,TAFLAN (KİRAZ) TUZLUSU,Salted cherry laurel,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page245.html
+MEB3-237,TAFLAN TUZLUSU DİBLESİ,Cherry laurel diblesi,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page247.html
+MEB3-239,TARATORLU PİYAZ,Bean salad with tarator,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html
+MEB3-241,TARHANA YOĞURDU (DORAK AŞI),Tarhana yogurt (Dorak stew),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page251.html
+MEB3-243,TAZE FASULYE KAVURMASI,Sauteed green beans,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page253.html
+MEB3-245,TİLKİŞEN KAVURMASI (SARMAŞIK),Sauteed wild asparagus,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page255.html
+MEB3-247,TOLİK (EBEGÜMECİ),Mallow (Tolik),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page257.html
+MEB3-249,TOMARA TAVASI,Tomara pan dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html
+MEB3-251,TUMBİ,Tumbi,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page261.html
+MEB3-253,TURP OTU SALATASI,Wild radish greens salad,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page263.html
+MEB3-255,YALANCI KURU PATLICAN DOLMASI,Meatless stuffed dried eggplant,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page265.html
+MEB3-257,YAPRAK SARMASI,Stuffed grape leaves,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page267.html
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),Meatballs with yogurt (Kiftel leben),https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html
+MEB3-261,YOĞURTLU TAZE FASULYE,Green beans with yogurt,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page271.html
+MEB3-263,YUMURTA DOLMASI,Stuffed eggs,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html
+MEB3-265,YUVALAK,Yuvalak,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page275.html
+MEB3-267,ZEYTİNYAĞLI ENGİNAR,Artichokes with olive oil,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page277.html
+MEB3-269,ZEYTİNYAĞLI RADİKA (KARAHİNDİBA),Dandelion greens with olive oil,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page279.html
+MEB3-271,ZEYTİNYAĞLI TOP KABAK,Round zucchini with olive oil,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page281.html
+MEB3-273,ZILBIT TAVA,Zilbit pan dish,https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page283.html
+TEZ656367-001,ALABALIK KIZARTMA,Fried trout,
+TEZ656367-002,ALABALIK KIZARTMA,Fried trout,
+TEZ656367-003,ALABALIK KIZARTMA,Fried trout,
+TEZ656367-004,BAHÇIVAN KEBABI,Bahcivan kebab,
+TEZ656367-005,BAHÇIVAN KEBABI,Bahcivan kebab,
+TEZ656367-006,BAHÇIVAN KEBABI,Bahcivan kebab,
+TEZ656367-007,DALYAN KÖFTE (PÜRELİ),Dalyan meatloaf with mash,
+TEZ656367-008,DALYAN KÖFTE (PÜRELİ),Dalyan meatloaf with mash,
+TEZ656367-009,DALYAN KÖFTE (PÜRELİ),Dalyan meatloaf with mash,
+TEZ656367-010,DANA ROSTO,Roast beef,
+TEZ656367-011,DANA ROSTO,Roast beef,
+TEZ656367-012,DANA ROSTO,Roast beef,
+TEZ656367-013,ELMA KOMPOSTOSU,Apple compote,
+TEZ656367-014,ELMA KOMPOSTOSU,Apple compote,
+TEZ656367-015,ELMA KOMPOSTOSU,Apple compote,
+TEZ656367-016,EZOGELİN ÇORBA,Ezogelin soup,
+TEZ656367-017,EZOGELİN ÇORBA,Ezogelin soup,
+TEZ656367-018,EZOGELİN ÇORBA,Ezogelin soup,
+TEZ656367-019,HASANPAŞA KÖFTE (PÜRELİ),Hasanpasa meatballs with mash,
+TEZ656367-020,HASANPAŞA KÖFTE (PÜRELİ),Hasanpasa meatballs with mash,
+TEZ656367-021,HASANPAŞA KÖFTE (PÜRELİ),Hasanpasa meatballs with mash,
+TEZ656367-022,HAŞLAMA ET,Boiled meat,
+TEZ656367-023,HAŞLAMA ET,Boiled meat,
+TEZ656367-024,HAŞLAMA ET,Boiled meat,
+TEZ656367-025,İRMİK HELVA,Semolina halva,
+TEZ656367-026,İRMİK HELVA,Semolina halva,
+TEZ656367-027,İRMİK HELVA,Semolina halva,
+TEZ656367-028,KADINBUDU KÖFTE (PÜRELİ),Kadinbudu meatballs with mash,
+TEZ656367-029,KADINBUDU KÖFTE (PÜRELİ),Kadinbudu meatballs with mash,
+TEZ656367-030,KADINBUDU KÖFTE (PÜRELİ),Kadinbudu meatballs with mash,
+TEZ656367-031,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),Mixed fried winter vegetables with yogurt,
+TEZ656367-032,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),Mixed fried winter vegetables with yogurt,
+TEZ656367-033,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),Mixed fried winter vegetables with yogurt,
+TEZ656367-034,KARIŞIK YAZ KIZARTMA (YOĞURTLU),Mixed fried summer vegetables with yogurt,
+TEZ656367-035,KARIŞIK YAZ KIZARTMA (YOĞURTLU),Mixed fried summer vegetables with yogurt,
+TEZ656367-036,KARIŞIK YAZ KIZARTMA (YOĞURTLU),Mixed fried summer vegetables with yogurt,
+TEZ656367-037,KARNIYARIK,Stuffed eggplant (Karniyarik),
+TEZ656367-038,KARNIYARIK,Stuffed eggplant (Karniyarik),
+TEZ656367-039,KARNIYARIK,Stuffed eggplant (Karniyarik),
+TEZ656367-040,KIYMALI KABAK DOLMA,Stuffed zucchini with minced meat,
+TEZ656367-041,KIYMALI KABAK DOLMA,Stuffed zucchini with minced meat,
+TEZ656367-042,KIYMALI KABAK DOLMA,Stuffed zucchini with minced meat,
+TEZ656367-043,KIYMALI LAHANA SARMA,Cabbage rolls with minced meat,
+TEZ656367-044,KIYMALI LAHANA SARMA,Cabbage rolls with minced meat,
+TEZ656367-045,KIYMALI LAHANA SARMA,Cabbage rolls with minced meat,
+TEZ656367-046,KIYMALI MAKARNA,Pasta with minced meat,
+TEZ656367-047,KIYMALI MAKARNA,Pasta with minced meat,
+TEZ656367-048,KIYMALI MAKARNA,Pasta with minced meat,
+TEZ656367-049,KIYMALI PIRASA,Leeks with minced meat,
+TEZ656367-050,KIYMALI PIRASA,Leeks with minced meat,
+TEZ656367-051,KIYMALI PIRASA,Leeks with minced meat,
+TEZ656367-052,KIYMALI SEMİZOTU,Purslane with minced meat,
+TEZ656367-053,KIYMALI SEMİZOTU,Purslane with minced meat,
+TEZ656367-054,KIYMALI SEMİZOTU,Purslane with minced meat,
+TEZ656367-055,KIYMALI YAPRAK SARMA,Grape leaf rolls with minced meat,
+TEZ656367-056,KIYMALI YAPRAK SARMA,Grape leaf rolls with minced meat,
+TEZ656367-057,KIYMALI YAPRAK SARMA,Grape leaf rolls with minced meat,
+TEZ656367-058,MANTAR ÇORBA,Mushroom soup,
+TEZ656367-059,MANTAR ÇORBA,Mushroom soup,
+TEZ656367-060,MANTAR ÇORBA,Mushroom soup,
+TEZ656367-061,PEYNİRLİ MAKARNA,Pasta with cheese,
+TEZ656367-062,PEYNİRLİ MAKARNA,Pasta with cheese,
+TEZ656367-063,PEYNİRLİ MAKARNA,Pasta with cheese,
+TEZ656367-064,SEBZELİ BULGUR PİLAVI,Vegetable bulgur pilaf,
+TEZ656367-065,SEBZELİ BULGUR PİLAVI,Vegetable bulgur pilaf,
+TEZ656367-066,SEBZELİ BULGUR PİLAVI,Vegetable bulgur pilaf,
+TEZ656367-067,SEBZELİ PİRİNÇ PİLAVI,Vegetable rice pilaf,
+TEZ656367-068,SEBZELİ PİRİNÇ PİLAVI,Vegetable rice pilaf,
+TEZ656367-069,SEBZELİ PİRİNÇ PİLAVI,Vegetable rice pilaf,
+TEZ656367-070,SİGARA BÖREĞİ,Cigar borek,
+TEZ656367-071,SİGARA BÖREĞİ,Cigar borek,
+TEZ656367-072,SİGARA BÖREĞİ,Cigar borek,
+TEZ656367-073,SOSLU MAKARNA,Pasta with sauce,
+TEZ656367-074,SOSLU MAKARNA,Pasta with sauce,
+TEZ656367-075,SOSLU MAKARNA,Pasta with sauce,
+TEZ656367-076,SUPANGLE,Supangle chocolate pudding,
+TEZ656367-077,SUPANGLE,Supangle chocolate pudding,
+TEZ656367-078,SUPANGLE,Supangle chocolate pudding,
+TEZ656367-079,ŞEHRİYELİ PİRİNÇ PİLAVI,Rice pilaf with vermicelli,
+TEZ656367-080,ŞEHRİYELİ PİRİNÇ PİLAVI,Rice pilaf with vermicelli,
+TEZ656367-081,ŞEHRİYELİ PİRİNÇ PİLAVI,Rice pilaf with vermicelli,
+TEZ656367-082,TAVUK HAŞLAMA,Boiled chicken,
+TEZ656367-083,TAVUK HAŞLAMA,Boiled chicken,
+TEZ656367-084,TAVUK HAŞLAMA,Boiled chicken,
+TEZ656367-085,UN HELVA,Flour halva,
+TEZ656367-086,UN HELVA,Flour halva,
+TEZ656367-087,UN HELVA,Flour halva,
+TEZ656367-088,ÜZÜM HOŞAFI,Grape compote,
+TEZ656367-089,ÜZÜM HOŞAFI,Grape compote,
+TEZ656367-090,ÜZÜM HOŞAFI,Grape compote,
