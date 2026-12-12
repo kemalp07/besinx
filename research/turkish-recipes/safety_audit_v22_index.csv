@@ -1,0 +1,526 @@
+id,name,status,flags,corrected_rows,input_energy_kcal,input_protein_g,input_fat_g,input_carbs_g,release_approved
+MEB1-003,ARABAŞI ÇORBASI,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],4546.047,204.293,346.6293,133.8738,False
+MEB1-005,ARABAŞI ÇORBASI,research_estimate,no_verified_cooked_yield,[],4775.98,286.8196,160.2052,505.0438,False
+MEB1-007,ARABAŞI,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1892.7,99.479,138.682,50.762,False
+MEB1-009,AYRAN AŞI,research_estimate,no_verified_cooked_yield,[],2101.12,68.4004,119.0084,179.9638,False
+MEB1-011,AYRAN ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1533.5,63.424,29.6,244.352,False
+MEB1-013,BACAKLI ÇORBA,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1279.122,60.5785,30.0633,172.8262,False
+MEB1-015,BAĞ YAPRAĞI ÇORBASI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1949.375,49.2471,130.3575,107.5128,False
+MEB1-017,BAKLA ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;no_verified_cooked_yield,[],681.396,28.0248,45.9075,33.2192,False
+MEB1-019,BALIK ÇORBASI,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3165.971,131.6279,264.1275,52.3312,False
+MEB1-021,ÇALI ÇİLEĞİ ÇORBASI,research_estimate,no_verified_cooked_yield,[],1317.287,55.9734,28.9746,180.9966,False
+MEB1-023,ÇATAL AŞI ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2140.502,105.629,32.8898,317.4833,False
+MEB1-025,DARI (MISIR) ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1277.362,54.9689,28.6281,170.7304,False
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1532.495,39.7458,84.282,125.6434,False
+MEB1-029,DÜĞÜN ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],777.7703,44.1904,61.2276,14.0138,False
+MEB1-031,EKŞİ AŞI,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2417.173,103.781,115.2686,222.5974,False
+MEB1-033,EKŞİLİ ÇORBA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],2903.7689,139.6101,95.5722,334.5581,False
+MEB1-035,ERİŞTE ÇORBASI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],550.031,16.6155,16.5777,79.1006,False
+MEB1-037,ERİŞTE ÇORBASI,research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2874.6339,98.9421,84.0173,390.1258,False
+MEB1-039,ERZİNCAN UN ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1205.873,70.1283,60.7257,91.0275,False
+MEB1-041,FASULYE ÇORBASI,research_estimate,no_verified_cooked_yield,[],709.372,37.9963,41.5507,40.271,False
+MEB1-043,FASULYELİ KARA KABAK ÇORBASI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[4],602.2845,19.074,26.2887,64.8476,False
+MEB1-045,HARPUT ÇORBASI,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5849.315,300.9645,172.0242,695.7282,False
+MEB1-047,ISIRGAN OTU ÇORBASI,research_hold,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],1427.346,51.4575,73.9747,127.3798,False
+MEB1-049,KARALAHANA (PANCAR) ÇORBASI,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1942.8065,76.1595,50.0837,253.6134,False
+MEB1-051,KARA ÇORBA,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1838.222,89.6524,35.0678,255.796,False
+MEB1-053,KESME ÇORBASI,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2995.32,83.8368,92.8498,426.6972,False
+MEB1-055,KIZILCIK TARHANASI ÇORBASI,research_hold,estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],906.3847,25.0104,70.6047,38.978,False
+MEB1-057,KIZILCIK TARHANASI,research_hold,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],364.7966,7.4412,17.3934,41.8521,False
+MEB1-059,KARA LAHANA ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],919.412,38.3954,25.0426,112.9556,False
+MEB1-061,LEPE,research_estimate,no_source_serving;no_verified_cooked_yield,[],1649.25,25.524,108.87,130.205,False
+MEB1-063,MAŞ ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2743.791,142.7158,64.4579,336.3583,False
+MEB1-065,MENDEK ÇORBASI,incomplete,,[],,,,,False
+MEB1-067,MISIR ÇORBASI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1410.84,59.6189,45.7523,170.9321,False
+MEB1-069,MURADİYE ÇORBASI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],877.9835,57.8038,25.0293,85.7027,False
+MEB1-071,OVAMAÇ ÇORBASI,research_estimate,sodium_incomplete;no_verified_cooked_yield,[],940.16,22.4973,23.6573,149.6593,False
+MEB1-073,PESKÜTAN ÇORBASI,incomplete,,[],,,,,False
+MEB1-075,SAKALA ÇARPAN ÇORBA,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1126.971,56.3033,18.3125,166.4372,False
+MEB1-077,SIKICIK ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2097.9541,57.1111,118.0407,193.8605,False
+MEB1-079,SOĞUK YOĞURT ÇORBASI,research_estimate,sodium_incomplete;no_verified_cooked_yield,[],1416.505,91.7388,30.7284,174.3422,False
+MEB1-081,SÜT ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],1309.7,54.3077,41.189,177.415,False
+MEB1-083,TARHANA AŞI,research_estimate,unknown_micronutrients;no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1545.4492,107.4538,63.6194,122.6957,False
+MEB1-085,TARHANA ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1514.3825,62.859,33.3873,224.6647,False
+MEB1-087,TAHRİNLİ ÇORBA,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],1166.7856,46.6121,59.913,100.9668,False
+MEB1-089,TAZE FASULYE ÇORBASI,research_estimate,unknown_micronutrients;no_verified_cooked_yield,[],450.412,29.0884,22.2742,30.7352,False
+MEB1-091,TERMAL ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[9],731.514,45.0882,36.152,42.3266,False
+MEB1-093,TİRİT,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],685.6425,31.7441,26.8363,73.1352,False
+MEB1-095,TOPALAK ÇORBA,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],4432.622,239.2007,258.5783,247.9276,False
+MEB1-097,TOYGA ÇORBA,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1763.9544,108.755,73.3797,147.4455,False
+MEB1-099,TOYGA ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1498.0365,75.7921,44.5439,177.8305,False
+MEB1-101,TUTMAÇ ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1267.7409,68.0386,39.2049,144.8674,False
+MEB1-103,YALANCI TOPALAK,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1553.55,37.441,66.508,189.736,False
+MEB1-105,YARMA ÇORBASI,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1311.722,52.2359,50.1823,147.1866,False
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1196.932,34.3035,88.1023,54.175,False
+MEB1-111,AKÇAABAT KÖFTESİ,research_estimate,sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],813.3725,110.8877,31.3067,20.3078,False
+MEB1-113,ANALIKIZLI KÖFTE,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],7545.491,474.8429,361.9747,536.9317,False
+MEB1-115,ANKARA TAVA,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1951.9576,125.3875,93.3957,146.6474,False
+MEB1-117,AŞUR,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5520.225,221.4588,316.9759,407.9226,False
+MEB1-119,AYVA BORANİSİ,research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1442.693,44.0635,46.5062,199.053,False
+MEB1-121,AYVA DOLMASI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1880.24,65.4855,45.1865,279.0808,False
+MEB1-123,AYVALI ET YEMEĞİ,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1730.11,86.7152,129.48,37.6402,False
+MEB1-125,BAMYA,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1203.9594,86.7452,39.9975,78.893,False
+MEB1-127,BASDA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],3335.511,192.6585,132.5825,318.8547,False
+MEB1-129,BAYRAMORUĞU,incomplete,,[],,,,,False
+MEB1-131,BEYPAZARI GÜVECİ,research_hold,unknown_micronutrients;source_portion_energy_review;micronutrient_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[2],4858.0825,169.353,286.0256,399.8748,False
+MEB1-133,BULAK SOĞAN DOLMASI,research_estimate,no_source_serving;excluded_ingredients;no_verified_cooked_yield,[],1785.9625,86.429,35.5505,256.4419,False
+MEB1-135,BÜRYAN,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],5427.806,184.5601,269.221,542.7686,False
+MEB1-137,BÜRYAN (PERİVE),research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1210.0,198.0,46.0,0.0,False
+MEB1-139,CİĞER SARMA,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3861.025,211.0052,226.1931,236.3281,False
+MEB1-141,CİĞER SARMA,research_hold,unknown_micronutrients;micronutrient_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6715.5,241.9355,443.2025,434.2225,False
+MEB1-143,CİĞER SOTE,research_hold,unknown_micronutrients;micronutrient_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1770.8975,106.3271,139.9812,17.9707,False
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2598.4825,188.5294,150.831,106.8824,False
+MEB1-147,ÇİRLEME,research_hold,source_portion_energy_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],7205.65,356.9719,161.0925,1020.1898,False
+MEB1-149,ÇÖP ŞİŞ,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],798.6,34.345,50.832,47.377,False
+MEB1-151,DİLİM DOLMA,incomplete,,[],,,,,False
+MEB1-153,EKMEK DOLMASI,incomplete,,[],,,,,False
+MEB1-155,ELİ BÖĞRÜNDE,research_estimate,,[],1128.395,105.7124,68.0983,14.7492,False
+MEB1-157,ELMA AŞI,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],2301.0,95.528,152.675,122.775,False
+MEB1-159,ETLİ ARMUT YAPRAK SARMASI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2071.875,70.1079,152.212,86.7322,False
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1973.6765,91.2432,123.5646,90.4828,False
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1341.7739,56.7107,31.8249,173.6834,False
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1629.475,120.7665,65.9075,126.9387,False
+MEB1-167,ETLİ LAHANA DOLMASI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1992.7145,77.9751,96.4179,182.1946,False
+MEB1-169,ETLİ PAZI BORANİ,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2848.87,197.9318,77.9448,309.9264,False
+MEB1-171,ETLİ ÜZÜM YAPRAĞI SARMASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2288.7238,138.4855,107.4969,155.0213,False
+MEB1-173,ERİK TAVASI,research_estimate,sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2306.52,98.4968,149.765,133.7458,False
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1933.55,223.6348,94.38,40.3648,False
+MEB1-177,FIRIN KEBABI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],2729.0,192.878,183.525,73.505,False
+MEB1-179,FIRIN KEŞKEĞİ,research_estimate,no_verified_cooked_yield,[],2987.531,159.2716,112.6987,305.4086,False
+MEB1-181,GILORİK,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1763.1831,105.9971,40.3194,214.0007,False
+MEB1-183,GÜVEÇTE ET,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2367.425,243.8725,144.6387,16.8225,False
+MEB1-185,HARPUT KÖFTE,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3543.676,174.1439,211.9857,232.4963,False
+MEB1-187,HAŞUL,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3528.148,79.6629,174.4074,379.9362,False
+MEB1-189,HOMAÇA,research_estimate,oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],824.75,117.4295,37.59,4.5225,False
+MEB1-191,ITIR YAPRAKLI TAZE ASMA YAPRAĞI SARMASI,research_estimate,unknown_micronutrients;no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6323.55,159.7525,397.538,453.5375,False
+MEB1-193,İÇLİ KÖFTE,research_hold,source_portion_energy_review;sodium_incomplete;no_verified_cooked_yield,[],6419.385,223.7039,293.3469,685.5423,False
+MEB1-195,İZMİR KÖFTE,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2475.33,131.1998,131.367,179.6711,False
+MEB1-197,İSKİLİP KEBABI,research_estimate,no_source_serving;no_verified_cooked_yield,[],12802.55,487.2795,508.488,1559.2575,False
+MEB1-199,İŞKEMBE (PART) DOLMASI,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2106.0075,143.8992,47.8187,268.751,False
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5410.0,453.31,50.38,771.0,False
+MEB1-203,İŞKEMBE VE MUMBAR DOLMASI,incomplete,,[],,,,,False
+MEB1-205,KABAK BASTI,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[2],3235.1461,106.4281,257.7654,140.399,False
+MEB1-207,KABAK BORANİYESİ,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1987.622,168.4548,53.6498,190.017,False
+MEB1-209,KABAK MEFTÜNESİ,incomplete,,[],,,,,False
+MEB1-211,KABUNE,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],6743.1199,331.3468,349.4231,554.4239,False
+MEB1-213,KABURGA DOLMASI,research_hold,unknown_micronutrients;source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5557.62,271.3889,432.5569,138.6364,False
+MEB1-215,KÂĞIT KEBABI,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],564.8,53.8242,32.7461,10.1585,False
+MEB1-217,KAPAMA (ÇÖMLEK KAPAMASI),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],3084.877,265.3701,14.6735,456.9541,False
+MEB1-219,KARALAHANA SARMASI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],3432.064,146.8789,233.0997,170.9285,False
+MEB1-221,KAYSERİ TAVA,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4073.515,131.9291,371.4489,40.3199,False
+MEB1-223,KAZ TİRİDİ,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],12782.5,481.7105,978.678,465.2325,False
+MEB1-225,KENGER MEFTÜNESİ,incomplete,,[],,,,,False
+MEB1-227,KESKİN TAVA,research_estimate,no_verified_cooked_yield,[],2340.03,192.4888,160.4258,26.9396,False
+MEB1-229,KEŞKEK,research_hold,unknown_micronutrients;source_portion_energy_review;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],8201.286,490.5549,457.035,470.7711,False
+MEB1-231,KIYMALI KEME,incomplete,,[],,,,,False
+MEB1-233,KİFTİK,research_hold,source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5378.139,369.1968,104.9002,669.9754,False
+MEB1-235,KİLİS TAVA,research_hold,unknown_micronutrients;source_portion_energy_review;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4226.88,132.7415,372.0743,76.0063,False
+MEB1-237,KİTEL (SİİRT KÖFTESİ),research_hold,source_portion_energy_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4157.88,157.6708,107.4251,611.7382,False
+MEB1-239,KORKOTİLİ (LAHANA) SARMASI,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2492.84,91.5482,156.8819,150.3415,False
+MEB1-241,KURU KARAKABAK SARMASI,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1988.3244,82.9102,86.492,203.759,False
+MEB1-243,KUZU ETLİ ARAPSAÇI,research_estimate,unknown_micronutrients;no_source_serving;no_verified_cooked_yield,[],2067.26,131.2651,135.1052,52.5977,False
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,research_hold,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],2840.635,103.521,233.0635,57.415,False
+MEB1-247,KUZU GÜVEÇ,research_estimate,unknown_micronutrients;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1092.65,148.4895,33.148,41.7525,False
+MEB1-249,MAKLUBE (ÇEVİRME),research_estimate,unknown_micronutrients;no_source_serving;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3517.5,159.3899,173.4443,315.9442,False
+MEB1-251,MANİSA KEBABI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[11],2079.536,92.7326,137.977,104.0856,False
+MEB1-253,MUMBAR DOLMASI,incomplete,,[],,,,,False
+MEB1-255,ODUN KÖFTE,research_estimate,no_source_serving;no_verified_cooked_yield,[],3156.13,181.0076,236.4948,54.0082,False
+MEB1-257,ORMAN KEBABI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1006.482,113.029,50.8969,18.4555,False
+MEB1-259,ÖDEMİŞ KEBABI (KÖFTESİ),research_estimate,unknown_micronutrients;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3207.7275,81.7378,271.369,105.6523,False
+MEB1-261,ORUK,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2403.525,142.1865,137.7365,136.0915,False
+MEB1-263,PASTIRMALI VE SUCUKLU ZILBIT,incomplete,,[],,,,,False
+MEB1-265,PATLICAN (BADILCAN) MUSAKKASI,research_estimate,no_source_serving;oil_absorption_uncertain;no_verified_cooked_yield,[],1399.275,93.759,44.3145,128.5412,False
+MEB1-267,PIRASA DOLMASI,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2576.543,111.3854,55.1962,389.3557,False
+MEB1-269,PIRASA DOLMA,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1071.46,74.06,44.4617,78.583,False
+MEB1-271,PIRASA MUSAKKA,research_estimate,sodium_incomplete;no_verified_cooked_yield,[],868.5,65.64,31.132,66.92,False
+MEB1-273,PİÇIK (HILORİK AŞI),incomplete,,[],,,,,False
+MEB1-275,SAZAN DOLMASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],8681.825,985.313,449.847,166.835,False
+MEB1-277,SİVAS KÖFTESİ,research_estimate,sodium_incomplete,[],1400.0,214.0,60.0,0.0,False
+MEB1-279,SULU KÖFTE,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2146.155,123.5222,128.1625,117.1232,False
+MEB1-281,ŞEYH EL MAHŞE,research_estimate,sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1208.2,119.386,54.491,43.005,False
+MEB1-283,ŞIRDAN DOLMASI,incomplete,,[],,,,,False
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),research_estimate,sodium_incomplete,[],1035.8075,117.7098,28.5842,59.1198,False
+MEB1-287,TAVUKLU TİLKİŞEN KAVURMA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],859.864,62.436,54.4145,25.7209,False
+MEB1-289,TESTİ KEBABI,research_estimate,sodium_incomplete,[],1015.497,107.6015,50.2475,23.3896,False
+MEB1-291,TEPSİ KEBABI,research_estimate,sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],590.645,52.8613,32.5508,17.9138,False
+MEB1-293,TEPSİ KIYMA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1769.74,126.526,127.5965,22.2895,False
+MEB1-295,TONUS KÖFTESİ,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],2623.938,105.1183,105.84,297.6672,False
+MEB1-297,TOPALAK,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],3792.845,158.7009,190.5174,341.894,False
+MEB1-299,USLU KENKER,incomplete,,[],,,,,False
+MEB1-301,YUVALAMA,research_estimate,sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6295.62,367.6366,264.7754,579.6078,False
+MEB1-303,YOĞURTLU KÖFTE,research_estimate,no_verified_cooked_yield,[],2114.2139,116.1877,55.6964,268.8115,False
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],3811.96,221.5814,200.4299,247.4341,False
+MEB1-307,YÖRESEL KEŞKEK,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6534.325,264.235,282.3408,664.0013,False
+MEB1-309,ZEYTİNYAĞLI TEPSİ ORUĞU,research_estimate,unknown_micronutrients;no_source_serving;no_verified_cooked_yield,[],6775.108,271.5407,453.2205,380.5326,False
+MEB2-003,BASMA PİDE,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[3],1979.0155,76.9756,33.2755,319.7931,False
+MEB2-005,BATMA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],2018.7,41.8187,106.9068,207.804,False
+MEB2-007,BAZLAMA,research_estimate,no_source_serving,[],10983.3225,313.428,30.198,2217.249,False
+MEB2-009,BİDELEME,research_estimate,no_source_serving;no_verified_cooked_yield,[],1399.17,47.4998,14.504,253.5218,False
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),research_estimate,sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],6645.95,137.958,323.558,745.5605,False
+MEB2-013,CEVİZLİ GÖMEÇ,research_estimate,oil_absorption_uncertain;estimated_or_proxy_inputs;no_verified_cooked_yield,[],10785.355,190.638,721.928,847.1691,False
+MEB2-015,CİMCİK,research_estimate,no_verified_cooked_yield,[],2641.66,89.1653,75.4127,378.053,False
+MEB2-017,CİMCİK,research_estimate,no_source_serving;excluded_ingredients;no_verified_cooked_yield,[],2914.705,66.5112,146.6125,319.5832,False
+MEB2-019,CİNCİNELİ SU BÖREĞİ,research_hold,source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5579.5,136.59,273.515,609.08,False
+MEB2-021,ÇAKMAK,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5278.12,90.0377,209.9509,740.475,False
+MEB2-023,Çİ BÖREK,research_estimate,oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],2294.4375,99.6214,36.2543,367.8576,False
+MEB2-025,ÇİĞDEM PİLAVI,incomplete,,[],,,,,False
+MEB2-027,ÇİLLİ,research_hold,source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6505.2835,278.6615,329.4503,590.0508,False
+MEB2-029,ÇINGILLI PİLAV,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2054.4952,67.484,39.1641,340.837,False
+MEB2-031,DOLMA İÇİ,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],708.0,24.203,3.5675,136.33,False
+MEB2-033,EL KÖFTESİ,research_estimate,oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],4377.255,106.1764,238.2166,425.5255,False
+MEB2-035,ETLİ EKMEK,research_estimate,no_source_serving;excluded_ingredients;no_verified_cooked_yield,[],3820.1375,147.9179,182.5908,371.5381,False
+MEB2-037,ETLİ EKMEK,research_hold,source_portion_energy_review;sodium_incomplete;excluded_ingredients;manual_source_review;no_verified_cooked_yield,[],9770.9,417.633,147.1475,1583.8395,False
+MEB2-039,ERZURUM KETESİ,research_estimate,no_source_serving;oil_absorption_uncertain;no_verified_cooked_yield,[],8664.05,100.731,663.365,563.155,False
+MEB2-041,FELLAH KÖFTESİ,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1568.8246,40.7955,68.9166,188.8407,False
+MEB2-043,GÖBETE BÖREĞİ,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3087.554,127.4249,79.0901,433.6903,False
+MEB2-045,GÖZLEME (YAĞLI EKMEK),research_estimate,no_source_serving;sodium_incomplete,[],2557.3,46.292,109.502,324.884,False
+MEB2-047,HALUŞKA,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2289.9168,98.8396,87.0132,262.3628,False
+MEB2-049,HAMSİLİ PİLAV,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3240.2746,168.0274,155.4993,277.1046,False
+MEB2-051,HAMSİLİ EKMEK,research_estimate,no_source_serving;oil_absorption_uncertain;estimated_or_proxy_inputs;no_verified_cooked_yield,[7],4633.67,109.199,273.1996,404.0329,False
+MEB2-053,HANGEL,research_estimate,no_source_serving;no_verified_cooked_yield,[],2362.183,75.7039,64.924,349.1037,False
+MEB2-055,HAŞHAŞLI KÖMBE,research_estimate,no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5885.64,104.052,396.938,428.312,False
+MEB2-057,HIDIRELLEZ PİLAVI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3855.6,207.1615,37.602,659.255,False
+MEB2-059,HINGAL,research_estimate,excluded_ingredients;no_verified_cooked_yield,[],2160.002,59.3299,35.2919,378.5724,False
+MEB2-061,ISLAMA,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],7885.9,287.712,501.2816,527.15,False
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3251.053,94.6592,114.1454,426.5678,False
+MEB2-065,İÇ ETLİ HAMUR,research_estimate,no_source_serving;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],9682.04,298.8461,597.0987,766.1037,False
+MEB2-067,KABAK BÖREĞİ,research_hold,source_portion_energy_review;oil_absorption_uncertain;estimated_or_proxy_inputs;no_verified_cooked_yield,[4],11666.27,140.6032,624.5344,1388.645,False
+MEB2-069,KABAKLI GÖZLEME,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2344.0965,58.8158,22.9991,459.3724,False
+MEB2-071,KAÇAMAK,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3947.793,87.665,76.7962,680.6481,False
+MEB2-073,KAHA,research_estimate,unknown_micronutrients;no_source_serving;oil_absorption_uncertain;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4663.0305,58.26,71.633,940.252,False
+MEB2-075,KALIN KIYI,incomplete,,[],,,,,False
+MEB2-077,KANDİLLİ MANTI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],8206.8,567.0807,390.8515,541.2985,False
+MEB2-079,KANGIRLI POĞACASI,incomplete,,[],,,,,False
+MEB2-081,KAŞIK HAMURU,research_estimate,no_verified_cooked_yield,[],683.667,18.1723,29.053,82.7414,False
+MEB2-083,KAYPANCAK,research_estimate,no_source_serving;no_verified_cooked_yield,[],2027.131,58.1335,45.4207,324.6126,False
+MEB2-085,KAYTAZ BÖREĞİ,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5833.8912,189.8313,190.4477,795.5058,False
+MEB2-087,KIYMALI NOKUL,research_hold,no_source_serving;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],6604.095,313.5627,229.2305,754.7704,False
+MEB2-089,KİRAZ YAPRAĞI,incomplete,,[],,,,,False
+MEB2-091,KOZA KABUĞU,research_estimate,unknown_micronutrients;no_source_serving;oil_absorption_uncertain;no_verified_cooked_yield,[],2612.4911,97.0705,50.074,405.0195,False
+MEB2-093,KURU ÜZÜMLÜ PİLAV,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],1967.523,33.6741,50.1512,336.8491,False
+MEB2-095,KUYMAK (KAZI KALDIRAN),research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1676.574,80.1145,133.9462,37.8999,False
+MEB2-097,LEPE,research_estimate,unknown_micronutrients;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],849.5997,28.5135,19.6257,126.7657,False
+MEB2-099,LOKUM PİLAVI,research_hold,source_portion_energy_review;excluded_ingredients;no_verified_cooked_yield,[],4028.7,107.001,228.1785,368.57,False
+MEB2-101,MANTI,research_hold,source_portion_energy_review;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],2096.745,53.9313,141.992,140.7905,False
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],2130.984,82.7676,54.4817,304.5513,False
+MEB2-105,MERCİMEKLİ BÜKME,research_hold,source_portion_energy_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],7607.95,147.2595,404.2485,772.916,False
+MEB2-107,MERCİMEKLİ MANTI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],3529.9175,117.9517,156.1096,383.8158,False
+MEB2-109,MOR HAVUÇ PİLAVI,research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6314.4375,153.0438,264.289,810.8684,False
+MEB2-111,MUHAŞERLİ PİLAVI,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1583.2576,37.3508,89.309,148.3032,False
+MEB2-113,NOKUL,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6906.458,139.779,454.5748,556.5108,False
+MEB2-115,OTLU GÖZLEME (OTLU BÖREK),incomplete,,[],,,,,False
+MEB2-117,OVMAÇ,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2886.175,33.0597,219.0715,188.9663,False
+MEB2-119,PAT PAT,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1578.5,49.334,8.9,303.815,False
+MEB2-121,PAZILI BURMALI BÖREK,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],3229.09,61.1659,127.9249,431.6539,False
+MEB2-123,PEHLİLİ PİLAV,research_estimate,unknown_micronutrients;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],3299.4479,263.7936,114.6301,291.0791,False
+MEB2-125,PERDE PİLAVI,research_hold,unknown_micronutrients;source_portion_energy_review;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],9858.7,331.1455,473.8478,1035.444,False
+MEB2-127,PERİŞKA,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],3235.0805,104.9711,71.7979,511.3927,False
+MEB2-129,SAÇAKLI MANTI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1407.5839,86.4217,24.0402,189.4594,False
+MEB2-131,SARIMSAKLI TAVUK BULGURU,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2489.8,105.5488,128.2846,213.6226,False
+MEB2-133,SEMSEK,research_hold,source_portion_energy_review;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],7147.9,256.762,109.303,1214.356,False
+MEB2-135,SIRIN,research_estimate,no_source_serving;no_verified_cooked_yield,[],5152.955,139.3487,143.71,784.1682,False
+MEB2-137,SİRON,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3110.15,67.6049,141.955,371.65,False
+MEB2-139,SU BÖREĞİ,research_estimate,no_source_serving;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[8],5645.175,171.3865,326.5585,486.5357,False
+MEB2-141,ŞAM BÖREĞİ,research_hold,source_portion_energy_review;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],4288.615,115.4083,223.6556,428.0569,False
+MEB2-143,TAN PİLAVI,research_hold,source_portion_energy_review;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],5124.4,126.33,185.47,689.0,False
+MEB2-145,TAS PİLAVI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],2112.595,80.9706,73.7203,269.4434,False
+MEB2-147,TAŞ EKMEĞİ,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],3821.331,89.5876,125.3677,589.1406,False
+MEB2-149,TATAR GÖBETESİ,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],13035.84,339.554,799.351,1080.225,False
+MEB2-151,TAVŞAN İÇLİ PİLAV,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6528.9925,306.0907,272.3829,667.5742,False
+MEB2-153,TIK TIK MANTI,research_estimate,excluded_ingredients;no_verified_cooked_yield,[],2395.567,114.9783,83.8265,277.6334,False
+MEB2-155,VELİBAĞI,research_estimate,no_source_serving;estimated_or_proxy_inputs,[],2086.722,52.6927,28.3415,382.2722,False
+MEB2-157,YAĞLAMA,research_hold,source_portion_energy_review;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[3],3533.84,121.1438,168.2115,357.8051,False
+MEB2-159,YAĞLI PİDE,incomplete,,[],,,,,False
+MEB2-161,YOĞURT BÖREĞİ,research_estimate,sodium_incomplete;oil_absorption_uncertain;no_verified_cooked_yield,[],4664.84,99.5298,276.9688,419.7866,False
+MEB2-163,YOĞURTLU KÂA,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4210.0544,67.6683,263.357,379.7582,False
+MEB2-165,YUMRU MANTI,research_estimate,no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2440.495,63.9718,77.2575,351.0864,False
+MEB2-169,ANTALYA USULÜ TAHİNLİ KABAK TATLISI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],3148.8812,47.4237,143.128,437.3157,False
+MEB2-171,BİCİ BİCİ,research_estimate,unknown_micronutrients;excluded_ingredients;no_verified_cooked_yield,[],751.75,0.4526,0.147,186.625,False
+MEB2-173,CENNET KÜNKÜ,research_hold,unknown_micronutrients;source_portion_energy_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6162.6,76.533,164.301,1100.879,False
+MEB2-175,ÇAKAL HELVA,research_estimate,no_source_serving;no_verified_cooked_yield,[],3687.1,76.0253,162.311,455.6529,False
+MEB2-177,ÇITIRMAK,research_estimate,no_source_serving;excluded_ingredients;no_verified_cooked_yield,[],1968.33,44.775,129.175,161.4232,False
+MEB2-179,DUT UNU,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1021.2,25.55,67.61,76.73,False
+MEB2-181,DOLAZ,research_estimate,sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[2],3840.4,42.8525,225.477,402.0185,False
+MEB2-183,EV BAKLAVASI,research_hold,unknown_micronutrients;source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[2],10608.37,102.3443,383.6804,1717.149,False
+MEB2-185,EKMEK KADAYIFI,incomplete,,[],,,,,False
+MEB2-187,FINDIKLI YUFKA TATLISI,research_estimate,unknown_micronutrients;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[7],4771.0235,67.327,165.5051,741.1832,False
+MEB2-189,FIRINDA PORTAKALLI VE ELMALI TAHİN HELVA,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1815.666,40.3159,107.7312,170.9467,False
+MEB2-191,GASEFE TATLISI,research_estimate,no_verified_cooked_yield,[],2883.8,37.665,171.995,314.692,False
+MEB2-193,GEREBİÇ,research_hold,source_portion_energy_review;excluded_ingredients;no_verified_cooked_yield,[],25666.5,435.175,1558.625,2349.86,False
+MEB2-195,HAMURSUZ TATLISI,research_estimate,no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6065.604,108.3495,142.4442,1078.6034,False
+MEB2-197,HELVA,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],612.912,3.3927,23.4327,96.9006,False
+MEB2-199,HÖŞMERİM,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[3],2781.251,43.1131,243.4017,114.5349,False
+MEB2-201,HÖŞMERİM,research_hold,source_portion_energy_review;no_verified_cooked_yield,[],4279.9,36.3051,299.9748,363.0546,False
+MEB2-203,HÖŞMERİM TATLISI,research_hold,source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],4367.6,71.9165,241.456,475.334,False
+MEB2-205,İZMİR LOKMA,research_estimate,no_source_serving;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],5944.57,107.6645,10.8628,1323.0862,False
+MEB2-207,KADAYIF DOLMASI,research_estimate,no_source_serving;oil_absorption_uncertain;no_verified_cooked_yield,[],10576.4,185.49,414.76,1547.922,False
+MEB2-209,KADI GÖBEĞİ,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],7197.25,269.3375,265.0415,934.2825,False
+MEB2-211,KARS HELVASI (UMAÇ),research_estimate,no_source_serving;no_verified_cooked_yield,[],3724.75,24.426,164.376,546.985,False
+MEB2-213,KAŞIK HAMURU (MAMALİKA),research_estimate,no_source_serving;no_verified_cooked_yield,[],815.412,10.9571,56.0965,70.5962,False
+MEB2-215,KATMER,research_hold,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],20682.964,162.2281,1490.8989,1663.6249,False
+MEB2-217,KATMER TATLISI,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[2],10238.155,72.4224,435.6351,1521.031,False
+MEB2-219,KAVŞAK TATLISI,research_estimate,no_source_serving;no_verified_cooked_yield,[],4398.5,25.56,17.8,1012.29,False
+MEB2-221,"KAVUT (PIHTI, HELVA)",research_hold,source_portion_energy_review;no_verified_cooked_yield,[],9827.5,203.955,172.95,1767.43,False
+MEB2-223,KAYGANA,research_estimate,no_source_serving;sodium_incomplete,[],700.551,20.4279,25.8931,93.3805,False
+MEB2-225,KAYISI MUSAKKASI,research_hold,unknown_micronutrients;source_portion_energy_review;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],10772.915,213.58,658.36,985.4141,False
+MEB2-227,KAYISI TATLISI (ÇİR TATLISI),research_estimate,no_source_serving;no_verified_cooked_yield,[],2963.0,33.03,148.87,383.75,False
+MEB2-229,KAYSEFE,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1653.831,7.5336,12.8907,383.0226,False
+MEB2-231,KEDİ BATMAZ,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],2907.5,67.765,159.505,291.22,False
+MEB2-233,KEDİ BATMAZ,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],3177.862,68.4548,130.1621,418.401,False
+MEB2-235,KÜNEFE,research_estimate,no_source_serving;excluded_ingredients;no_verified_cooked_yield,[],13247.2367,350.2856,636.5744,1538.771,False
+MEB2-237,KURU TAVA TATLISI,research_hold,source_portion_energy_review;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],7313.814,84.6854,168.5429,1370.3714,False
+MEB2-239,KÖY USULÜ TEL KADAYIF,research_estimate,no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5493.2,73.67,73.91,1133.863,False
+MEB2-241,MAFİŞ,research_estimate,no_source_serving;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3237.7034,41.472,39.7969,679.6648,False
+MEB2-243,MALAK,research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],1908.0,23.4907,88.1036,245.9868,False
+MEB2-245,MAMALİNGA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],723.4692,11.3077,26.0703,105.6798,False
+MEB2-247,OKLAVA ÇEKMESİ,research_hold,unknown_micronutrients;source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[],10193.96,203.3315,343.883,1516.981,False
+MEB2-249,ÖKSÜZ HELVASI,research_hold,source_portion_energy_review;oil_absorption_uncertain;no_verified_cooked_yield,[],4741.4,17.9594,406.628,264.0494,False
+MEB2-251,PEKMEZ BULAMACI (ÇAKAL ÇÖKTÜ),research_estimate,no_verified_cooked_yield,[],1833.2,34.9519,60.682,275.1183,False
+MEB2-253,PEKMEZ HELVASI,research_hold,source_portion_energy_review;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4305.5,35.2253,205.47,568.1343,False
+MEB2-255,PESTİLLİ YUMURTA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1932.531,23.4615,37.9237,373.7786,False
+MEB2-257,PEPEÇURA,research_estimate,no_source_serving;no_verified_cooked_yield,[],3921.56,35.8019,3.3958,980.8354,False
+MEB2-259,PEYNİR HELVASI,research_estimate,no_source_serving;no_verified_cooked_yield,[],6715.9761,192.2083,158.059,1128.77,False
+MEB2-261,PEYNİR SÜNDÜRMESİ,research_estimate,no_verified_cooked_yield,[],6194.553,194.2418,246.4194,821.7061,False
+MEB2-263,PEYNİR TOPAĞI,research_hold,source_portion_energy_review;no_verified_cooked_yield,[],7108.8,208.547,124.3623,1288.5943,False
+MEB2-265,SAMAKSA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[4],3815.0,73.706,28.465,776.345,False
+MEB2-267,SÜTLÜ İNCİR TATLISI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[1],2149.89,49.4708,63.0592,343.9463,False
+MEB2-269,ŞEKER İŞİ,research_hold,unknown_micronutrients;source_portion_energy_review;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],6988.852,131.8578,294.6308,904.2992,False
+MEB2-271,ŞEKERPARE,research_estimate,unknown_micronutrients;no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],8550.18,97.817,276.433,1409.5404,False
+MEB2-273,ŞILLIK,research_estimate,oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],2739.1,41.038,79.07,477.534,False
+MEB2-275,TATLI ÇORBA,incomplete,,[],,,,,False
+MEB2-277,TIRTIL TATLISI,research_hold,unknown_micronutrients;source_portion_energy_review;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[2],8763.1867,91.8532,466.2099,1067.4145,False
+MEB2-279,TOSMANKARA,research_estimate,no_verified_cooked_yield,[],3729.2365,65.0724,182.6379,454.1474,False
+MEB2-281,UN HELVASI,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],6049.25,70.303,324.243,690.975,False
+MEB2-283,YUFKA TATLISI,research_hold,source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[4],2875.5,47.6125,132.41,366.791,False
+MEB2-285,YUMURTA HELVASI,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],5403.1,90.3155,243.9505,692.282,False
+MEB2-287,YUMURTA TATLISI,research_hold,unknown_micronutrients;source_portion_energy_review;estimated_or_proxy_inputs;no_verified_cooked_yield,[],9656.35,132.329,231.1995,1756.7895,False
+MEB2-289,ZERDE,research_estimate,excluded_ingredients;no_verified_cooked_yield,[],1033.65,6.7413,0.527,255.497,False
+MEB2-291,ZERDE,research_hold,unknown_micronutrients;source_portion_energy_review;excluded_ingredients;no_verified_cooked_yield,[],6845.0,129.71,119.5,1312.325,False
+MEB2-293,ZERDE,research_estimate,unknown_micronutrients;no_source_serving;no_verified_cooked_yield,[],730.7061,5.449,0.4702,180.7563,False
+MEB2-295,ZERDE TATLISI,research_estimate,unknown_micronutrients;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1487.19,8.1884,0.6731,369.9668,False
+MEB3-003,ADIK SALATASI (KAZAYAĞI),incomplete,,[],,,,,False
+MEB3-005,AKKIZ,research_hold,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],1065.161,72.3677,62.7647,30.5419,False
+MEB3-007,ANTALYA PİYAZI,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[10],3616.5395,168.0588,171.5919,268.8487,False
+MEB3-009,ARAPSAÇI KAVURMASI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],680.551,14.538,64.6301,7.155,False
+MEB3-011,BABAGANNUŞ,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],727.1256,9.0892,44.8391,64.5024,False
+MEB3-013,BALCAN SOĞAN,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],903.5644,15.0548,40.6858,110.8972,False
+MEB3-015,BAKLA,research_hold,qc_failed;unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1748.1632,55.878,121.2561,76.5781,False
+MEB3-017,BAKLA DOLMASI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3364.245,185.2228,80.1668,387.2256,False
+MEB3-019,BAKLA EZMESİ,research_estimate,no_source_serving,[],3338.225,155.2543,170.3373,242.5587,False
+MEB3-021,BAKLA KIZARTMASI (YALANCI BALIK KIZARTMASI),research_estimate,unknown_micronutrients;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],1220.76,55.6664,15.5936,188.4148,False
+MEB3-023,BAT,research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1773.855,81.3083,46.8818,211.3585,False
+MEB3-025,BATIRIK,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[16],9507.82,337.8834,454.2718,940.9747,False
+MEB3-027,BATIRIK,research_hold,unknown_micronutrients;source_portion_energy_review;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[15],4624.8787,184.7464,222.7221,439.6869,False
+MEB3-029,BATIRMA (BATIRIK),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],4870.9424,171.599,309.6265,320.676,False
+MEB3-031,BELLO (MERCİMEKLİ KÖFTE),research_estimate,no_verified_cooked_yield,[],2094.37,121.9181,35.1061,299.8872,False
+MEB3-033,BEZELYE DİBLESİ,research_estimate,sodium_incomplete,[],2047.5,42.0385,124.7075,169.7475,False
+MEB3-035,BEZELYE KIZARTMASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1771.9815,79.6715,75.7105,136.2478,False
+MEB3-037,BEZELYE TURŞUSU,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],448.31,29.2084,2.095,55.3824,False
+MEB3-039,BİBER TATARI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1181.517,30.6893,64.815,87.7104,False
+MEB3-041,BİBER TURŞUSU KAVURMASI,research_hold,excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],715.0,39.975,34.05,52.6,False
+MEB3-043,BORANA,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1309.1946,88.1223,66.5065,81.0095,False
+MEB3-045,BORANİ,incomplete,,[],,,,,False
+MEB3-047,BÖRÜLCE GEVREĞİ,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1783.95,22.153,117.845,138.98,False
+MEB3-049,BÖRÜLCE SALATASI,research_estimate,sodium_incomplete;no_verified_cooked_yield,[],2264.421,124.798,62.5214,258.4408,False
+MEB3-051,CEVİZLİ YAPRAK SARMA,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2553.9,44.068,186.6593,160.0874,False
+MEB3-053,CİBEZ SALATASI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],905.11,41.8468,46.8292,37.853,False
+MEB3-055,ÇINTAR KAVURMASI,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],944.865,30.9426,64.535,40.5426,False
+MEB3-057,ÇINTAR KIZARTMASI,research_estimate,unknown_micronutrients;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1136.9,44.368,56.693,96.551,False
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],334.4,7.018,22.375,24.625,False
+MEB3-061,ÇORTUTU PANCARI,incomplete,,[],,,,,False
+MEB3-063,ÇÖKELEKLİ BİBER DOLMASI,research_estimate,no_source_serving;oil_absorption_uncertain;excluded_ingredients;no_verified_cooked_yield,[],4685.06,129.0435,423.7179,73.125,False
+MEB3-065,ÇÜRÜTME,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1398.9783,43.5562,76.0019,123.3914,False
+MEB3-067,DEVE PANCARI KAVURMASI,incomplete,,[],,,,,False
+MEB3-069,DIVIL,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1135.135,23.3962,54.0775,128.3632,False
+MEB3-071,DİKENUCU KAVURMASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],966.4252,14.5336,26.2437,148.3708,False
+MEB3-073,DİKENUCU SALATASI (KASİKE),research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1271.6452,19.0622,66.3487,135.7034,False
+MEB3-075,DOMATESLİ BULGUR YEMEĞİ,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1166.015,23.4596,61.0625,121.4826,False
+MEB3-077,DÖNDERME (ISIRGAN OTU),research_hold,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],830.22,50.6496,58.6316,16.0982,False
+MEB3-079,EBEGÜMECİ SARMASI,research_estimate,unknown_micronutrients;no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1565.289,61.6678,45.5556,191.8775,False
+MEB3-081,EBEGÜMECİ YEMEĞİ,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[3],1344.7454,42.1964,64.9387,114.6892,False
+MEB3-083,EKŞİLİ BAKLA YAPRAĞI SALATASI,incomplete,,[],,,,,False
+MEB3-085,EKŞİLİ PATLICAN,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],354.1775,5.6728,21.1401,27.7318,False
+MEB3-087,ENGİNAR DOLMASI,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2480.227,40.1604,112.7132,294.6199,False
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],629.64,21.5319,12.5854,72.7616,False
+MEB3-091,FASULYE TURŞUSU,incomplete,,[],,,,,False
+MEB3-093,FELLAH KÖFTESİ,research_estimate,no_source_serving;no_verified_cooked_yield,[],1859.56,55.1715,71.5658,235.1779,False
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1430.8347,16.7682,132.9332,33.9071,False
+MEB3-097,GALDİRİK DİBLESİ,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],936.6686,19.2934,29.6251,137.5961,False
+MEB3-099,GALDİRİK TURŞUSU,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],69.9517,4.7923,0.6179,2.5854,False
+MEB3-101,HAMSİ KUŞU,research_estimate,unknown_micronutrients;oil_absorption_uncertain;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2191.3262,176.139,119.5868,83.8877,False
+MEB3-103,HARŞO,research_estimate,no_source_serving;no_verified_cooked_yield,[],659.2675,6.6474,56.3333,24.9478,False
+MEB3-105,HARDAL EKŞİLEMESİ,research_estimate,,[],666.735,14.6553,59.6703,11.3808,False
+MEB3-107,HİBEŞ,research_estimate,no_source_serving;no_verified_cooked_yield,[],1489.2705,37.7459,141.1295,11.2728,False
+MEB3-109,ISIRGAN KUYMAĞI,research_hold,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],761.42,25.6364,30.1393,84.4894,False
+MEB3-111,ISIRGAN SIZBALI,research_hold,unknown_micronutrients;sodium_incomplete;manual_source_review;no_verified_cooked_yield,[],787.74,81.949,32.949,25.8893,False
+MEB3-113,ISIRGAN YAĞLACI,research_hold,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],2729.985,92.0203,208.4735,110.337,False
+MEB3-115,ISPANAK BAŞI YEMEĞİ,research_estimate,excluded_ingredients;no_verified_cooked_yield,[],852.4239,51.4064,33.2106,64.1901,False
+MEB3-117,ISPANAK KÖKÜ TURŞUSU,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2284.2803,37.8415,215.4658,54.7038,False
+MEB3-119,ISPIT KAVURMASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1417.6266,33.2079,103.2018,47.7034,False
+MEB3-121,IŞTIR YEMEĞİ,incomplete,,[],,,,,False
+MEB3-123,KABAK MANTARI,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],690.393,29.9934,46.3862,30.0544,False
+MEB3-125,KABALAK TURŞUSU KAVURMASI,incomplete,,[],,,,,False
+MEB3-127,KALAMAR DOLMASI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2714.85,82.9175,155.56,244.51,False
+MEB3-129,KALDİREK (HODAN),research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],624.7818,34.1099,34.5532,7.1478,False
+MEB3-131,KALDİRİK DOLMASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[5],1998.9784,61.5201,73.9582,236.2512,False
+MEB3-133,KALDİRİK KAVURMASI,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],638.3892,6.6437,59.1297,9.3634,False
+MEB3-135,KAPAMA (YAPRAK BUĞULAMASI),incomplete,,[],,,,,False
+MEB3-137,KAYA KORUĞU YOĞURTLAMASI,research_hold,unknown_micronutrients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],517.641,24.0152,32.0715,32.6792,False
+MEB3-139,KAYIK,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1693.33,51.1755,141.9329,49.5286,False
+MEB3-141,KAZAYAĞI KAVURMASI,incomplete,,[],,,,,False
+MEB3-143,KAZ AYAĞI SALATASI,incomplete,,[],,,,,False
+MEB3-145,KELEM (LAHANA) DOLMASI,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3030.0196,228.2434,149.0882,171.8993,False
+MEB3-147,KELLE PEYNİRLİ PATLICAN,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1495.12,60.3406,127.9294,17.9556,False
+MEB3-149,KENGER DOLMASI,research_hold,unknown_micronutrients;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],2446.81,54.7752,92.0074,317.8558,False
+MEB3-151,KISIR,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3284.8336,49.5258,218.0051,265.645,False
+MEB3-153,KISIR,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3930.9067,74.0836,222.5221,383.737,False
+MEB3-155,KİRAZ TUZLUSU KAVURMASI,incomplete,,[],,,,,False
+MEB3-157,KURU BİBER KIZARTMASI,research_estimate,no_source_serving;sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],420.1275,17.4121,12.4968,47.1306,False
+MEB3-159,KURUTULMUŞ PATLICAN YEMEĞİ,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1980.0966,58.6975,66.4053,204.2948,False
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],796.11,19.7974,65.582,28.2154,False
+MEB3-163,KOFİK DOLMA,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],5690.0663,52.3577,429.5025,364.5822,False
+MEB3-165,KÖLLE,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3019.0936,143.9532,32.8822,467.5211,False
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3791.415,93.9567,133.2287,525.9221,False
+MEB3-169,LOR DOLMASI,research_estimate,,[],3366.97,88.4658,237.69,216.9788,False
+MEB3-171,MADIMAK,research_hold,unknown_micronutrients;micronutrient_review;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],2279.65,59.559,148.719,130.62,False
+MEB3-173,MADIMAK,research_hold,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],888.4025,21.4961,50.4163,70.7466,False
+MEB3-175,MIHLAMA (MIKLA),research_estimate,no_source_serving;sodium_incomplete;no_verified_cooked_yield,[],2184.0,34.681,226.7,7.96,False
+MEB3-177,MERCİMEKLİ KÖFTE,research_estimate,no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3716.62,92.5163,222.3841,314.8068,False
+MEB3-179,MERCİMEKLİ YAPRAK SARMA,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],3014.45,129.844,121.559,311.41,False
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1816.8172,33.2667,28.7172,335.978,False
+MEB3-183,MEREVCEN MÜCVERİ,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1556.4222,26.4326,57.4904,213.8108,False
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,research_hold,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],694.0152,12.274,3.8087,136.2232,False
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],815.7362,13.0041,15.5349,138.1069,False
+MEB3-189,NİVİK,incomplete,,[],,,,,False
+MEB3-191,OT BULGURLAMASI,research_hold,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],894.7198,49.3727,28.3757,91.1652,False
+MEB3-193,OTLU ENGİNAR DOLMASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1717.995,28.1417,93.5617,163.7295,False
+MEB3-195,OTLU KAYGANA,research_hold,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;manual_source_review;no_verified_cooked_yield,[],684.6642,42.6279,47.2279,7.9578,False
+MEB3-197,ÖVELEMEÇ,research_estimate,sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],4360.65,117.65,382.435,96.8075,False
+MEB3-199,ÖZEK KAVURMA,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],714.5,16.36,67.39,6.72,False
+MEB3-201,PANCAR ÇIRPMASI,incomplete,,[],,,,,False
+MEB3-203,PANCAR ÇİÇEĞİ KAVURMASI,incomplete,,[],,,,,False
+MEB3-205,PANCAR YEMEĞİ,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],1556.412,97.7131,66.9075,125.7922,False
+MEB3-207,PATATESLİ İÇLİ KÖFTE,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],3075.493,104.1686,60.9887,501.3522,False
+MEB3-209,PATLICAN BORANA,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],533.455,11.8487,46.2525,16.7282,False
+MEB3-211,PATLICANLI CİVE,research_estimate,no_verified_cooked_yield,[],1270.135,12.6585,107.2535,52.975,False
+MEB3-213,PIRASA DOLMASI,research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2592.1164,47.5544,154.0622,238.7627,False
+MEB3-215,PEZİK MIHLAMASI,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1082.31,31.4971,97.8473,11.7322,False
+MEB3-217,PEZİK DÖŞEMESİ,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],279.22,8.4764,9.6789,33.265,False
+MEB3-219,PEZİK KÖKÜ TURŞUSU,research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],483.31,21.8384,1.095,78.0824,False
+MEB3-221,PİRİNÇLİ SEMİZOTU,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],724.561,8.3278,56.0863,43.7935,False
+MEB3-223,SAKARCA KIZARTMASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1974.025,18.9858,184.2449,54.0421,False
+MEB3-225,SAKARCA TAVA,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],396.7796,15.8333,21.581,30.3107,False
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1655.78,63.3712,55.856,214.5152,False
+MEB3-229,SETİK KÖFTE,research_estimate,sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],1198.8,42.636,6.755,227.55,False
+MEB3-231,SOĞAN AŞI,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],949.1,22.437,68.2675,51.6225,False
+MEB3-233,ŞAKŞUKA,research_estimate,no_verified_cooked_yield,[],1230.736,32.8362,74.0176,91.3924,False
+MEB3-235,TAFLAN (KİRAZ) TUZLUSU,incomplete,,[],,,,,False
+MEB3-237,TAFLAN TUZLUSU DİBLESİ,incomplete,,[],,,,,False
+MEB3-239,TARATORLU PİYAZ,research_estimate,unknown_micronutrients;no_source_serving;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2546.285,153.8994,78.0365,242.0316,False
+MEB3-241,TARHANA YOĞURDU (DORAK AŞI),research_estimate,no_source_serving;excluded_ingredients;no_verified_cooked_yield,[],1992.5339,99.3547,76.7897,168.0014,False
+MEB3-243,TAZE FASULYE KAVURMASI,research_estimate,no_verified_cooked_yield,[],1587.625,20.402,149.03,35.8113,False
+MEB3-245,TİLKİŞEN KAVURMASI (SARMAŞIK),incomplete,,[],,,,,False
+MEB3-247,TOLİK (EBEGÜMECİ),research_estimate,unknown_micronutrients;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1535.4045,42.5597,126.8439,39.0585,False
+MEB3-249,TOMARA TAVASI,research_estimate,unknown_micronutrients;no_source_serving;sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],698.5365,20.5489,46.6089,39.9781,False
+MEB3-251,TUMBİ,incomplete,,[],,,,,False
+MEB3-253,TURP OTU SALATASI,incomplete,,[],,,,,False
+MEB3-255,YALANCI KURU PATLICAN DOLMASI,research_estimate,unknown_micronutrients;no_source_serving;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2307.6393,22.4669,176.559,151.1425,False
+MEB3-257,YAPRAK SARMASI,research_estimate,no_source_serving;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],3408.49,63.0402,186.6156,324.2334,False
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),research_estimate,sodium_incomplete;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],1162.2092,42.8738,47.2029,137.614,False
+MEB3-261,YOĞURTLU TAZE FASULYE,research_estimate,no_source_serving;sodium_incomplete;excluded_ingredients;no_verified_cooked_yield,[],503.705,8.7562,44.3775,16.7582,False
+MEB3-263,YUMURTA DOLMASI,research_estimate,sodium_incomplete;oil_absorption_uncertain;excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],1594.08,84.8452,108.2476,60.9032,False
+MEB3-265,YUVALAK,incomplete,,[],,,,,False
+MEB3-267,ZEYTİNYAĞLI ENGİNAR,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],2117.466,20.2958,184.6252,60.2334,False
+MEB3-269,ZEYTİNYAĞLI RADİKA (KARAHİNDİBA),research_estimate,,[],1696.0125,45.4984,132.024,69.6874,False
+MEB3-271,ZEYTİNYAĞLI TOP KABAK,research_estimate,excluded_ingredients;estimated_or_proxy_inputs;no_verified_cooked_yield,[1],1502.27,42.0454,63.601,171.1028,False
+MEB3-273,ZILBIT TAVA,research_estimate,unknown_micronutrients;sodium_incomplete;estimated_or_proxy_inputs;no_verified_cooked_yield,[],856.3827,24.3839,72.7742,18.6832,False
+TEZ656367-001,ALABALIK KIZARTMA,research_estimate,,[],791.0925,54.1565,56.8767,10.849,False
+TEZ656367-002,ALABALIK KIZARTMA,research_estimate,no_verified_cooked_yield,[],482.1625,53.2916,26.7667,2.8409,False
+TEZ656367-003,ALABALIK KIZARTMA,research_estimate,no_verified_cooked_yield,[],481.1325,53.4931,26.7607,2.4527,False
+TEZ656367-004,BAHÇIVAN KEBABI,research_estimate,,[],369.605,28.0344,24.4997,8.0487,False
+TEZ656367-005,BAHÇIVAN KEBABI,research_estimate,,[],203.429,28.0164,6.5172,6.9952,False
+TEZ656367-006,BAHÇIVAN KEBABI,research_estimate,,[],229.759,27.3885,10.0347,6.4302,False
+TEZ656367-007,DALYAN KÖFTE (PÜRELİ),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[16],431.713,25.4413,25.1475,23.8908,False
+TEZ656367-008,DALYAN KÖFTE (PÜRELİ),research_estimate,no_verified_cooked_yield,[],368.773,25.3463,18.1173,23.9256,False
+TEZ656367-009,DALYAN KÖFTE (PÜRELİ),research_estimate,no_verified_cooked_yield,[],255.053,27.6288,5.9695,20.5498,False
+TEZ656367-010,DANA ROSTO,research_estimate,,[],230.4902,32.4055,9.6132,2.8732,False
+TEZ656367-011,DANA ROSTO,research_estimate,,[],167.4902,32.4055,2.6132,2.8732,False
+TEZ656367-012,DANA ROSTO,research_estimate,,[],202.0302,31.769,6.8232,2.8936,False
+TEZ656367-013,ELMA KOMPOSTOSU,research_estimate,no_verified_cooked_yield,[],178.0,0.1696,0.2,44.672,False
+TEZ656367-014,ELMA KOMPOSTOSU,research_estimate,no_verified_cooked_yield,[],100.6,0.1696,0.2,24.676,False
+TEZ656367-015,ELMA KOMPOSTOSU,research_estimate,no_verified_cooked_yield,[],34.8,0.2544,0.3,7.02,False
+TEZ656367-016,EZOGELİN ÇORBA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],183.906,6.293,6.7034,23.2738,False
+TEZ656367-017,EZOGELİN ÇORBA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],169.356,6.5182,5.2424,22.4198,False
+TEZ656367-018,EZOGELİN ÇORBA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],151.406,6.5142,3.2221,22.4023,False
+TEZ656367-019,HASANPAŞA KÖFTE (PÜRELİ),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[22],482.692,29.5812,28.6682,24.6916,False
+TEZ656367-020,HASANPAŞA KÖFTE (PÜRELİ),research_estimate,no_verified_cooked_yield,[],407.328,29.247,20.8367,23.5778,False
+TEZ656367-021,HASANPAŞA KÖFTE (PÜRELİ),research_estimate,no_verified_cooked_yield,[],289.918,31.5696,8.7047,19.1983,False
+TEZ656367-022,HAŞLAMA ET,research_estimate,no_verified_cooked_yield,[],267.261,34.0459,7.0813,15.848,False
+TEZ656367-023,HAŞLAMA ET,research_estimate,no_verified_cooked_yield,[],224.791,34.1524,2.8764,14.4902,False
+TEZ656367-024,HAŞLAMA ET,research_estimate,no_verified_cooked_yield,[],252.501,33.2027,7.0608,13.2546,False
+TEZ656367-025,İRMİK HELVA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[4],513.0,7.9876,17.8005,79.687,False
+TEZ656367-026,İRMİK HELVA,research_estimate,no_verified_cooked_yield,[],382.35,7.7466,13.8735,54.758,False
+TEZ656367-027,İRMİK HELVA,research_estimate,no_verified_cooked_yield,[],275.2,7.3761,8.575,39.634,False
+TEZ656367-028,KADINBUDU KÖFTE (PÜRELİ),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[14],639.269,25.5162,47.5824,26.2162,False
+TEZ656367-029,KADINBUDU KÖFTE (PÜRELİ),research_estimate,no_verified_cooked_yield,[],458.354,25.6487,27.8202,24.9967,False
+TEZ656367-030,KADINBUDU KÖFTE (PÜRELİ),research_estimate,no_verified_cooked_yield,[],354.269,28.1922,15.8174,23.4504,False
+TEZ656367-031,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[5],462.458,9.9864,34.6793,25.3862,False
+TEZ656367-032,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),research_estimate,no_verified_cooked_yield,[],187.53,8.5026,8.7488,16.1571,False
+TEZ656367-033,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[6],178.94,9.5877,8.914,12.8265,False
+TEZ656367-034,KARIŞIK YAZ KIZARTMA (YOĞURTLU),research_estimate,no_verified_cooked_yield,[],398.46,7.0208,32.8827,17.1596,False
+TEZ656367-035,KARIŞIK YAZ KIZARTMA (YOĞURTLU),research_estimate,no_verified_cooked_yield,[],159.865,6.8113,7.9129,13.8783,False
+TEZ656367-036,KARIŞIK YAZ KIZARTMA (YOĞURTLU),research_estimate,no_verified_cooked_yield,[],156.83,6.758,7.9184,13.0929,False
+TEZ656367-037,KARNIYARIK,research_estimate,no_verified_cooked_yield,[],234.883,11.3618,16.6282,8.0058,False
+TEZ656367-038,KARNIYARIK,research_estimate,no_verified_cooked_yield,[],191.071,11.509,11.6412,8.053,False
+TEZ656367-039,KARNIYARIK,research_estimate,no_verified_cooked_yield,[],152.017,12.9193,6.8824,7.631,False
+TEZ656367-040,KIYMALI KABAK DOLMA,research_estimate,,[],261.666,16.9092,14.1923,15.2715,False
+TEZ656367-041,KIYMALI KABAK DOLMA,research_estimate,,[],225.266,16.9992,10.4111,14.5224,False
+TEZ656367-042,KIYMALI KABAK DOLMA,research_estimate,,[],188.15,18.9183,5.589,14.003,False
+TEZ656367-043,KIYMALI LAHANA SARMA,research_estimate,,[],271.736,14.8891,14.7199,18.1071,False
+TEZ656367-044,KIYMALI LAHANA SARMA,research_estimate,,[],229.274,15.1042,10.0448,17.6037,False
+TEZ656367-045,KIYMALI LAHANA SARMA,research_estimate,,[],199.198,16.9354,6.1383,16.8128,False
+TEZ656367-046,KIYMALI MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],369.876,15.893,12.9616,44.1362,False
+TEZ656367-047,KIYMALI MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],305.862,16.5627,7.8287,39.8112,False
+TEZ656367-048,KIYMALI MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],306.842,16.6854,7.8385,39.8505,False
+TEZ656367-049,KIYMALI PIRASA,research_estimate,,[],200.8645,12.2347,11.6143,10.2892,False
+TEZ656367-050,KIYMALI PIRASA,research_estimate,,[],165.3145,12.2573,7.7183,10.1057,False
+TEZ656367-051,KIYMALI PIRASA,research_estimate,,[],127.9545,13.9021,2.9248,9.8342,False
+TEZ656367-052,KIYMALI SEMİZOTU,research_estimate,,[],278.442,16.6727,19.2297,8.3983,False
+TEZ656367-053,KIYMALI SEMİZOTU,research_estimate,,[],233.892,16.6953,14.3337,8.2148,False
+TEZ656367-054,KIYMALI SEMİZOTU,research_estimate,,[],196.492,18.3401,9.5362,7.9433,False
+TEZ656367-055,KIYMALI YAPRAK SARMA,research_estimate,unknown_micronutrients;no_verified_cooked_yield,[],285.936,15.9848,15.6237,16.3325,False
+TEZ656367-056,KIYMALI YAPRAK SARMA,research_estimate,unknown_micronutrients;no_verified_cooked_yield,[],243.474,16.1999,10.9486,15.8291,False
+TEZ656367-057,KIYMALI YAPRAK SARMA,research_estimate,unknown_micronutrients;no_verified_cooked_yield,[],213.398,18.0311,7.0421,15.0382,False
+TEZ656367-058,MANTAR ÇORBA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[5],195.627,1.7503,17.1614,8.1728,False
+TEZ656367-059,MANTAR ÇORBA,research_estimate,no_verified_cooked_yield,[],94.817,1.5545,7.3618,5.1532,False
+TEZ656367-060,MANTAR ÇORBA,research_estimate,no_verified_cooked_yield,[],87.967,1.2993,7.3192,3.9176,False
+TEZ656367-061,PEYNİRLİ MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],393.796,13.6602,16.5356,44.6322,False
+TEZ656367-062,PEYNİRLİ MAKARNA,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],305.606,14.8739,6.8547,43.8752,False
+TEZ656367-063,PEYNİRLİ MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],279.962,13.3246,5.9805,40.8505,False
+TEZ656367-064,SEBZELİ BULGUR PİLAVI,research_estimate,no_verified_cooked_yield,[],375.967,8.355,17.4118,44.1381,False
+TEZ656367-065,SEBZELİ BULGUR PİLAVI,research_estimate,no_verified_cooked_yield,[],313.117,8.3125,10.3563,44.1351,False
+TEZ656367-066,SEBZELİ BULGUR PİLAVI,research_estimate,no_verified_cooked_yield,[],277.217,8.27,6.2958,44.1321,False
+TEZ656367-067,SEBZELİ PİRİNÇ PİLAVI,research_estimate,no_verified_cooked_yield,[],335.942,5.8578,12.7147,48.6129,False
+TEZ656367-068,SEBZELİ PİRİNÇ PİLAVI,research_estimate,no_verified_cooked_yield,[],303.942,5.3616,10.7354,45.1919,False
+TEZ656367-069,SEBZELİ PİRİNÇ PİLAVI,research_estimate,no_verified_cooked_yield,[],268.042,5.3191,6.6749,45.1889,False
+TEZ656367-070,SİGARA BÖREĞİ,research_estimate,no_verified_cooked_yield,[],515.746,9.9916,30.7768,46.6157,False
+TEZ656367-071,SİGARA BÖREĞİ,research_estimate,unknown_micronutrients;estimated_or_proxy_inputs;no_verified_cooked_yield,[],366.428,10.4297,12.943,48.8772,False
+TEZ656367-072,SİGARA BÖREĞİ,research_estimate,no_verified_cooked_yield,[],350.53,9.4828,12.3941,46.9936,False
+TEZ656367-073,SOSLU MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],296.036,8.3242,7.9644,44.3962,False
+TEZ656367-074,SOSLU MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],232.022,8.9939,2.8315,40.0712,False
+TEZ656367-075,SOSLU MAKARNA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[],233.002,9.1166,2.8413,40.1105,False
+TEZ656367-076,SUPANGLE,research_estimate,estimated_or_proxy_inputs;cooked_recompute_required;no_verified_cooked_yield,[1],288.928,6.0611,11.3351,40.9397,False
+TEZ656367-077,SUPANGLE,research_estimate,,[],206.218,5.5895,6.3758,31.1265,False
+TEZ656367-078,SUPANGLE,research_estimate,,[],146.008,5.564,3.9425,21.1267,False
+TEZ656367-079,ŞEHRİYELİ PİRİNÇ PİLAVI,research_estimate,no_verified_cooked_yield,[],336.7,5.5381,12.614,49.8425,False
+TEZ656367-080,ŞEHRİYELİ PİRİNÇ PİLAVI,research_estimate,no_verified_cooked_yield,[],315.4,5.7249,10.751,47.6345,False
+TEZ656367-081,ŞEHRİYELİ PİRİNÇ PİLAVI,research_estimate,no_verified_cooked_yield,[],279.5,5.6824,6.6905,47.6315,False
+TEZ656367-082,TAVUK HAŞLAMA,research_estimate,no_verified_cooked_yield,[],458.472,27.4163,34.0977,9.3956,False
+TEZ656367-083,TAVUK HAŞLAMA,research_estimate,no_verified_cooked_yield,[],382.527,27.3807,26.1051,8.4948,False
+TEZ656367-084,TAVUK HAŞLAMA,research_estimate,no_verified_cooked_yield,[],382.632,27.4,26.1192,8.3715,False
+TEZ656367-085,UN HELVA,research_estimate,estimated_or_proxy_inputs;no_verified_cooked_yield,[4],571.15,5.4195,31.2255,67.7365,False
+TEZ656367-086,UN HELVA,research_estimate,no_verified_cooked_yield,[],388.55,6.143,20.552,43.433,False
+TEZ656367-087,UN HELVA,research_estimate,no_verified_cooked_yield,[],278.19,6.055,12.459,33.389,False
+TEZ656367-088,ÜZÜM HOŞAFI,research_estimate,no_verified_cooked_yield,[],198.0,0.405,0.15,49.262,False
+TEZ656367-089,ÜZÜM HOŞAFI,research_estimate,no_verified_cooked_yield,[],120.6,0.405,0.15,29.266,False
+TEZ656367-090,ÜZÜM HOŞAFI,research_estimate,no_verified_cooked_yield,[],57.6,0.54,0.2,12.36,False
