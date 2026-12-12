@@ -1,0 +1,3478 @@
+{
+  "version": 19,
+  "release_approved": false,
+  "rows": {
+    "MEB1-027": {
+      "3": {
+        "ingredient": "kereviz",
+        "normalized_label": "kereviz",
+        "food_id": "BLS_4_0:G660100",
+        "g": 1032,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "2 x 600g gross x 0.86 USDA SR28 NDB 11141 edible fraction",
+        "food_note": "2 x 600g gross x 0.86 USDA SR28 NDB 11141 edible fraction",
+        "source_url": "https://demircibahcesi.com/kereviz",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page37.html",
+        "source_row_sha256": "1b01fe6a812e32832c46587c97697c70453441179d5c8db153706df7f8218cff",
+        "omitted_components": [],
+        "reason": "2 x 600g gross x 0.86 USDA SR28 NDB 11141 edible fraction",
+        "mass_range_g": [
+          774.0,
+          1290.0
+        ]
+      }
+    },
+    "MEB1-069": {
+      "5": {
+        "ingredient": "kereviz",
+        "normalized_label": "kereviz",
+        "food_id": "BLS_4_0:G660100",
+        "g": 516,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "600g gross x 0.86 USDA SR28 NDB 11141",
+        "food_note": "600g gross x 0.86 USDA SR28 NDB 11141",
+        "source_url": "https://demircibahcesi.com/kereviz",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page79.html",
+        "source_row_sha256": "dd9158b85950c2bf629747ddaab7567f97c53573ce08ed6e19b0210c422f490d",
+        "omitted_components": [],
+        "reason": "600g gross x 0.86 USDA SR28 NDB 11141",
+        "mass_range_g": [
+          387.0,
+          645.0
+        ]
+      },
+      "2": {
+        "ingredient": "tavuk göğsü",
+        "normalized_label": "tavuk göğsü",
+        "food_id": "USDA_SR:171077",
+        "g": 136,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "food_note": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page79.html",
+        "source_row_sha256": "94a400630bb87e46da059d7ec196d3094331703c7940bb80cc94f3493fb50532",
+        "omitted_components": [],
+        "reason": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "mass_range_g": [
+          102.0,
+          170.0
+        ]
+      }
+    },
+    "MEB1-091": {
+      "5": {
+        "ingredient": "kereviz",
+        "normalized_label": "kereviz",
+        "food_id": "BLS_4_0:G660100",
+        "g": 516,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "600g gross x 0.86 USDA SR28 NDB 11141",
+        "food_note": "600g gross x 0.86 USDA SR28 NDB 11141",
+        "source_url": "https://demircibahcesi.com/kereviz",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page101.html",
+        "source_row_sha256": "050c86e5d850e12eab3f239deac1c9f6a3c9813520e1c11e2abacda82dd64490",
+        "omitted_components": [],
+        "reason": "600g gross x 0.86 USDA SR28 NDB 11141",
+        "mass_range_g": [
+          387.0,
+          645.0
+        ]
+      }
+    },
+    "MEB1-123": {
+      "5": {
+        "ingredient": "ayva",
+        "normalized_label": "ayva",
+        "food_id": "BLS_4_0:F140100",
+        "g": 276,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "3 x 92g edible USDA reference fruit (size uncertain)",
+        "food_note": "3 x 92g edible USDA reference fruit (size uncertain)",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf#page=826",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page133.html",
+        "source_row_sha256": "e95bb889da0c682fc9676b282f5987e6111a79175f8f0f99cc5e76bc1a6d79b8",
+        "omitted_components": [],
+        "reason": "3 x 92g edible USDA reference fruit (size uncertain)",
+        "mass_range_g": [
+          207.0,
+          345.0
+        ]
+      }
+    },
+    "MEB1-167": {
+      "1": {
+        "ingredient": "lahana",
+        "normalized_label": "lahana",
+        "food_id": "BLS_4_0:G342100",
+        "g": 908,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "medium head edible",
+        "food_note": "medium head edible",
+        "source_url": "https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2361",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page177.html",
+        "source_row_sha256": "395a374de7c1899243bfc346f02299c8e831961ce3f53c6a97ca6b32247d9a7f",
+        "omitted_components": [],
+        "reason": "medium head edible",
+        "mass_range_g": [
+          681.0,
+          1135.0
+        ]
+      }
+    },
+    "MEB3-025": {
+      "10": {
+        "ingredient": "beyaz lahana",
+        "normalized_label": "beyaz lahana",
+        "food_id": "BLS_4_0:G342100",
+        "g": 714,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "small head edible",
+        "food_note": "small head edible",
+        "source_url": "https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2361",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "source_row_sha256": "c1c22df97293698eb8c5be165083dbbcaa34c5d42bfd06aed1e7818ad6850275",
+        "omitted_components": [],
+        "reason": "small head edible",
+        "mass_range_g": [
+          535.5,
+          892.5
+        ]
+      }
+    },
+    "MEB3-027": {
+      "7": {
+        "ingredient": "haşlanmış beyaz lahana",
+        "normalized_label": "haşlanmış beyaz lahana",
+        "food_id": "USDA_SR:169976",
+        "g": 454,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "half medium raw reference mass as scenario for boiled cabbage",
+        "food_note": "half medium raw reference mass as scenario for boiled cabbage",
+        "source_url": "https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2361",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "f74c2d57968ab9aad15f69d0fb63cbf115a2a4a1c5dc2ab23428a8efd3ea3532",
+        "omitted_components": [],
+        "reason": "half medium raw reference mass as scenario for boiled cabbage",
+        "mass_range_g": [
+          340.5,
+          567.5
+        ]
+      },
+      "12": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 131.405,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 100ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 100ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "9a33f4a7a69ec1adedd6aa4a441eaa63174f3beeb77b3ce8dc9865d62e760ed4",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 100ml; not measured traditional molasses",
+        "mass_range_g": [
+          130.6,
+          132.21
+        ]
+      }
+    },
+    "MEB3-145": {
+      "2": {
+        "ingredient": "lahana",
+        "normalized_label": "lahana",
+        "food_id": "BLS_4_0:G342100",
+        "g": 908,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "medium edible head",
+        "food_note": "medium edible head",
+        "source_url": "https://aliments-nutrition.canada.ca/cnf-fce/serving-portion?id=2361",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page155.html",
+        "source_row_sha256": "acda6596bd9c185aa0b150286ef2b5ff80b28d827d103c7f7dc2b36b96ceeeea",
+        "omitted_components": [],
+        "reason": "medium edible head",
+        "mass_range_g": [
+          681.0,
+          1135.0
+        ]
+      },
+      "8": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 22.88,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured; Butter and liquid oil both listed; total-fat scenario represented by butter, fatty acid/micros uncertain",
+        "food_note": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page155.html",
+        "source_row_sha256": "8448efcbb8f837835e60aa5506902c1b762bb9004f65a97e488eccb586dcf2f2",
+        "omitted_components": [
+          "unknown mixture proportion; representative fat only"
+        ],
+        "reason": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured; Butter and liquid oil both listed; total-fat scenario represented by butter, fatty acid/micros uncertain",
+        "mass_range_g": [
+          11.44,
+          34.32
+        ]
+      }
+    },
+    "MEB1-221": {
+      "3": {
+        "ingredient": "domates",
+        "normalized_label": "domates",
+        "food_id": "BLS_4_0:G561100",
+        "g": 369,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "3 medium tomato 123g; peeled reference approximation",
+        "food_note": "3 medium tomato 123g; peeled reference approximation",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2460",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html",
+        "source_row_sha256": "ecba96cdbdb93c2b494ae7f6e276a5dc9f84a11abcb598565e9cdd681cca962d",
+        "omitted_components": [],
+        "reason": "3 medium tomato 123g; peeled reference approximation",
+        "mass_range_g": [
+          276.75,
+          461.25
+        ]
+      }
+    },
+    "MEB1-173": {
+      "3": {
+        "ingredient": "sarımsak",
+        "normalized_label": "sarımsak",
+        "food_id": "USDA_SR:169230",
+        "g": 48,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "2 bulbs x 24g; fresh green garlic size uncertain",
+        "food_note": "2 bulbs x 24g; fresh green garlic size uncertain",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2394",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html",
+        "source_row_sha256": "8a42e2b754deaaef20702f3e38c2e50bd6380a1b2999246e79b1ccb9741c53ca",
+        "omitted_components": [],
+        "reason": "2 bulbs x 24g; fresh green garlic size uncertain",
+        "mass_range_g": [
+          36.0,
+          60.0
+        ]
+      }
+    },
+    "MEB2-065": {
+      "13": {
+        "ingredient": "sarımsak",
+        "normalized_label": "sarımsak",
+        "food_id": "USDA_SR:169230",
+        "g": 19,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "small bulb scenario 19g based on inherited catalog",
+        "food_note": "small bulb scenario 19g based on inherited catalog",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2394",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html",
+        "source_row_sha256": "878c9dbd2aa70c5104a37ca403094a69698f841ec311c41f795c2845206414dd",
+        "omitted_components": [],
+        "reason": "small bulb scenario 19g based on inherited catalog",
+        "mass_range_g": [
+          14.25,
+          23.75
+        ]
+      }
+    },
+    "MEB2-041": {
+      "3": {
+        "ingredient": "yumurta akı",
+        "normalized_label": "yumurta akı",
+        "food_id": "USDA_SR:172183",
+        "g": 33,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "one large egg white",
+        "food_note": "one large egg white",
+        "source_url": "https://www.ars.usda.gov/is/np/NutritiveValueofFoods/NutritiveValueofFoods.pdf",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "source_row_sha256": "8ec2ffc1f56de69db369930a2b4235199f3de640031b430b57b65396dac63029",
+        "omitted_components": [],
+        "reason": "one large egg white",
+        "mass_range_g": [
+          24.75,
+          41.25
+        ]
+      },
+      "11": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 39.4215,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "source_row_sha256": "e716e892f88b44cf964b4e5fd9f2dde014e2d4d15b1e6812cffd629834f27ef7",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "mass_range_g": [
+          39.18,
+          39.663
+        ]
+      }
+    },
+    "MEB2-121": {
+      "1": {
+        "ingredient": "yufka",
+        "normalized_label": "yufka",
+        "food_id": "USDA_SR:172791",
+        "g": 640,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "4 sheets x160g; phyllo profile proxy",
+        "food_note": "4 sheets x160g; phyllo profile proxy",
+        "source_url": "https://onemyufka.com/index.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html",
+        "source_row_sha256": "ab5f3aba3a260e5950b83641ff76d50357f6409707c9a63bb22ce3b6f2fd52ff",
+        "omitted_components": [],
+        "reason": "4 sheets x160g; phyllo profile proxy",
+        "mass_range_g": [
+          480.0,
+          800.0
+        ]
+      }
+    },
+    "MEB3-267": {
+      "8": {
+        "ingredient": "kesme şeker",
+        "normalized_label": "kesme şeker",
+        "food_id": "BLS_4_0:S111000",
+        "g": 2.469,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "1000 g /405 cubes",
+        "food_note": "1000 g /405 cubes",
+        "source_url": "https://www.turkseker.gov.tr/belgeler/urun_katalogu.pdf",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page277.html",
+        "source_row_sha256": "884245e8da92a539b1462396f25acb6b433c92b401e215189a6ef2fff3731877",
+        "omitted_components": [],
+        "reason": "1000 g /405 cubes",
+        "mass_range_g": [
+          1.8518,
+          3.0862
+        ]
+      }
+    },
+    "MEB2-013": {
+      "4": {
+        "ingredient": "yaş maya",
+        "normalized_label": "yaş maya",
+        "food_id": "RES_V10:YEAST_FRESH",
+        "g": 42,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "source explicit 42g, existing Norwegian supplementary fresh yeast",
+        "food_note": "source explicit 42g, existing Norwegian supplementary fresh yeast",
+        "source_url": "https://www.pakmaya.com/tr/urunler/ev-tuketimi/yas-mayalar",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page23.html",
+        "source_row_sha256": "eb4c56d065c873bbae99252ed21b177c94546e92cbd40289d6e2b3889a18d0af",
+        "omitted_components": [],
+        "reason": "source explicit 42g, existing Norwegian supplementary fresh yeast",
+        "mass_range_g": [
+          31.5,
+          52.5
+        ]
+      }
+    },
+    "MEB2-055": {
+      "3": {
+        "ingredient": "yaş maya",
+        "normalized_label": "yaş maya",
+        "food_id": "RES_V10:YEAST_FRESH",
+        "g": 42,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "small package 42g scenario",
+        "food_note": "small package 42g scenario",
+        "source_url": "https://www.pakmaya.com/tr/urunler/ev-tuketimi/yas-mayalar",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page65.html",
+        "source_row_sha256": "13d32d291457929fd52bf7e9c8c06e0bf888f0d85498deb7ba747d316fd9c277",
+        "omitted_components": [],
+        "reason": "small package 42g scenario",
+        "mass_range_g": [
+          31.5,
+          52.5
+        ]
+      }
+    },
+    "MEB2-003": {
+      "1": {
+        "ingredient": "kuru maya",
+        "normalized_label": "kuru maya",
+        "food_id": "BLS_4_0:R458000",
+        "g": 6.2,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "2 tsp equivalent 6.2g",
+        "food_note": "2 tsp equivalent 6.2g",
+        "source_url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html",
+        "source_row_sha256": "1a3d507cf70a415e3bd94e9d1317e70e946b906ca6e49e210d189e888f144e90",
+        "omitted_components": [],
+        "reason": "2 tsp equivalent 6.2g",
+        "mass_range_g": [
+          4.65,
+          7.75
+        ]
+      },
+      "7": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 9.43,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.683; not measured",
+        "food_note": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.683; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.683; not measured",
+        "mass_range_g": [
+          4.715,
+          14.145
+        ]
+      },
+      "8": {
+        "ingredient": "domates salçası",
+        "normalized_label": "domates salçası",
+        "food_id": "BLS_4_0:R160000",
+        "g": 17.0833,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_condiment_scenario",
+        "basis": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "food_note": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html",
+        "source_row_sha256": "146a9cfdf8af4c3e7e0e5c256967bf38a64c897129c0cec4fc10af8df020b455",
+        "omitted_components": [],
+        "reason": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "mass_range_g": [
+          8.542,
+          25.625
+        ]
+      }
+    },
+    "MEB2-043": {
+      "3": {
+        "ingredient": "kuru maya",
+        "normalized_label": "kuru maya",
+        "food_id": "BLS_4_0:R458000",
+        "g": 27.9,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "3 tbsp x9.3g; check high yeast",
+        "food_note": "3 tbsp x9.3g; check high yeast",
+        "source_url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page53.html",
+        "source_row_sha256": "78319aac3bb1f64c46368eea4af29e092f451036e2f5481f005d638d4615cfec",
+        "omitted_components": [],
+        "reason": "3 tbsp x9.3g; check high yeast",
+        "mass_range_g": [
+          20.925,
+          34.875
+        ]
+      }
+    },
+    "MEB2-113": {
+      "4": {
+        "ingredient": "kuru maya",
+        "normalized_label": "kuru maya",
+        "food_id": "BLS_4_0:R458000",
+        "g": 6.2,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "2 tsp equivalent 6.2g",
+        "food_note": "2 tsp equivalent 6.2g",
+        "source_url": "https://www.kingarthurbaking.com/learn/ingredient-weight-chart",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page123.html",
+        "source_row_sha256": "6b60c364b515b3ac6228dbbe7decbed9a9539490593b2cc2105d6642e5bd9bd3",
+        "omitted_components": [],
+        "reason": "2 tsp equivalent 6.2g",
+        "mass_range_g": [
+          4.65,
+          7.75
+        ]
+      }
+    },
+    "MEB1-111": {
+      "2": {
+        "ingredient": "bayat ekmek içi",
+        "normalized_label": "bayat ekmek içi",
+        "food_id": "USDA_SR:174924",
+        "g": 38,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "45g US cup soft crumbs scaled to 200ml",
+        "food_note": "45g US cup soft crumbs scaled to 200ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/174924/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page121.html",
+        "source_row_sha256": "ceaaf6856170f4192110352317776c8bd5e841e785a494540f8bbe3c5091e049",
+        "omitted_components": [],
+        "reason": "45g US cup soft crumbs scaled to 200ml",
+        "mass_range_g": [
+          28.5,
+          47.5
+        ]
+      }
+    },
+    "MEB3-139": {
+      "4": {
+        "ingredient": "bayat ekmek içi",
+        "normalized_label": "bayat ekmek içi",
+        "food_id": "USDA_SR:174924",
+        "g": 38,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "45g US cup soft crumbs scaled to 200ml",
+        "food_note": "45g US cup soft crumbs scaled to 200ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/174924/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page149.html",
+        "source_row_sha256": "ceaaf6856170f4192110352317776c8bd5e841e785a494540f8bbe3c5091e049",
+        "omitted_components": [],
+        "reason": "45g US cup soft crumbs scaled to 200ml",
+        "mass_range_g": [
+          28.5,
+          47.5
+        ]
+      }
+    },
+    "MEB1-213": {
+      "3": {
+        "ingredient": "badem",
+        "normalized_label": "badem",
+        "food_id": "USDA_FOUNDATION:2346393",
+        "g": 40.2,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "100ml ground almonds",
+        "food_note": "100ml ground almonds",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2534",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html",
+        "source_row_sha256": "10755765556f10871b2542f9c1fbdb23128a27020a27282df834becedef6ed04",
+        "omitted_components": [],
+        "reason": "100ml ground almonds",
+        "mass_range_g": [
+          30.15,
+          50.25
+        ]
+      }
+    },
+    "MEB1-129": {
+      "14": {
+        "ingredient": "çamfıstığı",
+        "normalized_label": "çamfıstığı",
+        "food_id": "BLS_4_0:H320100",
+        "g": 114,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "135g/237ml x 200ml",
+        "food_note": "135g/237ml x 200ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page139.html",
+        "source_row_sha256": "35f7007a371399700da7ef6b1404413ce7068616cb0dd6cedc4fd56b25b41acc",
+        "omitted_components": [],
+        "reason": "135g/237ml x 200ml",
+        "mass_range_g": [
+          85.5,
+          142.5
+        ]
+      }
+    },
+    "MEB1-139": {
+      "8": {
+        "ingredient": "çamfıstığı",
+        "normalized_label": "çamfıstığı",
+        "food_id": "BLS_4_0:H320100",
+        "g": 28.5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "50ml at 135g/237ml",
+        "food_note": "50ml at 135g/237ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "f87094ae804f45a0c0dc56300b6b38398dce3fc992c047e06eec97ef1c564d9e",
+        "omitted_components": [],
+        "reason": "50ml at 135g/237ml",
+        "mass_range_g": [
+          21.375,
+          35.625
+        ]
+      },
+      "7": {
+        "ingredient": "kuş üzümü",
+        "normalized_label": "kuş üzümü",
+        "food_id": "USDA_SR:171724",
+        "g": 30.4,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "50ml at 144g/237ml dry currants",
+        "food_note": "50ml at 144g/237ml dry currants",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171724/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "3a672977a122a5223c4dceaceeab0c8e98fefa17150cee6e5e7cec3ab62d02db",
+        "omitted_components": [],
+        "reason": "50ml at 144g/237ml dry currants",
+        "mass_range_g": [
+          22.8,
+          38.0
+        ]
+      }
+    },
+    "MEB2-049": {
+      "4": {
+        "ingredient": "çamfıstığı",
+        "normalized_label": "çamfıstığı",
+        "food_id": "BLS_4_0:H320100",
+        "g": 8.55,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "15ml at 135g/237ml",
+        "food_note": "15ml at 135g/237ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page59.html",
+        "source_row_sha256": "d1ebc379d7a3f674ae5f5ec6a74460cb531575a717303cece500df7c12feaf77",
+        "omitted_components": [],
+        "reason": "15ml at 135g/237ml",
+        "mass_range_g": [
+          6.4125,
+          10.6875
+        ]
+      }
+    },
+    "MEB3-213": {
+      "4": {
+        "ingredient": "çamfıstığı",
+        "normalized_label": "çamfıstığı",
+        "food_id": "BLS_4_0:H320100",
+        "g": 57,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "100ml at 135g/237ml",
+        "food_note": "100ml at 135g/237ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/170591/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page223.html",
+        "source_row_sha256": "f9f5831f69e8e3b7f14d8571502eeac20380a2d99993a928256becb01eae55a2",
+        "omitted_components": [],
+        "reason": "100ml at 135g/237ml",
+        "mass_range_g": [
+          42.75,
+          71.25
+        ]
+      },
+      "5": {
+        "ingredient": "kuş üzümü",
+        "normalized_label": "kuş üzümü",
+        "food_id": "USDA_SR:171724",
+        "g": 60.8,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "100ml at 144g/237ml dry currants",
+        "food_note": "100ml at 144g/237ml dry currants",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171724/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page223.html",
+        "source_row_sha256": "4143af4c56279f7b047929b2d6a206e0792e21a2676e9f16479363614044e8b1",
+        "omitted_components": [],
+        "reason": "100ml at 144g/237ml dry currants",
+        "mass_range_g": [
+          45.6,
+          76.0
+        ]
+      }
+    },
+    "MEB2-275": {
+      "6": {
+        "ingredient": "fındık",
+        "normalized_label": "fındık",
+        "food_id": "BLS_4_0:H130100",
+        "g": 284.8,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "500ml at 135g/237ml",
+        "food_note": "500ml at 135g/237ml",
+        "source_url": "https://fdc.nal.usda.gov/food-details/170581/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page285.html",
+        "source_row_sha256": "d172a8b7175541f23080fed258a8edd5a051e74806d4e03526d128145a0b23f7",
+        "omitted_components": [],
+        "reason": "500ml at 135g/237ml",
+        "mass_range_g": [
+          213.6,
+          356.0
+        ]
+      }
+    },
+    "MEB2-283": {
+      "2": {
+        "ingredient": "kavrulmuş fındık",
+        "normalized_label": "kavrulmuş fındık",
+        "food_id": "BLS_4_0:H130610",
+        "g": 100,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "200ml x 0.5g/ml",
+        "food_note": "200ml x 0.5g/ml",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2569",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html",
+        "source_row_sha256": "7bb07b6513daf97d9fb388091f6b3a05c509a1cde5382da1d0f2dd3ebaeed831",
+        "omitted_components": [],
+        "reason": "200ml x 0.5g/ml",
+        "mass_range_g": [
+          75.0,
+          125.0
+        ]
+      }
+    },
+    "MEB2-271": {
+      "11": {
+        "ingredient": "limon",
+        "normalized_label": "limon",
+        "food_id": "USDA_SR:167746",
+        "g": 7,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "one medium lemon slice edible",
+        "food_note": "one medium lemon slice edible",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=1587",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page281.html",
+        "source_row_sha256": "30478cf068fc59ad1ad82bcba7bf843297620e49c8ffbf67655915241385fa36",
+        "omitted_components": [],
+        "reason": "one medium lemon slice edible",
+        "mass_range_g": [
+          5.25,
+          8.75
+        ]
+      }
+    },
+    "MEB3-165": {
+      "11": {
+        "ingredient": "limon",
+        "normalized_label": "limon",
+        "food_id": "USDA_SR:167746",
+        "g": 7,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "one medium lemon slice edible",
+        "food_note": "one medium lemon slice edible",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=1587",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html",
+        "source_row_sha256": "8436e2353c6ed9ab12149a5b3d34c58188efe85356e1ef985b2a50fe546f2381",
+        "omitted_components": [],
+        "reason": "one medium lemon slice edible",
+        "mass_range_g": [
+          5.25,
+          8.75
+        ]
+      },
+      "10": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 39.4215,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html",
+        "source_row_sha256": "5cccfcc3f853892b02794af85cc42cf8a7758f216c9b4c91571d3eb0af407708",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "mass_range_g": [
+          39.18,
+          39.663
+        ]
+      }
+    },
+    "MEB3-221": {
+      "1": {
+        "ingredient": "semizotu",
+        "normalized_label": "semizotu",
+        "food_id": "BLS_4_0:G460100",
+        "g": 250,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "250-300g bunch gross, 250g lower gross as edible scenario",
+        "food_note": "250-300g bunch gross, 250g lower gross as edible scenario",
+        "source_url": "https://diolivo.com.tr/zeytinyagli-semizotu-tarifi-limonlu-ve-sarimsakli-geleneksel-ege-usulu/",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page231.html",
+        "source_row_sha256": "7222169345d3c4151679f66caab1023873deda794c28522fdccbcbf0ef5cc53a",
+        "omitted_components": [],
+        "reason": "250-300g bunch gross, 250g lower gross as edible scenario",
+        "mass_range_g": [
+          187.5,
+          312.5
+        ]
+      }
+    },
+    "MEB1-049": {
+      "1": {
+        "ingredient": "karalahana",
+        "normalized_label": "karalahana",
+        "food_id": "USDA_SR:170406",
+        "g": 350,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "food_note": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "source_url": "https://www.sadeaile.com/urun/karalahana-pancar-1000-gr",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page59.html",
+        "source_row_sha256": "2381c6f856bc164d9bdc071ff99fd8ae0c7c97f51c230dae97e35572b9b204d0",
+        "omitted_components": [],
+        "reason": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "mass_range_g": [
+          262.5,
+          437.5
+        ]
+      }
+    },
+    "MEB1-059": {
+      "1": {
+        "ingredient": "karalahana",
+        "normalized_label": "karalahana",
+        "food_id": "USDA_SR:170406",
+        "g": 350,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "food_note": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "source_url": "https://www.sadeaile.com/urun/karalahana-pancar-1000-gr",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page69.html",
+        "source_row_sha256": "c264e570635c2057a04fce4e74e917f42a0614915439515c3c20e63225bcbd3e",
+        "omitted_components": [],
+        "reason": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "mass_range_g": [
+          262.5,
+          437.5
+        ]
+      }
+    },
+    "MEB1-165": {
+      "1": {
+        "ingredient": "karalahana",
+        "normalized_label": "karalahana",
+        "food_id": "USDA_SR:170406",
+        "g": 350,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "food_note": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "source_url": "https://www.sadeaile.com/urun/karalahana-pancar-1000-gr",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page175.html",
+        "source_row_sha256": "e29ede7888c01cd465550614eaa5a4d5ec9db4d029eb9840b7ef4e0edd6569bd",
+        "omitted_components": [],
+        "reason": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "mass_range_g": [
+          262.5,
+          437.5
+        ]
+      }
+    },
+    "MEB1-219": {
+      "1": {
+        "ingredient": "karalahana",
+        "normalized_label": "karalahana",
+        "food_id": "USDA_SR:170406",
+        "g": 700,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "food_note": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "source_url": "https://www.sadeaile.com/urun/karalahana-pancar-1000-gr",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page229.html",
+        "source_row_sha256": "f236b271d8153ebfd7b6ba6d0cb8f5206bbe0e5a790efe411af2d3a564a481f4",
+        "omitted_components": [],
+        "reason": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "mass_range_g": [
+          525.0,
+          875.0
+        ]
+      }
+    },
+    "MEB1-239": {
+      "1": {
+        "ingredient": "karalahana",
+        "normalized_label": "karalahana",
+        "food_id": "USDA_SR:170406",
+        "g": 700,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "food_note": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "source_url": "https://www.sadeaile.com/urun/karalahana-pancar-1000-gr",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page249.html",
+        "source_row_sha256": "a4b50d7a2b34fd7a904f33c73567b05a0449af18500936d646b3c73b5e1f0edb",
+        "omitted_components": [],
+        "reason": "300-400g bunch; central 350g edible approximation, 400-500g trimmed other supplier",
+        "mass_range_g": [
+          525.0,
+          875.0
+        ]
+      }
+    },
+    "MEB1-161": {
+      "5": {
+        "ingredient": "kırmızı biber",
+        "normalized_label": "kırmızı biber",
+        "food_id": "BLS_4_0:G543100",
+        "g": 119,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "food_note": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2484",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page171.html",
+        "source_row_sha256": "e2cfff83cf817650251f62d27ba6c0ca020197c5325afb2f934870cfff36355d",
+        "omitted_components": [],
+        "reason": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "mass_range_g": [
+          89.25,
+          148.75
+        ]
+      }
+    },
+    "MEB1-235": {
+      "2": {
+        "ingredient": "kırmızı biber",
+        "normalized_label": "kırmızı biber",
+        "food_id": "BLS_4_0:G543100",
+        "g": 297.5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "food_note": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2484",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page245.html",
+        "source_row_sha256": "27cb8022bfc284b6da9e225c768030a6c54582ca2aa7929c1f00c79b951e875f",
+        "omitted_components": [],
+        "reason": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "mass_range_g": [
+          223.125,
+          371.875
+        ]
+      }
+    },
+    "MEB1-261": {
+      "5": {
+        "ingredient": "kırmızı biber",
+        "normalized_label": "kırmızı biber",
+        "food_id": "BLS_4_0:G543100",
+        "g": 357,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "food_note": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2484",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html",
+        "source_row_sha256": "0e190116c76bbd57053b9166d3a95fb0a9d3e528e23554f1e76e7751857dd5bb",
+        "omitted_components": [],
+        "reason": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "mass_range_g": [
+          267.75,
+          446.25
+        ]
+      }
+    },
+    "MEB3-203": {
+      "5": {
+        "ingredient": "kırmızı biber",
+        "normalized_label": "kırmızı biber",
+        "food_id": "BLS_4_0:G543100",
+        "g": 119,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "food_note": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2484",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page213.html",
+        "source_row_sha256": "e0f37163e81b517532fc0a70a3732826a9cff6282ea88ea3ce83a240f39dea6a",
+        "omitted_components": [],
+        "reason": "medium sweet red pepper 119g; actual cultivar/size uncertain",
+        "mass_range_g": [
+          89.25,
+          148.75
+        ]
+      }
+    },
+    "MEB1-101": {
+      "3": {
+        "ingredient": "tavuk göğsü",
+        "normalized_label": "tavuk göğsü",
+        "food_id": "USDA_SR:171077",
+        "g": 95.2,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "food_note": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html",
+        "source_row_sha256": "7aa435ac8d3df2b3009941afe5297c4c0db51e4866da23666418a679a75e58e9",
+        "omitted_components": [],
+        "reason": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "mass_range_g": [
+          71.4,
+          119.0
+        ]
+      }
+    },
+    "MEB1-299": {
+      "4": {
+        "ingredient": "tavuk göğsü",
+        "normalized_label": "tavuk göğsü",
+        "food_id": "USDA_SR:171077",
+        "g": 136,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "food_note": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page309.html",
+        "source_row_sha256": "727a89e85fe5a46885e83dba8c1a8674180b1f261da7980a3704221c0781de6c",
+        "omitted_components": [],
+        "reason": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "mass_range_g": [
+          102.0,
+          170.0
+        ]
+      }
+    },
+    "MEB2-125": {
+      "1": {
+        "ingredient": "tavuk göğsü",
+        "normalized_label": "tavuk göğsü",
+        "food_id": "USDA_SR:171077",
+        "g": 544,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "food_note": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html",
+        "source_row_sha256": "1442d484d7679a3fbb8303fd69af13be2d8781a64f8fee5293fad5269765aab4",
+        "omitted_components": [],
+        "reason": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "mass_range_g": [
+          408.0,
+          680.0
+        ]
+      }
+    },
+    "MEB3-005": {
+      "8": {
+        "ingredient": "tavuk göğsü",
+        "normalized_label": "tavuk göğsü",
+        "food_id": "USDA_SR:171077",
+        "g": 272,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "food_note": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page15.html",
+        "source_row_sha256": "ee0c29f4d65a224cb2cc30e51a42b277431e2c53d2512edf2714769dacc74ed5",
+        "omitted_components": [],
+        "reason": "272g piece reference; half-breast scenario 136g; full breast 272g",
+        "mass_range_g": [
+          204.0,
+          340.0
+        ]
+      }
+    },
+    "MEB1-015": {
+      "8": {
+        "ingredient": "tuz",
+        "normalized_label": "tuz",
+        "food_id": "USDA_SR:173468",
+        "g": 5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "food_note": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page25.html",
+        "source_row_sha256": "0a6253b5ca719ce58c08aea3de2b3a6ca88e0ea796cd4a8df0eaa4783e03a451",
+        "omitted_components": [
+          "unquantified spices"
+        ],
+        "reason": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "mass_range_g": [
+          3.75,
+          6.25
+        ]
+      }
+    },
+    "MEB1-113": {
+      "13": {
+        "ingredient": "tuz",
+        "normalized_label": "tuz",
+        "food_id": "USDA_SR:173468",
+        "g": 3,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "food_note": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+        "source_row_sha256": "fb31fa0e2a9b632f8f72eb3985d26ec7fab25aaaec201df43df6b054a7ddac9f",
+        "omitted_components": [
+          "unquantified spices"
+        ],
+        "reason": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "mass_range_g": [
+          2.25,
+          3.75
+        ]
+      }
+    },
+    "MEB1-283": {
+      "6": {
+        "ingredient": "tuz",
+        "normalized_label": "tuz",
+        "food_id": "USDA_SR:173468",
+        "g": 5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "food_note": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page293.html",
+        "source_row_sha256": "f04016c17b47c5707b6da761aff6c124dfe9203893532fc8dc120a0ecf71b398",
+        "omitted_components": [
+          "unquantified spices"
+        ],
+        "reason": "Specified salt spoon; other pepper/cumin unspecified and omitted with notice",
+        "mass_range_g": [
+          3.75,
+          6.25
+        ]
+      }
+    },
+    "MEB2-047": {
+      "4": {
+        "ingredient": "su",
+        "normalized_label": "su",
+        "food_id": "BLS_4_0:N110000",
+        "g": 800,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "4 glasses water, 200ml per glass",
+        "food_note": "4 glasses water, 200ml per glass",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html",
+        "source_row_sha256": "035f292b484ce4cc668df005afd03f7c84489e7b57cb338fd16f0a9db2379db0",
+        "omitted_components": [],
+        "reason": "4 glasses water, 200ml per glass",
+        "mass_range_g": [
+          800,
+          800
+        ]
+      },
+      "12": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 35.8835,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.255; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.255; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.255; not measured",
+        "mass_range_g": [
+          17.942,
+          53.825
+        ]
+      }
+    },
+    "MEB2-087": {
+      "4": {
+        "ingredient": "sıvı yağ",
+        "normalized_label": "sıvı yağ",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 46,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "half 100ml tea glass x 0.92 density",
+        "food_note": "half 100ml tea glass x 0.92 density",
+        "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html",
+        "source_row_sha256": "09254630e5e7d3b1e849f64182b05dcc3d548f253e5b02c7aefe6235fc5c21a8",
+        "omitted_components": [],
+        "reason": "half 100ml tea glass x 0.92 density",
+        "mass_range_g": [
+          34.5,
+          57.5
+        ]
+      }
+    },
+    "MEB2-073": {
+      "8": {
+        "ingredient": "su",
+        "normalized_label": "su",
+        "food_id": "BLS_4_0:N110000",
+        "g": 400,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "reference_scenario",
+        "basis": "two 200ml glasses; unquantified lemon omitted",
+        "food_note": "two 200ml glasses; unquantified lemon omitted",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html",
+        "source_row_sha256": "6550c92b5f2436117b1faf60c6c0a1d6314421d7080042fda65882b8b0ade1a3",
+        "omitted_components": [
+          "unquantified lemon"
+        ],
+        "reason": "two 200ml glasses; unquantified lemon omitted",
+        "mass_range_g": [
+          300.0,
+          500.0
+        ]
+      }
+    },
+    "MEB1-051": {
+      "7": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 23.368,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.847; not measured",
+        "food_note": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.847; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page61.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.847; not measured",
+        "mass_range_g": [
+          11.684,
+          35.052
+        ]
+      }
+    },
+    "MEB1-073": {
+      "5": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 28.6,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page83.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "mass_range_g": [
+          14.3,
+          42.9
+        ]
+      }
+    },
+    "MEB1-087": {
+      "7": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 34.32,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page97.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "mass_range_g": [
+          17.16,
+          51.48
+        ]
+      }
+    },
+    "MEB1-097": {
+      "6": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 37.5079,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.311; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.311; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page107.html",
+        "source_row_sha256": "fa5056ce032521630435383315d33d901107296da41ced58c6bd2cdb06c4fc73",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.311; not measured",
+        "mass_range_g": [
+          18.754,
+          56.262
+        ]
+      }
+    },
+    "MEB1-115": {
+      "9": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 18.733,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.310; not measured",
+        "food_note": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.310; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.310; not measured",
+        "mass_range_g": [
+          9.367,
+          28.099
+        ]
+      },
+      "10": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 18.078,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.310; not measured",
+        "food_note": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.310; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.310; not measured",
+        "mass_range_g": [
+          9.039,
+          27.117
+        ]
+      }
+    },
+    "MEB1-171": {
+      "7": {
+        "ingredient": "fındık yağı",
+        "normalized_label": "fındık yağı",
+        "food_id": "BLS_4_0:Q140000",
+        "g": 33.12,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured; Both hazelnut oil and butter listed without ratio; total-fat scenario represented by hazelnut oil, fatty acid/micros uncertain",
+        "food_note": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page181.html",
+        "source_row_sha256": "cb03dfa275aa3ae755b17b0be17ff48a3a5a77ab4f8c2aed2947f5d8005ebd9b",
+        "omitted_components": [
+          "unknown mixture proportion; representative fat only"
+        ],
+        "reason": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured; Both hazelnut oil and butter listed without ratio; total-fat scenario represented by hazelnut oil, fatty acid/micros uncertain",
+        "mass_range_g": [
+          16.56,
+          49.68
+        ]
+      }
+    },
+    "MEB1-175": {
+      "8": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 33.12,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "food_note": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page185.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "mass_range_g": [
+          16.56,
+          49.68
+        ]
+      }
+    },
+    "MEB1-241": {
+      "15": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 22.88,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html",
+        "source_row_sha256": "4aa716c304eeddc604b4efeb0162078a5db7d76183b3f8fcf6e680c6501d054c",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "mass_range_g": [
+          11.44,
+          34.32
+        ]
+      }
+    },
+    "MEB1-293": {
+      "9": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 44.16,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.600; not measured",
+        "food_note": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.600; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page303.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.600; not measured",
+        "mass_range_g": [
+          22.08,
+          66.24
+        ]
+      }
+    },
+    "MEB2-071": {
+      "3": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 13.8,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed small; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "food_note": "MEB method confirmed small; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page81.html",
+        "source_row_sha256": "a45cf765bd38ffde83ff2dd95db70bc6f42d5644ffacf23113635bad30f9acd7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed small; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "mass_range_g": [
+          6.9,
+          20.7
+        ]
+      },
+      "5": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 14.3,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed small; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "food_note": "MEB method confirmed small; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page81.html",
+        "source_row_sha256": "23886e50bfd4d5dced3883b6ffde17f2bca79bf7d418365ff47cec6932dde2ad",
+        "omitted_components": [],
+        "reason": "MEB method confirmed small; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "mass_range_g": [
+          7.15,
+          21.45
+        ]
+      },
+      "7": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 28.6,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page81.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.000; not measured",
+        "mass_range_g": [
+          14.3,
+          42.9
+        ]
+      }
+    },
+    "MEB2-149": {
+      "9": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 45.31,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=3.283; not measured",
+        "food_note": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=3.283; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page159.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=3.283; not measured",
+        "mass_range_g": [
+          22.655,
+          67.965
+        ]
+      }
+    },
+    "MEB2-163": {
+      "5": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 16.56,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "food_note": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "mass_range_g": [
+          8.28,
+          24.84
+        ]
+      },
+      "9": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 34.32,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "source_row_sha256": "71db98a7439a60785ebc069764448efdd08d309062f1606a44691c8ee7365004",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "mass_range_g": [
+          17.16,
+          51.48
+        ]
+      }
+    },
+    "MEB2-195": {
+      "4": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 5.72,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.400; not measured",
+        "food_note": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.400; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+        "source_row_sha256": "e1093fd10bbe724a23bce8eaec8431d6a137f394adbdbeb3167333a87a93b7ac",
+        "omitted_components": [],
+        "reason": "MEB method confirmed brush; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.400; not measured",
+        "mass_range_g": [
+          2.86,
+          8.58
+        ]
+      }
+    },
+    "MEB2-245": {
+      "6": {
+        "ingredient": "zeytinyağı",
+        "normalized_label": "zeytinyağı",
+        "food_id": "BLS_4_0:Q120000",
+        "g": 22.08,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page255.html",
+        "source_row_sha256": "d25944ded6508b52346a479b37f3c2e777fa84fd724282ebd0c92202fc01e029",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "mass_range_g": [
+          11.04,
+          33.12
+        ]
+      }
+    },
+    "MEB3-011": {
+      "7": {
+        "ingredient": "zeytinyağı",
+        "normalized_label": "zeytinyağı",
+        "food_id": "BLS_4_0:Q120000",
+        "g": 42.6995,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.547; not measured",
+        "food_note": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.547; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html",
+        "source_row_sha256": "05d05c13668da942aa6a6b8025f91a55f4b9c9a2d90764253145c01e8c66bf6d",
+        "omitted_components": [],
+        "reason": "MEB method confirmed integrated; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=1.547; not measured",
+        "mass_range_g": [
+          21.35,
+          64.049
+        ]
+      },
+      "6": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 49.2769,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 37.5ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 37.5ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page21.html",
+        "source_row_sha256": "3d77d44589a66791a4ac5cd368bc792defa0e8cf500ee5cc97af80d34fca5933",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 37.5ml; not measured traditional molasses",
+        "mass_range_g": [
+          48.975,
+          49.5787
+        ]
+      }
+    },
+    "MEB3-035": {
+      "6": {
+        "ingredient": "fındık yağı",
+        "normalized_label": "fındık yağı",
+        "food_id": "BLS_4_0:Q140000",
+        "g": 56.1292,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed pan; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=2.034; not measured",
+        "food_note": "MEB method confirmed pan; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=2.034; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page45.html",
+        "source_row_sha256": "0c52bca3b6437b38e656311949dc532a48c04d17b4d525efa8cb7fc3a2e10872",
+        "omitted_components": [],
+        "reason": "MEB method confirmed pan; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=2.034; not measured",
+        "mass_range_g": [
+          28.065,
+          84.194
+        ]
+      }
+    },
+    "MEB3-043": {
+      "9": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 22.88,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page53.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "mass_range_g": [
+          11.44,
+          34.32
+        ]
+      }
+    },
+    "MEB3-071": {
+      "3": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 22.08,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "food_note": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "mass_range_g": [
+          11.04,
+          33.12
+        ]
+      }
+    },
+    "MEB3-097": {
+      "6": {
+        "ingredient": "tereyağı",
+        "normalized_label": "tereyağı",
+        "food_id": "USDA_SR:173430",
+        "g": 34.32,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/sakala-sarkan-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page107.html",
+        "source_row_sha256": "d9c1ef686b2cc1e67a25b752bff2afb2b8814c8f9e136cc7ea58200e6450fcc6",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=1.200; not measured",
+        "mass_range_g": [
+          17.16,
+          51.48
+        ]
+      }
+    },
+    "MEB3-191": {
+      "5": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 22.08,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "food_note": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html",
+        "source_row_sha256": "6414240ba9a70fc46b237e6339c90269e16f8bd63b96386931fb653574ac1c4e",
+        "omitted_components": [],
+        "reason": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "mass_range_g": [
+          11.04,
+          33.12
+        ]
+      }
+    },
+    "MEB3-225": {
+      "5": {
+        "ingredient": "fındık yağı",
+        "normalized_label": "fındık yağı",
+        "food_id": "BLS_4_0:Q140000",
+        "g": 11.04,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed pan; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.400; not measured",
+        "food_note": "MEB method confirmed pan; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.400; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page235.html",
+        "source_row_sha256": "cb0021f0dfcd94a7a46f55962ffff096b92437b3b052be0bb1a487d8fb36d69c",
+        "omitted_components": [],
+        "reason": "MEB method confirmed pan; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.400; not measured",
+        "mass_range_g": [
+          5.52,
+          16.56
+        ]
+      }
+    },
+    "MEB3-237": {
+      "5": {
+        "ingredient": "fındık yağı",
+        "normalized_label": "fındık yağı",
+        "food_id": "BLS_4_0:Q140000",
+        "g": 19.412,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.703; not measured",
+        "food_note": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.703; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page247.html",
+        "source_row_sha256": "0c52bca3b6437b38e656311949dc532a48c04d17b4d525efa8cb7fc3a2e10872",
+        "omitted_components": [],
+        "reason": "MEB method confirmed saute; analogous 2 tbsp per 4-6 portions, scale known non-water ingredient mass / 600g (not servings)=0.703; not measured",
+        "mass_range_g": [
+          9.706,
+          29.118
+        ]
+      }
+    },
+    "MEB3-259": {
+      "6": {
+        "ingredient": "zeytinyağı",
+        "normalized_label": "zeytinyağı",
+        "food_id": "BLS_4_0:Q120000",
+        "g": 22.08,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_oil_scenario",
+        "basis": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "food_note": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "source_url": "https://kulturportali.gov.tr/turkiye/isparta/neyenir/keklik-corbasi",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+        "source_row_sha256": "2d2e5a0c0c99a0a071c44ce86f81f843f60dd5681ebe0d36fd4bb08da9385587",
+        "omitted_components": [],
+        "reason": "MEB method confirmed topping; analogous 2 tbsp per 4-6 portions, scale source serving count / 5=0.800; not measured",
+        "mass_range_g": [
+          11.04,
+          33.12
+        ]
+      }
+    },
+    "MEB3-069": {
+      "4": {
+        "ingredient": "ayçiçek yağı",
+        "normalized_label": "ayçiçek yağı",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 48.27,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "estimated_absorbed_oil",
+        "basis": "Source method deep-fried potato mixture; Bognar potato dish analogous uptake 6g/100g raw ingredients",
+        "food_note": "Source method deep-fried potato mixture; Bognar potato dish analogous uptake 6g/100g raw ingredients",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "Source method deep-fried potato mixture; Bognar potato dish analogous uptake 6g/100g raw ingredients",
+        "mass_range_g": [
+          16.09,
+          112.63
+        ]
+      }
+    },
+    "MEB1-035": {
+      "4": {
+        "ingredient": "domates salçası",
+        "normalized_label": "domates salçası",
+        "food_id": "BLS_4_0:R160000",
+        "g": 10.0,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_condiment_scenario",
+        "basis": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "food_note": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page45.html",
+        "source_row_sha256": "146a9cfdf8af4c3e7e0e5c256967bf38a64c897129c0cec4fc10af8df020b455",
+        "omitted_components": [],
+        "reason": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "mass_range_g": [
+          5.0,
+          15.0
+        ]
+      }
+    },
+    "MEB1-181": {
+      "9": {
+        "ingredient": "domates salçası",
+        "normalized_label": "domates salçası",
+        "food_id": "BLS_4_0:R160000",
+        "g": 35.0475,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "analog_condiment_scenario",
+        "basis": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "food_note": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html",
+        "source_row_sha256": "146a9cfdf8af4c3e7e0e5c256967bf38a64c897129c0cec4fc10af8df020b455",
+        "omitted_components": [],
+        "reason": "Analog 2 level tbsp tomato paste (20g) per 4 servings; known non-water ingredient mass / 600g (not servings); tomato versus pepper paste scenario",
+        "mass_range_g": [
+          17.524,
+          52.571
+        ]
+      }
+    },
+    "MEB2-085": {
+      "8": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 78.843,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 60ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 60ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html",
+        "source_row_sha256": "5807bf6ca110184bca66e2eed7e86169f9b19db2942923f985529c3d529c0976",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 60ml; not measured traditional molasses",
+        "mass_range_g": [
+          78.36,
+          79.326
+        ]
+      }
+    },
+    "MEB3-083": {
+      "7": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 39.4215,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page93.html",
+        "source_row_sha256": "5cccfcc3f853892b02794af85cc42cf8a7758f216c9b4c91571d3eb0af407708",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "mass_range_g": [
+          39.18,
+          39.663
+        ]
+      }
+    },
+    "MEB3-117": {
+      "5": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 59.1322,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 45ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 45ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page127.html",
+        "source_row_sha256": "079ee7190419b39bc015d537c568124e2d7d35b1dfbeaa256930a8e064c06923",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 45ml; not measured traditional molasses",
+        "mass_range_g": [
+          58.77,
+          59.4945
+        ]
+      }
+    },
+    "MEB3-143": {
+      "3": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 19.7107,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 15ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 15ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page153.html",
+        "source_row_sha256": "e166af5432cfd6579e8bb83584ac8cd4f8f36a8effcbe21d944e888155f05be8",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 15ml; not measured traditional molasses",
+        "mass_range_g": [
+          19.59,
+          19.8315
+        ]
+      }
+    },
+    "MEB3-151": {
+      "8": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 39.4215,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page161.html",
+        "source_row_sha256": "b2308aa23fba4a2ef4ac66f7447b2b5c14058a1fa961c1893f53b197748b002f",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 30ml; not measured traditional molasses",
+        "mass_range_g": [
+          39.18,
+          39.663
+        ]
+      }
+    },
+    "MEB3-153": {
+      "8": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 19.7107,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 15ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 15ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html",
+        "source_row_sha256": "e166af5432cfd6579e8bb83584ac8cd4f8f36a8effcbe21d944e888155f05be8",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 15ml; not measured traditional molasses",
+        "mass_range_g": [
+          19.59,
+          19.8315
+        ]
+      }
+    },
+    "MEB3-255": {
+      "8": {
+        "ingredient": "nar ekşisi",
+        "normalized_label": "nar ekşisi",
+        "food_id": "RES_V19:NAR_EKSISI",
+        "g": 65.7025,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "derived_concentrate_scenario",
+        "basis": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 50ml; not measured traditional molasses",
+        "food_note": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 50ml; not measured traditional molasses",
+        "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+        "flags": [
+          "v19_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v19_batch_review",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page265.html",
+        "source_row_sha256": "af5ae59de07819806a17f76d5c4d39b22e366e789f19e812a40fc2bf130d5ea3",
+        "omitted_components": [],
+        "reason": "65 Brix model from core USDA_SR:167787, manufacturer juice concentrate density 1.3140 g/ml, 50ml; not measured traditional molasses",
+        "mass_range_g": [
+          65.3,
+          66.105
+        ]
+      }
+    }
+  },
+  "allowed_overrides": {
+    "MEB1-011": {
+      "3": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "yarpuz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page21.html"
+      }
+    },
+    "MEB1-049": {
+      "8": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "acı biber"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page59.html"
+      }
+    },
+    "MEB1-065": {
+      "8": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "tuz",
+          "biber",
+          "su"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page75.html"
+      }
+    },
+    "MEB1-105": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "taze nane",
+          "pul biber"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page115.html"
+      }
+    },
+    "MEB1-153": {
+      "8": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "çay kaşığı karabiber"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page163.html"
+      }
+    },
+    "MEB1-163": {
+      "9": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "birer tutam karabiber",
+          "tuz",
+          "kırmız biber",
+          "kimyon"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html"
+      }
+    },
+    "MEB1-269": {
+      "8": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "maydanoz",
+          "dereotu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page279.html"
+      }
+    },
+    "MEB1-275": {
+      "9": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "yeşillikler"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html"
+      }
+    },
+    "MEB2-031": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "kırmızıbiber",
+          "reyhan",
+          "tuz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page41.html"
+      }
+    },
+    "MEB2-033": {
+      "9": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "maydanoz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page43.html"
+      }
+    },
+    "MEB2-037": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "maydanoz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page47.html"
+      }
+    },
+    "MEB2-041": {
+      "6": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "tuz",
+          "karabiber",
+          "kimyon",
+          "yenibahar",
+          "reyhan"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html"
+      },
+      "14": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "dereotu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html"
+      }
+    },
+    "MEB2-063": {
+      "11": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "susam"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page73.html"
+      }
+    },
+    "MEB2-241": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "hindistan cevizi"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page251.html"
+      }
+    },
+    "MEB2-285": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "antep fıstığı"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page295.html"
+      },
+      "8": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "hindistan cevizi"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page295.html"
+      },
+      "9": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "ceviz vb"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page295.html"
+      }
+    },
+    "MEB2-291": {
+      "5": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "gül suyu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html"
+      }
+    },
+    "MEB2-295": {
+      "6": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "kuş üzümü",
+          "dolmalık fıstık",
+          "fındık",
+          "antep fıstığı",
+          "nar taneleri süsleme için kullanılabilir"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page305.html"
+      }
+    },
+    "MEB3-015": {
+      "10": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "dereotu",
+          "pul biber"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page25.html"
+      }
+    },
+    "MEB3-037": {
+      "3": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "acı biber"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page47.html"
+      }
+    },
+    "MEB3-063": {
+      "3": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "maydanoz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page73.html"
+      }
+    },
+    "MEB3-087": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "dereotu",
+          "maydanoz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page97.html"
+      }
+    },
+    "MEB3-127": {
+      "5": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "baharat çeşitleri"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html"
+      }
+    },
+    "MEB3-185": {
+      "3": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "kaya tuzu",
+          "kırmızı acı biber"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html"
+      }
+    },
+    "MEB3-187": {
+      "5": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "maydanoz",
+          "tuz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page197.html"
+      }
+    },
+    "MEB3-193": {
+      "11": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "taze nane"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html"
+      },
+      "12": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "taze dereotu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html"
+      }
+    },
+    "MEB3-219": {
+      "4": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "kırmızı biber",
+          "kaya tuzu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html"
+      }
+    },
+    "MEB3-263": {
+      "5": {
+        "kind": "seasoning_unquantified",
+        "reason": "Source has no quantity for small seasoning or garnish; salt not quantified, not zero, exclude from subtotal with notice",
+        "labels": [
+          "maydanoz"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html"
+      }
+    },
+    "MEB2-069": {
+      "1": {
+        "kind": "not_an_ingredient",
+        "reason": "Source row is heading or preparation instruction, not a new ingredient",
+        "labels": [],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html"
+      }
+    },
+    "MEB2-235": {
+      "7": {
+        "kind": "not_an_ingredient",
+        "reason": "Source row is heading or preparation instruction, not a new ingredient",
+        "labels": [],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html"
+      },
+      "8": {
+        "kind": "not_an_ingredient",
+        "reason": "Source row is heading or preparation instruction, not a new ingredient",
+        "labels": [],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html"
+      }
+    },
+    "MEB2-271": {
+      "12": {
+        "kind": "not_an_ingredient",
+        "reason": "Source row is heading or preparation instruction, not a new ingredient",
+        "labels": [
+          "tatlı soğuk",
+          "şerbeti ılık olacak"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page281.html"
+      }
+    },
+    "MEB1-159": {
+      "10": {
+        "kind": "optional_without_amount",
+        "reason": "Optional ribs placed under rolls; no edible contribution measured",
+        "labels": [
+          "parçalara ayrılmış kaburga"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html"
+      }
+    },
+    "MEB1-211": {
+      "9": {
+        "kind": "water_unquantified",
+        "reason": "Source retains its meat boiling broth; not a second meat ingredient. Water mass and leached nutrients unknown.",
+        "labels": [],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html"
+      }
+    },
+    "MEB3-109": {
+      "9": {
+        "kind": "optional_without_amount",
+        "reason": "Butter topping explicitly optional; excluded",
+        "labels": [
+          "tereyağı"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html"
+      }
+    },
+    "MEB3-259": {
+      "9": {
+        "kind": "optional_without_amount",
+        "reason": "Source says olive oil OR butter; olive oil scenario used, not both",
+        "labels": [
+          "tereyağı",
+          "zeytinyağı"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html"
+      }
+    }
+  },
+  "oil_method_review": {
+    "MEB1-051": {
+      "7": {
+        "kind": "saute",
+        "estimated_g": 23.368
+      }
+    },
+    "MEB1-073": {
+      "5": {
+        "kind": "topping",
+        "estimated_g": 28.6
+      }
+    },
+    "MEB1-087": {
+      "7": {
+        "kind": "topping",
+        "estimated_g": 34.32
+      }
+    },
+    "MEB1-097": {
+      "6": {
+        "kind": "topping",
+        "estimated_g": 37.5079
+      }
+    },
+    "MEB1-115": {
+      "9": {
+        "kind": "integrated",
+        "estimated_g": 18.733
+      },
+      "10": {
+        "kind": "integrated",
+        "estimated_g": 18.078
+      }
+    },
+    "MEB1-171": {
+      "7": {
+        "kind": "integrated",
+        "estimated_g": 33.12
+      }
+    },
+    "MEB1-175": {
+      "8": {
+        "kind": "integrated",
+        "estimated_g": 33.12
+      }
+    },
+    "MEB1-241": {
+      "15": {
+        "kind": "topping",
+        "estimated_g": 22.88
+      }
+    },
+    "MEB1-293": {
+      "9": {
+        "kind": "saute",
+        "estimated_g": 44.16
+      }
+    },
+    "MEB2-003": {
+      "7": {
+        "kind": "brush",
+        "estimated_g": 9.43
+      }
+    },
+    "MEB2-047": {
+      "12": {
+        "kind": "topping",
+        "estimated_g": 35.8835
+      }
+    },
+    "MEB2-071": {
+      "3": {
+        "kind": "small",
+        "estimated_g": 13.8
+      },
+      "5": {
+        "kind": "small",
+        "estimated_g": 14.3
+      },
+      "7": {
+        "kind": "topping",
+        "estimated_g": 28.6
+      }
+    },
+    "MEB2-149": {
+      "9": {
+        "kind": "brush",
+        "estimated_g": 45.31
+      }
+    },
+    "MEB2-163": {
+      "5": {
+        "kind": "brush",
+        "estimated_g": 16.56
+      },
+      "9": {
+        "kind": "topping",
+        "estimated_g": 34.32
+      }
+    },
+    "MEB2-195": {
+      "4": {
+        "kind": "brush",
+        "estimated_g": 5.72
+      }
+    },
+    "MEB2-245": {
+      "6": {
+        "kind": "topping",
+        "estimated_g": 22.08
+      }
+    },
+    "MEB3-011": {
+      "7": {
+        "kind": "integrated",
+        "estimated_g": 42.6995
+      }
+    },
+    "MEB3-035": {
+      "6": {
+        "kind": "pan",
+        "estimated_g": 56.1292
+      }
+    },
+    "MEB3-043": {
+      "9": {
+        "kind": "topping",
+        "estimated_g": 22.88
+      }
+    },
+    "MEB3-071": {
+      "3": {
+        "kind": "saute",
+        "estimated_g": 22.08
+      }
+    },
+    "MEB3-097": {
+      "6": {
+        "kind": "topping",
+        "estimated_g": 34.32
+      }
+    },
+    "MEB3-145": {
+      "8": {
+        "kind": "integrated",
+        "estimated_g": 22.88
+      }
+    },
+    "MEB3-191": {
+      "5": {
+        "kind": "saute",
+        "estimated_g": 22.08
+      }
+    },
+    "MEB3-225": {
+      "5": {
+        "kind": "pan",
+        "estimated_g": 11.04
+      }
+    },
+    "MEB3-237": {
+      "5": {
+        "kind": "saute",
+        "estimated_g": 19.412
+      }
+    },
+    "MEB3-259": {
+      "6": {
+        "kind": "topping",
+        "estimated_g": 22.08
+      }
+    },
+    "MEB3-069": {
+      "4": {
+        "kind": "estimated_absorption",
+        "estimated_g": 48.27
+      }
+    }
+  },
+  "supplementary_profiles": {
+    "RES_V19:NAR_EKSISI": {
+      "row": {
+        "kaynak": "RES_V19",
+        "kaynak_id": "NAR_EKSISI",
+        "ad_en": "Pomegranate molasses (65 Brix concentration model)",
+        "ad_de": "",
+        "ad_tr": "Nar ekşisi (65 Brix hesaplama)",
+        "grup": "MEYVE",
+        "grup_ad": "Meyveler",
+        "alt_grup": "MEY_SU",
+        "alt_grup_ad": "Meyve suları",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "derived scenario; not measured",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "249.822064",
+        "su_g": "35",
+        "protein_g": "0.69395",
+        "yag_g": "1.341637",
+        "doymus_yag_g": "0.356228",
+        "tekli_doymamis_g": "0.272954",
+        "coklu_doymamis_g": "0.231317",
+        "kolesterol_mg": "0.0",
+        "karbonhidrat_g": "60.281139",
+        "seker_g": "58.523132",
+        "lif_g": "0.462633",
+        "sodyum_mg": "41.637011",
+        "potasyum_mg": "990.035587",
+        "kalsiyum_mg": "50.88968",
+        "magnezyum_mg": "32.384342",
+        "fosfor_mg": "50.88968",
+        "demir_mg": "0.462633",
+        "cinko_mg": "0.41637",
+        "vit_a_ug_rae": "0.0",
+        "vit_d_ug": "0.0",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "0.0",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://www.terkongida.com/urunler-narsuyu.html",
+      "base_food_id": "USDA_SR:167787",
+      "brix": 65,
+      "density_g_ml": 1.31405,
+      "concentration_factor": 4.626334519572954,
+      "validation_source": "https://dergipark.org.tr/tr/pub/ziraatuludag/article/174203",
+      "note": "Approximate 65% solids concentration; lab data and product labels show variability; heat-sensitive nutrients null; research only"
+    }
+  },
+  "profile_overrides": {
+    "MEB2-049": {
+      "1": {
+        "old": "BLS_4_0:T104100",
+        "new": "USDA_SR:174182",
+        "per100": {
+          "enerji_kcal": 131.0,
+          "su_g": 73.37,
+          "protein_g": 20.35,
+          "yag_g": 4.84,
+          "doymus_yag_g": 1.282,
+          "tekli_doymamis_g": 1.182,
+          "coklu_doymamis_g": 1.637,
+          "kolesterol_mg": 60.0,
+          "karbonhidrat_g": 0.0,
+          "seker_g": 0.0,
+          "lif_g": 0.0,
+          "sodyum_mg": 104.0,
+          "potasyum_mg": 383.0,
+          "kalsiyum_mg": 147.0,
+          "magnezyum_mg": 41.0,
+          "fosfor_mg": 174.0,
+          "demir_mg": 3.25,
+          "cinko_mg": 1.72,
+          "vit_a_ug_rae": 15.0,
+          "vit_d_ug": null,
+          "vit_e_mg": 0.57,
+          "vit_k_ug": 0.1,
+          "vit_c_mg": 0.0,
+          "tiamin_mg": 0.055,
+          "riboflavin_mg": 0.256,
+          "niasin_mg": 14.024,
+          "vit_b6_mg": 0.143,
+          "vit_b12_ug": 0.62,
+          "folat_ug_dfe": 9.0
+        },
+        "reason": "BLS anchovy raw mass components sum 109.1g/100g; USDA European anchovy reference",
+        "source_url": "https://fdc.nal.usda.gov/food-details/174182/nutrients"
+      }
+    },
+    "MEB3-101": {
+      "1": {
+        "old": "BLS_4_0:T104100",
+        "new": "USDA_SR:174182",
+        "per100": {
+          "enerji_kcal": 131.0,
+          "su_g": 73.37,
+          "protein_g": 20.35,
+          "yag_g": 4.84,
+          "doymus_yag_g": 1.282,
+          "tekli_doymamis_g": 1.182,
+          "coklu_doymamis_g": 1.637,
+          "kolesterol_mg": 60.0,
+          "karbonhidrat_g": 0.0,
+          "seker_g": 0.0,
+          "lif_g": 0.0,
+          "sodyum_mg": 104.0,
+          "potasyum_mg": 383.0,
+          "kalsiyum_mg": 147.0,
+          "magnezyum_mg": 41.0,
+          "fosfor_mg": 174.0,
+          "demir_mg": 3.25,
+          "cinko_mg": 1.72,
+          "vit_a_ug_rae": 15.0,
+          "vit_d_ug": null,
+          "vit_e_mg": 0.57,
+          "vit_k_ug": 0.1,
+          "vit_c_mg": 0.0,
+          "tiamin_mg": 0.055,
+          "riboflavin_mg": 0.256,
+          "niasin_mg": 14.024,
+          "vit_b6_mg": 0.143,
+          "vit_b12_ug": 0.62,
+          "folat_ug_dfe": 9.0
+        },
+        "reason": "BLS anchovy raw mass components sum 109.1g/100g; USDA European anchovy reference",
+        "source_url": "https://fdc.nal.usda.gov/food-details/174182/nutrients"
+      }
+    }
+  },
+  "scenario_rows": {
+    "MEB2-049": {
+      "1": {
+        "from_g": 1000,
+        "g": 681.8182,
+        "conf": "low",
+        "reason": "Source cleans whole anchovy; MEB small fish 150g edible from 220g gross, scenario",
+        "source_url": "https://beykozmem.meb.k12.tr/meb_iys_dosyalar/34/04/974792/dosyalar/2018_06/18223939_01_BalYklar_Ve_Su_YrYnleri.pdf#page=24"
+      }
+    },
+    "MEB3-101": {
+      "1": {
+        "from_g": 1000,
+        "g": 681.8182,
+        "conf": "low",
+        "reason": "Source cleans whole anchovy; MEB small fish 150g edible from 220g gross, scenario",
+        "source_url": "https://beykozmem.meb.k12.tr/meb_iys_dosyalar/34/04/974792/dosyalar/2018_06/18223939_01_BalYklar_Ve_Su_YrYnleri.pdf#page=24"
+      },
+      "10": {
+        "from_g": 210.0,
+        "g": 63.5441,
+        "conf": "low",
+        "reason": "Bognar Table 23 breaded fish analog 6g/100g raw mix after edible fish yield",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+      }
+    },
+    "MEB2-073": {
+      "6": {
+        "from_g": 420,
+        "g": 61.95,
+        "conf": "low",
+        "reason": "Bognar Table 38 pancake deep frying analog 7g/100g dough; syrup excluded",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+      }
+    },
+    "MEB2-241": {
+      "6": {
+        "from_g": 420.0,
+        "g": 27.16,
+        "conf": "low",
+        "reason": "Bognar Table 38 pancake deep frying analog 7g/100g dough; syrup excluded",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+      }
+    },
+    "MEB3-057": {
+      "4": {
+        "from_g": 420.0,
+        "g": 38.0,
+        "conf": "low",
+        "reason": "Bognar Table 34 breaded mushrooms 5g/100g raw coated mix; source listed oil retained as upper limit",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+      }
+    }
+  },
+  "existing_oil_review": {
+    "MEB1-211": {
+      "5": {
+        "kind": "integrated",
+        "note": "Oil used to saute onions"
+      }
+    },
+    "MEB2-013": {
+      "3": {
+        "kind": "applied",
+        "note": "Oil brushed between dough sheets"
+      }
+    },
+    "MEB2-065": {
+      "11": {
+        "kind": "allocation_uncertain",
+        "note": "Yogurt variant butter"
+      },
+      "15": {
+        "kind": "allocation_uncertain",
+        "note": "Separate walnut variant; totals include both alternatives, not publishable"
+      }
+    },
+    "MEB2-073": {
+      "6": {
+        "kind": "estimated_absorption",
+        "note": "Pastry fried before syrup",
+        "estimated_g": 61.95,
+        "listed_g": 420
+      }
+    },
+    "MEB2-235": {
+      "3": {
+        "kind": "integrated",
+        "note": "Butter mixed into shredded kadayif"
+      }
+    },
+    "MEB2-241": {
+      "6": {
+        "kind": "estimated_absorption",
+        "note": "Frying medium, then syrup",
+        "estimated_g": 27.16,
+        "listed_g": 420.0
+      }
+    },
+    "MEB2-271": {
+      "3": {
+        "kind": "integrated",
+        "note": "Margarine incorporated into dough"
+      }
+    },
+    "MEB2-285": {
+      "2": {
+        "kind": "integrated",
+        "note": "Oil incorporated into helva"
+      }
+    },
+    "MEB3-063": {
+      "5": {
+        "kind": "allocation_uncertain",
+        "note": "Deep frying plus sauce using same oil; upper total only"
+      }
+    },
+    "MEB3-151": {
+      "9": {
+        "kind": "integrated",
+        "note": "Oil mixed with bulgur"
+      }
+    },
+    "MEB3-101": {
+      "10": {
+        "kind": "estimated_absorption",
+        "estimated_g": 63.5441,
+        "listed_g": 210.0,
+        "note": "Source fritter; Bognar 6g/100g analogy"
+      }
+    },
+    "MEB2-051": {
+      "8": {
+        "kind": "allocation_uncertain",
+        "note": "Integrated saute and pan grease; method mentions unlisted butter and other ingredients, source discrepancy; not deep frying"
+      }
+    },
+    "MEB3-057": {
+      "4": {
+        "kind": "estimated_absorption",
+        "estimated_g": 38.0,
+        "listed_g": 420.0,
+        "note": "Breaded mushroom fry; source analogous 5g/100g"
+      }
+    }
+  }
+}
