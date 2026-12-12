@@ -1,0 +1,96 @@
+{
+  "version": 17,
+  "release_approved": false,
+  "rows": {
+    "MEB1-063": {
+      "4": {
+        "ingredient": "kuru b�r�lce",
+        "normalized_label": "kuru b�r�lce",
+        "food_id": "BLS_4_0:H702100",
+        "g": 150,
+        "proxy": false,
+        "unit": "g",
+        "quantity_tier": "source_alias_match",
+        "basis": "MEB source explicitly defines the regional term as dry cowpea",
+        "food_note": "MEB source explicitly defines the regional term as dry cowpea",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page73.html",
+        "flags": [],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v17_source_alias",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page73.html",
+        "source_row_sha256": "b9f7297603c0f7d77d3e6901f7f0895e28a949d81ea469b1f971e263734cac48",
+        "omitted_components": [],
+        "reason": "MEB source explicitly defines the regional term as dry cowpea"
+      }
+    },
+    "MEB1-261": {
+      "2": {
+        "ingredient": "ince bulgur",
+        "normalized_label": "ince bulgur",
+        "food_id": "BLS_4_0:C119100",
+        "g": 160,
+        "proxy": true,
+        "unit": "sb",
+        "quantity_tier": "source_alias_match",
+        "basis": "MEB source explicitly defines simit as fine bulgur; inherited FAO glass conversion",
+        "food_note": "MEB source explicitly defines simit as fine bulgur; inherited FAO glass conversion",
+        "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v17_source_alias",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html",
+        "source_row_sha256": "38326f0aee2a659382bf4d56566323651bee76b923abd5963fc504bb8341f4ed",
+        "omitted_components": [],
+        "reason": "MEB source explicitly defines simit as fine bulgur; inherited FAO glass conversion"
+      }
+    },
+    "MEB3-055": {
+      "1": {
+        "ingredient": "��ntar",
+        "normalized_label": "��ntar",
+        "food_id": "BLS_4_0:K707100",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "source_alias_match",
+        "basis": "Regional name commonly refers to Lactarius deliciosus, taxon confirmed; recipe species not independently identified",
+        "food_note": "Regional name commonly refers to Lactarius deliciosus, taxon confirmed; recipe species not independently identified",
+        "source_url": "https://turkomp.tarimorman.gov.tr/food-cintar-mantari-735",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v17_source_alias",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page65.html",
+        "source_row_sha256": "e261c9e3baf00d9e2b4e59745c99163f3377e648680b2d03fac9a4b7a5ba41ce",
+        "omitted_components": [],
+        "reason": "Regional name commonly refers to Lactarius deliciosus, taxon confirmed; recipe species not independently identified"
+      }
+    },
+    "MEB3-057": {
+      "1": {
+        "ingredient": "��ntar",
+        "normalized_label": "��ntar",
+        "food_id": "BLS_4_0:K707100",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "source_alias_match",
+        "basis": "Regional name commonly refers to Lactarius deliciosus, taxon confirmed; recipe species not independently identified",
+        "food_note": "Regional name commonly refers to Lactarius deliciosus, taxon confirmed; recipe species not independently identified",
+        "source_url": "https://turkomp.tarimorman.gov.tr/food-cintar-mantari-735",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v17_source_alias",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page67.html",
+        "source_row_sha256": "9c548d09d4746f30176dad30d96b8ec58824d6591971e836102e1d7e0323362a",
+        "omitted_components": [],
+        "reason": "Regional name commonly refers to Lactarius deliciosus, taxon confirmed; recipe species not independently identified"
+      }
+    }
+  }
+}
