@@ -1,0 +1,698 @@
+{
+  "version": 23,
+  "scope": "All calculable MEB source pages, heuristic signals; drain/fry/missing-yogurt findings manually classified; brine and syrup signals require review",
+  "counts": {
+    "brine": 18,
+    "drain": 20,
+    "sauce": 35,
+    "fry": 9,
+    "syrup": 13
+  },
+  "recipes": {
+    "MEB1-005": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page15.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "optional_pickle_side"
+    },
+    "MEB1-009": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page19.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB1-029": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page39.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "broth_reused"
+    },
+    "MEB1-053": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB1-077": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB1-081": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page91.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "washing_only"
+    },
+    "MEB1-101": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page111.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "broth_reused"
+    },
+    "MEB1-159": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html",
+      "signals": [
+        "drain",
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "brine_rinse_retention_unknown",
+      "brine_review": "brine_rinse_retention_unknown"
+    },
+    "MEB1-161": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page171.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "optional_side"
+    },
+    "MEB1-171": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page181.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "brined_leaf_retention_review"
+    },
+    "MEB1-189": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page199.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "frying_medium_removed"
+    },
+    "MEB1-211": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "broth_reused"
+    },
+    "MEB1-219": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page229.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB1-241": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB1-249": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page259.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "frying_estimate_existing"
+    },
+    "MEB1-251": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page261.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "filling_liquid_drained"
+    },
+    "MEB1-265": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page275.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "soak_and_cooking_liquid_drained"
+    },
+    "MEB1-281": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page291.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "optional_side"
+    },
+    "MEB2-017": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page27.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-031": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page41.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "brined_leaf_retention_review"
+    },
+    "MEB2-033": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page43.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "frying_estimate_existing"
+    },
+    "MEB2-041": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-047": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-051": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "salted_anchovy_profile_used_product_variability"
+    },
+    "MEB2-065": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-081": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page91.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "unquantified_served_side"
+    },
+    "MEB2-091": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page101.html",
+      "signals": [
+        "drain",
+        "fry",
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "broth_reused",
+      "frying_review": "deep_frying_medium"
+    },
+    "MEB2-101": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-107": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-127": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page137.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-133": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "deep_frying_medium"
+    },
+    "MEB2-147": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page157.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-163": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-165": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page175.html",
+      "signals": [
+        "fry",
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "deep_frying_then_boiling"
+    },
+    "MEB2-173": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-195": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-209": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html",
+      "signals": [
+        "drain",
+        "syrup"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "cheese_drained"
+    },
+    "MEB2-217": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-225": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page235.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "fruit_soaking_liquid_drained"
+    },
+    "MEB2-237": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page247.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-239": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page249.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-241": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page251.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-271": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page281.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-273": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page283.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-277": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-283": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB2-287": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html",
+      "signals": [
+        "syrup"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-007": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-029": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "optional_pickle_side"
+    },
+    "MEB3-035": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page45.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-037": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page47.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "pickling_retention_unknown"
+    },
+    "MEB3-039": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page49.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-041": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "pickled_pepper_profile_used_product_variability"
+    },
+    "MEB3-043": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page53.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-051": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page61.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "brined_leaf_retention_review"
+    },
+    "MEB3-053": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page63.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-063": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page73.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "frying_and_sauce_split"
+    },
+    "MEB3-069": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page79.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "optional_side"
+    },
+    "MEB3-071": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-093": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page103.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "optional_side"
+    },
+    "MEB3-095": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page105.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-099": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page109.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "pickling_retention_unknown"
+    },
+    "MEB3-105": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page115.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-107": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page117.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "serving_suggestion"
+    },
+    "MEB3-117": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page127.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "acid_dressing_not_fermented_brine"
+    },
+    "MEB3-119": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page129.html",
+      "signals": [
+        "drain",
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-123": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page133.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "saute_not_deep_frying"
+    },
+    "MEB3-131": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page141.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-145": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page155.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "brined_leaf_retention_review"
+    },
+    "MEB3-147": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page157.html",
+      "signals": [
+        "fry"
+      ],
+      "automated_screen_only": true,
+      "frying_review": "pan_frying_existing_v13_estimate"
+    },
+    "MEB3-151": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page161.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "unquantified_pickle_garnish"
+    },
+    "MEB3-153": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "optional_pickle_side"
+    },
+    "MEB3-157": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-161": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-165": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "discarded_cooking_liquid"
+    },
+    "MEB3-167": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-171": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page181.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "unquantified_served_side"
+    },
+    "MEB3-173": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page183.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-179": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page189.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "brined_leaf_retention_review"
+    },
+    "MEB3-185": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "pickling_retention_unknown"
+    },
+    "MEB3-191": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "optional_side"
+    },
+    "MEB3-209": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page219.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-219": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html",
+      "signals": [
+        "brine"
+      ],
+      "automated_screen_only": true,
+      "brine_review": "pickling_retention_unknown"
+    },
+    "MEB3-221": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page231.html",
+      "signals": [
+        "drain"
+      ],
+      "automated_screen_only": true,
+      "drain_review": "soaking_only"
+    },
+    "MEB3-233": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page243.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-247": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page257.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "optional_variant"
+    },
+    "MEB3-249": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true,
+      "unlisted_yogurt_review": "unquantified_served_side"
+    },
+    "MEB3-259": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    },
+    "MEB3-269": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page279.html",
+      "signals": [
+        "sauce"
+      ],
+      "automated_screen_only": true
+    }
+  }
+}
