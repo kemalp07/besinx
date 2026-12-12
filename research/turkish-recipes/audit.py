@@ -85,6 +85,7 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
     results=[]
     for r in recipes:
         sums={k:0.0 for k in keys}; coverage=collections.Counter()
+        trace=[]
         matched=0; missing=[]; excluded=0; applied=[]; blocked_rows=[]; estimated=[]; removed=[]
         for line in r["rows"]:
             if line["status"]=="optional_salt_excluded":
@@ -107,7 +108,7 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
             f=foods.get(effective_id); g=line.get("g")
             if f is None or g is None or not math.isfinite(g) or g<0:
                 missing.append(line["row"]);continue
-            matched+=1
+            matched+=1; tv={}
             for k in keys:
                 v=value(f.get(k))
                 spec=donors.get(effective_id,{}).get(k)
@@ -121,9 +122,11 @@ def run(corrected=True, donors_enabled=True, literature_enabled=True, v5_enabled
                 if v is not None:
                     sums[k]+=v*g/100
                     coverage[k]+=1
+                tv[k]=v
+            trace.append({"row":line["row"],"food_id":effective_id,"g":g,"ingredient":line.get("ingredient"),"per100":tv})
         complete=not missing and matched>0
         fix=recipe_fixes.get(r["id"],{})
-        results.append({"id":r["id"],"servings":fix.get("servings",r.get("servings")),"review_notes":fix.get("notes",[]),"applied_corrections":applied,"blocked_rows":blocked_rows,"estimated_nutrient_fields":estimated,"matched":matched,"missing_rows":missing,"salt_notice":any(x["salt_excluded"] for x in r["rows"]),"removed_before_serving":removed,"raw_totals":{k:round(v,6) if complete and coverage[k]==matched else None for k,v in sums.items()},"partial_subtotals":{k:round(v,6) if coverage[k] else None for k,v in sums.items()},"status":"raw_input_only" if complete else "partial","finished_weight":None,"release_approved":False})
+        results.append({"id":r["id"],"servings":fix.get("servings",r.get("servings")),"review_notes":fix.get("notes",[]),"applied_corrections":applied,"blocked_rows":blocked_rows,"estimated_nutrient_fields":estimated,"matched":matched,"missing_rows":missing,"salt_notice":any(x["salt_excluded"] for x in r["rows"]),"removed_before_serving":removed,"raw_totals":{k:round(v,6) if complete and coverage[k]==matched else None for k,v in sums.items()},"partial_subtotals":{k:round(v,6) if coverage[k] else None for k,v in sums.items()},"status":"raw_input_only" if complete else "partial","finished_weight":None,"release_approved":False,"row_trace":trace})
     full=[x for x in results if x["status"]=="raw_input_only"]
     missing_counts={k:sum(x["raw_totals"][k] is None for x in full) for k in keys}
     print(json.dumps({"mode":((("v6" if v6_enabled else "v5") if v5 else "v4") if literature_enabled else "v3") if corrected and donors_enabled else ("v2" if corrected else "baseline"),"recipes":len(results),"status":dict(collections.Counter(x["status"] for x in results)),"complete_29":sum(all(v is not None for v in x["raw_totals"].values()) for x in full),"complete_29_without_new_estimates":sum(all(v is not None for v in x["raw_totals"].values()) and not x["estimated_nutrient_fields"] for x in full),"estimated_recipes":sum(bool(x["estimated_nutrient_fields"]) for x in results),"estimated_fields":sum(len(x["estimated_nutrient_fields"]) for x in results),"missing_nutrients":missing_counts,"review_rows":sum(len(x["missing_rows"]) for x in results),"changed_rows":sum(len(x["applied_corrections"]) for x in results),"blocked_rows":sum(len(x["blocked_rows"]) for x in results),"note":"Raw input only; no cooked /100g or release approval."},ensure_ascii=False,indent=2))
