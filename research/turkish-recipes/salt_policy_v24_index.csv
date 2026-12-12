@@ -1,0 +1,146 @@
+id,name,known_ingredient_sodium_mg,source_portion_min_mg,source_portion_max_mg,scope,status,salt_free_claim,release_approved
+MEB1-003,ARABAŞI ÇORBASI,1041.8345,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-011,AYRAN ÇORBASI,365.3,60.8833,60.8833,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-013,BACAKLI ÇORBA,73.426,6.1188,6.1188,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-017,BAKLA ÇORBASI,267.126,66.7815,66.7815,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-023,ÇATAL AŞI ÇORBASI,48.046,8.0077,8.0077,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-025,DARI (MISIR) ÇORBASI,42.276,7.046,7.046,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,998.1874,249.5469,249.5469,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-029,DÜĞÜN ÇORBASI,3221.5173,805.3793,805.3793,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-035,ERİŞTE ÇORBASI,79.573,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-037,ERİŞTE ÇORBASI,152.9284,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-039,ERZİNCAN UN ÇORBASI,2343.531,585.8827,585.8827,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-051,KARA ÇORBA,54.3764,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-057,KIZILCIK TARHANASI,1579.429,394.8573,394.8573,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-059,KARA LAHANA ÇORBASI,79.724,19.931,19.931,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-063,MAŞ ÇORBASI,137.228,34.307,34.307,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-071,OVAMAÇ ÇORBASI,56.078,14.0195,14.0195,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-079,SOĞUK YOĞURT ÇORBASI,191.36,47.84,47.84,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-081,SÜT ÇORBASI,432.759,108.1898,108.1898,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-087,TAHRİNLİ ÇORBA,340.9613,56.8269,56.8269,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-091,TERMAL ÇORBASI,3015.29,502.5483,502.5483,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-095,TOPALAK ÇORBA,789.026,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-099,TOYGA ÇORBASI,182.7745,45.6936,45.6936,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-101,TUTMAÇ ÇORBASI,1663.9177,415.9794,415.9794,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-103,YALANCI TOPALAK,95.4917,23.8729,23.8729,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-105,YARMA ÇORBASI,3090.576,772.644,772.644,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,121.4777,30.3694,30.3694,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-111,AKÇAABAT KÖFTESİ,562.6025,140.6506,140.6506,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-115,ANKARA TAVA,1441.2228,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-119,AYVA BORANİSİ,190.839,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-121,AYVA DOLMASI,282.628,47.1047,47.1047,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-123,AYVALI ET YEMEĞİ,304.868,50.8113,50.8113,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-125,BAMYA,646.7354,161.6839,161.6839,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-135,BÜRYAN,3614.335,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-137,BÜRYAN (PERİVE),700.0,70.0,87.5,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-139,CİĞER SARMA,1089.0073,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-141,CİĞER SARMA,1254.85,125.485,125.485,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-143,CİĞER SOTE,358.4685,29.8724,29.8724,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,763.4225,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-147,ÇİRLEME,1204.0835,301.0209,301.0209,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-157,ELMA AŞI,491.0418,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,1479.4445,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,240.2447,60.0612,60.0612,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,583.9675,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-167,ETLİ LAHANA DOLMASI,294.7575,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-169,ETLİ PAZI BORANİ,802.2815,200.5704,200.5704,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-173,ERİK TAVASI,506.2018,84.367,84.367,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,826.7372,137.7895,137.7895,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-181,GILORİK,362.8318,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-183,GÜVEÇTE ET,1495.2317,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-193,İÇLİ KÖFTE,627.434,156.8585,156.8585,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-195,İZMİR KÖFTE,1548.1082,258.018,258.018,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),2095.7,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-211,KABUNE,698.4497,34.9225,34.9225,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-221,KAYSERİ TAVA,1079.47,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-229,KEŞKEK,1688.688,422.172,422.172,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-235,KİLİS TAVA,970.3637,242.5909,242.5909,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-237,KİTEL (SİİRT KÖFTESİ),4258.5611,1064.6403,1064.6403,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB1-257,ORMAN KEBABI,364.906,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-261,ORUK,636.5275,159.1319,159.1319,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-267,PIRASA DOLMASI,345.9415,86.4854,86.4854,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-269,PIRASA DOLMA,266.3522,26.6352,26.6352,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-271,PIRASA MUSAKKA,221.8,55.45,55.45,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-275,SAZAN DOLMASI,1772.718,177.2718,177.2718,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-277,SİVAS KÖFTESİ,750.0,187.5,187.5,Miktarı belirtilmeyen ilave tuz hariç,cooked_analogue_estimate,False,False
+MEB1-279,SULU KÖFTE,678.5567,113.0928,113.0928,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-281,ŞEYH EL MAHŞE,374.1,93.525,93.525,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),378.6675,94.6669,94.6669,Miktarı belirtilmeyen ilave tuz hariç,cooked_analogue_estimate,False,False
+MEB1-289,TESTİ KEBABI,351.251,58.5418,58.5418,Miktarı belirtilmeyen ilave tuz hariç,cooked_analogue_estimate,False,False
+MEB1-291,TEPSİ KEBABI,297.7425,74.4356,74.4356,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-297,TOPALAK,674.486,84.3107,84.3107,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-301,YUVALAMA,3195.4535,399.4317,399.4317,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,910.6918,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB1-307,YÖRESEL KEŞKEK,462.025,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-003,BASMA PİDE,2638.8702,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),2405.1461,240.5146,240.5146,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-037,ETLİ EKMEK,2872.75,718.1875,718.1875,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-041,FELLAH KÖFTESİ,302.2119,50.3687,50.3687,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-045,GÖZLEME (YAĞLI EKMEK),20.0545,,,Miktarı belirtilmeyen ilave tuz hariç,cooked_analogue_estimate,False,False
+MEB2-057,HIDIRELLEZ PİLAVI,632.145,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),4756.9121,1189.228,1189.228,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-065,İÇ ETLİ HAMUR,6333.9925,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-069,KABAKLI GÖZLEME,4871.3345,1217.8336,1217.8336,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-077,KANDİLLİ MANTI,5554.959,555.4959,555.4959,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-085,KAYTAZ BÖREĞİ,1731.8542,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-093,KURU ÜZÜMLÜ PİLAV,585.5016,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-095,KUYMAK (KAZI KALDIRAN),2498.657,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-101,MANTI,405.256,202.628,202.628,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,69.472,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-105,MERCİMEKLİ BÜKME,83.617,20.9043,20.9043,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-107,MERCİMEKLİ MANTI,532.511,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-109,MOR HAVUÇ PİLAVI,542.2775,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-113,NOKUL,70.7755,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-119,PAT PAT,3972.9,993.225,993.225,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-127,PERİŞKA,470.7565,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-129,SAÇAKLI MANTI,3279.9167,327.9917,327.9917,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-131,SARIMSAKLI TAVUK BULGURU,881.5218,220.3804,220.3804,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-133,SEMSEK,2466.5305,616.6326,616.6326,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-137,SİRON,81.6,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-139,SU BÖREĞİ,3492.2975,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-141,ŞAM BÖREĞİ,307.1908,76.7977,76.7977,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-149,TATAR GÖBETESİ,2911.107,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-151,TAVŞAN İÇLİ PİLAV,4874.2025,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-157,YAĞLAMA,2402.8585,1201.4292,1201.4292,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-161,YOĞURT BÖREĞİ,615.087,76.8859,76.8859,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-163,YOĞURTLU KÂA,205.5088,34.2515,34.2515,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-181,DOLAZ,161.379,26.8965,26.8965,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-223,KAYGANA,233.493,,,Miktarı belirtilmeyen ilave tuz hariç,cooked_analogue_estimate,False,False
+MEB2-231,KEDİ BATMAZ,373.0,93.25,93.25,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-233,KEDİ BATMAZ,64.086,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-237,KURU TAVA TATLISI,125.1117,31.2779,31.2779,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB2-243,MALAK,43.84,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB2-277,TIRTIL TATLISI,2215.2602,553.8151,553.8151,Miktarı belirtilmeyen ilave tuz hariç,review_required,False,False
+MEB3-009,ARAPSAÇI KAVURMASI,174.318,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-013,BALCAN SOĞAN,803.3644,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-017,BAKLA DOLMASI,358.0225,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-023,BAT,1317.8685,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-033,BEZELYE DİBLESİ,93.805,23.4513,23.4513,Miktarı belirtilmeyen ilave tuz hariç,cooked_analogue_estimate,False,False
+MEB3-035,BEZELYE KIZARTMASI,264.032,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-039,BİBER TATARI,221.2835,36.8806,36.8806,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-047,BÖRÜLCE GEVREĞİ,982.0645,245.5161,245.5161,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-049,BÖRÜLCE SALATASI,228.403,57.1007,57.1007,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-057,ÇINTAR KIZARTMASI,245.6902,61.4226,61.4226,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-069,DIVIL,101.0877,16.848,16.848,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),281.9354,70.4839,70.4839,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,412.794,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-127,KALAMAR DOLMASI,217.6385,54.4096,54.4096,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-139,KAYIK,3161.35,526.8917,526.8917,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-157,KURU BİBER KIZARTMASI,184.8575,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-163,KOFİK DOLMA,180.7266,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-175,MIHLAMA (MIKLA),391.5,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-197,ÖVELEMEÇ,3469.254,578.209,578.209,Miktarı belirtilmeyen ilave tuz hariç,assembled_base_estimate,False,False
+MEB3-199,ÖZEK KAVURMA,166.7417,41.6854,41.6854,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-207,PATATESLİ İÇLİ KÖFTE,4140.669,828.1338,828.1338,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-209,PATLICAN BORANA,56.265,14.0663,14.0663,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-213,PIRASA DOLMASI,167.785,41.9462,41.9462,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-217,PEZİK DÖŞEMESİ,498.5964,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-223,SAKARCA KIZARTMASI,153.5952,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),94.14,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-229,SETİK KÖFTE,129.2,32.3,32.3,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-231,SOĞAN AŞI,258.1917,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-247,TOLİK (EBEGÜMECİ),905.4725,113.1841,113.1841,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-257,YAPRAK SARMASI,147.5383,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),329.599,82.3997,82.3997,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-261,YOĞURTLU TAZE FASULYE,67.265,,,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
+MEB3-263,YUMURTA DOLMASI,1376.204,229.3673,229.3673,Miktarı belirtilmeyen ilave tuz hariç,ingredient_estimate_only,False,False
