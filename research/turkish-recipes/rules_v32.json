@@ -1,0 +1,569 @@
+{
+ "version": 32,
+ "release_approved": false,
+ "purpose": "Single explicit rule table for V32. Every warning, QC flag, blocker, separating row method and recipe-level pickle marker maps to exactly one class. No substring matching.",
+ "pickle_making_recipe_rule": "A recipe makes a pickle when a row uses method pickle_storage, a pickling warning is present, or the recipe name ends with TURŞUSU. Dishes that only use a pickled product are classed under brine instead.",
+ "pilot_exemption": "A separating row method is exempt only when a source-specific pilot covers that exact row (V31: MEB3-261 row 1).",
+ "actions": {
+  "block": "no numbers in the display schema; research schema keeps the trace",
+  "suppress_cooked_macros": "cooked macros, per-100 g and portion macros null in display; raw ingredient totals still shown",
+  "suppress_cooked_macros_and_sodium": "as above, and sodium null in every display block",
+  "suppress_sodium": "sodium null in every display block",
+  "suppress_yield": "per-100 g null in display (finished mass unknown)",
+  "suppress_portion": "portion values null in display",
+  "note": "display note only"
+ },
+ "classes": {
+  "pickle": {
+   "action": "block",
+   "label_tr": "Turşu: salamuraya geçen ve kavanozda kalan kısım modellenmedi"
+  },
+  "missing_input": {
+   "action": "block",
+   "label_tr": "Tarifte kullanılan bir malzeme listede yok; çiğ toplam eksik"
+  },
+  "input_invalid": {
+   "action": "block",
+   "label_tr": "Girdi kütlesi veya bitki kimliği değerlendirilemiyor"
+  },
+  "served_part_only": {
+   "action": "block",
+   "label_tr": "Yalnızca süzülen ya da ayrılan bir kısım yeniyor; yenen kısım hesaplanamıyor"
+  },
+  "discard": {
+   "action": "suppress_cooked_macros",
+   "label_tr": "Pişirme sırasında su, kabuk, çekirdek, yağ ya da posa atılıyor; atılan miktar bilinmiyor"
+  },
+  "oil_uptake": {
+   "action": "suppress_cooked_macros",
+   "label_tr": "Kızartma ya da tava yağının yemeğe geçen miktarı bilinmiyor"
+  },
+  "liquid_fate": {
+   "action": "suppress_cooked_macros",
+   "label_tr": "Şurup, et suyu, marine sosu ya da pişirme suyunun ne kadarının yendiği bilinmiyor"
+  },
+  "brine": {
+   "action": "suppress_cooked_macros_and_sodium",
+   "label_tr": "Salamuralı ürün ya da salamura yıkama; tuz ve geçiş belirsiz"
+  },
+  "sodium_unknown": {
+   "action": "suppress_sodium",
+   "label_tr": "Miktarı belirtilmeyen tuz; sodyum gösterilmez"
+  },
+  "water_only": {
+   "action": "suppress_yield",
+   "label_tr": "Listede olmayan ya da miktarı belirsiz su; makrolar etkilenmez, pişmiş ağırlık bilinmez"
+  },
+  "portion_conflict": {
+   "action": "suppress_portion",
+   "label_tr": "Kaynakta porsiyon bilgisi çelişkili"
+  },
+  "method_note": {
+   "action": "note",
+   "label_tr": "Pişirme yöntemi benzer bir yöntemden uyarlandı; vitamin kayıpları yaklaşık"
+  },
+  "split_note": {
+   "action": "note",
+   "label_tr": "Bir malzemenin bileşenler arasındaki paylaşımı belirtilmemiş; tarif toplamı değişmez"
+  },
+  "scope_note": {
+   "action": "note",
+   "label_tr": "Yanında servis edilen ya da isteğe bağlı malzeme hesaba katılmadı"
+  },
+  "input_note": {
+   "action": "note",
+   "label_tr": "Bazı girdiler tahmin, vekil besin ya da miktarı belirsiz baharat"
+  }
+ },
+ "codes": {
+  "alternate_grill": {
+   "class": "method_note"
+  },
+  "alternate_oven": {
+   "class": "method_note"
+  },
+  "alternative_toppings": {
+   "class": "scope_note"
+  },
+  "ash_water_composition_unknown": {
+   "class": "method_note"
+  },
+  "assembly_base_only": {
+   "class": "scope_note"
+  },
+  "baking_oil_counted_in_full": {
+   "class": "oil_uptake"
+  },
+  "bean_cooking_water_fate_not_stated": {
+   "class": "liquid_fate"
+  },
+  "boiling_water_and_yield_unknown": {
+   "class": "liquid_fate"
+  },
+  "boiling_water_not_listed": {
+   "class": "water_only"
+  },
+  "brine_alternative": {
+   "class": "brine"
+  },
+  "brine_ingredient": {
+   "class": "brine"
+  },
+  "brine_retention_unknown": {
+   "class": "brine"
+  },
+  "brine_sodium_retention_unknown": {
+   "class": "brine"
+  },
+  "brine_unknown": {
+   "class": "brine"
+  },
+  "brine_wash": {
+   "class": "brine"
+  },
+  "brined_product_sodium_variable": {
+   "class": "brine"
+  },
+  "broth_allocation_uncertain": {
+   "class": "liquid_fate"
+  },
+  "broth_fate_uncertain": {
+   "class": "liquid_fate"
+  },
+  "broth_reused": {
+   "class": "liquid_fate"
+  },
+  "butter_scenario_83g_stated_use": {
+   "class": "scope_note"
+  },
+  "ciris_conflicting_published_protein": {
+   "class": "input_note"
+  },
+  "cooked_in_oven_or_stovetop": {
+   "class": "method_note"
+  },
+  "cooked_recompute_required": {
+   "class": "method_note"
+  },
+  "cooking_water_not_in_list": {
+   "class": "water_only"
+  },
+  "dill_handling_not_stated": {
+   "class": "method_note"
+  },
+  "discard_water_row_1": {
+   "class": "discard"
+  },
+  "discard_water_row_10": {
+   "class": "discard"
+  },
+  "discard_water_row_2": {
+   "class": "discard"
+  },
+  "discard_water_row_5": {
+   "class": "discard"
+  },
+  "dough_cooking_water_fate_not_stated": {
+   "class": "liquid_fate"
+  },
+  "drained_cooking_water": {
+   "class": "discard"
+  },
+  "drained_liquid_unquantified": {
+   "class": "discard"
+  },
+  "drained_rice_soak": {
+   "class": "discard"
+  },
+  "drained_water": {
+   "class": "discard"
+  },
+  "duplicate_garnish_uncertainty": {
+   "class": "scope_note"
+  },
+  "edible_leaf_loss_unknown": {
+   "class": "discard"
+  },
+  "egg_not_in_method": {
+   "class": "method_note"
+  },
+  "egg_yolk_only_in_method": {
+   "class": "method_note"
+  },
+  "estimated_or_proxy_inputs": {
+   "class": "input_note"
+  },
+  "excluded_ingredients": {
+   "class": "input_note"
+  },
+  "fat_drip_unknown": {
+   "class": "discard"
+  },
+  "fat_retention_unknown": {
+   "class": "oil_uptake"
+  },
+  "fresh_pepper_corrected": {
+   "class": "input_note"
+  },
+  "fried_aubergine_oil_separate": {
+   "class": "oil_uptake"
+  },
+  "fry_oil_uptake_unknown": {
+   "class": "served_part_only"
+  },
+  "frying_fat_not_separate_in_list": {
+   "class": "oil_uptake"
+  },
+  "frying_fat_retention_unknown": {
+   "class": "oil_uptake"
+  },
+  "frying_oil_absorption_unknown": {
+   "class": "oil_uptake"
+  },
+  "frying_oil_not_in_list": {
+   "class": "missing_input"
+  },
+  "frying_optional_not_counted": {
+   "class": "oil_uptake"
+  },
+  "frying_vessel_not_stated": {
+   "class": "oil_uptake"
+  },
+  "garlic_method_unclear": {
+   "class": "method_note"
+  },
+  "grape_solids_strained_unknown_retention": {
+   "class": "discard"
+  },
+  "griddle_analogue": {
+   "class": "method_note"
+  },
+  "griddle_oil_split_not_stated": {
+   "class": "oil_uptake"
+  },
+  "hazelnut_handling_not_stated": {
+   "class": "method_note"
+  },
+  "hydration_analogue": {
+   "class": "water_only"
+  },
+  "inferred_method": {
+   "class": "method_note"
+  },
+  "infusion_transfer_unknown": {
+   "class": "liquid_fate"
+  },
+  "input_mass_not_evaluable": {
+   "class": "input_invalid"
+  },
+  "juice_concentration_unknown": {
+   "class": "liquid_fate"
+  },
+  "kisnis_handling_not_stated": {
+   "class": "method_note"
+  },
+  "lemon_use_not_stated": {
+   "class": "method_note"
+  },
+  "lentil_cooking_water_fate_not_stated": {
+   "class": "liquid_fate"
+  },
+  "manual_source_review": {
+   "class": "input_note"
+  },
+  "marinade_retention_unknown": {
+   "class": "liquid_fate"
+  },
+  "method_analogue_unavailable": {
+   "class": "method_note"
+  },
+  "method_analogue_uncertain": {
+   "class": "method_note"
+  },
+  "micronutrient_review": {
+   "class": "input_note"
+  },
+  "missing_major_ingredient": {
+   "class": "missing_input"
+  },
+  "moist_oven_analogue": {
+   "class": "method_note"
+  },
+  "multi_stage_analogue": {
+   "class": "method_note"
+  },
+  "no_source_serving": {
+   "class": "input_note"
+  },
+  "no_verified_cooked_yield": {
+   "class": "input_note"
+  },
+  "oil_absorption_uncertain": {
+   "class": "oil_uptake"
+  },
+  "oil_and_syrup_retention_unknown": {
+   "class": "liquid_fate"
+  },
+  "oil_quantity_estimated_or_uncertain": {
+   "class": "input_note"
+  },
+  "oil_scenario_bognar_breaded_veg_5g_per_100g": {
+   "class": "oil_uptake"
+  },
+  "okra_water_fate_uncertain": {
+   "class": "liquid_fate"
+  },
+  "onion_split_unknown": {
+   "class": "split_note"
+  },
+  "only_fruit_served_syrup_fate_unknown": {
+   "class": "served_part_only"
+  },
+  "only_retained_syrup_eaten": {
+   "class": "liquid_fate"
+  },
+  "only_strained_meat_mix_served": {
+   "class": "served_part_only"
+  },
+  "optional_broth_discard": {
+   "class": "discard"
+  },
+  "optional_cream": {
+   "class": "scope_note"
+  },
+  "optional_kasar_not_in_list": {
+   "class": "scope_note"
+  },
+  "optional_temper": {
+   "class": "scope_note"
+  },
+  "optional_yogurt": {
+   "class": "scope_note"
+  },
+  "optional_yogurt_variant_excluded": {
+   "class": "scope_note"
+  },
+  "pan_oil_assumed_absorbed": {
+   "class": "oil_uptake"
+  },
+  "parsley_split_unknown": {
+   "class": "split_note"
+  },
+  "parsley_use_not_stated": {
+   "class": "method_note"
+  },
+  "pasta_water_assumed_drained": {
+   "class": "discard"
+  },
+  "peel_loss_unknown": {
+   "class": "discard"
+  },
+  "pickle_garnish_not_in_base": {
+   "class": "scope_note"
+  },
+  "pickling_retention_unknown": {
+   "class": "pickle"
+  },
+  "pickling_transfer_unmodeled": {
+   "class": "pickle"
+  },
+  "plant_identity_uncertain": {
+   "class": "input_invalid"
+  },
+  "possible_duplicate_fat_listing": {
+   "class": "oil_uptake"
+  },
+  "qc_failed": {
+   "class": "input_invalid"
+  },
+  "raisin_pulp_strained_off": {
+   "class": "served_part_only"
+  },
+  "recipe:pickle_making": {
+   "class": "pickle"
+  },
+  "removed_fat_unknown": {
+   "class": "discard"
+  },
+  "removed_husks_unknown": {
+   "class": "discard"
+  },
+  "rice_cooking_water_not_quantified": {
+   "class": "water_only"
+  },
+  "rocket_listed_with_baked_items_ambiguous": {
+   "class": "scope_note"
+  },
+  "row_method:boil_drained": {
+   "class": "discard"
+  },
+  "row_method:boil_drained_little": {
+   "class": "discard"
+  },
+  "row_method:fry": {
+   "class": "oil_uptake"
+  },
+  "row_method:fry_coated": {
+   "class": "oil_uptake"
+  },
+  "row_method:pickle_storage": {
+   "class": "pickle"
+  },
+  "salt_in_drained_water_row_2": {
+   "class": "discard"
+  },
+  "salt_in_drained_water_row_3": {
+   "class": "discard"
+  },
+  "salt_in_drained_water_row_6": {
+   "class": "discard"
+  },
+  "seed_loss_unknown": {
+   "class": "discard"
+  },
+  "separate_broth_discarded": {
+   "class": "discard"
+  },
+  "separate_broth_unknown": {
+   "class": "liquid_fate"
+  },
+  "separate_legume_broth_fate_unknown": {
+   "class": "liquid_fate"
+  },
+  "separate_soak_loss": {
+   "class": "discard"
+  },
+  "served_yogurt_quantity_unknown": {
+   "class": "scope_note"
+  },
+  "serving_size_conflict_4_servings_vs_3x100g": {
+   "class": "portion_conflict"
+  },
+  "sesame_roasting_not_stated": {
+   "class": "method_note"
+  },
+  "side_component": {
+   "class": "scope_note"
+  },
+  "side_salads_not_in_list": {
+   "class": "scope_note"
+  },
+  "smilax_model_not_measured": {
+   "class": "method_note"
+  },
+  "soaking_bath_fate_unknown": {
+   "class": "discard"
+  },
+  "soaking_liquid_unknown": {
+   "class": "discard"
+  },
+  "sodium_incomplete": {
+   "class": "sodium_unknown"
+  },
+  "sodium_requires_scope_notice": {
+   "class": "sodium_unknown"
+  },
+  "source_checked_assembled_base": {
+   "class": "scope_note"
+  },
+  "source_portion_energy_review": {
+   "class": "portion_conflict"
+  },
+  "split_onion": {
+   "class": "split_note"
+  },
+  "split_onion_paste": {
+   "class": "split_note"
+  },
+  "squeezed_liquid_unknown": {
+   "class": "discard"
+  },
+  "steam_factor_unavailable": {
+   "class": "water_only"
+  },
+  "storage_retention_unknown": {
+   "class": "pickle"
+  },
+  "strawberry_cooking_water_fate_not_stated": {
+   "class": "liquid_fate"
+  },
+  "sugar_water_heating_not_stated": {
+   "class": "method_note"
+  },
+  "syrup_preparation_not_stated": {
+   "class": "liquid_fate"
+  },
+  "syrup_retention_review": {
+   "class": "liquid_fate"
+  },
+  "syrup_retention_unknown": {
+   "class": "liquid_fate"
+  },
+  "syrup_uptake_and_yield_unknown": {
+   "class": "liquid_fate"
+  },
+  "tahrin_split_unknown": {
+   "class": "split_note"
+  },
+  "thesis_specified_absorbed_oil": {
+   "class": "oil_uptake"
+  },
+  "tomato_split_unknown": {
+   "class": "split_note"
+  },
+  "topping_mince_and_paste_not_in_list": {
+   "class": "missing_input"
+  },
+  "topping_still_missing": {
+   "class": "missing_input"
+  },
+  "unknown_micronutrients": {
+   "class": "input_note"
+  },
+  "unlisted_cooking_water": {
+   "class": "water_only"
+  },
+  "unlisted_extra_water": {
+   "class": "water_only"
+  },
+  "unlisted_salt": {
+   "class": "sodium_unknown"
+  },
+  "unlisted_salt_and_water": {
+   "class": "sodium_unknown"
+  },
+  "unlisted_serving_ice": {
+   "class": "water_only"
+  },
+  "unlisted_water": {
+   "class": "water_only"
+  },
+  "unlisted_water_and_paste": {
+   "class": "missing_input"
+  },
+  "vegetables_boiled_before_frying_fry_retention_only": {
+   "class": "oil_uptake"
+  },
+  "walnut_handling_not_stated": {
+   "class": "method_note"
+  },
+  "walnut_roasting_not_stated": {
+   "class": "method_note"
+  },
+  "water_amount_unknown": {
+   "class": "water_only"
+  },
+  "water_discarded": {
+   "class": "discard"
+  },
+  "water_discrepancy": {
+   "class": "water_only"
+  },
+  "water_or_nutrient_loss_unquantified": {
+   "class": "discard"
+  },
+  "yogurt_served_alongside_not_in_list": {
+   "class": "scope_note"
+  }
+ }
+}

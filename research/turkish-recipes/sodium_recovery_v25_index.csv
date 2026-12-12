@@ -1,0 +1,37 @@
+id,name,status,scope,sodium_ingredient_total_mg,remaining,release_approved
+MEB1-047,ISIRGAN OTU ÇORBASI,source_estimate,excludes_unquantified_added_salt,70.5058,[],False
+MEB1-077,SIKICIK ÇORBASI,source_estimate,ingredient_sodium_estimate_only,4100.9411,[],False
+MEB1-085,TARHANA ÇORBASI,source_estimate,ingredient_sodium_estimate_only,4996.6897,[],False
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,still_unknown,excludes_unquantified_added_salt,,"[{'row': 1, 'food_id': 'RES_V21:SCOLYMUS'}]",False
+MEB2-029,ÇINGILLI PİLAV,source_estimate,ingredient_sodium_estimate_only,2484.584,[],False
+MEB2-173,CENNET KÜNKÜ,source_estimate,excludes_unquantified_added_salt,290.4772,[],False
+MEB2-199,HÖŞMERİM,source_estimate,excludes_unquantified_added_salt,265.573,[],False
+MEB2-215,KATMER,source_estimate,ingredient_sodium_estimate_only,4899.16,[],False
+MEB2-225,KAYISI MUSAKKASI,source_estimate,ingredient_sodium_estimate_only,1720.9367,[],False
+MEB3-005,AKKIZ,still_unknown,ingredient_sodium_estimate_only,,"[{'row': 2, 'food_id': 'RES_V21:SCOLYMUS'}]",False
+MEB3-015,BAKLA,source_estimate,excludes_unquantified_added_salt,209.4354,[],False
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,source_estimate,excludes_unquantified_added_salt,44.198,[],False
+MEB3-071,DİKENUCU KAVURMASI,source_estimate,excludes_unquantified_added_salt,70.3068,[],False
+MEB3-073,DİKENUCU SALATASI (KASİKE),source_estimate,ingredient_sodium_estimate_only,2010.929,[],False
+MEB3-077,DÖNDERME (ISIRGAN OTU),source_estimate,ingredient_sodium_estimate_only,2102.2414,[],False
+MEB3-097,GALDİRİK DİBLESİ,source_estimate,excludes_unquantified_added_salt,48.1922,[],False
+MEB3-099,GALDİRİK TURŞUSU,source_estimate,brine_retention_unknown,9.7555,[],False
+MEB3-109,ISIRGAN KUYMAĞI,source_estimate,excludes_unquantified_added_salt,335.9807,[],False
+MEB3-111,ISIRGAN SIZBALI,source_estimate,ingredient_sodium_estimate_only,2139.95,[],False
+MEB3-113,ISIRGAN YAĞLACI,source_estimate,ingredient_sodium_estimate_only,2082.322,[],False
+MEB3-119,ISPIT KAVURMASI,source_estimate,excludes_unquantified_added_salt,197.1749,[],False
+MEB3-129,KALDİREK (HODAN),source_estimate,ingredient_sodium_estimate_only,2182.99,[],False
+MEB3-131,KALDİRİK DOLMASI,source_estimate,ingredient_sodium_estimate_only,350.856,[],False
+MEB3-133,KALDİRİK KAVURMASI,source_estimate,ingredient_sodium_estimate_only,1963.1173,[],False
+MEB3-149,KENGER DOLMASI,still_unknown,ingredient_sodium_estimate_only,,"[{'row': 1, 'food_id': 'RES_V21:SCOLYMUS'}]",False
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),source_estimate,excludes_unquantified_added_salt,150.7717,[],False
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),source_estimate,ingredient_sodium_estimate_only,2311.8265,[],False
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,source_estimate,excludes_unquantified_added_salt,99.8815,[],False
+MEB3-183,MEREVCEN MÜCVERİ,source_estimate,excludes_unquantified_added_salt,138.792,[],False
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,source_estimate,brine_retention_unknown,46.252,[],False
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,source_estimate,excludes_unquantified_added_salt,55.345,[],False
+MEB3-191,OT BULGURLAMASI,source_estimate,excludes_unquantified_added_salt,630.2193,[],False
+MEB3-193,OTLU ENGİNAR DOLMASI,source_estimate,excludes_unquantified_added_salt,249.3824,[],False
+MEB3-195,OTLU KAYGANA,source_estimate,ingredient_sodium_estimate_only,2172.803,[],False
+MEB3-249,TOMARA TAVASI,source_estimate,excludes_unquantified_added_salt,148.2363,[],False
+MEB3-273,ZILBIT TAVA,source_estimate,ingredient_sodium_estimate_only,2177.6645,[],False

@@ -1,0 +1,763 @@
+{
+  "version": 16,
+  "release_approved": false,
+  "rows": {
+    "MEB1-119": {
+      "6": {
+        "ingredient": "ayva",
+        "normalized_label": "ayva",
+        "food_id": "BLS_4_0:F140100",
+        "g": 230,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "USDA reference fruit edible mass, size not specified",
+        "food_note": "USDA reference fruit edible mass, size not specified",
+        "quantity_range": [
+          2,
+          3
+        ],
+        "mass_range_g": [
+          184,
+          276
+        ],
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf#page=826",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html",
+        "source_row_sha256": "1afa2def83a1f3e7d110bdf30b534fea5ee304469f60f380297ca2ed1e063cf2",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB1-121": {
+      "1": {
+        "ingredient": "ayva",
+        "normalized_label": "ayva",
+        "food_id": "BLS_4_0:F140100",
+        "g": 552,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "USDA reference fruit size not specified; medium fruit scenario only",
+        "food_note": "USDA reference fruit size not specified; medium fruit scenario only",
+        "quantity_range": [
+          6,
+          6
+        ],
+        "mass_range_g": [
+          552,
+          552
+        ],
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg09.pdf#page=826",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page131.html",
+        "source_row_sha256": "eeaae6fea03908ecdc5b839af13b5054903b51247433103fe843e91d844b19ad",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB1-195": {
+      "5": {
+        "ingredient": "bayat ekmek",
+        "normalized_label": "bayat ekmek",
+        "food_id": "BLS_4_0:B311000",
+        "g": 162,
+        "proxy": true,
+        "unit": "dilim",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "White commercial bread slice; stale bread moisture and slice thickness vary",
+        "food_note": "White commercial bread slice; stale bread moisture and slice thickness vary",
+        "quantity_range": [
+          4,
+          5
+        ],
+        "mass_range_g": [
+          144,
+          180
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=4066",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html",
+        "source_row_sha256": "43fe03c1c9d20e437878f03605b8849e9ada4590fbd412db08a2df169d914e98",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-263": {
+      "3": {
+        "ingredient": "bayat ekmek",
+        "normalized_label": "bayat ekmek",
+        "food_id": "BLS_4_0:B311000",
+        "g": 108,
+        "proxy": true,
+        "unit": "dilim",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "White commercial bread slice; stale bread moisture and slice thickness vary",
+        "food_note": "White commercial bread slice; stale bread moisture and slice thickness vary",
+        "quantity_range": [
+          3,
+          3
+        ],
+        "mass_range_g": [
+          108,
+          108
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=4066",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html",
+        "source_row_sha256": "cf7775c18a7fcfe5e2f87fd708746f71ee88e14727f4b05e9ee9b913b672ae81",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-023": {
+      "15": {
+        "ingredient": "ev ekmeği",
+        "normalized_label": "ev ekmeği",
+        "food_id": "BLS_4_0:B311000",
+        "g": 198,
+        "proxy": true,
+        "unit": "dilim",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "White commercial bread slice proxy for home bread",
+        "food_note": "White commercial bread slice proxy for home bread",
+        "quantity_range": [
+          5,
+          6
+        ],
+        "mass_range_g": [
+          180,
+          216
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=4066",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page33.html",
+        "source_row_sha256": "2af3f1aa6ffc479374b782f784f48ba92949fcd714c601558f608fd6fb97e75b",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-051": {
+      "4": {
+        "ingredient": "pırasa",
+        "normalized_label": "pırasa",
+        "food_id": "BLS_4_0:G470100",
+        "g": 178,
+        "proxy": false,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Edible bulb and lower leaves; refuse already removed",
+        "food_note": "Edible bulb and lower leaves; refuse already removed",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          178,
+          178
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2396",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html",
+        "source_row_sha256": "c47c7ebbebf1ce5a6e6796aee83704ccea0ded43d49841271ec290a89a113c82",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB1-069": {
+      "3": {
+        "ingredient": "yemeklik kabak",
+        "normalized_label": "yemeklik kabak",
+        "food_id": "BLS_4_0:G582100",
+        "g": 196,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Summer squash size range; central reference 196 g",
+        "food_note": "Summer squash size range; central reference 196 g",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          118,
+          323
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2303",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page79.html",
+        "source_row_sha256": "9ff5ad1b04ca51bcb2a7bcf093eebfe06b73317ed233d2c5ad4598e1ffdcc084",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-189": {
+      "3": {
+        "ingredient": "elma",
+        "normalized_label": "elma",
+        "food_id": "BLS_4_0:F110100",
+        "g": 182,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Medium apple edible portion with skin; preparation may remove skin",
+        "food_note": "Medium apple edible portion with skin; preparation may remove skin",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          182,
+          182
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=1696",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html",
+        "source_row_sha256": "230cc550899ced0510babb452a4363693fa079df859a245ceaaa4c5717996788",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-271": {
+      "11": {
+        "ingredient": "çeri domates",
+        "normalized_label": "çeri domates",
+        "food_id": "BLS_4_0:G561100",
+        "g": 85,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Cherry tomato weight, generic tomato composition proxy",
+        "food_note": "Cherry tomato weight, generic tomato composition proxy",
+        "quantity_range": [
+          5,
+          5
+        ],
+        "mass_range_g": [
+          85,
+          85
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2460",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page281.html",
+        "source_row_sha256": "241eb490a5ac005eedd4431c293bafddf45b18f1ef3f5f7a11ca750c49ab5201",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-027": {
+      "8": {
+        "ingredient": "salatalık",
+        "normalized_label": "salatalık",
+        "food_id": "BLS_4_0:G520100",
+        "g": 1505,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Reference 21 cm cucumber; Turkish size unknown",
+        "food_note": "Reference 21 cm cucumber; Turkish size unknown",
+        "quantity_range": [
+          5,
+          5
+        ],
+        "mass_range_g": [
+          1505,
+          1505
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=2363",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "d15e71dcbe56af5d9e40ad086c0d1ccd84109287213ad4c691e6ce2cec146ea4",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-015": {
+      "6": {
+        "ingredient": "kesme şeker",
+        "normalized_label": "kesme şeker",
+        "food_id": "BLS_4_0:S111000",
+        "g": 4.9383,
+        "proxy": false,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Different pack sizes; central 1000/405 g per cube",
+        "food_note": "Different pack sizes; central 1000/405 g per cube",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          4.1667,
+          5.5556
+        ],
+        "source_url": "https://www.gitas.com.tr/tr/faaliyet-alanlarimiz/2/kup-seker",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page25.html",
+        "source_row_sha256": "15a55a143ab88a218d41231ba805303e453ae4044d02f1a139c33bfd2e70e3d3",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-081": {
+      "7": {
+        "ingredient": "kesme şeker",
+        "normalized_label": "kesme şeker",
+        "food_id": "BLS_4_0:S111000",
+        "g": 2.4691,
+        "proxy": false,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Different pack sizes; central 1000/405 g per cube",
+        "food_note": "Different pack sizes; central 1000/405 g per cube",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          2.0833,
+          2.7778
+        ],
+        "source_url": "https://www.gitas.com.tr/tr/faaliyet-alanlarimiz/2/kup-seker",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page91.html",
+        "source_row_sha256": "a64607027738fa41fe31c05ae2bdc9b337dbbd0be2f1d9c47a5124fbaa2a4eed",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-213": {
+      "6": {
+        "ingredient": "kesme şeker",
+        "normalized_label": "kesme şeker",
+        "food_id": "BLS_4_0:S111000",
+        "g": 2.4691,
+        "proxy": false,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Different pack sizes; central 1000/405 g per cube",
+        "food_note": "Different pack sizes; central 1000/405 g per cube",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          2.0833,
+          2.7778
+        ],
+        "source_url": "https://www.gitas.com.tr/tr/faaliyet-alanlarimiz/2/kup-seker",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page223.html",
+        "source_row_sha256": "a64607027738fa41fe31c05ae2bdc9b337dbbd0be2f1d9c47a5124fbaa2a4eed",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-129": {
+      "5": {
+        "ingredient": "haşlanmış tavuk göğsü",
+        "normalized_label": "haşlanmış tavuk göğsü",
+        "food_id": "USDA_SR:171478",
+        "g": 95,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "USDA half breast 95 g; one breast interpreted as one half, full 190 g alternative; cooked profile",
+        "food_note": "USDA half breast 95 g; one breast interpreted as one half, full 190 g alternative; cooked profile",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          95,
+          190
+        ],
+        "source_url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html",
+        "source_row_sha256": "e2e0807dee930fd5e4bf290c7f9b8d936aa55c41646bf8e0cfcbef1de11a8f54",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-131": {
+      "2": {
+        "ingredient": "tavuk budu",
+        "normalized_label": "tavuk budu",
+        "food_id": "USDA_SR:172385",
+        "g": 386,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Thigh meat and skin, edible basis; whole leg interpretation may differ",
+        "food_note": "Thigh meat and skin, edible basis; whole leg interpretation may differ",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          386,
+          386
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=850",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page141.html",
+        "source_row_sha256": "0094cec594ffbefed6c66603d7cf3e2746ee77efa514d96b9a9ebc661a45cce8",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-077": {
+      "11": {
+        "ingredient": "tavuk baget",
+        "normalized_label": "tavuk baget",
+        "food_id": "USDA_SR:172373",
+        "g": 2660,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Drumstick with skin, edible reference weight; not bone mass",
+        "food_note": "Drumstick with skin, edible reference weight; not bone mass",
+        "quantity_range": [
+          20,
+          20
+        ],
+        "mass_range_g": [
+          2660,
+          2660
+        ],
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=844",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html",
+        "source_row_sha256": "09a465b7085ce0c7c5e8d479c318ac61e32a5294c6883061d43deebff2c64169",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-063": {
+      "1": {
+        "ingredient": "yufka",
+        "normalized_label": "yufka",
+        "food_id": "USDA_SR:172791",
+        "g": 800,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Fresh sheet mass from 800g/5 and 500g/3; phyllo nutrient proxy, not identical Turkish yufka",
+        "food_note": "Fresh sheet mass from 800g/5 and 500g/3; phyllo nutrient proxy, not identical Turkish yufka",
+        "quantity_range": [
+          5,
+          5
+        ],
+        "mass_range_g": [
+          800,
+          833.3333
+        ],
+        "source_url": "https://onemyufka.com/index.html",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page73.html",
+        "source_row_sha256": "9183ea4a475950c6ff6a4eecd6f2b059447589e99b69f16743850f4163a6ab55",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB2-283": {
+      "1": {
+        "ingredient": "yufka",
+        "normalized_label": "yufka",
+        "food_id": "USDA_SR:172791",
+        "g": 320,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Fresh sheet mass from 800g/5 and 500g/3; phyllo nutrient proxy, not identical Turkish yufka",
+        "food_note": "Fresh sheet mass from 800g/5 and 500g/3; phyllo nutrient proxy, not identical Turkish yufka",
+        "quantity_range": [
+          2,
+          2
+        ],
+        "mass_range_g": [
+          320,
+          333.3333
+        ],
+        "source_url": "https://onemyufka.com/index.html",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html",
+        "source_row_sha256": "6c22218508ed124c46247586c4a899e4832765aa54877f8ee1d0247efb08765a",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    },
+    "MEB3-013": {
+      "4": {
+        "ingredient": "yufka",
+        "normalized_label": "yufka",
+        "food_id": "USDA_SR:172791",
+        "g": 160,
+        "proxy": true,
+        "unit": "adet",
+        "quantity_tier": "source_reference_scenario",
+        "basis": "Fresh sheet mass from 800g/5 and 500g/3; phyllo nutrient proxy, not identical Turkish yufka",
+        "food_note": "Fresh sheet mass from 800g/5 and 500g/3; phyllo nutrient proxy, not identical Turkish yufka",
+        "quantity_range": [
+          1,
+          1
+        ],
+        "mass_range_g": [
+          160,
+          166.6667
+        ],
+        "source_url": "https://onemyufka.com/index.html",
+        "flags": [
+          "v16_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v16_source_reference",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page23.html",
+        "source_row_sha256": "ebcac5c667d65a0d272ae1fe712de16bc76934e631688cedf13db6b2574540c2",
+        "omitted_components": [],
+        "reason": "Reference scenario based on documented household measure, not actual recipe measurement"
+      }
+    }
+  },
+  "oil_review": {
+    "MEB1-131": {
+      "10": {
+        "kind": "integrated",
+        "note": "fat mixed into cooking",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html"
+      }
+    },
+    "MEB1-193": {
+      "6": {
+        "kind": "integrated",
+        "note": "filling sauté; optional frying separate",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page203.html"
+      }
+    },
+    "MEB1-197": {
+      "3": {
+        "kind": "integrated",
+        "note": "butter used in pilaf, reused",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page207.html"
+      }
+    },
+    "MEB1-265": {
+      "2": {
+        "kind": "frying_medium",
+        "note": "eggplant frying medium",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page275.html"
+      }
+    },
+    "MEB1-309": {
+      "4": {
+        "kind": "integrated",
+        "note": "oil topping",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html"
+      }
+    },
+    "MEB2-011": {
+      "4": {
+        "kind": "applied",
+        "note": "dough brushing; residual amount unknown",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html"
+      }
+    },
+    "MEB2-039": {
+      "11": {
+        "kind": "applied",
+        "note": "butter used between layers",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page49.html"
+      }
+    },
+    "MEB2-061": {
+      "3": {
+        "kind": "integrated",
+        "note": "topping",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page71.html"
+      }
+    },
+    "MEB2-067": {
+      "7": {
+        "kind": "integrated",
+        "note": "butter topping",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page77.html"
+      },
+      "8": {
+        "kind": "applied",
+        "note": "oil between layers",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page77.html"
+      }
+    },
+    "MEB2-091": {
+      "13": {
+        "kind": "frying_medium",
+        "note": "frying medium",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page101.html"
+      }
+    },
+    "MEB2-109": {
+      "5": {
+        "kind": "integrated",
+        "note": "butter sauté",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page119.html"
+      }
+    },
+    "MEB2-139": {
+      "9": {
+        "kind": "applied",
+        "note": "butter filling/layers",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page149.html"
+      }
+    },
+    "MEB2-141": {
+      "8": {
+        "kind": "applied",
+        "note": "oil applied during sac cooking; residue unknown",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html"
+      }
+    },
+    "MEB2-161": {
+      "7": {
+        "kind": "applied",
+        "note": "layer oil and yogurt topping",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page171.html"
+      }
+    },
+    "MEB2-181": {
+      "5": {
+        "kind": "integrated",
+        "note": "oil added into mixture",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page191.html"
+      }
+    },
+    "MEB2-211": {
+      "5": {
+        "kind": "integrated",
+        "note": "butter roasting flour",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page221.html"
+      }
+    },
+    "MEB2-217": {
+      "7": {
+        "kind": "integrated",
+        "note": "oil ingredient/topping",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page227.html"
+      }
+    },
+    "MEB2-249": {
+      "4": {
+        "kind": "allocation_uncertain",
+        "note": "butter used to prevent sticking and served centrally; amount consumed uncertain",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page259.html"
+      }
+    },
+    "MEB2-253": {
+      "1": {
+        "kind": "integrated",
+        "note": "butter mixed in",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page263.html"
+      }
+    },
+    "MEB2-287": {
+      "4": {
+        "kind": "integrated",
+        "note": "butter mixed in",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html"
+      }
+    },
+    "MEB3-101": {
+      "10": {
+        "kind": "frying_medium",
+        "note": "fish frying medium",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page111.html"
+      }
+    },
+    "MEB3-169": {
+      "4": {
+        "kind": "integrated",
+        "note": "butter topping",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page179.html"
+      }
+    },
+    "MEB3-175": {
+      "2": {
+        "kind": "integrated",
+        "note": "butter sauté",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page185.html"
+      }
+    }
+  }
+}

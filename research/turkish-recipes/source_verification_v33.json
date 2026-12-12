@@ -1,0 +1,766 @@
+{
+  "version": 33,
+  "source": "user-supplied MEB HTML volumes 1–3",
+  "records": [
+    {
+      "id": "MEB1-131",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html",
+      "html_page": 141,
+      "source_page_sha256": "db9dc5088b900095d30b62c3f8c46175a312517a4e89461f07f5a6ffaa7f19f1",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-147",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+      "html_page": 157,
+      "source_page_sha256": "4b2dd9375388e63285d5f7709deb66113c39fe9a271e9141e1aeb4cec401f9cd",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-193",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page203.html",
+      "html_page": 203,
+      "source_page_sha256": "af039f3b41f8a33e8bd4a4db0950bf1dd192bbbf51d0a5a0bb0a5fbf5db3ce65",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-213",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html",
+      "html_page": 223,
+      "source_page_sha256": "5f942ff61f492eddefd4ff7327e366dc08ea26aa12c56bd65a161ecc6beb2cea",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-229",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page239.html",
+      "html_page": 239,
+      "source_page_sha256": "bf1e2f52524cb9fe00d1a3dcf0b4c74585755dc5ee2412a0e0f355dcd76eaaec",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-233",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html",
+      "html_page": 243,
+      "source_page_sha256": "5c10a7e579cbe383a2088fbc0c0ce9ea898c499294007f2ab9581ec19a0715bf",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-235",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page245.html",
+      "html_page": 245,
+      "source_page_sha256": "a702f671319db1efad5e55ff4345e898ab279d00c7877d491b8e8da563a33aac",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB1-237",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page247.html",
+      "html_page": 247,
+      "source_page_sha256": "8e7cdcfcf522d2fedbe160ed2acd1e08bc95b82fadf1b5556c2ff7b113aadfd9",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-019",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page29.html",
+      "html_page": 29,
+      "source_page_sha256": "fec171e0bca76379b4e85ab63f46d3218ae9bb2322ae186b5c5c842240ca7d85",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-027",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page37.html",
+      "html_page": 37,
+      "source_page_sha256": "c08e72c5771d2c2dbd8506c9cb6c631eaa7df9a7b4002c00909b7de6e415893c",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-037",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page47.html",
+      "html_page": 47,
+      "source_page_sha256": "0f996fd77280f1f68d07e9e83c9827dcad6ac6145ddc248b876f451e024ef0df",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass",
+      "ingredient_review": {
+        "row_1_g": 1000,
+        "row_10_cups": 10,
+        "decision": "single dough; keep explicit mass, alternate cup measure excluded",
+        "confidence": "source_supported_interpretation_not_measured"
+      }
+    },
+    {
+      "id": "MEB2-067",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page77.html",
+      "html_page": 77,
+      "source_page_sha256": "ce10669ba67c3b93db372d4cb2e4125c29e2d804a0fed919fd7d8c247621f07a",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-099",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page109.html",
+      "html_page": 109,
+      "source_page_sha256": "9a698d9e8b929ef8da01d2e26a7f84be160291622fa9ca2bc15999856f3bb027",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-101",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html",
+      "html_page": 111,
+      "source_page_sha256": "7b1acc81dbc62781cdb8ebafcbbc92e3fa95f96c4abdedc858d57ad43315b66e",
+      "portion_heading_counts": [
+        {
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "recorded_servings": {
+        "min": 2,
+        "max": 2
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-105",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page115.html",
+      "html_page": 115,
+      "source_page_sha256": "f3f3439d31ea71bf87bd234bdc5c2c8940b0adeae275db228df1361d14b2343e",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-125",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html",
+      "html_page": 135,
+      "source_page_sha256": "304865347535f8498610fee8f285f367a9617c329e4e6a01a1450a823f6bc844",
+      "portion_heading_counts": [
+        {
+          "min": 8,
+          "max": 10
+        }
+      ],
+      "recorded_servings": {
+        "min": 8,
+        "max": 10
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-133",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+      "html_page": 143,
+      "source_page_sha256": "d8a31c51ad5906d29fa0555229b138dfd902ad5abcd74030b7613390f365b327",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-141",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html",
+      "html_page": 151,
+      "source_page_sha256": "1d3cc119afcc4725443e7cf43a757d4b49c48ea7b8efdde18d6d9a66db38d6a6",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-143",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page153.html",
+      "html_page": 153,
+      "source_page_sha256": "1840b7a079f5e7436a474a31f3812a90ed838106d233dcd56681759edca578fe",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-157",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page167.html",
+      "html_page": 167,
+      "source_page_sha256": "f04ca213772c863f6ae07726cdbcd1be229c9b813e4c034fe1687943c0ff3f4e",
+      "portion_heading_counts": [
+        {
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "recorded_servings": {
+        "min": 2,
+        "max": 2
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-173",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+      "html_page": 183,
+      "source_page_sha256": "bf7bb61b835c1982bad288ae388ee8d3802ed84251dbd35318015d4c1ab1a94f",
+      "portion_heading_counts": [
+        {
+          "min": 6,
+          "max": 6
+        }
+      ],
+      "recorded_servings": {
+        "min": 6,
+        "max": 6
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-183",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page193.html",
+      "html_page": 193,
+      "source_page_sha256": "27e6d59430cc68dd51c3b2764bb52cfa7210f11ed3d48ba5c05ab04b06c499d3",
+      "portion_heading_counts": [
+        {
+          "min": 8,
+          "max": 12
+        }
+      ],
+      "recorded_servings": {
+        "min": 8,
+        "max": 12
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-193",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html",
+      "html_page": 203,
+      "source_page_sha256": "ee0f9d957b387a61ceecafa80af5ab948bb68b5d3cc090b42d390c4cf1ed8bc9",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-201",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page211.html",
+      "html_page": 211,
+      "source_page_sha256": "739cffa7a52a8735bc37ca58a1d369ec4158d4a1d13b34258cf87946ad7d41ff",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-203",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page213.html",
+      "html_page": 213,
+      "source_page_sha256": "4987e08896b8129d891ac520619ca120f92bb94aeb9751a2aed177f6dfc5b766",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-221",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page231.html",
+      "html_page": 231,
+      "source_page_sha256": "f7a36052cc75d2d938cd0be44766477a18f8051313ab8b7482016fa03256a1da",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-225",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page235.html",
+      "html_page": 235,
+      "source_page_sha256": "5458ad05308e885a12733219617788484b5d02c07cd018a3379a6768e5b9e876",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-237",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page247.html",
+      "html_page": 247,
+      "source_page_sha256": "0d8d831a6ef544a9e529f4d8a66a174e75f78415f8596923988229515294cad2",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-247",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page257.html",
+      "html_page": 257,
+      "source_page_sha256": "065c7e7b5f181b2b89593d954765a892e827e0cc7bd8b6fc1bb192b6fd863596",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-249",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page259.html",
+      "html_page": 259,
+      "source_page_sha256": "98f71cf04101eddb14e168d0e7a64c1486d46552e51c99c24c8d76a5cd4a00be",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-253",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page263.html",
+      "html_page": 263,
+      "source_page_sha256": "4465c14d93db02a5b1eb6ad5786b8b5749d746251a5ebdeab4651def6fed6fe0",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-263",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page273.html",
+      "html_page": 273,
+      "source_page_sha256": "2a9b44df7608e7798b5c21fc4e166681d295ef0cda3f967e925cce8c6a851302",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-269",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html",
+      "html_page": 279,
+      "source_page_sha256": "e8ab4fd2637a9f48b786e0cf3aedb90495cfb1eb5008c0a89d62fe2bda6770a4",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-277",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+      "html_page": 287,
+      "source_page_sha256": "0d853b2822954ae200956b6a5e4e8c658de5f7c652ad69c5401aef4941d3e0e1",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-283",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html",
+      "html_page": 293,
+      "source_page_sha256": "b5974ee739f5c0bb4066bd3564940c303cf397adffcef51831ad0bf9f6e9876e",
+      "portion_heading_counts": [
+        {
+          "min": 2,
+          "max": 2
+        }
+      ],
+      "recorded_servings": {
+        "min": 2,
+        "max": 2
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-287",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html",
+      "html_page": 297,
+      "source_page_sha256": "d27853305049efac66bc76b402b90597ac1f036f993cd5c8c18039636de56014",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB2-291",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html",
+      "html_page": 301,
+      "source_page_sha256": "df67ef8d31b38451cc67245a641fd4beb2e865974a294ebdae2c1b480caf2e9a",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    },
+    {
+      "id": "MEB3-007",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+      "html_page": 17,
+      "source_page_sha256": "e3d8950f3afd5b9eb7ad38d5545fc75f6d18f0c08e83330b1365910fa3be251c",
+      "portion_heading_counts": [],
+      "recorded_servings": null,
+      "portion_heading_matches": false,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass",
+      "ingredient_review": {
+        "row_2": "dressing beans taken from same cooked batch; exclude duplicate",
+        "salt_rows_8_17": "separately listed for dressing and topping; retain both quantities in source recipe",
+        "brine": "unquantified salted cooking water; sodium transfer unresolved"
+      }
+    },
+    {
+      "id": "MEB3-027",
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+      "html_page": 37,
+      "source_page_sha256": "c669e75cc45e4dc7b834bad9e914237cc609c5944b9913890371ad578f99dcd6",
+      "portion_heading_counts": [
+        {
+          "min": 4,
+          "max": 4
+        }
+      ],
+      "recorded_servings": {
+        "min": 4,
+        "max": 4
+      },
+      "portion_heading_matches": true,
+      "status": "source_page_checked",
+      "scope": "heading count only; not independently validated serving mass"
+    }
+  ],
+  "bognar_pilot": {
+    "recipe_id": "MEB3-261",
+    "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf#page=71",
+    "table": 28,
+    "column": "boil A",
+    "verified_factors": {
+      "protein_g": 0.9,
+      "yag_g": 0.9,
+      "karbonhidrat_g": 0.9,
+      "lif_g": 0.93,
+      "vit_e_mg": 1,
+      "vit_k_ug": 0.9
+    },
+    "alternative_vit_c_factor": 0.65,
+    "notes": "V30 USDA 0.75 remains a separate source; do not silently substitute. Sugar and fatty acids proportional extrapolations not verified, butter mass assumption remains."
+  }
+}

@@ -1,0 +1,161 @@
+{
+ "version": 12,
+ "release_approved": false,
+ "metrics": {
+  "complete_input": 154,
+  "complete_29_before_v12": 123,
+  "complete_29": 144,
+  "cooked_computed": 129,
+  "qc_pass": 127,
+  "ready_with_salt_note": 21,
+  "ready": 15,
+  "ready_per100_sourced_yield": 0
+ },
+ "not_ready_first_reason": {
+  "29_besin_eksik": 10,
+  "porsiyon_yok": 23,
+  "olculmemis_tuz": 6,
+  "pisirme_bilgisi_eksik(blocker)": 15,
+  "porsiyon_enerjisi_1000_ustu(porsiyon_sayisi_supheli)": 2,
+  "senaryo_satiri": 3,
+  "kalite_kontrol": 2,
+  "yontem_isimden_tahmin(TEZ)": 78
+ },
+ "per100_basis": {
+  "raw_mass_lower_bound": 112,
+  "raw_mass_direction_unknown": 40,
+  "sourced_yield_analog": 2
+ },
+ "qc_failures": {
+  "TEZ656367-002": {
+   "fatty_acids_le_fat": false
+  },
+  "TEZ656367-003": {
+   "fatty_acids_le_fat": false
+  }
+ },
+ "fills": {
+  "USDA_SR:172239": {
+   "vit_e_mg": {
+    "value": 1.14,
+    "conf": "low",
+    "source": "Matvaretabellen 2024, 'Mint, dried': 1 mg alpha-TE, marked imputed/estimated, water 22 g; scaled to target water 11.3 g",
+    "url": "https://www.matvaretabellen.no/en/mint-dried/",
+    "why": "dried spearmint; the only located value is itself an estimate and earlier checks found conflicting values"
+   }
+  },
+  "BLS_4_0:H750100": {
+   "tekli_doymamis_g": {
+    "value": 0.302,
+    "conf": "medium",
+    "source": "USDA SR Legacy 175205 broad beans mature raw 0.303 g, water 10.98 g; scaled to water 11.4 g",
+    "url": "https://fdc.nal.usda.gov/food-details/175205/nutrients",
+    "why": "same food (dry fava bean), other database"
+   },
+   "vit_k_ug": {
+    "value": 8.96,
+    "conf": "medium",
+    "source": "USDA SR Legacy 175205 broad beans mature raw 9.0 ug, water 10.98 g; scaled to water 11.4 g",
+    "url": "https://fdc.nal.usda.gov/food-details/175205/nutrients",
+    "why": "same food (dry fava bean), other database"
+   }
+  },
+  "BLS_4_0:Q901000": {
+   "vit_k_ug": {
+    "value": 0.0,
+    "conf": "medium",
+    "source": "USDA SR Legacy 170189 tahini from roasted kernels reports 0.0 ug",
+    "url": "https://fdc.nal.usda.gov/food-details/170189/nutrients",
+    "why": "same food, other database"
+   }
+  },
+  "BLS_4_0:U886100": {
+   "vit_c_mg": {
+    "value": 0.0,
+    "conf": "medium",
+    "source": "USDA SR Legacy 174311 lamb leg raw reports 0.0 mg",
+    "url": "https://fdc.nal.usda.gov/food-details/174311/nutrients",
+    "why": "raw lamb/mutton leg"
+   },
+   "vit_k_ug": {
+    "value": 3.56,
+    "conf": "medium",
+    "source": "USDA SR Legacy 174312 lamb leg roasted 4.2 ug, water 57.48 g; scaled to raw target water 64.0 g",
+    "url": "https://fdc.nal.usda.gov/food-details/174312/nutrients",
+    "why": "no raw value; roasted value moved to raw dry matter (vit K treated as heat-stable for this scaling)"
+   }
+  },
+  "BLS_4_0:U291100": {
+   "vit_k_ug": {
+    "value": 1.24,
+    "conf": "medium",
+    "source": "USDA SR Legacy 168694 beef round raw 1.5 ug, water 65.44 g; scaled to water 71.4 g",
+    "url": "https://fdc.nal.usda.gov/food-details/168694/nutrients",
+    "why": "beef cut proxy (round for hind shank)"
+   }
+  },
+  "RES_V10:YEAST_FRESH": {
+   "vit_k_ug": {
+    "value": 0.12,
+    "conf": "medium",
+    "source": "BLS 4.0 R458000 baker's yeast dried 0.4 ug, water 5.08 g; scaled to water 72 g",
+    "url": "https://blsdb.de/ (BLS 4.0, code R458000)",
+    "why": "same organism, dried form moved to fresh dry matter"
+   }
+  },
+  "RES_V11:CHESTNUT_DRIED_IN_SHELL": {
+   "seker_g": {
+    "value": 23.31,
+    "conf": "medium",
+    "source": "BLS 4.0 H230100 sweet chestnut 13.9 g, water 44.87 g; scaled to water 7.56 g",
+    "url": "https://blsdb.de/ (BLS 4.0, code H230100)",
+    "why": "fresh chestnut moved to dried dry matter"
+   },
+   "vit_e_mg": {
+    "value": 0.838,
+    "conf": "medium",
+    "source": "BLS 4.0 H230100 sweet chestnut 0.5 mg, water 44.87 g; scaled to water 7.56 g",
+    "url": "https://blsdb.de/ (BLS 4.0, code H230100)",
+    "why": "fresh chestnut moved to dried dry matter"
+   },
+   "vit_k_ug": {
+    "value": 12.11,
+    "conf": "medium",
+    "source": "USDA SR Legacy 170190 european chestnut roasted 7.8 ug, water 40.48 g; scaled to water 7.56 g",
+    "url": "https://fdc.nal.usda.gov/food-details/170190/nutrients",
+    "why": "roasted chestnut moved to dried dry matter"
+   }
+  }
+ },
+ "not_filled": {
+  "BLS_4_0:U981700": {
+   "nutrients": "vit_d_ug, vit_e_mg, vit_k_ug",
+   "why": "canned basic stock: no donor with these vitamins found"
+  },
+  "RES_V10:BAKING_POWDER_TR": {
+   "nutrients": "tekli_doymamis_g, tiamin_mg, riboflavin_mg, niasin_mg, vit_b6_mg, vit_c_mg, vit_e_mg, vit_k_ug",
+   "why": "USDA leavening rows are not in the core CSV and the USDA API host is not reachable from this session"
+  },
+  "BLS_4_0:G431100": {
+   "nutrients": "vit_e_mg",
+   "why": "BLS and USDA fennel values differ about tenfold; no value chosen"
+  },
+  "BLS_4_0:G730100": {
+   "nutrients": "vit_k_ug",
+   "why": "fresh broad bean donors differ about sixfold; no value chosen"
+  },
+  "USDA_SR:169393": {
+   "nutrients": "seker_g",
+   "why": "raw-leaf donor (USDA 168575, 6.3 g scaled to 5.64 g) is above the canned leaf's available carbohydrate (1.81 g), so it failed the sugar <= carbohydrate check; brining leaches sugar. Upper bound only: 1.81 g"
+  }
+ },
+ "tests": {
+  "unity_factor_equals_base_raw_totals_values_checked": 4405
+ },
+ "notes": [
+  "Retention: USDA Release 6 per ingredient row (retention_factors_v12.json); D, E, K and macronutrients have no factor and are carried raw.",
+  "per100 without a sourced yield uses raw ingredient mass: 'raw_mass_lower_bound' when nothing gains water from outside the list (evaporation would raise concentration), 'raw_mass_direction_unknown' when drained boiling water or pilaf absorption is involved.",
+  "Unquantified salt and spices are not in the totals; their rows are listed in the recipe warnings.",
+  "Portion values: min uses the largest stated serving count, max the smallest."
+ ]
+}

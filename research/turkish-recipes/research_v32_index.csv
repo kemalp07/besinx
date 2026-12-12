@@ -1,0 +1,483 @@
+id,name,v32_status,actions,classes,raw_kcal,cooked_scenario_kcal_research,display_cooked_kcal,display_per100,display_portion,sodium_hidden,high_portion,meb_check_pending,release_approved
+MEB1-003,ARABAŞI ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,4546.047,4546.047,,False,False,True,False,False,False
+MEB1-005,ARABAŞI ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;scope_note;sodium_unknown,4775.98,4775.98,4775.98,False,True,True,False,False,False
+MEB1-007,ARABAŞI,raw_and_cooked_scenario,note;suppress_yield,input_note;method_note;water_only,1892.7,1892.7,1892.7,False,True,False,False,False,False
+MEB1-009,AYRAN AŞI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2101.12,2101.12,,False,True,False,False,False,False
+MEB1-011,AYRAN ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,1533.5,1533.5,1533.5,False,True,True,False,False,False
+MEB1-013,BACAKLI ÇORBA,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;method_note;sodium_unknown;water_only,1279.122,1279.122,1279.122,False,True,True,False,False,False
+MEB1-015,BAĞ YAPRAĞI ÇORBASI,raw_and_cooked_scenario,note,input_note;method_note,1949.375,1949.375,1949.375,False,True,False,False,False,False
+MEB1-017,BAKLA ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,681.396,681.396,681.396,False,True,True,False,False,False
+MEB1-019,BALIK ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;method_note,3165.971,3165.971,,False,True,False,False,False,False
+MEB1-021,ÇALI ÇİLEĞİ ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,1317.287,1317.287,,False,True,False,False,False,False
+MEB1-023,ÇATAL AŞI ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,2140.502,2140.502,2140.502,False,True,True,False,False,False
+MEB1-025,DARI (MISIR) ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;scope_note;sodium_unknown;water_only,1277.362,1277.362,1277.362,False,True,True,False,False,False
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;scope_note;sodium_unknown,1532.495,1532.495,1532.495,False,True,True,False,False,False
+MEB1-029,DÜĞÜN ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;liquid_fate;method_note;sodium_unknown,777.7703,777.7703,,False,True,True,False,False,False
+MEB1-031,EKŞİ AŞI,raw_and_cooked_scenario,note,input_note;method_note,2417.173,2417.173,2417.173,False,True,False,False,False,False
+MEB1-033,EKŞİLİ ÇORBA,raw_and_cooked_scenario,note,input_note;method_note,2903.7689,2903.7689,2903.7689,False,True,False,False,False,False
+MEB1-035,ERİŞTE ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,550.031,550.031,550.031,False,False,True,False,False,False
+MEB1-037,ERİŞTE ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,2874.6339,2874.6339,2874.6339,False,False,True,False,False,False
+MEB1-039,ERZİNCAN UN ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown;split_note,1205.873,1205.873,1205.873,False,True,True,False,False,False
+MEB1-041,FASULYE ÇORBASI,raw_and_cooked_scenario,note,input_note,709.372,709.372,709.372,False,True,False,False,False,False
+MEB1-043,FASULYELİ KARA KABAK ÇORBASI,raw_and_cooked_scenario,note,input_note;method_note,602.2845,602.2845,602.2845,False,True,False,False,False,False
+MEB1-045,HARPUT ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;liquid_fate;method_note,5849.315,5849.315,,False,True,False,False,False,False
+MEB1-047,ISIRGAN OTU ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1427.346,1427.346,1427.346,False,True,True,False,False,False
+MEB1-049,KARALAHANA (PANCAR) ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_yield,input_note;liquid_fate;water_only,1942.8065,1942.8065,,False,True,False,False,False,False
+MEB1-051,KARA ÇORBA,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;method_note;sodium_unknown;water_only,1838.222,1838.222,1838.222,False,False,True,False,False,False
+MEB1-053,KESME ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2995.32,2995.32,,False,True,False,False,False,False
+MEB1-055,KIZILCIK TARHANASI ÇORBASI,raw_and_cooked_scenario,note,input_note;method_note,906.3847,906.3847,906.3847,False,True,False,False,False,False
+MEB1-057,KIZILCIK TARHANASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,364.7966,364.7966,364.7966,False,True,True,False,False,False
+MEB1-059,KARA LAHANA ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,919.412,919.412,919.412,False,True,True,False,False,False
+MEB1-061,LEPE,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1649.25,1649.25,1649.25,False,False,True,False,False,False
+MEB1-063,MAŞ ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,2743.791,2743.791,,False,True,True,False,False,False
+MEB1-067,MISIR ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_yield,input_note;liquid_fate;water_only,1410.84,1410.84,,False,True,False,False,False,False
+MEB1-069,MURADİYE ÇORBASI,raw_and_cooked_scenario,note,input_note;method_note,877.9835,877.9835,877.9835,False,True,False,False,False,False
+MEB1-071,OVAMAÇ ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,940.16,940.16,940.16,False,True,True,False,False,False
+MEB1-075,SAKALA ÇARPAN ÇORBA,raw_and_cooked_scenario,note;suppress_yield,input_note;method_note;water_only,1126.971,1126.971,1126.971,False,True,False,False,False,False
+MEB1-077,SIKICIK ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,2097.9541,2097.9541,2097.9541,False,True,True,False,False,False
+MEB1-079,SOĞUK YOĞURT ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium;suppress_yield,discard;input_note;sodium_unknown;water_only,1416.505,1416.505,,False,True,True,False,False,False
+MEB1-081,SÜT ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,1309.7,1309.7,1309.7,False,True,True,False,False,False
+MEB1-083,TARHANA AŞI,raw_and_cooked_scenario,note;suppress_yield,input_note;water_only,1545.4492,1545.4492,1545.4492,False,False,False,False,False,False
+MEB1-085,TARHANA ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,1514.3825,1514.3825,1514.3825,False,True,True,False,False,False
+MEB1-087,TAHRİNLİ ÇORBA,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown;split_note,1166.7856,1166.7856,1166.7856,False,True,True,False,False,False
+MEB1-089,TAZE FASULYE ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;liquid_fate,450.412,450.412,,False,True,False,False,False,False
+MEB1-091,TERMAL ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,731.514,731.514,731.514,False,True,True,False,False,False
+MEB1-093,TİRİT,raw_and_cooked_scenario,note,input_note;method_note,685.6425,685.6425,685.6425,False,True,False,False,False,False
+MEB1-095,TOPALAK ÇORBA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;liquid_fate;method_note;sodium_unknown,4432.622,4432.622,,False,False,True,False,False,False
+MEB1-097,TOYGA ÇORBA,raw_and_cooked_scenario,note,input_note;method_note,1763.9544,1763.9544,1763.9544,False,False,False,False,False,False
+MEB1-099,TOYGA ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,1498.0365,1498.0365,1498.0365,False,True,True,False,False,False
+MEB1-101,TUTMAÇ ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;liquid_fate;method_note;sodium_unknown,1267.7409,1267.7409,,False,True,True,False,False,False
+MEB1-103,YALANCI TOPALAK,blocked,block;note;suppress_sodium,input_note;method_note;missing_input;sodium_unknown,1553.55,1553.55,,False,False,True,False,False,False
+MEB1-105,YARMA ÇORBASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,1311.722,1311.722,,False,True,True,False,False,False
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;method_note;sodium_unknown;water_only,1196.932,1196.932,1196.932,False,True,True,False,False,False
+MEB1-111,AKÇAABAT KÖFTESİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,813.3725,813.3725,,False,True,True,False,False,False
+MEB1-113,ANALIKIZLI KÖFTE,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note;split_note,7545.491,7545.491,,False,True,False,False,False,False
+MEB1-115,ANKARA TAVA,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1951.9576,1951.9576,1951.9576,False,False,True,False,False,False
+MEB1-117,AŞUR,raw_and_cooked_scenario,note,input_note;method_note,5520.225,5520.225,5520.225,False,False,False,False,False,False
+MEB1-119,AYVA BORANİSİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1442.693,1442.693,1442.693,False,False,True,False,False,False
+MEB1-121,AYVA DOLMASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,1880.24,1880.24,1880.24,False,True,True,False,False,False
+MEB1-123,AYVALI ET YEMEĞİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1730.11,1730.11,1730.11,False,True,True,False,False,False
+MEB1-125,BAMYA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;liquid_fate;method_note;sodium_unknown,1203.9594,1203.9594,,False,True,True,False,False,False
+MEB1-127,BASDA,raw_and_cooked_scenario,note,input_note;method_note,3335.511,3335.511,3335.511,False,True,False,False,False,False
+MEB1-131,BEYPAZARI GÜVECİ,raw_and_cooked_scenario,note;suppress_portion,input_note;method_note;portion_conflict,4858.0825,4858.0825,4858.0825,False,False,False,True,True,False
+MEB1-133,BULAK SOĞAN DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,1785.9625,1785.9625,,False,False,False,False,False,False
+MEB1-135,BÜRYAN,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,5427.806,5427.806,5427.806,False,False,True,False,False,False
+MEB1-137,BÜRYAN (PERİVE),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1210.0,1210.0,,False,True,True,False,False,False
+MEB1-139,CİĞER SARMA,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;method_note;sodium_unknown;water_only,3861.025,3861.025,3861.025,False,False,True,False,False,False
+MEB1-141,CİĞER SARMA,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,6715.5,6715.5,6715.5,False,True,True,False,False,False
+MEB1-143,CİĞER SOTE,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1770.8975,1770.8975,1770.8975,False,True,True,False,False,False
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;liquid_fate;method_note;sodium_unknown,2598.4825,2598.4825,,False,False,True,False,False,False
+MEB1-147,ÇİRLEME,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;method_note;portion_conflict;sodium_unknown,7205.65,7205.65,7205.65,False,False,True,True,True,False
+MEB1-149,ÇÖP ŞİŞ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,798.6,798.6,,False,True,False,False,False,False
+MEB1-155,ELİ BÖĞRÜNDE,raw_and_cooked_scenario,,,1128.395,1128.395,1128.395,True,True,False,False,False,False
+MEB1-157,ELMA AŞI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,2301.0,2301.0,2301.0,False,False,True,False,False,False
+MEB1-159,ETLİ ARMUT YAPRAK SARMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;method_note;sodium_unknown,2071.875,2071.875,,False,False,True,False,False,False
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;scope_note;sodium_unknown,1973.6765,1973.6765,1973.6765,False,False,True,False,False,False
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1341.7739,1341.7739,1341.7739,False,True,True,False,False,False
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1629.475,1629.475,,False,False,True,False,False,False
+MEB1-167,ETLİ LAHANA DOLMASI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,1992.7145,1992.7145,1992.7145,False,False,True,False,False,False
+MEB1-169,ETLİ PAZI BORANİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,2848.87,2848.87,,False,True,True,False,False,False
+MEB1-171,ETLİ ÜZÜM YAPRAĞI SARMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;method_note;sodium_unknown,2288.7238,2288.7238,,False,True,True,False,False,False
+MEB1-173,ERİK TAVASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,2306.52,2306.52,2306.52,False,True,True,False,False,False
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1933.55,1933.55,1933.55,False,True,True,False,False,False
+MEB1-177,FIRIN KEBABI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,2729.0,2729.0,,False,True,False,False,False,False
+MEB1-179,FIRIN KEŞKEĞİ,raw_and_cooked_scenario,note,input_note,2987.531,2987.531,2987.531,False,True,False,False,False,False
+MEB1-181,GILORİK,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1763.1831,1763.1831,1763.1831,False,False,True,False,False,False
+MEB1-183,GÜVEÇTE ET,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,2367.425,2367.425,2367.425,False,False,True,False,False,False
+MEB1-185,HARPUT KÖFTE,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,3543.676,3543.676,,False,False,False,False,False,False
+MEB1-187,HAŞUL,raw_and_cooked_scenario,note,input_note;method_note,3528.148,3528.148,3528.148,False,False,False,False,False,False
+MEB1-189,HOMAÇA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;method_note;oil_uptake,824.75,824.75,,False,True,False,False,False,False
+MEB1-191,ITIR YAPRAKLI TAZE ASMA YAPRAĞI SARMASI,raw_and_cooked_scenario,note;suppress_yield,input_note;water_only,6323.55,6323.55,6323.55,False,False,False,False,False,False
+MEB1-193,İÇLİ KÖFTE,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,discard;input_note;liquid_fate;oil_uptake;portion_conflict;sodium_unknown,6419.385,6419.385,,False,False,True,True,True,False
+MEB1-195,İZMİR KÖFTE,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,2475.33,2475.33,,False,True,True,False,False,False
+MEB1-197,İSKİLİP KEBABI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium,brine;discard;input_note;method_note,12802.55,12802.55,,False,False,True,False,False,False
+MEB1-199,İŞKEMBE (PART) DOLMASI,raw_and_cooked_scenario,note;suppress_yield,input_note;water_only,2106.0075,2106.0075,2106.0075,False,False,False,False,False,False
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,5410.0,5410.0,,False,False,True,False,False,False
+MEB1-205,KABAK BASTI,raw_and_cooked_scenario,note,input_note,3235.1461,3235.1461,3235.1461,False,True,False,False,False,False
+MEB1-207,KABAK BORANİYESİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,1987.622,1987.622,,False,False,False,False,False,False
+MEB1-211,KABUNE,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,6743.1199,6743.1199,6743.1199,False,True,True,False,False,False
+MEB1-213,KABURGA DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,discard;input_note;method_note;portion_conflict,5557.62,5557.62,,False,False,False,True,True,False
+MEB1-215,KÂĞIT KEBABI,raw_and_cooked_scenario,note,input_note,564.8,564.8,564.8,False,False,False,False,False,False
+MEB1-217,KAPAMA (ÇÖMLEK KAPAMASI),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,3084.877,3084.877,,False,True,False,False,False,False
+MEB1-219,KARALAHANA SARMASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,3432.064,3432.064,,False,True,False,False,False,False
+MEB1-221,KAYSERİ TAVA,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,4073.515,4073.515,4073.515,False,False,True,False,False,False
+MEB1-223,KAZ TİRİDİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,12782.5,12782.5,,False,False,False,False,False,False
+MEB1-227,KESKİN TAVA,raw_and_cooked_scenario,note,input_note,2340.03,2340.03,2340.03,False,True,False,False,False,False
+MEB1-229,KEŞKEK,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;method_note;portion_conflict;sodium_unknown,8201.286,8201.286,8201.286,False,False,True,True,True,False
+MEB1-233,KİFTİK,raw_and_cooked_scenario,note;suppress_portion,input_note;method_note;portion_conflict,5378.139,5378.139,5378.139,False,False,False,True,True,False
+MEB1-235,KİLİS TAVA,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;portion_conflict;sodium_unknown,4226.88,4226.88,4226.88,False,False,True,True,True,False
+MEB1-237,KİTEL (SİİRT KÖFTESİ),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,discard;input_note;method_note;portion_conflict;sodium_unknown,4157.88,4157.88,,False,False,True,True,True,False
+MEB1-239,KORKOTİLİ (LAHANA) SARMASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2492.84,2492.84,,False,True,True,False,False,False
+MEB1-241,KURU KARAKABAK SARMASI,raw_and_cooked_scenario,note,input_note;method_note,1988.3244,1988.3244,1988.3244,False,True,False,False,False,False
+MEB1-243,KUZU ETLİ ARAPSAÇI,raw_and_cooked_scenario,note,input_note,2067.26,2067.26,2067.26,False,False,False,False,False,False
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,2840.635,2840.635,,False,False,True,False,False,False
+MEB1-247,KUZU GÜVEÇ,raw_and_cooked_scenario,note,input_note;method_note,1092.65,1092.65,1092.65,False,True,False,False,False,False
+MEB1-249,MAKLUBE (ÇEVİRME),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium,brine;input_note;method_note;oil_uptake,3517.5,3517.5,,False,False,True,False,False,False
+MEB1-251,MANİSA KEBABI,blocked,block;note;suppress_cooked_macros,discard;input_note;oil_uptake;scope_note;served_part_only,2079.536,2079.536,,False,False,True,False,False,False
+MEB1-255,ODUN KÖFTE,raw_and_cooked_scenario,note,input_note,3156.13,3156.13,3156.13,False,False,False,False,False,False
+MEB1-257,ORMAN KEBABI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1006.482,1006.482,,False,False,True,False,False,False
+MEB1-259,ÖDEMİŞ KEBABI (KÖFTESİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,3207.7275,3207.7275,,False,True,False,False,False,False
+MEB1-261,ORUK,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,2403.525,2403.525,2403.525,False,True,True,False,False,False
+MEB1-265,PATLICAN (BADILCAN) MUSAKKASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium,brine;discard;input_note;method_note;oil_uptake,1399.275,1399.275,,False,False,True,False,False,False
+MEB1-267,PIRASA DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,2576.543,2576.543,,False,True,True,False,False,False
+MEB1-269,PIRASA DOLMA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1071.46,1071.46,,False,True,True,False,False,False
+MEB1-271,PIRASA MUSAKKA,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,868.5,868.5,868.5,False,True,True,False,False,False
+MEB1-275,SAZAN DOLMASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,8681.825,8681.825,8681.825,False,True,True,False,False,False
+MEB1-277,SİVAS KÖFTESİ,raw_and_cooked_scenario,note;suppress_sodium,scope_note;sodium_unknown,1400.0,1400.0,1400.0,True,True,True,False,False,False
+MEB1-279,SULU KÖFTE,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown;split_note,2146.155,2146.155,2146.155,False,True,True,False,False,False
+MEB1-281,ŞEYH EL MAHŞE,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;scope_note;sodium_unknown,1208.2,1208.2,,False,True,True,False,False,False
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),raw_and_cooked_scenario,suppress_sodium,sodium_unknown,1035.8075,1035.8075,1035.8075,True,True,True,False,False,False
+MEB1-287,TAVUKLU TİLKİŞEN KAVURMA,raw_and_cooked_scenario,note,input_note,859.864,859.864,859.864,False,True,False,False,False,False
+MEB1-289,TESTİ KEBABI,raw_and_cooked_scenario,suppress_sodium,sodium_unknown,1015.497,1015.497,1015.497,True,True,True,False,False,False
+MEB1-291,TEPSİ KEBABI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,590.645,590.645,590.645,False,True,True,False,False,False
+MEB1-293,TEPSİ KIYMA,raw_and_cooked_scenario,note,input_note;method_note,1769.74,1769.74,1769.74,False,True,False,False,False,False
+MEB1-295,TONUS KÖFTESİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2623.938,2623.938,,False,True,False,False,False,False
+MEB1-297,TOPALAK,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,3792.845,3792.845,3792.845,False,True,True,False,False,False
+MEB1-301,YUVALAMA,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;method_note;sodium_unknown;water_only,6295.62,6295.62,6295.62,False,True,True,False,False,False
+MEB1-303,YOĞURTLU KÖFTE,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,2114.2139,2114.2139,,False,True,False,False,False,False
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,3811.96,3811.96,3811.96,False,False,True,False,False,False
+MEB1-307,YÖRESEL KEŞKEK,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,6534.325,6534.325,,False,False,True,False,False,False
+MEB1-309,ZEYTİNYAĞLI TEPSİ ORUĞU,raw_and_cooked_scenario,note,input_note;method_note,6775.108,6775.108,6775.108,False,False,False,False,False,False
+MEB2-003,BASMA PİDE,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1979.0155,1979.0155,1979.0155,False,False,True,False,False,False
+MEB2-005,BATMA,raw_and_cooked_scenario,note,input_note;method_note,2018.7,2018.7,2018.7,False,True,False,False,False,False
+MEB2-007,BAZLAMA,raw_and_cooked_scenario,note,input_note,10983.3225,10983.3225,10983.3225,True,False,False,False,False,False
+MEB2-009,BİDELEME,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,1399.17,1399.17,,False,False,False,False,False,False
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;oil_uptake;sodium_unknown,6645.95,6645.95,,False,True,True,False,False,False
+MEB2-013,CEVİZLİ GÖMEÇ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,10785.355,10785.355,,False,True,False,False,False,False
+MEB2-015,CİMCİK,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,2641.66,2641.66,,False,True,True,False,False,False
+MEB2-017,CİMCİK,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2914.705,2914.705,,False,False,False,False,False,False
+MEB2-019,CİNCİNELİ SU BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,discard;input_note;method_note;portion_conflict,5579.5,5579.5,,False,False,False,True,True,False
+MEB2-021,ÇAKMAK,raw_and_cooked_scenario,note,input_note,5278.12,5278.12,5278.12,False,False,False,False,False,False
+MEB2-023,Çİ BÖREK,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,2294.4375,2294.4375,,False,True,False,False,False,False
+MEB2-027,ÇİLLİ,raw_and_cooked_scenario,note;suppress_portion,input_note;method_note;portion_conflict,6505.2835,6505.2835,6505.2835,False,False,False,True,True,False
+MEB2-029,ÇINGILLI PİLAV,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,2054.4952,2054.4952,,False,True,True,False,False,False
+MEB2-031,DOLMA İÇİ,raw_and_partial_cooked,note;suppress_cooked_macros_and_sodium;suppress_sodium,brine;input_note;method_note;sodium_unknown,708.0,708.0,,False,False,True,False,False,False
+MEB2-033,EL KÖFTESİ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,4377.255,4377.255,,False,True,False,False,False,False
+MEB2-035,ETLİ EKMEK,raw_and_cooked_scenario,note,input_note;method_note,3820.1375,3820.1375,3820.1375,False,False,False,False,False,False
+MEB2-037,ETLİ EKMEK,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;portion_conflict;sodium_unknown,5766.9,5766.9,5766.9,False,False,True,True,True,False
+MEB2-039,ERZURUM KETESİ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,8664.05,8664.05,,False,False,False,False,False,False
+MEB2-041,FELLAH KÖFTESİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,1568.8246,1568.8246,,False,True,True,False,False,False
+MEB2-043,GÖBETE BÖREĞİ,raw_and_cooked_scenario,note,input_note,3087.554,3087.554,3087.554,False,True,False,False,False,False
+MEB2-045,GÖZLEME (YAĞLI EKMEK),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;oil_uptake;sodium_unknown,2557.3,2557.3,,False,False,True,False,False,False
+MEB2-047,HALUŞKA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,2289.9168,2289.9168,,False,False,False,False,False,False
+MEB2-049,HAMSİLİ PİLAV,raw_and_cooked_scenario,note,input_note;method_note,3240.2746,3240.2746,3240.2746,False,False,False,False,False,False
+MEB2-051,HAMSİLİ EKMEK,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;input_note;method_note;oil_uptake;sodium_unknown,4633.67,4633.67,,False,False,True,False,False,False
+MEB2-053,HANGEL,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;liquid_fate,2362.183,2362.183,,False,False,False,False,False,False
+MEB2-055,HAŞHAŞLI KÖMBE,raw_and_cooked_scenario,note,input_note;method_note,5885.64,5885.64,5885.64,False,False,False,False,False,False
+MEB2-057,HIDIRELLEZ PİLAVI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;liquid_fate;method_note;sodium_unknown,3855.6,3855.6,,False,False,True,False,False,False
+MEB2-059,HINGAL,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2160.002,2160.002,,False,True,False,False,False,False
+MEB2-061,ISLAMA,raw_and_cooked_scenario,note,input_note;method_note,7885.9,7885.9,7885.9,False,False,False,False,False,False
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,3251.053,3251.053,,False,True,True,False,False,False
+MEB2-065,İÇ ETLİ HAMUR,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;oil_uptake;scope_note;sodium_unknown,9682.04,9682.04,,False,False,True,False,False,False
+MEB2-067,KABAK BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;oil_uptake;portion_conflict,11666.27,11666.27,,False,False,False,True,True,False
+MEB2-069,KABAKLI GÖZLEME,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,2344.0965,2344.0965,2344.0965,False,True,True,False,False,False
+MEB2-071,KAÇAMAK,raw_and_cooked_scenario,note,input_note,3947.793,3947.793,3947.793,False,True,False,False,False,False
+MEB2-073,KAHA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;oil_uptake,4663.0305,4663.0305,,False,False,False,False,False,False
+MEB2-077,KANDİLLİ MANTI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,8206.8,8206.8,8206.8,False,True,True,False,False,False
+MEB2-081,KAŞIK HAMURU,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;scope_note;sodium_unknown,683.667,683.667,,False,True,True,False,False,False
+MEB2-083,KAYPANCAK,blocked,block;note,input_note;missing_input,2027.131,2027.131,,False,False,True,False,False,False
+MEB2-085,KAYTAZ BÖREĞİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,5833.8912,5833.8912,5833.8912,False,False,True,False,False,False
+MEB2-087,KIYMALI NOKUL,raw_and_cooked_scenario,note,input_note;method_note,6604.095,6604.095,6604.095,False,False,False,False,False,False
+MEB2-091,KOZA KABUĞU,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note;oil_uptake,2612.4911,2612.4911,,False,False,False,False,False,False
+MEB2-093,KURU ÜZÜMLÜ PİLAV,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,1967.523,1967.523,1967.523,False,False,True,False,False,False
+MEB2-095,KUYMAK (KAZI KALDIRAN),raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,1676.574,1676.574,1676.574,False,False,True,False,False,False
+MEB2-097,LEPE,raw_and_cooked_scenario,note,input_note;method_note,849.5997,849.5997,849.5997,False,True,False,False,False,False
+MEB2-099,LOKUM PİLAVI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,discard;input_note;portion_conflict,4028.7,4028.7,,False,False,True,True,True,False
+MEB2-101,MANTI,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;method_note;portion_conflict;sodium_unknown,2096.745,2096.745,2096.745,False,False,True,True,True,False
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;liquid_fate;sodium_unknown,2130.984,2130.984,,False,False,True,False,False,False
+MEB2-105,MERCİMEKLİ BÜKME,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;method_note;portion_conflict;sodium_unknown,7607.95,7607.95,7607.95,False,False,True,True,True,False
+MEB2-107,MERCİMEKLİ MANTI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,3529.9175,3529.9175,,False,False,True,False,False,False
+MEB2-109,MOR HAVUÇ PİLAVI,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,6314.4375,6314.4375,6314.4375,False,False,True,False,False,False
+MEB2-111,MUHAŞERLİ PİLAVI,raw_and_cooked_scenario,note,input_note;method_note,1583.2576,1583.2576,1583.2576,False,False,False,False,False,False
+MEB2-113,NOKUL,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,6906.458,6906.458,6906.458,False,False,True,False,False,False
+MEB2-117,OVMAÇ,raw_and_cooked_scenario,note,input_note;scope_note,2886.175,2886.175,2886.175,True,True,False,False,False,False
+MEB2-119,PAT PAT,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1578.5,1578.5,,False,True,True,False,False,False
+MEB2-121,PAZILI BURMALI BÖREK,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,3229.09,3229.09,,False,True,False,False,False,False
+MEB2-123,PEHLİLİ PİLAV,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;method_note;oil_uptake,3299.4479,3299.4479,,False,True,False,False,False,False
+MEB2-125,PERDE PİLAVI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;method_note;oil_uptake;portion_conflict,9858.7,9858.7,,False,False,False,True,True,False
+MEB2-127,PERİŞKA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,3235.0805,3235.0805,,False,False,True,False,False,False
+MEB2-129,SAÇAKLI MANTI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,1407.5839,1407.5839,1407.5839,False,True,True,False,False,False
+MEB2-131,SARIMSAKLI TAVUK BULGURU,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,2489.8,2489.8,,False,True,True,False,False,False
+MEB2-133,SEMSEK,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,discard;input_note;method_note;oil_uptake;portion_conflict;sodium_unknown,7147.9,7147.9,,False,False,True,True,True,False
+MEB2-135,SIRIN,raw_and_cooked_scenario,note,input_note,5152.955,5152.955,5152.955,False,False,False,False,False,False
+MEB2-137,SİRON,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,3110.15,3110.15,3110.15,False,False,True,False,False,False
+MEB2-139,SU BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;sodium_unknown,5645.175,5645.175,,False,False,True,False,False,False
+MEB2-141,ŞAM BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,discard;input_note;method_note;oil_uptake;portion_conflict;sodium_unknown,4288.615,4288.615,,False,False,True,True,True,False
+MEB2-143,TAN PİLAVI,raw_and_cooked_scenario,note;suppress_portion,input_note;method_note;portion_conflict,5124.4,5124.4,5124.4,False,False,False,True,True,False
+MEB2-145,TAS PİLAVI,raw_and_cooked_scenario,note;suppress_yield,input_note;method_note;water_only,2112.595,2112.595,2112.595,False,True,False,False,False,False
+MEB2-147,TAŞ EKMEĞİ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,3821.331,3821.331,,False,False,False,False,False,False
+MEB2-149,TATAR GÖBETESİ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,13035.84,13035.84,13035.84,False,False,True,False,False,False
+MEB2-151,TAVŞAN İÇLİ PİLAV,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,6528.9925,6528.9925,6528.9925,False,False,True,False,False,False
+MEB2-153,TIK TIK MANTI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,2395.567,2395.567,,False,True,False,False,False,False
+MEB2-155,VELİBAĞI,raw_and_cooked_scenario,note,input_note,2086.722,2086.722,2086.722,True,False,False,False,False,False
+MEB2-157,YAĞLAMA,raw_and_cooked_scenario,note;suppress_portion;suppress_sodium,input_note;method_note;portion_conflict;sodium_unknown,3533.84,3533.84,3533.84,False,False,True,True,True,False
+MEB2-161,YOĞURT BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;oil_uptake;sodium_unknown,4664.84,4664.84,,False,True,True,False,False,False
+MEB2-163,YOĞURTLU KÂA,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,4210.0544,4210.0544,4210.0544,False,True,True,False,False,False
+MEB2-165,YUMRU MANTI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note;oil_uptake,2440.495,2440.495,,False,False,False,False,False,False
+MEB2-169,ANTALYA USULÜ TAHİNLİ KABAK TATLISI,raw_and_cooked_scenario,note,input_note,3148.8812,3148.8812,3148.8812,False,True,False,False,False,False
+MEB2-171,BİCİ BİCİ,raw_and_cooked_scenario,note;suppress_yield,input_note;water_only,751.75,751.75,751.75,False,True,False,False,False,False
+MEB2-173,CENNET KÜNKÜ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,input_note;liquid_fate;oil_uptake;portion_conflict;sodium_unknown,6162.6,6162.6,,False,False,True,True,True,False
+MEB2-175,ÇAKAL HELVA,raw_and_cooked_scenario,note,input_note;method_note,3687.1,3687.1,3687.1,False,False,False,False,False,False
+MEB2-177,ÇITIRMAK,raw_and_cooked_scenario,note,input_note;method_note,1968.33,1968.33,1968.33,False,False,False,False,False,False
+MEB2-179,DUT UNU,raw_and_cooked_scenario,note,input_note;scope_note,1021.2,1021.2,1021.2,True,False,False,False,False,False
+MEB2-181,DOLAZ,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,3840.4,3840.4,3840.4,False,True,True,False,False,False
+MEB2-183,EV BAKLAVASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;liquid_fate;portion_conflict,10608.37,10608.37,,False,False,False,True,True,False
+MEB2-187,FINDIKLI YUFKA TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,4771.0235,4771.0235,,False,True,False,False,False,False
+MEB2-189,FIRINDA PORTAKALLI VE ELMALI TAHİN HELVA,raw_and_cooked_scenario,note,input_note,1815.666,1815.666,1815.666,False,True,False,False,False,False
+MEB2-191,GASEFE TATLISI,blocked,block;note;suppress_cooked_macros,input_note;liquid_fate;method_note;served_part_only,2883.8,2883.8,,False,False,True,False,False,False
+MEB2-193,GEREBİÇ,raw_and_cooked_scenario,note;suppress_portion,input_note;portion_conflict,25666.5,25666.5,25666.5,False,False,False,True,True,False
+MEB2-195,HAMURSUZ TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,6065.604,6065.604,,False,False,False,False,False,False
+MEB2-197,HELVA,raw_and_cooked_scenario,note,input_note,612.912,612.912,612.912,False,False,False,False,False,False
+MEB2-199,HÖŞMERİM,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,2781.251,2781.251,2781.251,False,True,True,False,False,False
+MEB2-201,HÖŞMERİM,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;oil_uptake;portion_conflict,4279.9,4279.9,,False,False,False,True,True,False
+MEB2-203,HÖŞMERİM TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;oil_uptake;portion_conflict,4367.6,4367.6,,False,False,False,True,True,False
+MEB2-205,İZMİR LOKMA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;oil_uptake,5944.57,5944.57,,False,False,False,False,False,False
+MEB2-207,KADAYIF DOLMASI,blocked,block;note;suppress_cooked_macros,input_note;liquid_fate;method_note;oil_uptake;served_part_only,10576.4,10576.4,,False,False,True,False,False,False
+MEB2-209,KADI GÖBEĞİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;liquid_fate;method_note,7197.25,7197.25,,False,False,False,False,False,False
+MEB2-211,KARS HELVASI (UMAÇ),raw_and_cooked_scenario,note,input_note;method_note,3724.75,3724.75,3724.75,False,False,False,False,False,False
+MEB2-213,KAŞIK HAMURU (MAMALİKA),raw_and_cooked_scenario,note,input_note;method_note,815.412,815.412,815.412,False,False,False,False,False,False
+MEB2-215,KATMER,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;liquid_fate;sodium_unknown,20682.964,20682.964,,False,False,True,False,False,False
+MEB2-217,KATMER TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,10238.155,10238.155,,False,False,False,False,False,False
+MEB2-219,KAVŞAK TATLISI,raw_and_cooked_scenario,note,input_note,4398.5,4398.5,4398.5,False,False,False,False,False,False
+MEB2-221,"KAVUT (PIHTI, HELVA)",raw_and_cooked_scenario,note;suppress_portion,input_note;method_note;portion_conflict,9827.5,9827.5,9827.5,False,False,False,True,True,False
+MEB2-223,KAYGANA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;oil_uptake;sodium_unknown,700.551,700.551,,False,False,True,False,False,False
+MEB2-225,KAYISI MUSAKKASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,discard;input_note;method_note;portion_conflict;sodium_unknown,10772.915,10772.915,,False,False,True,True,True,False
+MEB2-227,KAYISI TATLISI (ÇİR TATLISI),raw_and_cooked_scenario,note,input_note,2963.0,2963.0,2963.0,False,False,False,False,False,False
+MEB2-229,KAYSEFE,raw_and_cooked_scenario,note,input_note,1653.831,1653.831,1653.831,False,True,False,False,False,False
+MEB2-231,KEDİ BATMAZ,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,2907.5,2907.5,2907.5,False,True,True,False,False,False
+MEB2-233,KEDİ BATMAZ,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,3177.862,3177.862,3177.862,False,False,True,False,False,False
+MEB2-235,KÜNEFE,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,13247.2367,13247.2367,,False,False,False,False,False,False
+MEB2-237,KURU TAVA TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,input_note;liquid_fate;oil_uptake;portion_conflict;sodium_unknown,7313.814,7313.814,,False,False,True,True,True,False
+MEB2-239,KÖY USULÜ TEL KADAYIF,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;method_note,5493.2,5493.2,,False,False,False,False,False,False
+MEB2-241,MAFİŞ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;oil_uptake,3237.7034,3237.7034,,False,False,False,False,False,False
+MEB2-243,MALAK,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,1908.0,1908.0,1908.0,False,False,True,False,False,False
+MEB2-245,MAMALİNGA,raw_and_cooked_scenario,note,input_note,723.4692,723.4692,723.4692,False,True,False,False,False,False
+MEB2-247,OKLAVA ÇEKMESİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;liquid_fate;portion_conflict,10193.96,10193.96,,False,False,False,True,True,False
+MEB2-249,ÖKSÜZ HELVASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;oil_uptake;portion_conflict,4741.4,4741.4,,False,False,False,True,True,False
+MEB2-251,PEKMEZ BULAMACI (ÇAKAL ÇÖKTÜ),raw_and_cooked_scenario,note,input_note;method_note,1833.2,1833.2,1833.2,False,True,False,False,False,False
+MEB2-253,PEKMEZ HELVASI,raw_and_cooked_scenario,note;suppress_portion,input_note;portion_conflict,4305.5,4305.5,4305.5,False,False,False,True,True,False
+MEB2-255,PESTİLLİ YUMURTA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,1932.531,1932.531,,False,True,False,False,False,False
+MEB2-257,PEPEÇURA,blocked,block;note;suppress_cooked_macros,discard;input_note;liquid_fate;served_part_only,3921.56,3921.56,,False,False,True,False,False,False
+MEB2-259,PEYNİR HELVASI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake;scope_note,6715.9761,6715.9761,,False,False,False,False,False,False
+MEB2-261,PEYNİR SÜNDÜRMESİ,raw_and_cooked_scenario,note,input_note,6194.553,6194.553,6194.553,False,True,False,False,False,False
+MEB2-263,PEYNİR TOPAĞI,raw_and_cooked_scenario,note;suppress_portion,input_note;portion_conflict,7108.8,7108.8,7108.8,False,False,False,True,True,False
+MEB2-265,SAMAKSA,raw_and_cooked_scenario,note,input_note,3815.0,3815.0,3815.0,False,True,False,False,False,False
+MEB2-267,SÜTLÜ İNCİR TATLISI,raw_and_cooked_scenario,note,input_note,2149.89,2149.89,2149.89,False,True,False,False,False,False
+MEB2-269,ŞEKER İŞİ,raw_and_cooked_scenario,note;suppress_portion,input_note;method_note;portion_conflict,6988.852,6988.852,6988.852,False,False,False,True,True,False
+MEB2-271,ŞEKERPARE,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;method_note,8550.18,8550.18,,False,False,False,False,False,False
+MEB2-273,ŞILLIK,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate;oil_uptake,2739.1,2739.1,,False,True,False,False,False,False
+MEB2-277,TIRTIL TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion;suppress_sodium,input_note;liquid_fate;portion_conflict;sodium_unknown,8763.1867,8763.1867,,False,False,True,True,True,False
+MEB2-279,TOSMANKARA,raw_and_cooked_scenario,note,input_note,3729.2365,3729.2365,3729.2365,False,True,False,False,False,False
+MEB2-281,UN HELVASI,raw_and_cooked_scenario,note,input_note,6049.25,6049.25,6049.25,False,False,False,False,False,False
+MEB2-283,YUFKA TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;liquid_fate;portion_conflict,2875.5,2875.5,,False,False,False,True,True,False
+MEB2-285,YUMURTA HELVASI,raw_and_cooked_scenario,note,input_note;method_note,5403.1,5403.1,5403.1,False,True,False,False,False,False
+MEB2-287,YUMURTA TATLISI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_portion,input_note;liquid_fate;portion_conflict,9656.35,9656.35,,False,False,False,True,True,False
+MEB2-289,ZERDE,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;liquid_fate,1033.65,1033.65,,False,True,False,False,False,False
+MEB2-291,ZERDE,raw_and_cooked_scenario,note;suppress_portion,input_note;portion_conflict,6845.0,6845.0,6845.0,False,False,False,True,True,False
+MEB2-293,ZERDE,raw_and_cooked_scenario,note,input_note,730.7061,730.7061,730.7061,False,False,False,False,False,False
+MEB2-295,ZERDE TATLISI,raw_and_cooked_scenario,note,input_note,1487.19,1487.19,1487.19,False,True,False,False,False,False
+MEB3-005,AKKIZ,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;scope_note;sodium_unknown,1065.161,1065.161,1065.161,False,True,True,False,False,False
+MEB3-007,ANTALYA PİYAZI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium,brine;discard;input_note,3566.4995,3566.4995,,False,False,True,False,True,False
+MEB3-009,ARAPSAÇI KAVURMASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,680.551,680.551,680.551,False,False,True,False,False,False
+MEB3-011,BABAGANNUŞ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,727.1256,727.1256,,False,False,False,False,False,False
+MEB3-013,BALCAN SOĞAN,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,903.5644,903.5644,,False,False,True,False,False,False
+MEB3-015,BAKLA,blocked,block;note;suppress_cooked_macros;suppress_sodium;suppress_yield,discard;input_invalid;input_note;sodium_unknown;water_only,1748.1632,1748.1632,,False,False,True,False,False,False
+MEB3-017,BAKLA DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium;suppress_yield,discard;input_note;sodium_unknown;water_only,3364.245,3364.245,,False,False,True,False,False,False
+MEB3-019,BAKLA EZMESİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;liquid_fate,3338.225,3338.225,,False,False,False,False,False,False
+MEB3-021,BAKLA KIZARTMASI (YALANCI BALIK KIZARTMASI),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note;oil_uptake,1220.76,1220.76,,False,True,False,False,False,False
+MEB3-023,BAT,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium;suppress_yield,discard;input_note;scope_note;sodium_unknown;water_only,1773.855,1773.855,,False,False,True,False,False,False
+MEB3-025,BATIRIK,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_yield,discard;input_note;method_note;split_note;water_only,9507.82,9507.82,,False,True,False,False,False,False
+MEB3-027,BATIRIK,raw_and_cooked_scenario,note;suppress_portion;suppress_yield,input_note;portion_conflict;scope_note;water_only,4624.8787,4624.8787,4624.8787,False,False,False,True,True,False
+MEB3-029,BATIRMA (BATIRIK),raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;scope_note;sodium_unknown;split_note,4870.9424,4870.9424,4870.9424,False,True,True,False,False,False
+MEB3-031,BELLO (MERCİMEKLİ KÖFTE),raw_and_cooked_scenario,note,input_note,2094.37,2094.37,2094.37,False,True,False,False,False,False
+MEB3-033,BEZELYE DİBLESİ,raw_and_cooked_scenario,suppress_sodium,sodium_unknown,2047.5,2047.5,2047.5,True,True,True,False,False,False
+MEB3-035,BEZELYE KIZARTMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;sodium_unknown,1771.9815,1771.9815,,False,False,True,False,False,False
+MEB3-037,BEZELYE TURŞUSU,blocked,block;note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;pickle;sodium_unknown,448.31,448.31,,False,False,True,False,False,False
+MEB3-039,BİBER TATARI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1181.517,1181.517,,False,True,True,False,False,False
+MEB3-041,BİBER TURŞUSU KAVURMASI,raw_and_partial_cooked,note;suppress_cooked_macros_and_sodium;suppress_sodium,brine;input_note;sodium_unknown,715.0,715.0,,False,True,True,False,False,False
+MEB3-043,BORANA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,1309.1946,1309.1946,,False,True,False,False,False,False
+MEB3-047,BÖRÜLCE GEVREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1783.95,1783.95,,False,True,True,False,False,False
+MEB3-049,BÖRÜLCE SALATASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium;suppress_yield,discard;input_note;sodium_unknown;water_only,2264.421,2264.421,,False,True,True,False,False,False
+MEB3-051,CEVİZLİ YAPRAK SARMA,raw_and_partial_cooked,note;suppress_cooked_macros_and_sodium;suppress_sodium,brine;input_note;method_note;sodium_unknown,2553.9,2553.9,,False,False,True,False,False,False
+MEB3-053,CİBEZ SALATASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,905.11,905.11,,False,True,False,False,False,False
+MEB3-055,ÇINTAR KAVURMASI,raw_and_cooked_scenario,note,input_note,944.865,944.865,944.865,False,True,False,False,False,False
+MEB3-057,ÇINTAR KIZARTMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;oil_uptake;sodium_unknown,1136.9,1136.9,,False,True,True,False,False,False
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,334.4,334.4,334.4,False,True,True,False,False,False
+MEB3-063,ÇÖKELEKLİ BİBER DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake;split_note,4685.06,4685.06,,False,False,False,False,False,False
+MEB3-065,ÇÜRÜTME,raw_and_cooked_scenario,note,input_note;method_note,1398.9783,1398.9783,1398.9783,False,True,False,False,False,False
+MEB3-069,DIVIL,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;scope_note;sodium_unknown,1135.135,1135.135,,False,True,True,False,False,False
+MEB3-071,DİKENUCU KAVURMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,776.0002,776.0002,,False,True,True,False,False,False
+MEB3-073,DİKENUCU SALATASI (KASİKE),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1081.2202,1081.2202,,False,True,True,False,False,False
+MEB3-075,DOMATESLİ BULGUR YEMEĞİ,raw_and_cooked_scenario,note,input_note;method_note,1166.015,1166.015,1166.015,False,True,False,False,False,False
+MEB3-077,DÖNDERME (ISIRGAN OTU),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;oil_uptake;scope_note;sodium_unknown,830.22,830.22,,False,True,True,False,False,False
+MEB3-079,EBEGÜMECİ SARMASI,raw_and_cooked_scenario,note;suppress_yield,input_note;method_note;water_only,1565.289,1565.289,1565.289,False,False,False,False,False,False
+MEB3-081,EBEGÜMECİ YEMEĞİ,raw_and_cooked_scenario,note,input_note;method_note,1344.7454,1344.7454,1344.7454,False,True,False,False,False,False
+MEB3-085,EKŞİLİ PATLICAN,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;method_note;oil_uptake,354.1775,354.1775,,False,True,False,False,False,False
+MEB3-087,ENGİNAR DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_yield,discard;input_note;water_only,2480.227,2480.227,,False,True,False,False,False,False
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;method_note;sodium_unknown;water_only,629.64,629.64,629.64,False,True,True,False,False,False
+MEB3-093,FELLAH KÖFTESİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;scope_note,1859.56,1859.56,,False,False,False,False,False,False
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,1430.8347,1430.8347,1430.8347,False,False,True,False,False,False
+MEB3-097,GALDİRİK DİBLESİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,936.6686,936.6686,,False,True,True,False,False,False
+MEB3-099,GALDİRİK TURŞUSU,blocked,block;note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;pickle;sodium_unknown,69.9517,69.9517,,False,False,True,False,False,False
+MEB3-101,HAMSİ KUŞU,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,2191.3262,2191.3262,,False,True,False,False,False,False
+MEB3-103,HARŞO,raw_and_cooked_scenario,note,input_note,659.2675,659.2675,659.2675,False,False,False,False,False,False
+MEB3-105,HARDAL EKŞİLEMESİ,raw_and_partial_cooked,suppress_cooked_macros,discard,666.735,666.735,,False,True,False,False,False,False
+MEB3-107,HİBEŞ,raw_and_cooked_scenario,note;suppress_sodium,input_note;scope_note;sodium_unknown,1489.2705,1489.2705,1489.2705,True,False,True,False,False,False
+MEB3-109,ISIRGAN KUYMAĞI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,761.42,761.42,,False,False,True,False,False,False
+MEB3-111,ISIRGAN SIZBALI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,787.74,787.74,,False,True,True,False,False,False
+MEB3-113,ISIRGAN YAĞLACI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,2729.985,2729.985,,False,False,True,False,False,False
+MEB3-115,ISPANAK BAŞI YEMEĞİ,raw_and_cooked_scenario,note,input_note;method_note,852.4239,852.4239,852.4239,False,True,False,False,False,False
+MEB3-117,ISPANAK KÖKÜ TURŞUSU,blocked,block;note,input_note;pickle,2284.2803,2284.2803,,False,False,True,False,False,False
+MEB3-119,ISPIT KAVURMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1417.6266,1417.6266,,False,False,True,False,False,False
+MEB3-123,KABAK MANTARI,raw_and_cooked_scenario,note,input_note,690.393,690.393,690.393,False,True,False,False,False,False
+MEB3-127,KALAMAR DOLMASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,2714.85,2714.85,2714.85,False,True,True,False,False,False
+MEB3-129,KALDİREK (HODAN),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,624.7818,624.7818,,False,True,True,False,False,False
+MEB3-131,KALDİRİK DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1998.9784,1998.9784,,False,False,True,False,False,False
+MEB3-133,KALDİRİK KAVURMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,638.3892,638.3892,,False,True,True,False,False,False
+MEB3-137,KAYA KORUĞU YOĞURTLAMASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,517.641,517.641,,False,True,False,False,False,False
+MEB3-139,KAYIK,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1693.33,1693.33,,False,True,True,False,False,False
+MEB3-145,KELEM (LAHANA) DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;method_note;sodium_unknown,3030.0196,3030.0196,,False,True,True,False,False,False
+MEB3-147,KELLE PEYNİRLİ PATLICAN,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,1495.12,1495.12,,False,False,False,False,False,False
+MEB3-149,KENGER DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,2446.81,2446.81,,False,True,True,False,False,False
+MEB3-151,KISIR,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;scope_note;sodium_unknown;water_only,3284.8336,3284.8336,3284.8336,False,True,True,False,False,False
+MEB3-153,KISIR,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;scope_note;sodium_unknown;water_only,3930.9067,3930.9067,3930.9067,False,False,True,False,False,False
+MEB3-157,KURU BİBER KIZARTMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;oil_uptake;sodium_unknown,420.1275,420.1275,,False,False,True,False,False,False
+MEB3-159,KURUTULMUŞ PATLICAN YEMEĞİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,1980.0966,1980.0966,,False,False,False,False,False,False
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),blocked,block;note;suppress_sodium,input_invalid;input_note;sodium_unknown,796.11,796.11,,False,False,True,False,False,False
+MEB3-163,KOFİK DOLMA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,5690.0663,5690.0663,,False,False,True,False,False,False
+MEB3-165,KÖLLE,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,3019.0936,3019.0936,,False,True,False,False,False,False
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,3791.415,3791.415,,False,True,True,False,False,False
+MEB3-169,LOR DOLMASI,raw_and_cooked_scenario,note,method_note,3366.97,3366.97,3366.97,True,True,False,False,False,False
+MEB3-171,MADIMAK,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;scope_note;sodium_unknown,2279.65,2279.65,2279.65,False,True,True,False,False,False
+MEB3-173,MADIMAK,raw_and_cooked_scenario,note,input_note,888.4025,888.4025,888.4025,False,False,False,False,False,False
+MEB3-175,MIHLAMA (MIKLA),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;oil_uptake;sodium_unknown,2184.0,2184.0,,False,False,True,False,False,False
+MEB3-177,MERCİMEKLİ KÖFTE,raw_and_cooked_scenario,note,input_note;method_note,3716.62,3716.62,3716.62,False,False,False,False,False,False
+MEB3-179,MERCİMEKLİ YAPRAK SARMA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;method_note;sodium_unknown,3014.45,3014.45,,False,True,True,False,False,False
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1626.3922,1626.3922,,False,True,True,False,False,False
+MEB3-183,MEREVCEN MÜCVERİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;sodium_unknown,1365.9972,1365.9972,,False,False,True,False,False,False
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,blocked,block;note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;method_note;pickle;sodium_unknown,503.5902,503.5902,,False,False,True,False,False,False
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,625.3112,625.3112,,False,False,True,False,False,False
+MEB3-191,OT BULGURLAMASI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;scope_note;sodium_unknown,894.7198,894.7198,894.7198,False,True,True,False,False,False
+MEB3-193,OTLU ENGİNAR DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,1717.995,1717.995,,False,True,True,False,False,False
+MEB3-195,OTLU KAYGANA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;sodium_unknown,684.6642,684.6642,,False,False,True,False,False,False
+MEB3-197,ÖVELEMEÇ,raw_and_cooked_scenario,note;suppress_sodium,input_note;scope_note;sodium_unknown,4360.65,4360.65,4360.65,True,True,True,False,False,False
+MEB3-199,ÖZEK KAVURMA,raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,714.5,714.5,714.5,False,True,True,False,False,False
+MEB3-205,PANCAR YEMEĞİ,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,1556.412,1556.412,,False,True,False,False,False,False
+MEB3-207,PATATESLİ İÇLİ KÖFTE,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,3075.493,3075.493,,False,True,True,False,False,False
+MEB3-209,PATLICAN BORANA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,533.455,533.455,,False,True,True,False,False,False
+MEB3-211,PATLICANLI CİVE,raw_and_cooked_scenario,note,input_note;method_note,1270.135,1270.135,1270.135,False,True,False,False,False,False
+MEB3-213,PIRASA DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,2592.1164,2592.1164,,False,True,True,False,False,False
+MEB3-215,PEZİK MIHLAMASI,raw_and_cooked_scenario,note,input_note,1082.31,1082.31,1082.31,False,False,False,False,False,False
+MEB3-217,PEZİK DÖŞEMESİ,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,279.22,279.22,,False,False,True,False,False,False
+MEB3-219,PEZİK KÖKÜ TURŞUSU,blocked,block;note;suppress_cooked_macros;suppress_cooked_macros_and_sodium;suppress_sodium,brine;discard;input_note;pickle;sodium_unknown,483.31,483.31,,False,False,True,False,False,False
+MEB3-221,PİRİNÇLİ SEMİZOTU,raw_and_cooked_scenario,note,input_note;method_note,724.561,724.561,724.561,False,True,False,False,False,False
+MEB3-223,SAKARCA KIZARTMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;sodium_unknown,1974.025,1974.025,,False,False,True,False,False,False
+MEB3-225,SAKARCA TAVA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note;oil_uptake,396.7796,396.7796,,False,False,False,False,False,False
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,1655.78,1655.78,,False,False,True,False,False,False
+MEB3-229,SETİK KÖFTE,raw_and_cooked_scenario,note;suppress_sodium;suppress_yield,input_note;sodium_unknown;water_only,1198.8,1198.8,1198.8,False,True,True,False,False,False
+MEB3-231,SOĞAN AŞI,raw_and_cooked_scenario,note;suppress_sodium,input_note;method_note;sodium_unknown,949.1,949.1,949.1,False,False,True,False,False,False
+MEB3-233,ŞAKŞUKA,blocked,block;note;suppress_cooked_macros,input_note;missing_input;oil_uptake,1230.736,1230.736,,False,False,True,False,False,False
+MEB3-239,TARATORLU PİYAZ,raw_and_cooked_scenario,note,input_note,2546.285,2546.285,2546.285,True,False,False,False,False,False
+MEB3-241,TARHANA YOĞURDU (DORAK AŞI),raw_and_cooked_scenario,note;suppress_sodium,input_note;sodium_unknown,762.5339,762.5339,762.5339,False,False,True,False,False,False
+MEB3-243,TAZE FASULYE KAVURMASI,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;method_note,1587.625,1587.625,,False,True,False,False,False,False
+MEB3-247,TOLİK (EBEGÜMECİ),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;scope_note;sodium_unknown,1535.4045,1535.4045,,False,True,True,False,False,False
+MEB3-249,TOMARA TAVASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;scope_note;sodium_unknown,698.5365,698.5365,,False,False,True,False,False,False
+MEB3-255,YALANCI KURU PATLICAN DOLMASI,blocked,block;note,input_note;missing_input,2307.6393,2307.6393,,False,False,True,False,False,False
+MEB3-257,YAPRAK SARMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;sodium_unknown,3408.49,3408.49,,False,False,True,False,False,False
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;sodium_unknown,1162.2092,1162.2092,,False,True,True,False,False,False
+MEB3-261,YOĞURTLU TAZE FASULYE,raw_and_cooked_scenario,note;suppress_sodium,covered_by_pilot;input_note;sodium_unknown,503.705,496.165,496.165,False,False,True,False,False,False
+MEB3-263,YUMURTA DOLMASI,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,input_note;method_note;oil_uptake;sodium_unknown,1594.08,1594.08,,False,True,True,False,False,False
+MEB3-267,ZEYTİNYAĞLI ENGİNAR,raw_and_cooked_scenario,note,input_note,2117.466,2117.466,2117.466,False,True,False,False,False,False
+MEB3-269,ZEYTİNYAĞLI RADİKA (KARAHİNDİBA),raw_and_partial_cooked,suppress_cooked_macros,discard,1696.0125,1696.0125,,False,True,False,False,False,False
+MEB3-271,ZEYTİNYAĞLI TOP KABAK,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;method_note;oil_uptake,1502.27,1502.27,,False,True,False,False,False,False
+MEB3-273,ZILBIT TAVA,raw_and_partial_cooked,note;suppress_cooked_macros;suppress_sodium,discard;input_note;method_note;oil_uptake;sodium_unknown,856.3827,856.3827,,False,True,True,False,False,False
+TEZ656367-001,ALABALIK KIZARTMA,raw_and_partial_cooked,suppress_cooked_macros,oil_uptake,791.0925,791.0925,,False,True,False,False,False,False
+TEZ656367-002,ALABALIK KIZARTMA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake;scope_note,482.1625,482.1625,,False,True,False,False,False,False
+TEZ656367-003,ALABALIK KIZARTMA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake;scope_note,481.1325,481.1325,,False,True,False,False,False,False
+TEZ656367-004,BAHÇIVAN KEBABI,raw_and_partial_cooked,suppress_cooked_macros,oil_uptake,369.605,369.605,,False,True,False,False,False,False
+TEZ656367-005,BAHÇIVAN KEBABI,raw_and_cooked_scenario,,,203.429,203.429,203.429,True,True,False,False,False,False
+TEZ656367-006,BAHÇIVAN KEBABI,raw_and_cooked_scenario,,,229.759,229.759,229.759,True,True,False,False,False,False
+TEZ656367-007,DALYAN KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,431.713,431.713,,False,True,False,False,False,False
+TEZ656367-008,DALYAN KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,368.773,368.773,,False,True,False,False,False,False
+TEZ656367-009,DALYAN KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,255.053,255.053,,False,True,False,False,False,False
+TEZ656367-010,DANA ROSTO,raw_and_cooked_scenario,,,230.4902,230.4902,230.4902,True,True,False,False,False,False
+TEZ656367-011,DANA ROSTO,raw_and_cooked_scenario,,,167.4902,167.4902,167.4902,True,True,False,False,False,False
+TEZ656367-012,DANA ROSTO,raw_and_cooked_scenario,,,202.0302,202.0302,202.0302,True,True,False,False,False,False
+TEZ656367-013,ELMA KOMPOSTOSU,raw_and_cooked_scenario,note,input_note,178.0,178.0,178.0,False,True,False,False,False,False
+TEZ656367-014,ELMA KOMPOSTOSU,raw_and_cooked_scenario,note,input_note,100.6,100.6,100.6,False,True,False,False,False,False
+TEZ656367-015,ELMA KOMPOSTOSU,raw_and_cooked_scenario,note,input_note,34.8,34.8,34.8,False,True,False,False,False,False
+TEZ656367-016,EZOGELİN ÇORBA,raw_and_cooked_scenario,note,input_note,183.906,183.906,183.906,False,True,False,False,False,False
+TEZ656367-017,EZOGELİN ÇORBA,raw_and_cooked_scenario,note,input_note,169.356,169.356,169.356,False,True,False,False,False,False
+TEZ656367-018,EZOGELİN ÇORBA,raw_and_cooked_scenario,note,input_note,151.406,151.406,151.406,False,True,False,False,False,False
+TEZ656367-019,HASANPAŞA KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,482.692,482.692,,False,True,False,False,False,False
+TEZ656367-020,HASANPAŞA KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,407.328,407.328,,False,True,False,False,False,False
+TEZ656367-021,HASANPAŞA KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,289.918,289.918,,False,True,False,False,False,False
+TEZ656367-022,HAŞLAMA ET,raw_and_cooked_scenario,note,input_note,267.261,267.261,267.261,False,True,False,False,False,False
+TEZ656367-023,HAŞLAMA ET,raw_and_cooked_scenario,note,input_note,224.791,224.791,224.791,False,True,False,False,False,False
+TEZ656367-024,HAŞLAMA ET,raw_and_cooked_scenario,note,input_note,252.501,252.501,252.501,False,True,False,False,False,False
+TEZ656367-025,İRMİK HELVA,raw_and_cooked_scenario,note,input_note,513.0,513.0,513.0,False,True,False,False,False,False
+TEZ656367-026,İRMİK HELVA,raw_and_cooked_scenario,note,input_note,382.35,382.35,382.35,False,True,False,False,False,False
+TEZ656367-027,İRMİK HELVA,raw_and_cooked_scenario,note,input_note,275.2,275.2,275.2,False,True,False,False,False,False
+TEZ656367-028,KADINBUDU KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;oil_uptake,639.269,639.269,,False,True,False,False,False,False
+TEZ656367-029,KADINBUDU KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;oil_uptake,458.354,458.354,,False,True,False,False,False,False
+TEZ656367-030,KADINBUDU KÖFTE (PÜRELİ),raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note;oil_uptake,354.269,354.269,,False,True,False,False,False,False
+TEZ656367-031,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,462.458,462.458,,False,True,False,False,False,False
+TEZ656367-032,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,187.53,187.53,,False,True,False,False,False,False
+TEZ656367-033,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,178.94,178.94,,False,True,False,False,False,False
+TEZ656367-034,KARIŞIK YAZ KIZARTMA (YOĞURTLU),raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,398.46,398.46,,False,True,False,False,False,False
+TEZ656367-035,KARIŞIK YAZ KIZARTMA (YOĞURTLU),raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,159.865,159.865,,False,True,False,False,False,False
+TEZ656367-036,KARIŞIK YAZ KIZARTMA (YOĞURTLU),raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,156.83,156.83,,False,True,False,False,False,False
+TEZ656367-037,KARNIYARIK,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,234.883,234.883,,False,True,False,False,False,False
+TEZ656367-038,KARNIYARIK,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,191.071,191.071,,False,True,False,False,False,False
+TEZ656367-039,KARNIYARIK,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,152.017,152.017,,False,True,False,False,False,False
+TEZ656367-040,KIYMALI KABAK DOLMA,raw_and_cooked_scenario,,,261.666,261.666,261.666,True,True,False,False,False,False
+TEZ656367-041,KIYMALI KABAK DOLMA,raw_and_cooked_scenario,,,225.266,225.266,225.266,True,True,False,False,False,False
+TEZ656367-042,KIYMALI KABAK DOLMA,raw_and_cooked_scenario,,,188.15,188.15,188.15,True,True,False,False,False,False
+TEZ656367-043,KIYMALI LAHANA SARMA,raw_and_cooked_scenario,,,271.736,271.736,271.736,True,True,False,False,False,False
+TEZ656367-044,KIYMALI LAHANA SARMA,raw_and_cooked_scenario,,,229.274,229.274,229.274,True,True,False,False,False,False
+TEZ656367-045,KIYMALI LAHANA SARMA,raw_and_cooked_scenario,,,199.198,199.198,199.198,True,True,False,False,False,False
+TEZ656367-046,KIYMALI MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,369.876,369.876,,False,True,False,False,False,False
+TEZ656367-047,KIYMALI MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,305.862,305.862,,False,True,False,False,False,False
+TEZ656367-048,KIYMALI MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,306.842,306.842,,False,True,False,False,False,False
+TEZ656367-049,KIYMALI PIRASA,raw_and_cooked_scenario,,,200.8645,200.8645,200.8645,True,True,False,False,False,False
+TEZ656367-050,KIYMALI PIRASA,raw_and_cooked_scenario,,,165.3145,165.3145,165.3145,True,True,False,False,False,False
+TEZ656367-051,KIYMALI PIRASA,raw_and_cooked_scenario,,,127.9545,127.9545,127.9545,True,True,False,False,False,False
+TEZ656367-052,KIYMALI SEMİZOTU,raw_and_cooked_scenario,,,278.442,278.442,278.442,True,True,False,False,False,False
+TEZ656367-053,KIYMALI SEMİZOTU,raw_and_cooked_scenario,,,233.892,233.892,233.892,True,True,False,False,False,False
+TEZ656367-054,KIYMALI SEMİZOTU,raw_and_cooked_scenario,,,196.492,196.492,196.492,True,True,False,False,False,False
+TEZ656367-055,KIYMALI YAPRAK SARMA,raw_and_cooked_scenario,note,input_note,285.936,285.936,285.936,False,True,False,False,False,False
+TEZ656367-056,KIYMALI YAPRAK SARMA,raw_and_cooked_scenario,note,input_note,243.474,243.474,243.474,False,True,False,False,False,False
+TEZ656367-057,KIYMALI YAPRAK SARMA,raw_and_cooked_scenario,note,input_note,213.398,213.398,213.398,False,True,False,False,False,False
+TEZ656367-058,MANTAR ÇORBA,raw_and_cooked_scenario,note,input_note,195.627,195.627,195.627,False,True,False,False,False,False
+TEZ656367-059,MANTAR ÇORBA,raw_and_cooked_scenario,note,input_note,94.817,94.817,94.817,False,True,False,False,False,False
+TEZ656367-060,MANTAR ÇORBA,raw_and_cooked_scenario,note,input_note,87.967,87.967,87.967,False,True,False,False,False,False
+TEZ656367-061,PEYNİRLİ MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,393.796,393.796,,False,True,False,False,False,False
+TEZ656367-062,PEYNİRLİ MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,305.606,305.606,,False,True,True,False,False,False
+TEZ656367-063,PEYNİRLİ MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,279.962,279.962,,False,True,False,False,False,False
+TEZ656367-064,SEBZELİ BULGUR PİLAVI,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,375.967,375.967,,False,True,False,False,False,False
+TEZ656367-065,SEBZELİ BULGUR PİLAVI,raw_and_cooked_scenario,note,input_note,313.117,313.117,313.117,False,True,False,False,False,False
+TEZ656367-066,SEBZELİ BULGUR PİLAVI,raw_and_cooked_scenario,note,input_note,277.217,277.217,277.217,False,True,False,False,False,False
+TEZ656367-067,SEBZELİ PİRİNÇ PİLAVI,raw_and_cooked_scenario,note,input_note,335.942,335.942,335.942,False,True,False,False,False,False
+TEZ656367-068,SEBZELİ PİRİNÇ PİLAVI,raw_and_cooked_scenario,note,input_note,303.942,303.942,303.942,False,True,False,False,False,False
+TEZ656367-069,SEBZELİ PİRİNÇ PİLAVI,raw_and_cooked_scenario,note,input_note,268.042,268.042,268.042,False,True,False,False,False,False
+TEZ656367-070,SİGARA BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,515.746,515.746,,False,True,False,False,False,False
+TEZ656367-071,SİGARA BÖREĞİ,raw_and_cooked_scenario,note,input_note,366.428,366.428,366.428,False,True,False,False,False,False
+TEZ656367-072,SİGARA BÖREĞİ,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,350.53,350.53,,False,True,False,False,False,False
+TEZ656367-073,SOSLU MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,296.036,296.036,,False,True,False,False,False,False
+TEZ656367-074,SOSLU MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,232.022,232.022,,False,True,False,False,False,False
+TEZ656367-075,SOSLU MAKARNA,raw_and_partial_cooked,note;suppress_cooked_macros,discard;input_note,233.002,233.002,,False,True,False,False,False,False
+TEZ656367-076,SUPANGLE,raw_and_cooked_scenario,note,input_note;method_note,288.928,288.928,288.928,False,True,False,False,False,False
+TEZ656367-077,SUPANGLE,raw_and_cooked_scenario,,,206.218,206.218,206.218,True,True,False,False,False,False
+TEZ656367-078,SUPANGLE,raw_and_cooked_scenario,,,146.008,146.008,146.008,True,True,False,False,False,False
+TEZ656367-079,ŞEHRİYELİ PİRİNÇ PİLAVI,raw_and_cooked_scenario,note,input_note,336.7,336.7,336.7,False,True,False,False,False,False
+TEZ656367-080,ŞEHRİYELİ PİRİNÇ PİLAVI,raw_and_cooked_scenario,note,input_note,315.4,315.4,315.4,False,True,False,False,False,False
+TEZ656367-081,ŞEHRİYELİ PİRİNÇ PİLAVI,raw_and_cooked_scenario,note,input_note,279.5,279.5,279.5,False,True,False,False,False,False
+TEZ656367-082,TAVUK HAŞLAMA,raw_and_partial_cooked,note;suppress_cooked_macros,input_note;oil_uptake,458.472,458.472,,False,True,False,False,False,False
+TEZ656367-083,TAVUK HAŞLAMA,raw_and_cooked_scenario,note,input_note,382.527,382.527,382.527,False,True,False,False,False,False
+TEZ656367-084,TAVUK HAŞLAMA,raw_and_cooked_scenario,note,input_note,382.632,382.632,382.632,False,True,False,False,False,False
+TEZ656367-085,UN HELVA,raw_and_cooked_scenario,note,input_note,571.15,571.15,571.15,False,True,False,False,False,False
+TEZ656367-086,UN HELVA,raw_and_cooked_scenario,note,input_note,388.55,388.55,388.55,False,True,False,False,False,False
+TEZ656367-087,UN HELVA,raw_and_cooked_scenario,note,input_note,278.19,278.19,278.19,False,True,False,False,False,False
+TEZ656367-088,ÜZÜM HOŞAFI,raw_and_cooked_scenario,note,input_note,198.0,198.0,198.0,False,True,False,False,False,False
+TEZ656367-089,ÜZÜM HOŞAFI,raw_and_cooked_scenario,note,input_note,120.6,120.6,120.6,False,True,False,False,False,False
+TEZ656367-090,ÜZÜM HOŞAFI,raw_and_cooked_scenario,note,input_note,57.6,57.6,57.6,False,True,False,False,False,False

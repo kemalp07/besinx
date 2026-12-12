@@ -1,0 +1,4994 @@
+{
+ "version": 13,
+ "release_approved": false,
+ "scope": "Cooking-method classes for the 154 recipes with complete raw inputs. MEB methods were read on the original MEB pages. TEZ656367 methods follow the appendix method summaries in tez_v12_verified_method_facts.json (outside review, pp. 88-182); this session did not re-read the thesis pages itself. Notes are in our own words.",
+ "conditions": [
+  "bake",
+  "bake_mince",
+  "boil_drained",
+  "boil_drained_little",
+  "braise",
+  "fry",
+  "fry_coated",
+  "grill",
+  "grill_mince",
+  "heat",
+  "pilaf",
+  "raw",
+  "saute",
+  "simmer"
+ ],
+ "yields": {
+  "MEB2-007": {
+   "d": 0.9,
+   "source": "Bognár 2002, Table 31: breads",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "griddle flat bread compared with oven bread",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "MEB2-045": {
+   "d": 0.9,
+   "source": "Bognár 2002, Table 31: breads",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "oiled griddle flat bread compared with oven bread",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "MEB2-155": {
+   "d": 0.86,
+   "source": "Bognár 2002, Table 31: pizza",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "baked dough with potato filling compared with pizza",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "MEB2-223": {
+   "d": 0.89,
+   "source": "Bognár 2002, Table 30: pancake, pan fried",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "egg-rich batter fried in a pan; grape syrup added after cooking",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "MEB1-277": {
+   "d": 0.81,
+   "source": "Bognár 2002, Table 7: cevapcici, pan fried",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "grilled beef mince köfte compared with pan-fried mince rolls",
+   "mode": "recipe"
+  },
+  "TEZ656367-001": {
+   "d": 0.81,
+   "source": "Bognár 2002, Table 13: trout 'Müllerin', pan fried",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "floured trout; thesis deep fries, Bognár pan fries; absorbed oil is inside the measured cooked weight",
+   "fry_fat_rows": [
+    3
+   ],
+   "mode": "recipe"
+  },
+  "MEB1-155": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "lamb with tomato and pepper braised",
+   "mode": "recipe"
+  },
+  "MEB1-285": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "lamb with mixed vegetables braised",
+   "mode": "recipe"
+  },
+  "MEB1-289": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "lamb with tomato and pepper braised",
+   "mode": "recipe"
+  },
+  "MEB1-243": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "lamb with fennel braised",
+   "mode": "recipe"
+  },
+  "MEB3-033": {
+   "d": 0.92,
+   "source": "Bognár 2002, Table 16: green peas, stewed",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "peas stewed with a little rice",
+   "mode": "recipe"
+  },
+  "MEB3-169": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "chard leaves stuffed with bulgur and curd, braised",
+   "mode": "recipe"
+  },
+  "TEZ656367-004": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "veal and vegetables cooked in sauce and baked",
+   "mode": "recipe"
+  },
+  "TEZ656367-005": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "veal and vegetables cooked in sauce and baked",
+   "mode": "recipe"
+  },
+  "TEZ656367-006": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "veal and vegetables cooked in sauce and baked",
+   "mode": "recipe"
+  },
+  "TEZ656367-049": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mince with leek and rice simmered",
+   "mode": "recipe"
+  },
+  "TEZ656367-050": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mince with leek and rice simmered",
+   "mode": "recipe"
+  },
+  "TEZ656367-051": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mince with leek and rice simmered",
+   "mode": "recipe"
+  },
+  "TEZ656367-052": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mince with purslane and rice simmered",
+   "mode": "recipe"
+  },
+  "TEZ656367-053": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mince with purslane and rice simmered",
+   "mode": "recipe"
+  },
+  "TEZ656367-054": {
+   "d": 0.87,
+   "source": "Bognár 2002, Table 16: vegetable stew with beef, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mince with purslane and rice simmered",
+   "mode": "recipe"
+  },
+  "TEZ656367-040": {
+   "d": 0.79,
+   "source": "Bognár 2002, Table 22: filled paprika, stewed",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed courgette compared with stuffed pepper",
+   "mode": "recipe"
+  },
+  "TEZ656367-041": {
+   "d": 0.79,
+   "source": "Bognár 2002, Table 22: filled paprika, stewed",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed courgette compared with stuffed pepper",
+   "mode": "recipe"
+  },
+  "TEZ656367-042": {
+   "d": 0.79,
+   "source": "Bognár 2002, Table 22: filled paprika, stewed",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed courgette compared with stuffed pepper",
+   "mode": "recipe"
+  },
+  "TEZ656367-043": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed cabbage rolls; sauce part has its own lower Bognár yield, not applied",
+   "mode": "recipe"
+  },
+  "TEZ656367-044": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed cabbage rolls; sauce part has its own lower Bognár yield, not applied",
+   "mode": "recipe"
+  },
+  "TEZ656367-045": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed cabbage rolls; sauce part has its own lower Bognár yield, not applied",
+   "mode": "recipe"
+  },
+  "TEZ656367-055": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed grape leaves compared with stuffed cabbage",
+   "mode": "recipe"
+  },
+  "TEZ656367-056": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed grape leaves compared with stuffed cabbage",
+   "mode": "recipe"
+  },
+  "TEZ656367-057": {
+   "d": 0.96,
+   "source": "Bognár 2002, Table 22: stuffed cabbage leaf (leaf part)",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "stuffed grape leaves compared with stuffed cabbage",
+   "mode": "recipe"
+  },
+  "TEZ656367-010": {
+   "d": 0.7,
+   "source": "Bognár 2002: veal, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "veal cooked in liquid and sauce, then baked",
+   "mode": "recipe"
+  },
+  "TEZ656367-011": {
+   "d": 0.7,
+   "source": "Bognár 2002: veal, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "veal cooked in liquid and sauce, then baked",
+   "mode": "recipe"
+  },
+  "TEZ656367-012": {
+   "d": 0.7,
+   "source": "Bognár 2002: veal, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "veal cooked in liquid and sauce, then baked",
+   "mode": "recipe"
+  },
+  "TEZ656367-076": {
+   "d": 0.95,
+   "source": "Bognár 2002, Table 1: blancmange, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "starch-thickened milk pudding with cocoa",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "TEZ656367-077": {
+   "d": 0.95,
+   "source": "Bognár 2002, Table 1: blancmange, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "starch-thickened milk pudding with cocoa",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "TEZ656367-078": {
+   "d": 0.95,
+   "source": "Bognár 2002, Table 1: blancmange, boiled",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "starch-thickened milk pudding with cocoa",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "TEZ656367-025": {
+   "d": 0.88,
+   "source": "Bognár 2002, Table 30: semolina pudding",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog_weak",
+   "why": "semolina halva is drier than a semolina pudding",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "TEZ656367-026": {
+   "d": 0.88,
+   "source": "Bognár 2002, Table 30: semolina pudding",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog_weak",
+   "why": "semolina halva is drier than a semolina pudding",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "TEZ656367-027": {
+   "d": 0.88,
+   "source": "Bognár 2002, Table 30: semolina pudding",
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog_weak",
+   "why": "semolina halva is drier than a semolina pudding",
+   "water_in_U": true,
+   "mode": "recipe"
+  },
+  "TEZ656367-046": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-047": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-048": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-061": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-063": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-073": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-074": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "TEZ656367-075": {
+   "mode": "ingredient",
+   "rows": {
+    "2": {
+     "row": 2,
+     "d": 2.46,
+     "source": "Bognár 2002, Table 30: small pasta, dried, boiled",
+     "match": "direct"
+    }
+   },
+   "drained_rows": [
+    1
+   ],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)"
+  },
+  "MEB3-019": {
+   "mode": "ingredient",
+   "rows": {
+    "1": {
+     "row": 1,
+     "d": 2.5,
+     "source": "Bognár 2002: beans, dried, boiled",
+     "match": "analog"
+    }
+   },
+   "drained_rows": [],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "dried broad beans boiled, then mashed with raw ingredients"
+  },
+  "MEB3-105": {
+   "mode": "ingredient",
+   "rows": {
+    "1": {
+     "row": 1,
+     "d": 0.95,
+     "source": "Bognár 2002: spinach, boiled",
+     "match": "analog"
+    }
+   },
+   "drained_rows": [],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "mustard greens boiled and drained, dressed raw"
+  },
+  "MEB3-269": {
+   "mode": "ingredient",
+   "rows": {
+    "1": {
+     "row": 1,
+     "d": 0.95,
+     "source": "Bognár 2002: spinach, boiled",
+     "match": "analog"
+    }
+   },
+   "drained_rows": [],
+   "url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+   "match": "analog",
+   "why": "dandelion greens boiled briefly, dressed raw"
+  }
+ },
+ "yield_source_url": "https://publikationen.bibliothek.kit.edu/9642002/1928",
+ "recipes": {
+  "MEB1-009": {
+   "default": "simmer",
+   "rows": {
+    "3": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "kisnis_handling_not_stated"
+   ],
+   "note": "wheat and yogurt boiled in the soup; onion sauteed in butter on top"
+  },
+  "MEB1-017": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "dill_handling_not_stated"
+   ],
+   "note": "broad beans and onion briefly sauteed then boiled; yogurt-egg-flour liaison boiled in"
+  },
+  "MEB1-021": {
+   "default": "simmer",
+   "rows": {
+    "5": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "strawberry_cooking_water_fate_not_stated"
+   ],
+   "note": "strawberries boiled, drained and squeezed before going into the soup; corn and beans boiled in the soup"
+  },
+  "MEB1-037": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "legume_precooked": "simmer"
+   },
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "erişte boiled in the soup (water kept); cooked legumes added"
+  },
+  "MEB1-041": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "beans sauteed then boiled with the yogurt mix"
+  },
+  "MEB1-071": {
+   "default": "simmer",
+   "rows": {
+    "4": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour dough boiled in water; mint sizzled in oil on top"
+  },
+  "MEB1-089": {
+   "default": "simmer",
+   "rows": {
+    "3": "boil_drained",
+    "2": "saute",
+    "5": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "bean_cooking_water_fate_not_stated"
+   ],
+   "note": "beans boiled and drained; roux; stock; yogurt and dill added at the end"
+  },
+  "MEB1-155": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "layered in an earthenware pot and cooked in the oven in its own juices"
+  },
+  "MEB1-157": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat and onion sauteed, then simmered with a little water; apple added for the last minutes"
+  },
+  "MEB1-179": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "wheat and lamb neck cooked with water in an earthenware pot in a wood oven for hours"
+  },
+  "MEB1-193": {
+   "default": "boil_drained",
+   "rows": {
+    "4": "saute",
+    "5": "saute",
+    "7": "raw",
+    "6": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "frying_optional_not_counted",
+    "boiling_water_and_yield_unknown"
+   ],
+   "note": "raw bulgur shell, sauteed filling, köfte boiled and lifted out; the 210 g sunflower oil exceeds a filling saute and optional frying is mentioned"
+  },
+  "MEB1-227": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "chops on tomato, pepper and garlic, covered with foil in a hot oven"
+  },
+  "MEB1-243": {
+   "default": "braise",
+   "rows": {
+    "4": "simmer",
+    "6": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "lamb sauteed in olive oil, greens on top, low heat with a little water, flour-lemon liaison"
+  },
+  "MEB1-251": {
+   "default": "braise",
+   "rows": {
+    "10": "fry",
+    "11": "fry",
+    "12": "fry",
+    "13": "fry",
+    "14": "fry",
+    "15": "fry"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "only_strained_meat_mix_served"
+   ],
+   "warnings": [
+    "optional_kasar_not_in_list",
+    "drained_liquid_unquantified"
+   ],
+   "note": "meat stew strained and wrapped in pan-cooked crepes, then baked"
+  },
+  "MEB1-255": {
+   "default": "grill_mince",
+   "rows": {
+    "3": "bake",
+    "4": "grill",
+    "5": "grill"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "lamb mince on skewers over embers; tomato and pepper roasted on embers; spices raw at serving"
+  },
+  "MEB1-277": {
+   "default": "grill_mince",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "side_salads_not_in_list"
+   ],
+   "note": "minced beef patties over charcoal"
+  },
+  "MEB1-285": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables and lamb layered in a clay pot with a little water, low heat"
+  },
+  "MEB1-289": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat and vegetables sealed in a clay jug over the fire"
+  },
+  "MEB1-303": {
+   "default": "boil_drained",
+   "rows": {
+    "5": "raw",
+    "6": "raw",
+    "7": "raw",
+    "10": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "raw köfte balls boiled and drained; cooked chickpeas with raw garlic yogurt; mint sizzled on top"
+  },
+  "MEB2-007": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flat bread cooked on a hot griddle (sac)"
+  },
+  "MEB2-039": {
+   "default": "bake",
+   "rows": {
+    "8": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "filling flour roasted in butter; brushed with yolk and baked"
+  },
+  "MEB2-045": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "griddle_oil_split_not_stated"
+   ],
+   "note": "flat bread cooked on an oiled griddle"
+  },
+  "MEB2-053": {
+   "default": "boil_drained",
+   "rows": {
+    "8": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "dough_cooking_water_fate_not_stated"
+   ],
+   "note": "dough squares boiled and lifted out; butter-pepper sizzle; raw garlic yogurt"
+  },
+  "MEB2-067": {
+   "default": "bake",
+   "rows": {
+    "11": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "raw pumpkin-walnut filling baked in dough; boiled syrup poured on"
+  },
+  "MEB2-081": {
+   "default": "boil_drained",
+   "rows": {
+    "4": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "yogurt_served_alongside_not_in_list"
+   ],
+   "note": "dough pieces boiled and drained; garlic butter on top"
+  },
+  "MEB2-083": {
+   "default": "simmer",
+   "rows": {
+    "2": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "topping_mince_and_paste_not_in_list"
+   ],
+   "warnings": [
+    "topping_still_missing"
+   ],
+   "note": "dough boiled and served with its water; the method adds a mince-paste topping that is not in the ingredient list"
+  },
+  "MEB2-093": {
+   "default": "pilaf",
+   "rows": {
+    "2": "heat"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with stock; raisins warmed in butter"
+  },
+  "MEB2-103": {
+   "default": "pilaf",
+   "rows": {
+    "1": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "lentil_cooking_water_fate_not_stated"
+   ],
+   "note": "lentils boiled; bulgur cooked until the water is absorbed; butter poured on"
+  },
+  "MEB2-109": {
+   "default": "pilaf",
+   "rows": {
+    "3": "saute",
+    "4": "saute",
+    "6": "saute",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "cooking_water_not_in_list",
+    "rice_cooking_water_not_quantified"
+   ],
+   "note": "rice pilaf with sauteed onion, garlic, carrot and mince; the method adds water that has no amount in the list"
+  },
+  "MEB2-127": {
+   "default": "boil_drained",
+   "rows": {
+    "5": "raw",
+    "6": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "filled dumplings boiled and drained; raw garlic yogurt; hot butter"
+  },
+  "MEB2-135": {
+   "default": "bake",
+   "rows": {
+    "4": "raw",
+    "5": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "yufka cooked on a griddle; raw garlic yogurt; melted butter"
+  },
+  "MEB2-147": {
+   "default": "bake",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "syrup_uptake_and_yield_unknown"
+   ],
+   "note": "batter cooked on a griddle or non-stick pan (oil amount not given), dipped in syrup; raw walnut"
+  },
+  "MEB2-155": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "filled dough cooked in a dry pan; butter brushed on"
+  },
+  "MEB2-161": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "dough with raw yogurt-egg filling baked"
+  },
+  "MEB2-181": {
+   "default": "saute",
+   "rows": {
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "batter poured into hot oil and fried; sugar stirred in afterwards"
+  },
+  "MEB2-183": {
+   "default": "bake",
+   "rows": {
+    "11": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "syrup_preparation_not_stated"
+   ],
+   "note": "layered pastry with walnut and starch baked; syrup poured on"
+  },
+  "MEB2-191": {
+   "default": "simmer",
+   "rows": {
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "only_fruit_served_syrup_fate_unknown"
+   ],
+   "warnings": [
+    "walnut_handling_not_stated",
+    "only_retained_syrup_eaten"
+   ],
+   "note": "apricots boiled in sweet water and lifted out; hot butter on top"
+  },
+  "MEB2-201": {
+   "default": "fry",
+   "rows": {
+    "1": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "frying_fat_not_separate_in_list"
+   ],
+   "note": "cream boiled with oil, flours stirred in, then fried on both sides"
+  },
+  "MEB2-203": {
+   "default": "fry",
+   "rows": {
+    "1": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "frying_vessel_not_stated"
+   ],
+   "note": "milk boiled with soda, flour worked in, fried on one side; sugar on top"
+  },
+  "MEB2-207": {
+   "default": "fry",
+   "rows": {
+    "7": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [
+    "lemon_use_not_stated",
+    "oil_and_syrup_retention_unknown"
+   ],
+   "note": "kadayıf around walnut, dipped in egg, fried in 920 g oil, then soaked in syrup"
+  },
+  "MEB2-211": {
+   "default": "saute",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "sugar_water_heating_not_stated"
+   ],
+   "note": "flour roasted in butter; sugar-water mixed in"
+  },
+  "MEB2-213": {
+   "default": "simmer",
+   "rows": {
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "walnut_roasting_not_stated"
+   ],
+   "note": "flour porridge; browned butter on top"
+  },
+  "MEB2-217": {
+   "default": "bake",
+   "rows": {
+    "12": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "pastry baked; syrup boiled with lemon"
+  },
+  "MEB2-219": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "chestnuts pressure-cooked; sugar boiled into the same water, which is kept"
+  },
+  "MEB2-221": {
+   "default": "saute",
+   "rows": {
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "hazelnut_handling_not_stated",
+    "serving_size_conflict_4_servings_vs_3x100g"
+   ],
+   "note": "flour dry-roasted with no fat; grape syrup mixed in unheated",
+   "source_facts": {
+    "servings_stated": 4,
+    "piece_g_approx": 100,
+    "pieces_per_serving": 3,
+    "serving_g_approx": 300
+   }
+  },
+  "MEB2-223": {
+   "default": "fry",
+   "rows": {
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "egg batter cooked in butter like an omelette, then simmered in grape syrup and water"
+  },
+  "MEB2-227": {
+   "default": "simmer",
+   "rows": {
+    "2": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "dried apricots stewed until the water is absorbed; walnut and sugar added"
+  },
+  "MEB2-233": {
+   "default": "simmer",
+   "rows": {
+    "5": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and corn porridge; walnuts sauteed in butter on top"
+  },
+  "MEB2-243": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "corn flour cooked in salted water; butter and grape syrup on top"
+  },
+  "MEB2-251": {
+   "default": "simmer",
+   "rows": {
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "sesame_roasting_not_stated"
+   ],
+   "note": "flour cooked in water; grape syrup raw on top"
+  },
+  "MEB2-257": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "raisin_pulp_strained_off"
+   ],
+   "warnings": [
+    "juice_concentration_unknown"
+   ],
+   "note": "raisins boiled and pressed through a sieve; only the juice goes on"
+  },
+  "MEB2-259": {
+   "default": "saute",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "butter_scenario_83g_stated_use"
+   ],
+   "note": "cheese, flour and semolina cooked in butter, then baked briefly; only a third of the butter's use is stated"
+  },
+  "MEB2-261": {
+   "default": "saute",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "cheese softened in a pan, flour and sugar stirred in; butter on top"
+  },
+  "MEB2-263": {
+   "default": "bake",
+   "rows": {
+    "1": "bake"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "cheese dough balls baked, then simmered in syrup"
+  },
+  "MEB2-279": {
+   "default": "saute",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour roasted in butter for a long time; walnut roasted in; grape syrup cooked in"
+  },
+  "MEB3-019": {
+   "default": "raw",
+   "rows": {
+    "1": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "bean_cooking_water_fate_not_stated"
+   ],
+   "note": "dry broad beans boiled and mashed with raw tahini, garlic, lemon and oil"
+  },
+  "MEB3-033": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "peas, rice and onion cooked covered with a little water and butter"
+  },
+  "MEB3-093": {
+   "default": "boil_drained",
+   "rows": {
+    "8": "saute",
+    "9": "saute",
+    "11": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "bulgur dumplings boiled and lifted out; onion, garlic and pepper paste sauteed for the sauce"
+  },
+  "MEB3-103": {
+   "default": "braise",
+   "rows": {
+    "1": "saute",
+    "5": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "onion sauteed, tomato and parsley stewed; mint added after cooking"
+  },
+  "MEB3-105": {
+   "default": "raw",
+   "rows": {
+    "1": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "mustard greens boiled and drained; raw garlic-lemon-oil dressing"
+  },
+  "MEB3-147": {
+   "default": "fry",
+   "rows": {
+    "3": "fry"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "oil_scenario_bognar_breaded_veg_5g_per_100g"
+   ],
+   "note": "cheese-egg coated aubergine fried in 420 g oil"
+  },
+  "MEB3-169": {
+   "default": "braise",
+   "rows": {
+    "6": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "cooked_in_oven_or_stovetop"
+   ],
+   "note": "blanched chard wrapped round bulgur and lor and cooked; raw garlic yogurt"
+  },
+  "MEB3-175": {
+   "default": "fry",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "onion fried in butter; eggs cooked on top"
+  },
+  "MEB3-233": {
+   "default": "fry",
+   "rows": {
+    "2": "saute",
+    "3": "raw",
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "frying_oil_not_in_list"
+   ],
+   "warnings": [
+    "fried_aubergine_oil_separate"
+   ],
+   "note": "aubergine fried (frying oil not in the list), tomato cooked in olive oil; raw garlic yogurt"
+  },
+  "MEB3-243": {
+   "default": "saute",
+   "rows": {
+    "1": "boil_drained",
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "parsley_use_not_stated"
+   ],
+   "note": "beans boiled and drained, then sauteed with onion, paste and walnut"
+  },
+  "MEB3-269": {
+   "default": "raw",
+   "rows": {
+    "1": "boil_drained_little"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "radika boiled briefly and lifted out; raw dressing and strained yogurt"
+  },
+  "TEZ656367-001": {
+   "default": "fry_coated",
+   "rows": {
+    "2": "fry",
+    "4": "raw",
+    "5": "raw",
+    "6": "raw",
+    "8": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "trout coated in flour and fried; raw salad and lemon",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     88
+    ],
+    "summary": "deep_fry+raw_garnish",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-002": {
+   "default": "bake",
+   "rows": {
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "rocket_listed_with_baked_items_ambiguous",
+    "baking_oil_counted_in_full"
+   ],
+   "note": "trout fried in a little oil; raw salad",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     89
+    ],
+    "summary": "bake_fish_vegetables_roka+raw_lemon",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-003": {
+   "default": "bake",
+   "rows": {
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "rocket_listed_with_baked_items_ambiguous",
+    "baking_oil_counted_in_full"
+   ],
+   "note": "trout fried in a little oil; raw salad",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     90
+    ],
+    "summary": "bake_fish_vegetables_roka+raw_lemon",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-004": {
+   "default": "bake",
+   "rows": {
+    "1": "simmer",
+    "2": "fry",
+    "3": "fry",
+    "4": "fry",
+    "5": "fry",
+    "7": "saute",
+    "8": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "vegetable and veal stew",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     91
+    ],
+    "summary": "boil+deep_fry_vegetables+bake",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-005": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetable and veal stew",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     92
+    ],
+    "summary": "stew+bake",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-006": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetable and veal stew",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     93
+    ],
+    "summary": "stew+bake",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-007": {
+   "default": "bake",
+   "rows": {
+    "4": "bake_mince",
+    "15": "boil_drained",
+    "16": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat loaf baked; mashed boiled potato with warm milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     94
+    ],
+    "summary": "boil_components+bake+potato_puree",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-008": {
+   "default": "bake",
+   "rows": {
+    "4": "bake_mince",
+    "15": "boil_drained",
+    "16": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat loaf baked; mashed boiled potato with warm milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     95
+    ],
+    "summary": "boil_components+bake+potato_puree",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-009": {
+   "default": "bake",
+   "rows": {
+    "4": "bake_mince",
+    "15": "boil_drained",
+    "16": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat loaf baked; mashed boiled potato with warm milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     96
+    ],
+    "summary": "boil_components+bake+potato_puree",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-010": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "veal roast (oven assumed)",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     97
+    ],
+    "summary": "sear+boil+sauce+bake",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-011": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "veal roast (oven assumed)",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     98
+    ],
+    "summary": "boil+sauce+bake",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-012": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "veal roast (oven assumed)",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     99
+    ],
+    "summary": "boil+sauce+bake",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-013": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "apple compote",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     100
+    ],
+    "summary": "boil_syrup_and_fruit",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-014": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "apple compote; cinnamon stick removed before serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     101
+    ],
+    "summary": "boil_syrup_and_fruit",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-015": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "apple compote; cinnamon and cloves removed before serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     102
+    ],
+    "summary": "boil_syrup_and_fruit",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-016": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "red lentil soup",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     103
+    ],
+    "summary": "boil_legumes+saute_flour+boil_soup",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-017": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "red lentil soup",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     104
+    ],
+    "summary": "boil_legumes+saute_flour+boil_soup",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-018": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "red lentil soup",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     105
+    ],
+    "summary": "boil_legumes+saute_flour+boil_soup",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-019": {
+   "default": "bake",
+   "rows": {
+    "6": "bake_mince",
+    "21": "boil_drained",
+    "22": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "köfte baked with cheese, tomato and pepper; mashed boiled potato with warm milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     106,
+     107
+    ],
+    "summary": "boil_components+bake+potato_puree",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-020": {
+   "default": "bake",
+   "rows": {
+    "6": "bake_mince",
+    "22": "boil_drained",
+    "23": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "köfte baked with cheese, tomato and pepper; mashed boiled potato with warm milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     108,
+     109
+    ],
+    "summary": "boil_components+bake+potato_puree",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-021": {
+   "default": "bake",
+   "rows": {
+    "6": "bake_mince",
+    "22": "boil_drained",
+    "23": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "köfte baked with cheese, tomato and pepper; mashed boiled potato with warm milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     110,
+     111
+    ],
+    "summary": "boil_components+bake+potato_puree",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-022": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "boiled veal with vegetables; egg-lemon liaison",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     112
+    ],
+    "summary": "boil_meat+roux_sauce",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-023": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "boiled veal with vegetables; egg-lemon liaison",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     113
+    ],
+    "summary": "boil_meat+roux_sauce",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-024": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "boiled veal with vegetables; egg-lemon liaison",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     114
+    ],
+    "summary": "boil_meat+roux_sauce",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-025": {
+   "default": "saute",
+   "rows": {
+    "4": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "semolina and nuts roasted in fat; milk and sugar cooked in",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     115
+    ],
+    "summary": "toast_semolina+boil_milk+ simmer",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-026": {
+   "default": "saute",
+   "rows": {
+    "5": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "semolina and nuts roasted in fat; milk and sugar cooked in",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     116
+    ],
+    "summary": "toast_semolina+boil_milk+ simmer",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-027": {
+   "default": "saute",
+   "rows": {
+    "3": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "semolina and nuts roasted in fat; milk and sugar cooked in",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     117
+    ],
+    "summary": "toast_semolina+boil_milk+ simmer",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-028": {
+   "default": "fry",
+   "rows": {
+    "1": "saute",
+    "2": "saute",
+    "3": "simmer",
+    "12": "boil_drained",
+    "14": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "rice and half the mince pre-cooked, köfte coated in flour and egg and fried; mashed potato",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     118,
+     119
+    ],
+    "summary": "saute_mince+boil_rice+deep_fry+boil_potato",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-029": {
+   "default": "bake",
+   "rows": {
+    "1": "saute",
+    "2": "saute",
+    "3": "simmer",
+    "12": "boil_drained",
+    "14": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "rice and half the mince pre-cooked, köfte coated in flour and egg and fried; mashed potato",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     120,
+     121
+    ],
+    "summary": "saute_mince+boil_rice+bake+boil_potato",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-030": {
+   "default": "bake",
+   "rows": {
+    "1": "saute",
+    "2": "saute",
+    "3": "simmer",
+    "12": "boil_drained",
+    "13": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "rice and half the mince pre-cooked, köfte coated in flour and egg and fried; mashed potato",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     122,
+     123
+    ],
+    "summary": "saute_mince+boil_rice+bake+boil_potato",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-031": {
+   "default": "fry",
+   "rows": {
+    "8": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "vegetables_boiled_before_frying_fry_retention_only",
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "battered winter vegetables fried; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     124
+    ],
+    "summary": "boil_vegetables+deep_fry+raw_yogurt",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-032": {
+   "default": "bake",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "battered winter vegetables fried; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     125
+    ],
+    "summary": "bake_vegetables+raw_yogurt",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-033": {
+   "default": "bake",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "battered winter vegetables fried; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     126
+    ],
+    "summary": "bake_vegetables+raw_yogurt",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-034": {
+   "default": "fry",
+   "rows": {
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "summer vegetables fried; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     127
+    ],
+    "summary": "deep_fry_vegetables+raw_yogurt",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-035": {
+   "default": "bake",
+   "rows": {
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "summer vegetables fried; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     128
+    ],
+    "summary": "bake_vegetables+raw_yogurt",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-036": {
+   "default": "bake",
+   "rows": {
+    "8": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "summer vegetables fried; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     129
+    ],
+    "summary": "bake_vegetables+raw_yogurt",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-037": {
+   "default": "saute",
+   "rows": {
+    "1": "fry",
+    "9": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed",
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "aubergine fried, filled with sauteed mince and baked",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     130
+    ],
+    "summary": "deep_fry_eggplant+saute_mince+bake",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-038": {
+   "default": "saute",
+   "rows": {
+    "1": "bake",
+    "9": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "aubergine fried, filled with sauteed mince and baked",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     131
+    ],
+    "summary": "bake_eggplant+saute_mince+bake",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-039": {
+   "default": "saute",
+   "rows": {
+    "1": "bake",
+    "9": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "aubergine fried, filled with sauteed mince and baked",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     132
+    ],
+    "summary": "bake_eggplant+saute_mince+bake",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-040": {
+   "default": "braise",
+   "rows": {
+    "14": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "stuffed courgette braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     133
+    ],
+    "summary": "soak_and_drain_grain+simmer_stuffed_squash+raw_yogurt",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-041": {
+   "default": "braise",
+   "rows": {
+    "14": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "stuffed courgette braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     134
+    ],
+    "summary": "soak_and_drain_grain+simmer_stuffed_squash+raw_yogurt",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-042": {
+   "default": "braise",
+   "rows": {
+    "14": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "stuffed courgette braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     135
+    ],
+    "summary": "soak_and_drain_grain+simmer_stuffed_squash+raw_yogurt",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-043": {
+   "default": "braise",
+   "rows": {
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "cabbage rolls braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     136
+    ],
+    "summary": "blanch_cabbage+simmer_stuffed_leaves+raw_yogurt",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-044": {
+   "default": "braise",
+   "rows": {
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "cabbage rolls braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     137
+    ],
+    "summary": "blanch_cabbage+simmer_stuffed_leaves+raw_yogurt",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-045": {
+   "default": "braise",
+   "rows": {
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "cabbage rolls braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     138
+    ],
+    "summary": "blanch_cabbage+simmer_stuffed_leaves+raw_yogurt",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-046": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; mince sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     139
+    ],
+    "summary": "boil_and_drain_pasta+saute_mince",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-047": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; mince sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     140
+    ],
+    "summary": "boil_and_drain_pasta+saute_mince",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-048": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; mince sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     141
+    ],
+    "summary": "boil_and_drain_pasta+saute_mince",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-049": {
+   "default": "braise",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "leek with mince braised; lemon at serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     142
+    ],
+    "summary": "saute_mince_and_vegetables+simmer",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-050": {
+   "default": "braise",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "leek with mince braised; lemon at serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     143
+    ],
+    "summary": "saute_mince_and_vegetables+simmer",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-051": {
+   "default": "braise",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "leek with mince braised; lemon at serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     144
+    ],
+    "summary": "saute_mince_and_vegetables+simmer",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-052": {
+   "default": "braise",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "purslane with mince braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     145
+    ],
+    "summary": "saute_mince+simmer_purslane+raw_yogurt",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-053": {
+   "default": "braise",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "purslane with mince braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     146
+    ],
+    "summary": "saute_mince+simmer_purslane+raw_yogurt",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-054": {
+   "default": "braise",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "purslane with mince braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     147
+    ],
+    "summary": "saute_mince+simmer_purslane+raw_yogurt",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-055": {
+   "default": "braise",
+   "rows": {
+    "13": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vine-leaf rolls braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     148
+    ],
+    "summary": "blanch_brined_grape_leaves+simmer_stuffed_leaves+raw_yogurt",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-056": {
+   "default": "braise",
+   "rows": {
+    "13": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vine-leaf rolls braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     149
+    ],
+    "summary": "blanch_brined_grape_leaves+simmer_stuffed_leaves+raw_yogurt",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-057": {
+   "default": "braise",
+   "rows": {
+    "13": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vine-leaf rolls braised; raw yogurt sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     150
+    ],
+    "summary": "blanch_brined_grape_leaves+simmer_stuffed_leaves+raw_yogurt",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-058": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "mushroom soup with roux and milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     151
+    ],
+    "summary": "saute_flour_and_mushrooms+boil_soup",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-059": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "mushroom soup with roux and milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     152
+    ],
+    "summary": "saute_flour_and_mushrooms+boil_soup",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-060": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "mushroom soup with roux and milk",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     153
+    ],
+    "summary": "saute_flour_and_mushrooms+boil_soup",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-061": {
+   "default": "heat",
+   "rows": {
+    "2": "boil_drained",
+    "11": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained, tossed with cheese",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     154
+    ],
+    "summary": "boil_and_drain_pasta+cheese_sauce",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-063": {
+   "default": "heat",
+   "rows": {
+    "2": "boil_drained",
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained, tossed with cheese",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     156
+    ],
+    "summary": "boil_and_drain_pasta+cheese_sauce",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-064": {
+   "default": "saute",
+   "rows": {
+    "9": "pilaf",
+    "12": "raw",
+    "1": "fry"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "vegetables sauteed; bulgur pilaf",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     157
+    ],
+    "summary": "deep_fry_eggplant+saute+pilaf_absorption",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-065": {
+   "default": "saute",
+   "rows": {
+    "8": "pilaf",
+    "11": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables sauteed; bulgur pilaf",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     158
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-066": {
+   "default": "saute",
+   "rows": {
+    "7": "pilaf",
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables sauteed; bulgur pilaf",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     159
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-067": {
+   "default": "pilaf",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vegetables",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     160
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-068": {
+   "default": "pilaf",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vegetables",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     161
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-069": {
+   "default": "pilaf",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vegetables",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     162
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-070": {
+   "default": "fry",
+   "rows": {
+    "1": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "cheese rolls in yufka fried",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     163
+    ],
+    "summary": "deep_fry_pastry",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-072": {
+   "default": "bake",
+   "rows": {
+    "1": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "baking_oil_counted_in_full"
+   ],
+   "note": "cheese rolls in yufka with 5 g olive oil (fried or baked unknown)",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     164
+    ],
+    "summary": "bake_pastry",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-073": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; tomato sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     165
+    ],
+    "summary": "boil_and_drain_pasta+saute_sauce",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-074": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; tomato sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     166
+    ],
+    "summary": "boil_and_drain_pasta+saute_sauce",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-075": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; tomato sauce",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     167
+    ],
+    "summary": "boil_and_drain_pasta+saute_sauce",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-076": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "nut": "raw"
+   },
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "milk pudding with starch and cocoa; pistachio on top",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     168
+    ],
+    "summary": "boil_milk+thicken",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-077": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "nut": "raw"
+   },
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "milk pudding with starch and cocoa; pistachio on top",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     169
+    ],
+    "summary": "boil_milk+thicken",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-078": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "nut": "raw"
+   },
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "milk pudding with starch and cocoa; pistachio on top",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     170
+    ],
+    "summary": "boil_milk+thicken",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-079": {
+   "default": "pilaf",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vermicelli",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     171
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-080": {
+   "default": "pilaf",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vermicelli",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     172
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-081": {
+   "default": "pilaf",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vermicelli",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     173
+    ],
+    "summary": "saute+pilaf_absorption",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-082": {
+   "default": "simmer",
+   "rows": {
+    "2": "fry"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [
+    "thesis_specified_absorbed_oil"
+   ],
+   "note": "chicken leg boiled with vegetables, water served",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     174
+    ],
+    "summary": "boil_chicken+deep_fry_potato+boil_vegetables+bake",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-083": {
+   "default": "simmer",
+   "rows": {
+    "2": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "chicken leg boiled with vegetables, water served",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     175
+    ],
+    "summary": "boil_chicken+bake_potato+boil_vegetables+bake",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-084": {
+   "default": "simmer",
+   "rows": {
+    "2": "bake",
+    "4": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "chicken leg boiled with vegetables, water served",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     176
+    ],
+    "summary": "boil_chicken+bake_potato_celery+boil_vegetables+bake",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-085": {
+   "default": "saute",
+   "rows": {
+    "4": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and nuts roasted in fat; milk, water and sugar cooked in",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     177
+    ],
+    "summary": "toast_flour+mix",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-086": {
+   "default": "saute",
+   "rows": {
+    "5": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and nuts roasted in fat; milk, water and sugar cooked in",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     178
+    ],
+    "summary": "toast_flour+mix",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-087": {
+   "default": "saute",
+   "rows": {
+    "4": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and nuts roasted in fat; milk, water and sugar cooked in",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     179
+    ],
+    "summary": "toast_flour+mix",
+    "variant": "modified_2"
+   }
+  },
+  "TEZ656367-088": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "raisin compote",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     180
+    ],
+    "summary": "boil_fruit_and_syrup",
+    "variant": "standard"
+   }
+  },
+  "TEZ656367-089": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "raisin compote; cinnamon stick removed before serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     181
+    ],
+    "summary": "boil_fruit_and_syrup",
+    "variant": "modified_1"
+   }
+  },
+  "TEZ656367-090": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_appendix_checked_external",
+   "blockers": [],
+   "warnings": [],
+   "note": "raisin compote; cinnamon and cloves removed before serving",
+   "method_source": {
+    "file": "tez_v12_verified_method_facts.json",
+    "pdf_pages": [
+     182
+    ],
+    "summary": "boil_fruit_and_syrup",
+    "variant": "modified_2"
+   }
+  }
+ },
+ "oil_tiers": {
+  "TEZ656367-001": {
+   "rows": [
+    3
+   ],
+   "listed_g": 50,
+   "absorbed_g": 40,
+   "base_g": 260,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-004": {
+   "rows": [
+    6
+   ],
+   "listed_g": 30,
+   "absorbed_g": 13,
+   "base_g": 86.7,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-028": {
+   "rows": [
+    11
+   ],
+   "listed_g": 50,
+   "absorbed_g": 28,
+   "base_g": null,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-031": {
+   "rows": [
+    7
+   ],
+   "listed_g": 50,
+   "absorbed_g": 30,
+   "base_g": 192.6,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-034": {
+   "rows": [
+    5
+   ],
+   "listed_g": 50,
+   "absorbed_g": 30,
+   "base_g": 208,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-037": {
+   "rows": [
+    2
+   ],
+   "listed_g": 30,
+   "absorbed_g": 10,
+   "base_g": 160,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-064": {
+   "rows": [
+    2
+   ],
+   "listed_g": 20,
+   "absorbed_g": 6,
+   "base_g": 16,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-070": {
+   "rows": [
+    5
+   ],
+   "listed_g": 40,
+   "absorbed_g": 20,
+   "base_g": 116.4,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-082": {
+   "rows": [
+    3,
+    7
+   ],
+   "listed_g": 30,
+   "absorbed_g": 5,
+   "base_g": 37.5,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  }
+ },
+ "scenario_rows": {
+  "MEB2-259": {
+   "1": {
+    "g": 83.33,
+    "from_g": 250.0,
+    "conf": "medium",
+    "why": "stated use of the butter is 83.33 g; full 250 g kept as an alternative",
+    "alternatives": {
+     "butter_full_250g": 250.0
+    }
+   }
+  },
+  "MEB3-147": {
+   "4": {
+    "g": 45.4,
+    "from_g": 420.0,
+    "conf": "low",
+    "why": "5 g oil per 100 g ready-to-fry base (aubergine 558 + egg 150 + cheese 200 = 908 g), Bognár 2002 breaded vegetables, pan frying",
+    "src": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf (Table 29, PDF p72, as cited in AUDIT_12_V13_SOURCE_CHECK.md)",
+    "alternatives": {}
+   }
+  }
+ },
+ "high_energy_flag": "diagnostic only from V13: the six recipes over 1000 kcal per portion really say 4 servings (outside page check)",
+ "yield_rules": [
+  "Bognár: yield factor d = cooked dish weight / U. U is the raw ingredient weight without water used for boiling, steaming or stewing and without frying fat.",
+  "Recipe-level: cooked mass = d x U + rows served raw (added after cooking, unchanged). Dough, batter and pudding water is an ingredient and stays in U (water_in_U).",
+  "Fried with a frying yield: the absorbed oil row is left out of U because Bognár's cooked weight already holds the absorbed fat.",
+  "Ingredient-level: only the named row's mass changes (d x row g); drained cooking water leaves the dish; other cooked rows stay at raw mass, which is an assumption.",
+  "Cooked water = raw water - (raw mass with all listed water - cooked mass): all lost mass is taken as water.",
+  "A yield is rejected if it gives negative water, or if it gives more mass than all listed ingredients and water when no outside water is involved.",
+  "Without an accepted yield per 100 g uses raw ingredient mass and is labelled raw_mass_proxy."
+ ],
+ "changes": [
+  {
+   "recipe": "TEZ656367-001",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-002",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-003",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-005",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-006",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-007",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-008",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-009",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-010",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-011",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-012",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-013",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-014",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-015",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-016",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-017",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-018",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-019",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-020",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-021",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-022",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-023",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-024",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-025",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-026",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-027",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-028",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-029",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-030",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-031",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-032",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-033",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-034",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-035",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-036",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-037",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-038",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-039",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-040",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-041",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-042",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-043",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-044",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-045",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-046",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-047",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-048",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-049",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-050",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-051",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-052",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-053",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-054",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-055",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-056",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-057",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-058",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-059",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-060",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-061",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-063",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-064",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-065",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-066",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-067",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-068",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-069",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-070",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-072",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-073",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-074",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-075",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-076",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-077",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-078",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-079",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-080",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-081",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-082",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-083",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-084",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-085",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-086",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-087",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-088",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-089",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-090",
+   "change": "confidence",
+   "before": "thesis_name_inferred",
+   "after": "thesis_appendix_checked_external",
+   "reason": "method now taken from the appendix method summary, not from the dish name",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-002",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-002",
+   "change": "rows_3_4_5_method",
+   "before": "raw",
+   "after": "bake (default)",
+   "reason": "rocket, radish and carrot are listed with the baked items",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-002",
+   "change": "add_warning",
+   "before": null,
+   "after": "rocket_listed_with_baked_items_ambiguous",
+   "reason": "the appendix lists rocket among baked items; a raw garnish is also possible",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-003",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-003",
+   "change": "rows_3_4_5_method",
+   "before": "raw",
+   "after": "bake (default)",
+   "reason": "rocket, radish and carrot are listed with the baked items",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-003",
+   "change": "add_warning",
+   "before": null,
+   "after": "rocket_listed_with_baked_items_ambiguous",
+   "reason": "the appendix lists rocket among baked items; a raw garnish is also possible",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-029",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-030",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-032",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-033",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-035",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-036",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-072",
+   "change": "default_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "appendix says the modified version is baked, not fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-038",
+   "change": "row_1_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "aubergine is baked in the modified version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-039",
+   "change": "row_1_method",
+   "before": "fry",
+   "after": "bake",
+   "reason": "aubergine is baked in the modified version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-002",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-002",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-003",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-003",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-029",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-029",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-030",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-030",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-032",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-032",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-033",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-033",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-035",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-035",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-036",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-036",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-072",
+   "change": "remove_warning",
+   "before": "pan_oil_assumed_absorbed_or_baked",
+   "after": null,
+   "reason": "dish is baked; its oil is an ingredient and is counted in full",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-072",
+   "change": "add_warning",
+   "before": null,
+   "after": "baking_oil_counted_in_full",
+   "reason": "oil used in baking stays in the dish",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "default_method",
+   "before": "braise",
+   "after": "bake",
+   "reason": "appendix: boil + deep fry vegetables + bake",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_1_method",
+   "before": "bake",
+   "after": "simmer",
+   "reason": "veal is boiled first",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_2_method",
+   "before": "bake",
+   "after": "fry",
+   "reason": "courgette, aubergine, potato and carrot are deep fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_3_method",
+   "before": "bake",
+   "after": "fry",
+   "reason": "courgette, aubergine, potato and carrot are deep fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_4_method",
+   "before": "bake",
+   "after": "fry",
+   "reason": "courgette, aubergine, potato and carrot are deep fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_5_method",
+   "before": "bake",
+   "after": "fry",
+   "reason": "courgette, aubergine, potato and carrot are deep fried",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_7_method",
+   "before": "bake",
+   "after": "saute",
+   "reason": "onion and paste are sauteed for the sauce",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "row_8_method",
+   "before": "bake",
+   "after": "saute",
+   "reason": "onion and paste are sauteed for the sauce",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-010",
+   "change": "default_method",
+   "before": "bake",
+   "after": "braise",
+   "reason": "appendix: meat boiled/seared, cooked in sauce, then baked; moist heat",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-010",
+   "change": "remove_warning",
+   "before": "roast_or_pot_roast_unknown",
+   "after": null,
+   "reason": "method now known from the appendix",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-011",
+   "change": "default_method",
+   "before": "bake",
+   "after": "braise",
+   "reason": "appendix: meat boiled/seared, cooked in sauce, then baked; moist heat",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-011",
+   "change": "remove_warning",
+   "before": "roast_or_pot_roast_unknown",
+   "after": null,
+   "reason": "method now known from the appendix",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-012",
+   "change": "default_method",
+   "before": "bake",
+   "after": "braise",
+   "reason": "appendix: meat boiled/seared, cooked in sauce, then baked; moist heat",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-012",
+   "change": "remove_warning",
+   "before": "roast_or_pot_roast_unknown",
+   "after": null,
+   "reason": "method now known from the appendix",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-064",
+   "change": "row_1_method",
+   "before": "saute",
+   "after": "fry",
+   "reason": "aubergine is deep fried in the standard version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-082",
+   "change": "row_2_method",
+   "before": "simmer",
+   "after": "fry",
+   "reason": "potato is deep fried in the standard version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-083",
+   "change": "row_2_method",
+   "before": "simmer",
+   "after": "bake",
+   "reason": "potato is baked in the modified version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-084",
+   "change": "row_2_method",
+   "before": "simmer",
+   "after": "bake",
+   "reason": "potato is baked in the modified version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-084",
+   "change": "row_4_method",
+   "before": "simmer",
+   "after": "bake",
+   "reason": "celeriac is baked in the modified version",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-031",
+   "change": "add_warning",
+   "before": null,
+   "after": "vegetables_boiled_before_frying_fry_retention_only",
+   "reason": "the appendix boils the vegetables before frying; only the frying retention is applied",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-001",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "thesis gives the absorbed oil and our row already equals it",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-001",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-028",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "thesis gives the absorbed oil and our row already equals it",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-028",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-031",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "thesis gives the absorbed oil and our row already equals it",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-031",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-034",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "thesis gives the absorbed oil and our row already equals it",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-034",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-037",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-064",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-070",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "thesis gives the absorbed oil and our row already equals it",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-070",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "TEZ656367-082",
+   "change": "add_warning",
+   "before": null,
+   "after": "thesis_specified_absorbed_oil",
+   "reason": "oil row is the thesis's net absorbed amount, not measured by us",
+   "source": "tez_v12_verified_method_facts.json"
+  },
+  {
+   "recipe": "MEB1-193",
+   "change": "remove_blocker",
+   "before": "oil_use_unclear",
+   "after": null,
+   "reason": "the 210 g oil is for sauteing the filling; the basic recipe boils and drains the köfte, frying is optional",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB1-193",
+   "change": "row_6_method",
+   "before": "boil_drained",
+   "after": "saute",
+   "reason": "oil is used for the filling saute",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB1-193",
+   "change": "add_warning",
+   "before": null,
+   "after": "frying_optional_not_counted",
+   "reason": "the optional frying variant is not computed",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB1-193",
+   "change": "add_warning",
+   "before": null,
+   "after": "boiling_water_and_yield_unknown",
+   "reason": "boiling water is drained and not listed",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-147",
+   "change": "remove_blocker",
+   "before": "pan_oil_not_in_list",
+   "after": null,
+   "reason": "non-stick pan, no oil; the butter goes into the syrup",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-147",
+   "change": "add_warning",
+   "before": null,
+   "after": "syrup_uptake_and_yield_unknown",
+   "reason": "how much syrup is taken up is not stated",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-181",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "all the oil goes into the pot mixture and stays in the dish",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-181",
+   "change": "default_method",
+   "before": "fry",
+   "after": "saute",
+   "reason": "the mixture is cooked and toasted in the pot, not deep fried",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-259",
+   "change": "remove_blocker",
+   "before": "butter_use_partly_stated",
+   "after": null,
+   "reason": "replaced by a labelled scenario row",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB3-147",
+   "change": "remove_blocker",
+   "before": "fry_oil_uptake_unknown",
+   "after": null,
+   "reason": "replaced by a labelled low-confidence scenario row",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-259",
+   "change": "add_warning",
+   "before": null,
+   "after": "butter_scenario_83g_stated_use",
+   "reason": "only 83.33 g of the 250 g butter has a stated use; the rest may be for greasing",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB3-147",
+   "change": "add_warning",
+   "before": null,
+   "after": "oil_scenario_bognar_breaded_veg_5g_per_100g",
+   "reason": "pan-frying oil uptake estimated from Bognár breaded vegetables (5 g per 100 g ready-to-fry base)",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB1-251",
+   "change": "add_warning",
+   "before": null,
+   "after": "drained_liquid_unquantified",
+   "reason": "strained liquid is not quantified; source says 6 servings",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-083",
+   "change": "add_warning",
+   "before": null,
+   "after": "topping_still_missing",
+   "reason": "topping mince and paste are not in the list",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-207",
+   "change": "add_warning",
+   "before": null,
+   "after": "oil_and_syrup_retention_unknown",
+   "reason": "oil and syrup retention unknown",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-191",
+   "change": "add_warning",
+   "before": null,
+   "after": "only_retained_syrup_eaten",
+   "reason": "only the syrup that stays on the fruit is eaten",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-257",
+   "change": "add_warning",
+   "before": null,
+   "after": "juice_concentration_unknown",
+   "reason": "about 1000 mL juice is pressed and the pulp thrown away; concentration unknown",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB3-233",
+   "change": "add_warning",
+   "before": null,
+   "after": "fried_aubergine_oil_separate",
+   "reason": "the coffee cup of olive oil is for the sauce; frying oil for the aubergine is not listed",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-109",
+   "change": "add_warning",
+   "before": null,
+   "after": "rice_cooking_water_not_quantified",
+   "reason": "water for the rice is not quantified",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-221",
+   "change": "add_warning",
+   "before": null,
+   "after": "serving_size_conflict_4_servings_vs_3x100g",
+   "reason": "page gives 4 servings for the batch and also about 100 g per piece, 3 pieces per serving (300 g); both kept, portion values use the batch/4 count",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB2-259",
+   "change": "row_1_grams_scenario",
+   "before": 250.0,
+   "after": 83.33,
+   "reason": "stated use of the butter is 83.33 g; full 250 g kept as an alternative",
+   "source": "AUDIT_12_V13_SOURCE_CHECK.md (MEB page re-read by outside reviewer)"
+  },
+  {
+   "recipe": "MEB3-147",
+   "change": "row_4_grams_scenario",
+   "before": 420.0,
+   "after": 45.4,
+   "reason": "5 g oil per 100 g ready-to-fry base (aubergine 558 + egg 150 + cheese 200 = 908 g), Bognár 2002 breaded vegetables, pan frying",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf (Table 29, PDF p72, as cited in AUDIT_12_V13_SOURCE_CHECK.md)"
+  },
+  {
+   "recipe": "MEB2-155",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.86",
+   "reason": "baked dough with potato filling compared with pizza",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB2-223",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.89",
+   "reason": "egg-rich batter fried in a pan; grape syrup added after cooking",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB1-277",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.81",
+   "reason": "grilled beef mince köfte compared with pan-fried mince rolls",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-001",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.81",
+   "reason": "floured trout; thesis deep fries, Bognár pan fries; absorbed oil is inside the measured cooked weight",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB1-155",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "lamb with tomato and pepper braised",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB1-285",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "lamb with mixed vegetables braised",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB1-289",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "lamb with tomato and pepper braised",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB1-243",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "lamb with fennel braised",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB3-033",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.92",
+   "reason": "peas stewed with a little rice",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB3-169",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "chard leaves stuffed with bulgur and curd, braised",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-004",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "veal and vegetables cooked in sauce and baked",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-005",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "veal and vegetables cooked in sauce and baked",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-006",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "veal and vegetables cooked in sauce and baked",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-049",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "mince with leek and rice simmered",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-050",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "mince with leek and rice simmered",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-051",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "mince with leek and rice simmered",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-052",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "mince with purslane and rice simmered",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-053",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "mince with purslane and rice simmered",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-054",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.87",
+   "reason": "mince with purslane and rice simmered",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-040",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.79",
+   "reason": "stuffed courgette compared with stuffed pepper",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-041",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.79",
+   "reason": "stuffed courgette compared with stuffed pepper",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-042",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.79",
+   "reason": "stuffed courgette compared with stuffed pepper",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-043",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "stuffed cabbage rolls; sauce part has its own lower Bognár yield, not applied",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-044",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "stuffed cabbage rolls; sauce part has its own lower Bognár yield, not applied",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-045",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "stuffed cabbage rolls; sauce part has its own lower Bognár yield, not applied",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-055",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "stuffed grape leaves compared with stuffed cabbage",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-056",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "stuffed grape leaves compared with stuffed cabbage",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-057",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.96",
+   "reason": "stuffed grape leaves compared with stuffed cabbage",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-010",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.7",
+   "reason": "veal cooked in liquid and sauce, then baked",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-011",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.7",
+   "reason": "veal cooked in liquid and sauce, then baked",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-012",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.7",
+   "reason": "veal cooked in liquid and sauce, then baked",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-076",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.95",
+   "reason": "starch-thickened milk pudding with cocoa",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-077",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.95",
+   "reason": "starch-thickened milk pudding with cocoa",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-078",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.95",
+   "reason": "starch-thickened milk pudding with cocoa",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-025",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.88",
+   "reason": "semolina halva is drier than a semolina pudding",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-026",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.88",
+   "reason": "semolina halva is drier than a semolina pudding",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-027",
+   "change": "yield",
+   "before": null,
+   "after": "recipe:0.88",
+   "reason": "semolina halva is drier than a semolina pudding",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-046",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-047",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-048",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-061",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-063",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-073",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-074",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "TEZ656367-075",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "pasta weighed dry and boiled; boiling water drained; sauce kept at raw mass (assumption)",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB3-019",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "dried broad beans boiled, then mashed with raw ingredients",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB3-105",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "mustard greens boiled and drained, dressed raw",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  },
+  {
+   "recipe": "MEB3-269",
+   "change": "yield",
+   "before": null,
+   "after": "ingredient:rows",
+   "reason": "dandelion greens boiled briefly, dressed raw",
+   "source": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+  }
+ ]
+}

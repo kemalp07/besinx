@@ -1,0 +1,1334 @@
+{
+  "version": 10,
+  "release_approved": false,
+  "note": "Research-only overlay on top of V9 all tiers. Tiers: paste = V10 derived pepper paste; cheese = proxy cheese profiles; fincan_assumption = bare fincan read as 60 mL (sensitivity only).",
+  "tiers": {
+    "paste": {
+      "MEB1-033": {
+        "13": {
+          "ingredient": "biber salçası",
+          "g": 5.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            5.0,
+            5.0
+          ],
+          "unit": "tk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası tk 5 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page43.html",
+          "source_row_sha256": "df059ecee0441bd8dd51aad3aa7fa12908172cf0d508f91a58fdbf1c8d56b0bb",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "tatlı kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-043": {
+        "9": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-113": {
+        "9": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-117": {
+        "1": {
+          "ingredient": "biber salçası",
+          "g": 20.0,
+          "quantity_range": [
+            2.0,
+            2.0
+          ],
+          "mass_range_g": [
+            20.0,
+            20.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "2 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page127.html",
+          "source_row_sha256": "728fc08b6408fac3889564d874cb9578faded64ed47aab46b3c27f6fce0100fe",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "2",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-157": {
+        "5": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page167.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-173": {
+        "6": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html",
+          "source_row_sha256": "3ea3f54c8bf764593117c73c4de10645b036d5da9b217cbe3b9bb9dccb028b00",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemekkaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-209": {
+        "3": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page219.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-225": {
+        "3": {
+          "ingredient": "biber salçası",
+          "g": 2.5,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            2.5,
+            2.5
+          ],
+          "unit": "ck",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog has no biber salçası ck rule; domates salçası ck 2.5 g (tez, half of dessert spoon) reused; food is the V10 derived pepper paste profile",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page235.html",
+          "source_row_sha256": "06370bbd33637824862f85420c5ee4d9cb54575ea62fde11e07b358b1bcbc3d7",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "çay kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-233": {
+        "10": {
+          "ingredient": "acı biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile; hot pepper paste: Tat acı label declares the same macros",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html",
+          "source_row_sha256": "607b9d078a8ee81237cbc4637e76a081120e5281d49752721ca786ff1e4333f5",
+          "handoff_label": [
+            "acı biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-269": {
+        "6": {
+          "ingredient": "biber salça",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page279.html",
+          "source_row_sha256": "20a2012dfeba8a1218a5fe6d056506d7ea459134431a6fef98da2f320ea91c9c",
+          "handoff_label": [
+            "biber salça"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-283": {
+        "5": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page293.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB1-297": {
+        "6": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page307.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-041": {
+        "5": {
+          "ingredient": "biber salçası",
+          "g": 5.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            5.0,
+            5.0
+          ],
+          "unit": "tk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası tk 5 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+          "source_row_sha256": "df059ecee0441bd8dd51aad3aa7fa12908172cf0d508f91a58fdbf1c8d56b0bb",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "tatlı kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-097": {
+        "3": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page107.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-101": {
+        "10": {
+          "ingredient": "biber salça",
+          "g": 5.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            5.0,
+            5.0
+          ],
+          "unit": "tk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası tk 5 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html",
+          "source_row_sha256": "cc803874a0b8cdfd5455ff65853711b1c905f63d9d2e322fc18456bde2e727bb",
+          "handoff_label": [
+            "biber salça"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "tatlı kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-133": {
+        "8": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB2-157": {
+        "10": {
+          "ingredient": "biber salçası",
+          "g": 5.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            5.0,
+            5.0
+          ],
+          "unit": "tk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası tk 5 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page167.html",
+          "source_row_sha256": "df059ecee0441bd8dd51aad3aa7fa12908172cf0d508f91a58fdbf1c8d56b0bb",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "tatlı kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-025": {
+        "3": {
+          "ingredient": "biber salçası",
+          "g": 20.0,
+          "quantity_range": [
+            2.0,
+            2.0
+          ],
+          "mass_range_g": [
+            20.0,
+            20.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "2 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+          "source_row_sha256": "728fc08b6408fac3889564d874cb9578faded64ed47aab46b3c27f6fce0100fe",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "2",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-093": {
+        "11": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page103.html",
+          "source_row_sha256": "064311faa06d9d85fe0899866d2a8cc4d9f7275303af1e8d4a03f55211342f20",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "çorba kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-115": {
+        "7": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page125.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-135": {
+        "7": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page145.html",
+          "source_row_sha256": "064311faa06d9d85fe0899866d2a8cc4d9f7275303af1e8d4a03f55211342f20",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "çorba kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-141": {
+        "3": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page151.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-151": {
+        "7": {
+          "ingredient": "biber salçası",
+          "g": 20.0,
+          "quantity_range": [
+            2.0,
+            2.0
+          ],
+          "mass_range_g": [
+            20.0,
+            20.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "2 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page161.html",
+          "source_row_sha256": "63a46e3b3fc9153f0d94e4c780c75f8d62d0009bed8d8d30f607aed750bb060e",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "2",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-153": {
+        "5": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-229": {
+        "5": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      },
+      "MEB3-243": {
+        "7": {
+          "ingredient": "biber salçası",
+          "g": 10.0,
+          "quantity_range": [
+            1.0,
+            1.0
+          ],
+          "mass_range_g": [
+            10.0,
+            10.0
+          ],
+          "unit": "yk",
+          "food_id": "RES_V10:PEPPER_PASTE",
+          "proxy": true,
+          "quantity_method": "rule",
+          "source": "tez",
+          "source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/25710.pdf#page=114",
+          "reason": "1 x catalog biber salçası yk 10 g (tez); food is the V10 derived pepper paste profile",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page253.html",
+          "source_row_sha256": "a5e6244cf9f6dd35d2e3fa5be1fa3db99236d5489b66767aa4d5246d27fcf14d",
+          "handoff_label": [
+            "biber salçası"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "yemek kaşığı"
+            ]
+          ]
+        }
+      }
+    },
+    "cheese": {
+      "MEB2-259": {
+        "2": {
+          "ingredient": "tuzsuz dil peyniri",
+          "g": 500.0,
+          "quantity_range": [
+            500.0,
+            500.0
+          ],
+          "mass_range_g": [
+            500.0,
+            500.0
+          ],
+          "unit": "g",
+          "food_id": "USDA_SR:167735",
+          "proxy": true,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page269.html",
+          "reason": "explicit mass in source; proxy food: unsalted pasta-filata cheese -> USDA 'Cheese, mozzarella, low sodium' (Na 16 mg)",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page269.html",
+          "source_row_sha256": "2500a75b0fbae4521e755234dbd2406c2f8a4baac6f174270b8802befde60070",
+          "handoff_label": [
+            "tuzsuz dil peyniri"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "500",
+              "gram"
+            ]
+          ]
+        }
+      },
+      "MEB2-263": {
+        "1": {
+          "ingredient": "tuzsuz taze peynir",
+          "g": 500.0,
+          "quantity_range": [
+            500.0,
+            500.0
+          ],
+          "mass_range_g": [
+            500.0,
+            500.0
+          ],
+          "unit": "g",
+          "food_id": "USDA_SR:167735",
+          "proxy": true,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page273.html",
+          "reason": "explicit mass in source; proxy food: unsalted fresh cheese for a dessert -> USDA 'Cheese, mozzarella, low sodium'; water 49.9 g may be lower than fresh unsalted curd",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page273.html",
+          "source_row_sha256": "19fdfa91aacb7225ec0b2b07f4cfaf311f6329f2500669cd55630f788904c469",
+          "handoff_label": [
+            "tuzsuz taze peynir"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1/2",
+              "kg"
+            ]
+          ]
+        }
+      },
+      "MEB3-147": {
+        "3": {
+          "ingredient": "kelle peyniri",
+          "g": 200.0,
+          "quantity_range": [
+            200.0,
+            200.0
+          ],
+          "mass_range_g": [
+            200.0,
+            200.0
+          ],
+          "unit": "g",
+          "food_id": "BLS_4_0:M410700",
+          "proxy": true,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page157.html",
+          "reason": "explicit mass in source; proxy food: kelle peyniri (sheep, semi-hard) -> BLS 'Semi-hard cheese made from sheep's milk, min. 50 % fat in dry matter'; Na 517 mg is likely low for a brined cheese",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page157.html",
+          "source_row_sha256": "eeeee4ba4068c2426ada59662af76f302477e7b8d6e369f5aa9465a34ea734be",
+          "handoff_label": [
+            "kelle peyniri"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "200",
+              "gram"
+            ]
+          ]
+        }
+      },
+      "MEB3-197": {
+        "2": {
+          "ingredient": "tulum peyniri",
+          "g": 500.0,
+          "quantity_range": [
+            500.0,
+            500.0
+          ],
+          "mass_range_g": [
+            500.0,
+            500.0
+          ],
+          "unit": "g",
+          "food_id": "BLS_4_0:M410700",
+          "proxy": true,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page207.html",
+          "reason": "explicit mass in source; proxy food: tulum peyniri (sheep, ripened) -> BLS semi-hard sheep cheese 50 % FDM; Na 517 mg is likely low for tulum",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page207.html",
+          "source_row_sha256": "0135f668e367b951fc43956bc99b706c1cf20f8facd2cd2ffeca2ca9252c42c1",
+          "handoff_label": [
+            "tulum peyniri"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "500",
+              "gram"
+            ]
+          ]
+        }
+      },
+      "MEB3-063": {
+        "1": {
+          "ingredient": "çökelek",
+          "g": 1000.0,
+          "quantity_range": [
+            1000.0,
+            1000.0
+          ],
+          "mass_range_g": [
+            1000.0,
+            1000.0
+          ],
+          "unit": "g",
+          "food_id": "BLS_4_0:M713100",
+          "proxy": true,
+          "quantity_method": "explicit_mass",
+          "source": "source_recipe",
+          "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page73.html",
+          "reason": "explicit mass in source; proxy food: çökelek (acid/heat curd from ayran or skim milk) -> BLS 'Quark < 10 % fat in dry matter'; salt level of çökelek varies and BLS Na is 34 mg",
+          "expected_status": "missing_food_match",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page73.html",
+          "source_row_sha256": "5e70cdf9e44ef7359e305ece32135812ef7ee8fa68052b9debb3f4e29f44cf3f",
+          "handoff_label": [
+            "çökelek"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "kg"
+            ]
+          ]
+        }
+      }
+    },
+    "fincan_assumption": {
+      "MEB1-077": {
+        "15": {
+          "ingredient": "tereyağı",
+          "g": 57.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            57.2,
+            57.2
+          ],
+          "unit": "fincan",
+          "food_id": "USDA_SR:173430",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x butter 14.3 g per 15 mL (catalog tereyağı yk, TUBA); needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html",
+          "source_row_sha256": "92f8a1d07e51bd1b5c8e7afbd98a4bf3c5b99970876be9436a2887b551fdcf5f",
+          "handoff_label": [
+            "tereyağı"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB1-237": {
+        "12": {
+          "ingredient": "sıvı yağ",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q320000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); sıvı yağ -> ayçiçek yağı; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page247.html",
+          "source_row_sha256": "78151f0865e1d427ef6bffbcf93c3af5dfbefa5896fb417e5ac8231933681878",
+          "handoff_label": [
+            "sıvı yağ"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB2-011": {
+        "2": {
+          "ingredient": "sıvı yağ",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q320000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); sıvı yağ -> ayçiçek yağı; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html",
+          "source_row_sha256": "78151f0865e1d427ef6bffbcf93c3af5dfbefa5896fb417e5ac8231933681878",
+          "handoff_label": [
+            "sıvı yağ"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB2-015": {
+        "9": {
+          "ingredient": "tereyağı",
+          "g": 57.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            57.2,
+            57.2
+          ],
+          "unit": "fincan",
+          "food_id": "USDA_SR:173430",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x butter 14.3 g per 15 mL (catalog tereyağı yk, TUBA); needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page25.html",
+          "source_row_sha256": "92f8a1d07e51bd1b5c8e7afbd98a4bf3c5b99970876be9436a2887b551fdcf5f",
+          "handoff_label": [
+            "tereyağı"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB2-143": {
+        "3": {
+          "ingredient": "sıvı yağ",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q320000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); sıvı yağ -> ayçiçek yağı; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page153.html",
+          "source_row_sha256": "78151f0865e1d427ef6bffbcf93c3af5dfbefa5896fb417e5ac8231933681878",
+          "handoff_label": [
+            "sıvı yağ"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB3-045": {
+        "5": {
+          "ingredient": "sıvı yağ",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q320000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); sıvı yağ -> ayçiçek yağı; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page55.html",
+          "source_row_sha256": "78151f0865e1d427ef6bffbcf93c3af5dfbefa5896fb417e5ac8231933681878",
+          "handoff_label": [
+            "sıvı yağ"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB3-065": {
+        "9": {
+          "ingredient": "sıvı yağ",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q320000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); sıvı yağ -> ayçiçek yağı; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html",
+          "source_row_sha256": "78151f0865e1d427ef6bffbcf93c3af5dfbefa5896fb417e5ac8231933681878",
+          "handoff_label": [
+            "sıvı yağ"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB3-125": {
+        "4": {
+          "ingredient": "fındık yağı",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q140000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); BLS 'Hazelnut oil'; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page135.html",
+          "source_row_sha256": "66270b04135f6ad89c51edbd01c55fbc912b1580e470f34e9f5ee70f97541c1b",
+          "handoff_label": [
+            "fındık yağı"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      },
+      "MEB3-215": {
+        "5": {
+          "ingredient": "fındık yağı",
+          "g": 55.2,
+          "quantity_range": [
+            1,
+            1
+          ],
+          "mass_range_g": [
+            55.2,
+            55.2
+          ],
+          "unit": "fincan",
+          "food_id": "BLS_4_0:Q140000",
+          "proxy": true,
+          "quantity_method": "volume_x_density_assumed_unit",
+          "source": "assumption",
+          "source_url": "https://www.fao.org/4/ap815e/ap815e.pdf",
+          "reason": "ASSUMPTION: bare 'fincan' read as kahve fincanı 60 mL (catalog kf) x vegetable oil 0.92 g/mL (catalog, FAO); BLS 'Hazelnut oil'; needs the MEB book's own measure table",
+          "expected_status": "missing_quantity",
+          "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page225.html",
+          "source_row_sha256": "66270b04135f6ad89c51edbd01c55fbc912b1580e470f34e9f5ee70f97541c1b",
+          "handoff_label": [
+            "fındık yağı"
+          ],
+          "handoff_measure_tokens": [
+            [
+              "1",
+              "fincan"
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "dropped_as_already_resolved_or_overlapping": []
+}

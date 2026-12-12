@@ -1,0 +1,46 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "besinX tarif gösterim şeması V32 (araştırma verisinden ayrı)",
+ "description": "Kullanıcıya gösterilebilecek alanların tam listesi. Bilinmeyen değer her zaman null'dır, asla 0 değildir. nominal_* ve known_* gibi araştırma alanları bu şemada yoktur. yayin_onayi her zaman false; bu veri henüz yayına onaylı değildir.",
+ "type": "object",
+ "required": ["version", "release_approved", "recipes"],
+ "properties": {
+  "version": {"const": 32},
+  "release_approved": {"const": false},
+  "schema": {"type": "string"},
+  "recipes": {"type": "array", "items": {"$ref": "#/$defs/recipe"}}
+ },
+ "additionalProperties": false,
+ "$defs": {
+  "value": {"type": ["number", "null"], "description": "null = bilinmiyor ya da gösterilmiyor"},
+  "values": {"type": "object", "additionalProperties": {"$ref": "#/$defs/value"}},
+  "block": {
+   "type": ["object", "null"],
+   "required": ["aciklama", "degerler", "bilinmeyen"],
+   "properties": {"aciklama": {"type": "string"}, "degerler": {"$ref": "#/$defs/values"}, "bilinmeyen": {"type": "array", "items": {"type": "string"}}},
+   "additionalProperties": false
+  },
+  "recipe": {
+   "type": "object",
+   "required": ["id", "ad", "kaynak_url", "yayin_onayi", "durum", "notlar", "meb_kaynak_kontrolu_bekliyor"],
+   "properties": {
+    "id": {"type": "string"},
+    "ad": {"type": "string"},
+    "kaynak_url": {"type": ["string", "null"]},
+    "yayin_onayi": {"const": false},
+    "durum": {"enum": ["gosterilmiyor", "cig_malzeme_ve_kismi_pisirme", "cig_malzeme_ve_pisirme_senaryosu"],
+              "description": "gosterilmiyor: hiçbir sayı yok. kismi: pişmiş makrolar gizli (atılan su, kızartma yağı, şurup vb.). senaryo: pişirme kayıp katsayılarıyla hesaplanmış tahmin."},
+    "notlar": {"type": "array", "items": {"type": "string"}},
+    "meb_kaynak_kontrolu_bekliyor": {"type": "boolean"},
+    "cig_malzeme_toplami": {"$ref": "#/$defs/block"},
+    "pisirme_senaryosu_toplami": {"$ref": "#/$defs/block"},
+    "yuz_gram": {"$ref": "#/$defs/block"},
+    "porsiyon": {"$ref": "#/$defs/block"},
+    "sodyum_notu": {"type": "string"},
+    "porsiyon_notu": {"type": "string"},
+    "pilot": {"type": "object"}
+   },
+   "additionalProperties": false
+  }
+ }
+}

@@ -1,0 +1,211 @@
+{
+  "version": 18,
+  "release_approved": false,
+  "rows": {
+    "MEB1-053": {
+      "9": {
+        "ingredient": "tarhun otu",
+        "normalized_label": "tarhun otu",
+        "food_id": "USDA_SR:170937",
+        "g": 3.6,
+        "proxy": true,
+        "unit": "yk",
+        "quantity_tier": "source_alias_match",
+        "basis": "Dried tarragon reference 1.8 g/tbsp; freshness unspecified, scenario",
+        "food_note": "Dried tarragon reference 1.8 g/tbsp; freshness unspecified, scenario",
+        "source_url": "https://www.ars.usda.gov/ARSUserFiles/80400535/Data/SR/SR28/reports/sr28fg02.pdf#page=133",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page63.html",
+        "source_row_sha256": "6a1da59b7d84398ca167581885b2113020a909ef815ddf156376003d4a46959f",
+        "omitted_components": [],
+        "reason": "Dried tarragon reference 1.8 g/tbsp; freshness unspecified, scenario"
+      }
+    },
+    "MEB1-181": {
+      "5": {
+        "ingredient": "haşlanmış nohut",
+        "normalized_label": "haşlanmış nohut",
+        "food_id": "USDA_SR:173757",
+        "g": 138.64,
+        "proxy": false,
+        "unit": "sb",
+        "quantity_tier": "source_alias_match",
+        "basis": "MEB explicitly permits boiled chickpeas; 200 ml x 173.3 g/250 ml; already cooked ingredient",
+        "food_note": "MEB explicitly permits boiled chickpeas; 200 ml x 173.3 g/250 ml; already cooked ingredient",
+        "source_url": "https://food-nutrition.canada.ca/cnf-fce/serving-portion?id=3390",
+        "flags": [],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html",
+        "source_row_sha256": "6db56856e4462e1f6cfc460d697711b50462c39bd4b6d5d0db654691229aaf62",
+        "omitted_components": [],
+        "reason": "MEB explicitly permits boiled chickpeas; 200 ml x 173.3 g/250 ml; already cooked ingredient"
+      }
+    },
+    "MEB1-239": {
+      "4": {
+        "ingredient": "kırılmış mısır",
+        "normalized_label": "kırılmış mısır",
+        "food_id": "BLS_4_0:C347000",
+        "g": 197.55,
+        "proxy": true,
+        "unit": "sb",
+        "quantity_tier": "source_alias_match",
+        "basis": "1.5 x 200ml x 156g/236.9ml; corn grits size proxy",
+        "food_note": "1.5 x 200ml x 156g/236.9ml; corn grits size proxy",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171670/nutrients",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page249.html",
+        "source_row_sha256": "46bd3fa46e49c87b6f09740f316faf5ecad33cb7527db9cf71c290e2b824f78b",
+        "omitted_components": [],
+        "reason": "1.5 x 200ml x 156g/236.9ml; corn grits size proxy"
+      }
+    },
+    "MEB2-111": {
+      "3": {
+        "ingredient": "kara nohut",
+        "normalized_label": "kara nohut",
+        "food_id": "USDA_SR:173756",
+        "g": 84.42,
+        "proxy": true,
+        "unit": "sb",
+        "quantity_tier": "source_alias_match",
+        "basis": "Half 200ml glass dry chickpeas, 200g/236.9ml; recipe soaks and boils before use; generic chickpea variety proxy",
+        "food_note": "Half 200ml glass dry chickpeas, 200g/236.9ml; recipe soaks and boils before use; generic chickpea variety proxy",
+        "source_url": "https://fdc.nal.usda.gov/food-details/173756/nutrients",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html",
+        "source_row_sha256": "5791af77b4ed381b2647123a3d567115fed47aaac77f9876d74d3ff848ea1ff8",
+        "omitted_components": [],
+        "reason": "Half 200ml glass dry chickpeas, 200g/236.9ml; recipe soaks and boils before use; generic chickpea variety proxy"
+      }
+    },
+    "MEB1-213": {
+      "7": {
+        "ingredient": "karareyhan",
+        "normalized_label": "karareyhan",
+        "food_id": "USDA_SR:171317",
+        "g": 2.1,
+        "proxy": true,
+        "unit": "yk",
+        "quantity_tier": "source_alias_match",
+        "basis": "Dried basil 2.1g/tbsp; purple cultivar and fresh/dried uncertain",
+        "food_note": "Dried basil 2.1g/tbsp; purple cultivar and fresh/dried uncertain",
+        "source_url": "https://www.growables.org/informationVeg/documents/BasilDriedUSDANutritionalValue.pdf",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html",
+        "source_row_sha256": "af9b644b70b2c16233a90f8e43d0f5243cfd01af9e363f238f6bb67f70726c17",
+        "omitted_components": [],
+        "reason": "Dried basil 2.1g/tbsp; purple cultivar and fresh/dried uncertain"
+      }
+    },
+    "MEB1-217": {
+      "3": {
+        "ingredient": "güvey otu",
+        "normalized_label": "güvey otu",
+        "food_id": "USDA_SR:170928",
+        "g": 1.7,
+        "proxy": true,
+        "unit": "yk",
+        "quantity_tier": "source_alias_match",
+        "basis": "Marjoram dried reference 1.7g/tbsp; regional name also denotes oregano, so scenario only",
+        "food_note": "Marjoram dried reference 1.7g/tbsp; regional name also denotes oregano, so scenario only",
+        "source_url": "https://fdc.nal.usda.gov/food-details/170928/nutrients",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page227.html",
+        "source_row_sha256": "61a25a2ac5877671441072b375c12128ba7bcef5bc1c68076f3830934e88fdfe",
+        "omitted_components": [],
+        "reason": "Marjoram dried reference 1.7g/tbsp; regional name also denotes oregano, so scenario only"
+      }
+    },
+    "MEB3-219": {
+      "1": {
+        "ingredient": "pezik kökü",
+        "normalized_label": "pezik kökü",
+        "food_id": "BLS_4_0:G613100",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "source_alias_match",
+        "basis": "Beta vulgaris identity, beet cultivar root profile proxy; salt/brine not determined",
+        "food_note": "Beta vulgaris identity, beet cultivar root profile proxy; salt/brine not determined",
+        "source_url": "https://turkomp.tarimorman.gov.tr/food-pazi-271",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html",
+        "source_row_sha256": "a580250a0e684ba82d10dbb8552767132e3288b5bd940b73ee83d961aeefed79",
+        "omitted_components": [],
+        "reason": "Beta vulgaris identity, beet cultivar root profile proxy; salt/brine not determined"
+      }
+    },
+    "MEB3-041": {
+      "1": {
+        "ingredient": "yeşilbiber turşusu",
+        "normalized_label": "yeşilbiber turşusu",
+        "food_id": "BLS_4_0:G550802",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "source_alias_match",
+        "basis": "Existing BLS pickled chilli drained profile; green pepper type and brine sodium uncertain",
+        "food_note": "Existing BLS pickled chilli drained profile; green pepper type and brine sodium uncertain",
+        "source_url": "https://fdc.nal.usda.gov/food-details/169766/nutrients",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html",
+        "source_row_sha256": "7158c062ba5dc24f3f4711d8166586129a2884fcd5ad50ccad23552bd5762506",
+        "omitted_components": [],
+        "reason": "Existing BLS pickled chilli drained profile; green pepper type and brine sodium uncertain"
+      }
+    },
+    "MEB3-191": {
+      "1": {
+        "ingredient": "ıştır",
+        "normalized_label": "ıştır",
+        "food_id": "BLS_4_0:G211100",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "source_alias_match",
+        "basis": "MEB explicitly calls it wild spinach; cultivated spinach is a proxy, not taxonomic identity",
+        "food_note": "MEB explicitly calls it wild spinach; cultivated spinach is a proxy, not taxonomic identity",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html",
+        "flags": [
+          "review_alias_scenario"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v18_bilingual_match",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html",
+        "source_row_sha256": "d710ad3a3c0cb90ecc186d9c8287b0f7afdfe1c081512e80ca222f4dcbe44956",
+        "omitted_components": [],
+        "reason": "MEB explicitly calls it wild spinach; cultivated spinach is a proxy, not taxonomic identity"
+      }
+    }
+  }
+}

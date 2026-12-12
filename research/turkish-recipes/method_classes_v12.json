@@ -1,0 +1,1831 @@
+{
+ "version": 12,
+ "release_approved": false,
+ "scope": "Cooking-method classes for the 154 recipes with complete raw inputs. MEB methods were read on the original MEB pages; notes are in our own words. TEZ656367 methods are inferred from the dish name.",
+ "conditions": [
+  "bake",
+  "bake_mince",
+  "boil_drained",
+  "boil_drained_little",
+  "braise",
+  "fry",
+  "fry_coated",
+  "grill",
+  "grill_mince",
+  "heat",
+  "pilaf",
+  "raw",
+  "saute",
+  "simmer"
+ ],
+ "yields": {
+  "MEB2-007": {
+   "d": 0.9,
+   "source": "Bognár 2002, Table 31: bread",
+   "analog": true,
+   "why": "griddle flat bread compared with oven bread"
+  },
+  "MEB2-045": {
+   "d": 0.9,
+   "source": "Bognár 2002, Table 31: bread",
+   "analog": true,
+   "why": "oiled griddle flat bread compared with oven bread"
+  }
+ },
+ "yield_source_url": "https://publikationen.bibliothek.kit.edu/9642002/1928",
+ "recipes": {
+  "MEB1-009": {
+   "default": "simmer",
+   "rows": {
+    "3": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "kisnis_handling_not_stated"
+   ],
+   "note": "wheat and yogurt boiled in the soup; onion sauteed in butter on top"
+  },
+  "MEB1-017": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "dill_handling_not_stated"
+   ],
+   "note": "broad beans and onion briefly sauteed then boiled; yogurt-egg-flour liaison boiled in"
+  },
+  "MEB1-021": {
+   "default": "simmer",
+   "rows": {
+    "5": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "strawberry_cooking_water_fate_not_stated"
+   ],
+   "note": "strawberries boiled, drained and squeezed before going into the soup; corn and beans boiled in the soup"
+  },
+  "MEB1-037": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "legume_precooked": "simmer"
+   },
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "erişte boiled in the soup (water kept); cooked legumes added"
+  },
+  "MEB1-041": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "beans sauteed then boiled with the yogurt mix"
+  },
+  "MEB1-071": {
+   "default": "simmer",
+   "rows": {
+    "4": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour dough boiled in water; mint sizzled in oil on top"
+  },
+  "MEB1-089": {
+   "default": "simmer",
+   "rows": {
+    "3": "boil_drained",
+    "2": "saute",
+    "5": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "bean_cooking_water_fate_not_stated"
+   ],
+   "note": "beans boiled and drained; roux; stock; yogurt and dill added at the end"
+  },
+  "MEB1-155": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "layered in an earthenware pot and cooked in the oven in its own juices"
+  },
+  "MEB1-157": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat and onion sauteed, then simmered with a little water; apple added for the last minutes"
+  },
+  "MEB1-179": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "wheat and lamb neck cooked with water in an earthenware pot in a wood oven for hours"
+  },
+  "MEB1-193": {
+   "default": "boil_drained",
+   "rows": {
+    "4": "saute",
+    "5": "saute",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "oil_use_unclear"
+   ],
+   "warnings": [],
+   "note": "raw bulgur shell, sauteed filling, köfte boiled and lifted out; the 210 g sunflower oil exceeds a filling saute and optional frying is mentioned"
+  },
+  "MEB1-227": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "chops on tomato, pepper and garlic, covered with foil in a hot oven"
+  },
+  "MEB1-243": {
+   "default": "braise",
+   "rows": {
+    "4": "simmer",
+    "6": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "lamb sauteed in olive oil, greens on top, low heat with a little water, flour-lemon liaison"
+  },
+  "MEB1-251": {
+   "default": "braise",
+   "rows": {
+    "10": "fry",
+    "11": "fry",
+    "12": "fry",
+    "13": "fry",
+    "14": "fry",
+    "15": "fry"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "only_strained_meat_mix_served"
+   ],
+   "warnings": [
+    "optional_kasar_not_in_list"
+   ],
+   "note": "meat stew strained and wrapped in pan-cooked crepes, then baked"
+  },
+  "MEB1-255": {
+   "default": "grill_mince",
+   "rows": {
+    "3": "bake",
+    "4": "grill",
+    "5": "grill"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "lamb mince on skewers over embers; tomato and pepper roasted on embers; spices raw at serving"
+  },
+  "MEB1-277": {
+   "default": "grill_mince",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "side_salads_not_in_list"
+   ],
+   "note": "minced beef patties over charcoal"
+  },
+  "MEB1-285": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables and lamb layered in a clay pot with a little water, low heat"
+  },
+  "MEB1-289": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat and vegetables sealed in a clay jug over the fire"
+  },
+  "MEB1-303": {
+   "default": "boil_drained",
+   "rows": {
+    "5": "raw",
+    "6": "raw",
+    "7": "raw",
+    "10": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "raw köfte balls boiled and drained; cooked chickpeas with raw garlic yogurt; mint sizzled on top"
+  },
+  "MEB2-007": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flat bread cooked on a hot griddle (sac)"
+  },
+  "MEB2-039": {
+   "default": "bake",
+   "rows": {
+    "8": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "filling flour roasted in butter; brushed with yolk and baked"
+  },
+  "MEB2-045": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "griddle_oil_split_not_stated"
+   ],
+   "note": "flat bread cooked on an oiled griddle"
+  },
+  "MEB2-053": {
+   "default": "boil_drained",
+   "rows": {
+    "8": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "dough_cooking_water_fate_not_stated"
+   ],
+   "note": "dough squares boiled and lifted out; butter-pepper sizzle; raw garlic yogurt"
+  },
+  "MEB2-067": {
+   "default": "bake",
+   "rows": {
+    "11": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "raw pumpkin-walnut filling baked in dough; boiled syrup poured on"
+  },
+  "MEB2-081": {
+   "default": "boil_drained",
+   "rows": {
+    "4": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "yogurt_served_alongside_not_in_list"
+   ],
+   "note": "dough pieces boiled and drained; garlic butter on top"
+  },
+  "MEB2-083": {
+   "default": "simmer",
+   "rows": {
+    "2": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "topping_mince_and_paste_not_in_list"
+   ],
+   "warnings": [],
+   "note": "dough boiled and served with its water; the method adds a mince-paste topping that is not in the ingredient list"
+  },
+  "MEB2-093": {
+   "default": "pilaf",
+   "rows": {
+    "2": "heat"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with stock; raisins warmed in butter"
+  },
+  "MEB2-103": {
+   "default": "pilaf",
+   "rows": {
+    "1": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "lentil_cooking_water_fate_not_stated"
+   ],
+   "note": "lentils boiled; bulgur cooked until the water is absorbed; butter poured on"
+  },
+  "MEB2-109": {
+   "default": "pilaf",
+   "rows": {
+    "3": "saute",
+    "4": "saute",
+    "6": "saute",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "cooking_water_not_in_list"
+   ],
+   "note": "rice pilaf with sauteed onion, garlic, carrot and mince; the method adds water that has no amount in the list"
+  },
+  "MEB2-127": {
+   "default": "boil_drained",
+   "rows": {
+    "5": "raw",
+    "6": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "filled dumplings boiled and drained; raw garlic yogurt; hot butter"
+  },
+  "MEB2-135": {
+   "default": "bake",
+   "rows": {
+    "4": "raw",
+    "5": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "yufka cooked on a griddle; raw garlic yogurt; melted butter"
+  },
+  "MEB2-147": {
+   "default": "bake",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "pan_oil_not_in_list"
+   ],
+   "warnings": [],
+   "note": "batter cooked on a griddle or non-stick pan (oil amount not given), dipped in syrup; raw walnut"
+  },
+  "MEB2-155": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "filled dough cooked in a dry pan; butter brushed on"
+  },
+  "MEB2-161": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "dough with raw yogurt-egg filling baked"
+  },
+  "MEB2-181": {
+   "default": "fry",
+   "rows": {
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "batter poured into hot oil and fried; sugar stirred in afterwards"
+  },
+  "MEB2-183": {
+   "default": "bake",
+   "rows": {
+    "11": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "syrup_preparation_not_stated"
+   ],
+   "note": "layered pastry with walnut and starch baked; syrup poured on"
+  },
+  "MEB2-191": {
+   "default": "simmer",
+   "rows": {
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "only_fruit_served_syrup_fate_unknown"
+   ],
+   "warnings": [
+    "walnut_handling_not_stated"
+   ],
+   "note": "apricots boiled in sweet water and lifted out; hot butter on top"
+  },
+  "MEB2-201": {
+   "default": "fry",
+   "rows": {
+    "1": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "frying_fat_not_separate_in_list"
+   ],
+   "note": "cream boiled with oil, flours stirred in, then fried on both sides"
+  },
+  "MEB2-203": {
+   "default": "fry",
+   "rows": {
+    "1": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "frying_vessel_not_stated"
+   ],
+   "note": "milk boiled with soda, flour worked in, fried on one side; sugar on top"
+  },
+  "MEB2-207": {
+   "default": "fry",
+   "rows": {
+    "7": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [
+    "lemon_use_not_stated"
+   ],
+   "note": "kadayıf around walnut, dipped in egg, fried in 920 g oil, then soaked in syrup"
+  },
+  "MEB2-211": {
+   "default": "saute",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "sugar_water_heating_not_stated"
+   ],
+   "note": "flour roasted in butter; sugar-water mixed in"
+  },
+  "MEB2-213": {
+   "default": "simmer",
+   "rows": {
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "walnut_roasting_not_stated"
+   ],
+   "note": "flour porridge; browned butter on top"
+  },
+  "MEB2-217": {
+   "default": "bake",
+   "rows": {
+    "12": "simmer"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "pastry baked; syrup boiled with lemon"
+  },
+  "MEB2-219": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "chestnuts pressure-cooked; sugar boiled into the same water, which is kept"
+  },
+  "MEB2-221": {
+   "default": "saute",
+   "rows": {
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "hazelnut_handling_not_stated"
+   ],
+   "note": "flour dry-roasted with no fat; grape syrup mixed in unheated"
+  },
+  "MEB2-223": {
+   "default": "fry",
+   "rows": {
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "egg batter cooked in butter like an omelette, then simmered in grape syrup and water"
+  },
+  "MEB2-227": {
+   "default": "simmer",
+   "rows": {
+    "2": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "dried apricots stewed until the water is absorbed; walnut and sugar added"
+  },
+  "MEB2-233": {
+   "default": "simmer",
+   "rows": {
+    "5": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and corn porridge; walnuts sauteed in butter on top"
+  },
+  "MEB2-243": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "corn flour cooked in salted water; butter and grape syrup on top"
+  },
+  "MEB2-251": {
+   "default": "simmer",
+   "rows": {
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "sesame_roasting_not_stated"
+   ],
+   "note": "flour cooked in water; grape syrup raw on top"
+  },
+  "MEB2-257": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "raisin_pulp_strained_off"
+   ],
+   "warnings": [],
+   "note": "raisins boiled and pressed through a sieve; only the juice goes on"
+  },
+  "MEB2-259": {
+   "default": "saute",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "butter_use_partly_stated"
+   ],
+   "warnings": [],
+   "note": "cheese, flour and semolina cooked in butter, then baked briefly; only a third of the butter's use is stated"
+  },
+  "MEB2-261": {
+   "default": "saute",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "cheese softened in a pan, flour and sugar stirred in; butter on top"
+  },
+  "MEB2-263": {
+   "default": "bake",
+   "rows": {
+    "1": "bake"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "cheese dough balls baked, then simmered in syrup"
+  },
+  "MEB2-279": {
+   "default": "saute",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour roasted in butter for a long time; walnut roasted in; grape syrup cooked in"
+  },
+  "MEB3-019": {
+   "default": "raw",
+   "rows": {
+    "1": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "bean_cooking_water_fate_not_stated"
+   ],
+   "note": "dry broad beans boiled and mashed with raw tahini, garlic, lemon and oil"
+  },
+  "MEB3-033": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "peas, rice and onion cooked covered with a little water and butter"
+  },
+  "MEB3-093": {
+   "default": "boil_drained",
+   "rows": {
+    "8": "saute",
+    "9": "saute",
+    "11": "saute"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "bulgur dumplings boiled and lifted out; onion, garlic and pepper paste sauteed for the sauce"
+  },
+  "MEB3-103": {
+   "default": "braise",
+   "rows": {
+    "1": "saute",
+    "5": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "onion sauteed, tomato and parsley stewed; mint added after cooking"
+  },
+  "MEB3-105": {
+   "default": "raw",
+   "rows": {
+    "1": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "mustard greens boiled and drained; raw garlic-lemon-oil dressing"
+  },
+  "MEB3-147": {
+   "default": "fry",
+   "rows": {
+    "3": "fry"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "cheese-egg coated aubergine fried in 420 g oil"
+  },
+  "MEB3-169": {
+   "default": "braise",
+   "rows": {
+    "6": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "cooked_in_oven_or_stovetop"
+   ],
+   "note": "blanched chard wrapped round bulgur and lor and cooked; raw garlic yogurt"
+  },
+  "MEB3-175": {
+   "default": "fry",
+   "rows": {},
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "onion fried in butter; eggs cooked on top"
+  },
+  "MEB3-233": {
+   "default": "fry",
+   "rows": {
+    "2": "saute",
+    "3": "raw",
+    "4": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [
+    "frying_oil_not_in_list"
+   ],
+   "warnings": [],
+   "note": "aubergine fried (frying oil not in the list), tomato cooked in olive oil; raw garlic yogurt"
+  },
+  "MEB3-243": {
+   "default": "saute",
+   "rows": {
+    "1": "boil_drained",
+    "3": "raw"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [
+    "parsley_use_not_stated"
+   ],
+   "note": "beans boiled and drained, then sauteed with onion, paste and walnut"
+  },
+  "MEB3-269": {
+   "default": "raw",
+   "rows": {
+    "1": "boil_drained_little"
+   },
+   "groups": {},
+   "confidence": "meb_page_read",
+   "blockers": [],
+   "warnings": [],
+   "note": "radika boiled briefly and lifted out; raw dressing and strained yogurt"
+  },
+  "TEZ656367-001": {
+   "default": "fry_coated",
+   "rows": {
+    "2": "fry",
+    "4": "raw",
+    "5": "raw",
+    "6": "raw",
+    "8": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "trout coated in flour and fried; raw salad and lemon"
+  },
+  "TEZ656367-002": {
+   "default": "fry",
+   "rows": {
+    "3": "raw",
+    "4": "raw",
+    "5": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "trout fried in a little oil; raw salad"
+  },
+  "TEZ656367-003": {
+   "default": "fry",
+   "rows": {
+    "3": "raw",
+    "4": "raw",
+    "5": "raw",
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "trout fried in a little oil; raw salad"
+  },
+  "TEZ656367-004": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetable and veal stew"
+  },
+  "TEZ656367-005": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetable and veal stew"
+  },
+  "TEZ656367-006": {
+   "default": "braise",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetable and veal stew"
+  },
+  "TEZ656367-007": {
+   "default": "bake",
+   "rows": {
+    "4": "bake_mince",
+    "15": "boil_drained",
+    "16": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat loaf baked; mashed boiled potato with warm milk"
+  },
+  "TEZ656367-008": {
+   "default": "bake",
+   "rows": {
+    "4": "bake_mince",
+    "15": "boil_drained",
+    "16": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat loaf baked; mashed boiled potato with warm milk"
+  },
+  "TEZ656367-009": {
+   "default": "bake",
+   "rows": {
+    "4": "bake_mince",
+    "15": "boil_drained",
+    "16": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "meat loaf baked; mashed boiled potato with warm milk"
+  },
+  "TEZ656367-010": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "roast_or_pot_roast_unknown"
+   ],
+   "note": "veal roast (oven assumed)"
+  },
+  "TEZ656367-011": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "roast_or_pot_roast_unknown"
+   ],
+   "note": "veal roast (oven assumed)"
+  },
+  "TEZ656367-012": {
+   "default": "bake",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "roast_or_pot_roast_unknown"
+   ],
+   "note": "veal roast (oven assumed)"
+  },
+  "TEZ656367-013": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "apple compote"
+  },
+  "TEZ656367-014": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "apple compote; cinnamon stick removed before serving"
+  },
+  "TEZ656367-015": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "apple compote; cinnamon and cloves removed before serving"
+  },
+  "TEZ656367-016": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "red lentil soup"
+  },
+  "TEZ656367-017": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "red lentil soup"
+  },
+  "TEZ656367-018": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "red lentil soup"
+  },
+  "TEZ656367-019": {
+   "default": "bake",
+   "rows": {
+    "6": "bake_mince",
+    "21": "boil_drained",
+    "22": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "köfte baked with cheese, tomato and pepper; mashed boiled potato with warm milk"
+  },
+  "TEZ656367-020": {
+   "default": "bake",
+   "rows": {
+    "6": "bake_mince",
+    "22": "boil_drained",
+    "23": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "köfte baked with cheese, tomato and pepper; mashed boiled potato with warm milk"
+  },
+  "TEZ656367-021": {
+   "default": "bake",
+   "rows": {
+    "6": "bake_mince",
+    "22": "boil_drained",
+    "23": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "köfte baked with cheese, tomato and pepper; mashed boiled potato with warm milk"
+  },
+  "TEZ656367-022": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "boiled veal with vegetables; egg-lemon liaison"
+  },
+  "TEZ656367-023": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "boiled veal with vegetables; egg-lemon liaison"
+  },
+  "TEZ656367-024": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "boiled veal with vegetables; egg-lemon liaison"
+  },
+  "TEZ656367-025": {
+   "default": "saute",
+   "rows": {
+    "4": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "semolina and nuts roasted in fat; milk and sugar cooked in"
+  },
+  "TEZ656367-026": {
+   "default": "saute",
+   "rows": {
+    "5": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "semolina and nuts roasted in fat; milk and sugar cooked in"
+  },
+  "TEZ656367-027": {
+   "default": "saute",
+   "rows": {
+    "3": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "semolina and nuts roasted in fat; milk and sugar cooked in"
+  },
+  "TEZ656367-028": {
+   "default": "fry",
+   "rows": {
+    "1": "saute",
+    "2": "saute",
+    "3": "simmer",
+    "12": "boil_drained",
+    "14": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "rice and half the mince pre-cooked, köfte coated in flour and egg and fried; mashed potato"
+  },
+  "TEZ656367-029": {
+   "default": "fry",
+   "rows": {
+    "1": "saute",
+    "2": "saute",
+    "3": "simmer",
+    "12": "boil_drained",
+    "14": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "rice and half the mince pre-cooked, köfte coated in flour and egg and fried; mashed potato"
+  },
+  "TEZ656367-030": {
+   "default": "fry",
+   "rows": {
+    "1": "saute",
+    "2": "saute",
+    "3": "simmer",
+    "12": "boil_drained",
+    "13": "heat"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "rice and half the mince pre-cooked, köfte coated in flour and egg and fried; mashed potato"
+  },
+  "TEZ656367-031": {
+   "default": "fry",
+   "rows": {
+    "8": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "battered winter vegetables fried; raw yogurt sauce"
+  },
+  "TEZ656367-032": {
+   "default": "fry",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "battered winter vegetables fried; raw yogurt sauce"
+  },
+  "TEZ656367-033": {
+   "default": "fry",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "battered winter vegetables fried; raw yogurt sauce"
+  },
+  "TEZ656367-034": {
+   "default": "fry",
+   "rows": {
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "summer vegetables fried; raw yogurt sauce"
+  },
+  "TEZ656367-035": {
+   "default": "fry",
+   "rows": {
+    "7": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "summer vegetables fried; raw yogurt sauce"
+  },
+  "TEZ656367-036": {
+   "default": "fry",
+   "rows": {
+    "8": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "summer vegetables fried; raw yogurt sauce"
+  },
+  "TEZ656367-037": {
+   "default": "saute",
+   "rows": {
+    "1": "fry",
+    "9": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "aubergine fried, filled with sauteed mince and baked"
+  },
+  "TEZ656367-038": {
+   "default": "saute",
+   "rows": {
+    "1": "fry",
+    "9": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "aubergine fried, filled with sauteed mince and baked"
+  },
+  "TEZ656367-039": {
+   "default": "saute",
+   "rows": {
+    "1": "fry",
+    "9": "bake"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed"
+   ],
+   "note": "aubergine fried, filled with sauteed mince and baked"
+  },
+  "TEZ656367-040": {
+   "default": "braise",
+   "rows": {
+    "14": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "stuffed courgette braised; raw yogurt sauce"
+  },
+  "TEZ656367-041": {
+   "default": "braise",
+   "rows": {
+    "14": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "stuffed courgette braised; raw yogurt sauce"
+  },
+  "TEZ656367-042": {
+   "default": "braise",
+   "rows": {
+    "14": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "stuffed courgette braised; raw yogurt sauce"
+  },
+  "TEZ656367-043": {
+   "default": "braise",
+   "rows": {
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "cabbage rolls braised; raw yogurt sauce"
+  },
+  "TEZ656367-044": {
+   "default": "braise",
+   "rows": {
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "cabbage rolls braised; raw yogurt sauce"
+  },
+  "TEZ656367-045": {
+   "default": "braise",
+   "rows": {
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "cabbage rolls braised; raw yogurt sauce"
+  },
+  "TEZ656367-046": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; mince sauce"
+  },
+  "TEZ656367-047": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; mince sauce"
+  },
+  "TEZ656367-048": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; mince sauce"
+  },
+  "TEZ656367-049": {
+   "default": "braise",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "leek with mince braised; lemon at serving"
+  },
+  "TEZ656367-050": {
+   "default": "braise",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "leek with mince braised; lemon at serving"
+  },
+  "TEZ656367-051": {
+   "default": "braise",
+   "rows": {
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "leek with mince braised; lemon at serving"
+  },
+  "TEZ656367-052": {
+   "default": "braise",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "purslane with mince braised; raw yogurt sauce"
+  },
+  "TEZ656367-053": {
+   "default": "braise",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "purslane with mince braised; raw yogurt sauce"
+  },
+  "TEZ656367-054": {
+   "default": "braise",
+   "rows": {
+    "9": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "purslane with mince braised; raw yogurt sauce"
+  },
+  "TEZ656367-055": {
+   "default": "braise",
+   "rows": {
+    "13": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vine-leaf rolls braised; raw yogurt sauce"
+  },
+  "TEZ656367-056": {
+   "default": "braise",
+   "rows": {
+    "13": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vine-leaf rolls braised; raw yogurt sauce"
+  },
+  "TEZ656367-057": {
+   "default": "braise",
+   "rows": {
+    "13": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vine-leaf rolls braised; raw yogurt sauce"
+  },
+  "TEZ656367-058": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "mushroom soup with roux and milk"
+  },
+  "TEZ656367-059": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "mushroom soup with roux and milk"
+  },
+  "TEZ656367-060": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "mushroom soup with roux and milk"
+  },
+  "TEZ656367-061": {
+   "default": "heat",
+   "rows": {
+    "2": "boil_drained",
+    "11": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained, tossed with cheese"
+  },
+  "TEZ656367-063": {
+   "default": "heat",
+   "rows": {
+    "2": "boil_drained",
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained, tossed with cheese"
+  },
+  "TEZ656367-064": {
+   "default": "saute",
+   "rows": {
+    "9": "pilaf",
+    "12": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables sauteed; bulgur pilaf"
+  },
+  "TEZ656367-065": {
+   "default": "saute",
+   "rows": {
+    "8": "pilaf",
+    "11": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables sauteed; bulgur pilaf"
+  },
+  "TEZ656367-066": {
+   "default": "saute",
+   "rows": {
+    "7": "pilaf",
+    "10": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "vegetables sauteed; bulgur pilaf"
+  },
+  "TEZ656367-067": {
+   "default": "pilaf",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vegetables"
+  },
+  "TEZ656367-068": {
+   "default": "pilaf",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vegetables"
+  },
+  "TEZ656367-069": {
+   "default": "pilaf",
+   "rows": {
+    "2": "saute"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vegetables"
+  },
+  "TEZ656367-070": {
+   "default": "fry",
+   "rows": {
+    "1": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [
+    "fry_oil_uptake_unknown"
+   ],
+   "warnings": [],
+   "note": "cheese rolls in yufka fried"
+  },
+  "TEZ656367-072": {
+   "default": "fry",
+   "rows": {
+    "1": "raw"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pan_oil_assumed_absorbed_or_baked"
+   ],
+   "note": "cheese rolls in yufka with 5 g olive oil (fried or baked unknown)"
+  },
+  "TEZ656367-073": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; tomato sauce"
+  },
+  "TEZ656367-074": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; tomato sauce"
+  },
+  "TEZ656367-075": {
+   "default": "saute",
+   "rows": {
+    "2": "boil_drained"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [
+    "pasta_water_assumed_drained"
+   ],
+   "note": "pasta boiled and drained; tomato sauce"
+  },
+  "TEZ656367-076": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "nut": "raw"
+   },
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "milk pudding with starch and cocoa; pistachio on top"
+  },
+  "TEZ656367-077": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "nut": "raw"
+   },
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "milk pudding with starch and cocoa; pistachio on top"
+  },
+  "TEZ656367-078": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {
+    "nut": "raw"
+   },
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "milk pudding with starch and cocoa; pistachio on top"
+  },
+  "TEZ656367-079": {
+   "default": "pilaf",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vermicelli"
+  },
+  "TEZ656367-080": {
+   "default": "pilaf",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vermicelli"
+  },
+  "TEZ656367-081": {
+   "default": "pilaf",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "rice pilaf with vermicelli"
+  },
+  "TEZ656367-082": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "chicken leg boiled with vegetables, water served"
+  },
+  "TEZ656367-083": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "chicken leg boiled with vegetables, water served"
+  },
+  "TEZ656367-084": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "chicken leg boiled with vegetables, water served"
+  },
+  "TEZ656367-085": {
+   "default": "saute",
+   "rows": {
+    "4": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and nuts roasted in fat; milk, water and sugar cooked in"
+  },
+  "TEZ656367-086": {
+   "default": "saute",
+   "rows": {
+    "5": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and nuts roasted in fat; milk, water and sugar cooked in"
+  },
+  "TEZ656367-087": {
+   "default": "saute",
+   "rows": {
+    "4": "simmer"
+   },
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "flour and nuts roasted in fat; milk, water and sugar cooked in"
+  },
+  "TEZ656367-088": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "raisin compote"
+  },
+  "TEZ656367-089": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "raisin compote; cinnamon stick removed before serving"
+  },
+  "TEZ656367-090": {
+   "default": "simmer",
+   "rows": {},
+   "groups": {},
+   "confidence": "thesis_name_inferred",
+   "blockers": [],
+   "warnings": [],
+   "note": "raisin compote; cinnamon and cloves removed before serving"
+  }
+ }
+}

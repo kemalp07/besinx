@@ -1,0 +1,526 @@
+id,name,complete_input,allowed_open_rows,complete_29,qc_pass,servings_min,servings_max,v15_rows,second_components,frying_oil_separated,warnings,diagnostics,raw_ingredients_portion_max_enerji_kcal,raw_ingredients_portion_max_su_g,raw_ingredients_portion_max_protein_g,raw_ingredients_portion_max_yag_g,raw_ingredients_portion_max_doymus_yag_g,raw_ingredients_portion_max_tekli_doymamis_g,raw_ingredients_portion_max_coklu_doymamis_g,raw_ingredients_portion_max_kolesterol_mg,raw_ingredients_portion_max_karbonhidrat_g,raw_ingredients_portion_max_seker_g,raw_ingredients_portion_max_lif_g,raw_ingredients_portion_max_sodyum_mg,raw_ingredients_portion_max_potasyum_mg,raw_ingredients_portion_max_kalsiyum_mg,raw_ingredients_portion_max_magnezyum_mg,raw_ingredients_portion_max_fosfor_mg,raw_ingredients_portion_max_demir_mg,raw_ingredients_portion_max_cinko_mg,raw_ingredients_portion_max_vit_a_ug_rae,raw_ingredients_portion_max_vit_d_ug,raw_ingredients_portion_max_vit_e_mg,raw_ingredients_portion_max_vit_k_ug,raw_ingredients_portion_max_vit_c_mg,raw_ingredients_portion_max_tiamin_mg,raw_ingredients_portion_max_riboflavin_mg,raw_ingredients_portion_max_niasin_mg,raw_ingredients_portion_max_vit_b6_mg,raw_ingredients_portion_max_vit_b12_ug,raw_ingredients_portion_max_folat_ug_dfe
+MEB1-003,ARABAŞI ÇORBASI,strict,0,True,True,,,4,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:4,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-005,ARABAŞI ÇORBASI,strict,0,True,True,12,12,3,1,False,v15_standard_measure_rows:3;v15_second_components:1,,397.9983,906.242,23.9016,13.3504,7.0743,3.7421,1.2785,85.2083,42.087,0.4272,1.7443,252.8167,284.8033,67.3733,42.5475,210.99,1.5,1.7201,110.405,0.0833,0.8293,3.0032,3.4243,0.1401,0.1513,7.6646,0.3997,0.3296,22.1217
+MEB1-007,ARABAŞI,partial,3,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-009,AYRAN AŞI,strict,0,True,True,12,12,0,0,False,,,175.0933,95.6169,5.7,9.9174,6.0142,2.7876,0.4895,28.75,14.997,4.6671,2.3202,368.8712,274.3304,119.2667,29.1879,137.6602,0.8688,1.0572,121.625,0.0833,0.6378,39.6669,4.4083,0.1122,0.1591,1.2079,0.1228,0.3225,32.8942
+MEB1-011,AYRAN ÇORBASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-013,BACAKLI ÇORBA,with_allowed_flags,1,True,True,12,12,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:1;v15_proxy_food,,106.5935,6.7782,5.0482,2.5053,1.3357,0.7026,0.2746,12.8242,14.4022,0.8328,1.9872,6.1188,139.8937,10.447,13.1193,66.2675,1.1951,0.6758,18.7403,0.0275,0.2541,0.9993,1.5387,0.1522,0.0419,0.6132,0.1047,0.0306,74.7315
+MEB1-015,BAĞ YAPRAĞI ÇORBASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-017,BAKLA ÇORBASI,strict,0,False,False,4,4,0,0,False,unquantified_salt_not_in_totals,,170.349,323.3359,7.0062,11.4769,4.0834,3.4625,3.3083,62.0097,8.3048,4.7109,3.3124,66.7815,364.0817,124.9336,32.8247,148.6243,1.674,1.0103,102.8405,0.31,3.7317,,33.1938,0.0873,0.2244,1.2093,0.0971,0.3393,91.5097
+MEB1-019,BALIK ÇORBASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-021,ÇALI ÇİLEĞİ ÇORBASI,strict,0,True,True,6,6,0,0,False,,,219.5478,86.9161,9.3289,4.8291,2.549,1.2793,0.5814,10.2483,30.1661,5.9226,8.2308,16.1202,732.8532,90.2032,86.9045,138.5633,4.0428,1.5254,43.3232,0.0,1.604,18.6369,15.909,0.213,0.1042,0.9477,0.2156,0.0081,157.2155
+MEB1-023,ÇATAL AŞI ÇORBASI,with_allowed_flags,1,True,True,6,6,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,356.7503,184.4567,17.6048,5.4816,2.6482,1.3735,0.8426,10.2483,52.9139,1.8877,10.4663,8.0077,499.474,44.9757,69.467,270.6233,4.4988,2.9013,33.7757,0.0,0.5802,3.4755,2.5138,0.6041,0.1415,4.224,0.4611,0.0081,257.6513
+MEB1-025,DARI (MISIR) ÇORBASI,with_allowed_flags,1,True,True,6,6,2,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:2,,212.8937,21.7768,9.1615,4.7713,2.5563,1.3366,0.5794,10.2483,28.4551,1.9456,6.8814,7.046,595.244,81.3007,69.1803,153.746,3.7791,1.291,36.1507,0.0,0.5128,2.1468,1.2333,0.2389,0.0776,0.6235,0.1202,0.0081,121.2818
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,partial,1,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-029,DÜĞÜN ÇORBASI,strict,0,False,False,4,4,1,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:1;v15_unsourced_density_assumption,,194.4426,338.0361,11.0476,15.3069,8.1626,4.2806,0.7598,88.4038,3.5035,0.6917,0.1395,805.3793,447.209,35.7625,26.531,112.9754,0.8603,1.271,99.4247,,,,5.7579,0.0648,0.2168,4.5346,0.2399,0.991,13.3029
+MEB1-031,EKŞİ AŞI,strict,0,False,False,4,4,2,0,False,v15_standard_measure_rows:2;v15_unsourced_density_assumption;v15_proxy_food,,604.2932,513.0542,25.9452,28.8172,14.4235,10.2793,2.4561,75.2794,55.6493,11.8982,8.553,1527.1403,1189.0376,91.3686,136.2976,383.3296,4.2834,,268.6459,,3.7439,20.0296,,,,,,,90.1579
+MEB1-033,EKŞİLİ ÇORBA,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-035,ERİŞTE ÇORBASI,partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-037,ERİŞTE ÇORBASI,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals;low_confidence_nutrient_fill:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-039,ERZİNCAN UN ÇORBASI,with_allowed_flags,1,False,False,4,4,4,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals;v15_standard_measure_rows:4;v15_unsourced_density_assumption;v15_proxy_food,,301.4683,303.87,17.5321,15.1814,7.849,5.1898,1.0295,124.6875,22.7569,4.8142,1.248,585.8828,559.3145,125.753,44.036,248.9272,1.7941,2.4945,100.715,,,,2.0252,0.1514,0.332,5.1619,0.3692,1.3106,26.2225
+MEB1-041,FASULYE ÇORBASI,strict,0,True,True,4,4,0,0,False,,,177.343,162.3637,9.4991,10.3877,5.5174,3.4458,0.946,69.6725,10.0677,6.7345,3.3637,51.4015,376.251,112.231,37.483,156.8125,1.6216,0.816,130.611,0.25,1.1468,44.4425,13.9783,0.1223,0.3475,1.078,0.2344,0.5734,45.722
+MEB1-043,FASULYELİ KARA KABAK ÇORBASI,partial,0,,,4,4,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-045,HARPUT ÇORBASI,partial,1,,,16,20,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-047,ISIRGAN OTU ÇORBASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-049,KARALAHANA (PANCAR) ÇORBASI,partial,0,,,4,4,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-051,KARA ÇORBA,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-053,KESME ÇORBASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-055,KIZILCIK TARHANASI ÇORBASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-057,KIZILCIK TARHANASI,partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-059,KARA LAHANA ÇORBASI,partial,2,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-061,LEPE,strict,0,True,True,,,3,0,False,v15_standard_measure_rows:3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-063,MAŞ ÇORBASI,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-065,MENDEK ÇORBASI,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-067,MISIR ÇORBASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-069,MURADİYE ÇORBASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-071,OVAMAÇ ÇORBASI,strict,0,True,True,4,4,0,0,False,unquantified_salt_not_in_totals,,235.04,317.6009,5.6243,5.9143,0.9005,1.7047,2.9494,1.7135,37.4148,0.7448,1.367,14.0195,75.4262,39.6531,15.4345,66.5533,0.6247,0.4352,4.0175,0.013,3.0029,1.486,0.0983,0.064,0.0389,0.6371,0.0266,0.0481,14.1725
+MEB1-073,PESKÜTAN ÇORBASI,partial,1,,,5,5,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-075,SAKALA ÇARPAN ÇORBA,with_allowed_flags,1,True,True,5,5,2,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:2;v15_proxy_food,,225.3942,14.2029,11.2607,3.6625,1.7572,1.0098,0.5574,24.629,33.2874,1.6692,4.3224,395.3586,289.7704,22.5064,29.1312,148.2556,2.5876,1.5018,23.9424,0.066,0.3093,1.9538,2.18,0.3243,0.0908,1.3418,0.2277,0.0687,161.5578
+MEB1-077,SIKICIK ÇORBASI,partial,1,,,4,4,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-079,SOĞUK YOĞURT ÇORBASI,strict,0,True,True,4,4,1,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:1,,354.1262,113.5417,22.9347,7.6821,3.2389,2.8571,1.1878,16.25,43.5856,7.19,8.111,47.84,600.5188,182.7037,99.1675,397.4212,3.3753,2.7653,70.18,0.0,0.4217,6.6941,1.0751,0.4202,0.457,3.6721,0.3917,0.9375,189.1813
+MEB1-081,SÜT ÇORBASI,with_allowed_flags,1,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,324.55,308.4228,12.4269,9.6647,5.4171,2.4301,0.6592,28.75,46.51,14.6378,1.0625,131.4772,424.9135,329.65,46.404,289.7515,0.2099,2.3533,132.25,0.2875,0.2238,0.905,0.0,0.1858,0.488,0.8084,0.1239,1.2937,19.1775
+MEB1-083,TARHANA AŞI,partial,1,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-085,TARHANA ÇORBASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-087,TAHRİNLİ ÇORBA,partial,1,,,6,6,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-089,TAZE FASULYE ÇORBASI,strict,0,False,False,4,4,0,0,False,,,112.603,354.2786,7.2721,5.5685,3.3736,1.3837,0.246,15.4863,7.6838,4.8524,1.7722,1153.885,502.8345,107.697,38.6653,114.9635,0.9752,0.7561,63.2035,,,,8.6988,0.0975,0.2456,3.4705,0.2591,0.4031,28.4748
+MEB1-091,TERMAL ÇORBASI,partial,0,,,6,6,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-093,TİRİT,partial,0,,,6,6,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-095,TOPALAK ÇORBA,with_allowed_flags,1,False,False,,,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals;v15_standard_measure_rows:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-097,TOYGA ÇORBA,partial,0,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-099,TOYGA ÇORBASI,with_allowed_flags,2,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,374.5091,66.7777,18.948,11.136,4.8502,3.5027,1.81,65.8294,44.4576,5.6239,8.5295,45.6936,469.8432,99.412,72.086,309.9445,2.8952,2.5786,58.6295,0.25,0.7007,3.0545,1.0,0.3575,0.3256,3.4172,0.4064,0.5704,200.9384
+MEB1-101,TUTMAÇ ÇORBASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-103,YALANCI TOPALAK,with_allowed_flags,2,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,388.3875,27.7293,9.3602,16.627,2.1262,5.0295,8.541,46.5676,47.434,1.608,3.5137,23.8729,216.5397,26.7236,56.8987,171.4372,1.0626,0.9227,20.0,0.25,8.6883,1.32,0.925,0.1385,0.1055,2.3281,0.1581,0.1113,25.3625
+MEB1-105,YARMA ÇORBASI,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,with_allowed_flags,2,False,False,4,4,2,0,False,"allowed_open_rows_not_in_totals:optional_without_amount,seasoning_unquantified;v15_standard_measure_rows:2;v15_unsourced_density_assumption",,299.233,127.9765,8.5759,22.0256,5.8866,6.642,8.5236,18.3651,13.5437,3.1477,6.3747,30.3694,437.9107,54.5946,39.5542,155.1645,1.6977,0.9693,82.791,0.0,9.3633,,56.1025,0.1268,0.1784,2.2039,0.0989,0.1809,143.1645
+MEB1-111,AKÇAABAT KÖFTESİ,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-113,ANALIKIZLI KÖFTE,partial,0,,,8,8,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-115,ANKARA TAVA,partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-117,AŞUR,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-119,AYVA BORANİSİ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-121,AYVA DOLMASI,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-123,AYVALI ET YEMEĞİ,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-125,BAMYA,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-127,BASDA,partial,0,,,8,8,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-129,BAYRAMORUĞU,partial,0,,,12,15,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-131,BEYPAZARI GÜVECİ,strict,0,False,False,4,4,2,0,False,v15_standard_measure_rows:2;v15_proxy_food,large_oil_method_not_checked:row10=200g,1088.5206,397.5217,21.2883,66.8064,28.8017,19.8411,14.5258,120.7081,99.9687,3.3867,4.8169,2267.2042,780.1279,48.4809,90.1761,258.1699,1.9856,5.65,408.2606,,,,47.081,0.2448,0.2238,7.2457,0.4875,0.645,38.5819
+MEB1-133,BULAK SOĞAN DOLMASI,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:optional_without_amount,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-135,BÜRYAN,with_allowed_flags,1,False,False,,,2,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:2,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-137,BÜRYAN (PERİVE),partial,1,,,8,10,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-139,CİĞER SARMA,partial,2,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-141,CİĞER SARMA,partial,1,,,10,10,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-143,CİĞER SOTE,partial,1,,,12,12,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,partial,2,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-147,ÇİRLEME,with_allowed_flags,1,True,True,4,4,2,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:2;v15_proxy_food,portion_energy_over_1000_kcal_check_servings,1801.4125,417.3232,89.243,40.2731,5.3376,24.3502,5.959,157.5198,255.0474,197.4723,36.3092,301.0209,5308.1116,303.2892,250.0279,1081.6864,18.4948,17.8302,470.1025,1.0,18.9532,38.785,18.901,1.0808,1.1673,25.3511,2.1806,3.0,754.4125
+MEB1-149,ÇÖP ŞİŞ,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-151,DİLİM DOLMA,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-153,EKMEK DOLMASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-155,ELİ BÖĞRÜNDE,strict,0,True,True,4,4,0,0,False,,,282.0987,177.9139,26.4281,17.0246,8.7316,5.6282,1.1054,108.125,3.6873,2.8671,1.4989,571.0938,586.8837,28.1738,45.0013,263.8395,2.5215,5.3678,146.81,0.125,1.5785,11.3849,29.969,0.2103,0.3303,7.9779,0.327,3.4338,50.9913
+MEB1-157,ELMA AŞI,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-159,ETLİ ARMUT YAPRAK SARMASI,partial,1,,,,,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-167,ETLİ LAHANA DOLMASI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-169,ETLİ PAZI BORANİ,with_allowed_flags,2,True,True,4,4,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals;v15_standard_measure_rows:1,,712.2175,147.1188,49.4829,19.4862,3.5843,6.0897,7.3816,75.5911,77.4816,6.7233,11.351,200.5704,1227.0671,78.2373,194.0522,604.8854,6.5223,9.1244,138.705,0.55,6.8477,332.1033,13.575,0.5919,0.4986,13.9317,1.0065,4.175,284.585
+MEB1-171,ETLİ ÜZÜM YAPRAĞI SARMASI,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-173,ERİK TAVASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-177,FIRIN KEBABI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-179,FIRIN KEŞKEĞİ,strict,0,True,True,4,4,0,0,False,,,746.8827,346.3556,39.8179,28.1747,11.635,7.5101,2.1489,97.6863,76.3521,1.3409,14.7,582.7432,865.583,84.408,143.209,569.6355,5.7011,7.6032,38.203,0.0,1.1629,5.7965,0.0,0.6902,0.2862,12.5278,0.7114,3.1436,142.6072
+MEB1-181,GILORİK,partial,2,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-183,GÜVEÇTE ET,with_allowed_flags,2,True,True,,,2,0,False,"allowed_open_rows_not_in_totals:optional_without_amount,seasoning_unquantified;v15_standard_measure_rows:2",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-185,HARPUT KÖFTE,strict,0,True,True,,,2,0,False,v15_standard_measure_rows:2;v15_unsourced_density_assumption;v15_proxy_food,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-187,HAŞUL,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-189,HOMAÇA,partial,3,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-191,ITIR YAPRAKLI TAZE ASMA YAPRAĞI SARMASI,partial,1,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-193,İÇLİ KÖFTE,strict,0,True,True,4,4,0,0,False,unquantified_salt_not_in_totals,portion_energy_over_1000_kcal_check_servings;large_oil_method_not_checked:row6=210g,1604.8462,135.0087,55.926,73.3367,13.5487,24.0641,31.4868,87.7468,171.3856,5.7163,18.016,156.8585,1473.8914,126.5275,337.8817,964.4478,6.0272,7.6931,99.5113,0.6875,32.6263,114.7621,31.1195,0.7683,0.5857,19.9063,1.2376,2.375,102.855
+MEB1-195,İZMİR KÖFTE,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-197,İSKİLİP KEBABI,strict,0,True,True,,,1,0,False,v15_standard_measure_rows:1,large_oil_method_not_checked:row3=500g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-199,İŞKEMBE (PART) DOLMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-203,İŞKEMBE VE MUMBAR DOLMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-205,KABAK BASTI,strict,0,True,True,4,4,1,0,False,v15_standard_measure_rows:1,,810.2865,285.77,26.947,64.4414,7.2634,17.1838,36.7061,24.2586,35.0948,20.3526,8.1359,35.6321,1496.8635,145.8753,174.9262,488.4321,6.0105,5.4952,1103.4608,0.2,6.5064,14.0263,23.7061,0.4501,0.494,5.1082,0.8652,1.42,148.3732
+MEB1-207,KABAK BORANİYESİ,strict,0,True,True,,,3,0,False,v15_standard_measure_rows:3;v15_proxy_food;low_confidence_nutrient_fill:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-209,KABAK MEFTÜNESİ,partial,1,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-211,KABUNE,partial,1,,,20,20,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-213,KABURGA DOLMASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-215,KÂĞIT KEBABI,strict,0,True,True,,,2,0,False,v15_standard_measure_rows:2;v15_proxy_food,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-217,KAPAMA (ÇÖMLEK KAPAMASI),partial,0,,,8,8,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-219,KARALAHANA SARMASI,partial,0,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-221,KAYSERİ TAVA,partial,1,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-223,KAZ TİRİDİ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-225,KENGER MEFTÜNESİ,partial,1,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-227,KESKİN TAVA,strict,0,True,True,4,4,0,0,False,,,585.0075,280.6905,48.1222,40.1064,18.1961,15.484,1.557,172.5,6.7349,5.0284,2.0468,641.3325,1283.2875,34.8775,85.97,585.9185,4.5379,5.5461,80.56,0.0,2.1059,17.9337,72.256,0.2593,0.4569,16.7578,0.6607,2.8,32.9525
+MEB1-229,KEŞKEK,with_allowed_flags,1,False,False,4,4,3,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals;v15_standard_measure_rows:3,,2050.3215,346.5358,122.6387,114.2588,52.769,,,396.1175,117.6928,,27.5557,422.172,2968.123,141.0155,341.029,1725.4304,22.7759,24.1252,156.6305,0.0,,,2.8125,1.7664,1.3932,34.1869,2.2075,15.0365,520.4348
+MEB1-231,KIYMALI KEME,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-233,KİFTİK,partial,0,,,4,4,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-235,KİLİS TAVA,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-237,KİTEL (SİİRT KÖFTESİ),partial,1,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-239,KORKOTİLİ (LAHANA) SARMASI,partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-241,KURU KARAKABAK SARMASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-243,KUZU ETLİ ARAPSAÇI,strict,0,False,False,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-247,KUZU GÜVEÇ,partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-249,MAKLUBE (ÇEVİRME),with_allowed_flags,1,False,False,,,2,0,True,allowed_open_rows_not_in_totals:frying_oil;frying_oil_not_counted_fat_is_lower_bound;v15_standard_measure_rows:2;v15_proxy_food,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-251,MANİSA KEBABI,strict,0,True,True,6,6,0,0,False,,,346.206,204.0583,15.3021,22.9118,6.933,7.8915,6.1806,75.7137,17.6351,7.3729,2.3123,574.4614,580.8409,77.4022,34.8489,220.4615,2.2966,2.7306,367.6712,0.205,6.8415,12.5193,27.5845,0.2099,0.2613,3.6645,0.3251,1.9967,34.0087
+MEB1-253,MUMBAR DOLMASI,partial,1,,,8,8,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-255,ODUN KÖFTE,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-257,ORMAN KEBABI,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-259,ÖDEMİŞ KEBABI (KÖFTESİ),partial,1,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-261,ORUK,partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-263,PASTIRMALI VE SUCUKLU ZILBIT,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-265,PATLICAN (BADILCAN) MUSAKKASI,strict,0,True,True,,,1,0,False,v15_standard_measure_rows:1,large_oil_method_not_checked:row2=420g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-267,PIRASA DOLMASI,with_allowed_flags,1,True,True,4,4,2,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:2,,644.1357,422.2442,27.8464,13.799,6.8619,4.5336,0.9153,55.8088,97.3389,12.7027,8.9162,86.4854,1118.2578,133.2865,81.3245,302.6495,3.1005,7.1475,191.234,0.25,1.8759,136.952,66.152,0.3339,0.2085,6.1233,0.7508,0.8932,184.278
+MEB1-269,PIRASA DOLMA,partial,1,,,10,10,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-271,PIRASA MUSAKKA,strict,0,True,True,4,4,1,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:1,,217.125,199.856,16.41,7.783,2.9916,3.1464,0.9107,35.0,16.73,7.2125,5.3075,55.45,673.3,73.35,33.1,166.2555,2.3781,2.419,61.1,0.275,1.2732,69.82,32.4885,0.2329,0.2006,3.5717,0.4587,0.95,194.375
+MEB1-273,PİÇIK (HILORİK AŞI),partial,1,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-275,SAZAN DOLMASI,partial,1,,,10,10,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-277,SİVAS KÖFTESİ,strict,0,True,True,4,4,0,0,False,unquantified_salt_not_in_totals,,350.0,178.5,53.5,15.0,4.75,7.0,0.25,131.0,0.0,0.0,0.0,187.5,775.0,12.5,55.0,425.0,5.5,13.25,7.5,1.0,0.55,3.1,0.0,0.1,0.45,15.0,1.25,3.5,17.5
+MEB1-279,SULU KÖFTE,with_allowed_flags,1,True,True,6,6,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals,,357.6925,583.686,20.587,21.3604,6.0855,8.1027,6.016,89.3784,19.5205,2.1758,2.2149,113.0928,462.284,56.7732,53.2867,244.1716,2.2835,3.216,21.0,0.625,6.9951,1.7661,4.8443,0.2063,0.2675,6.1882,0.4088,1.6575,18.6975
+MEB1-281,ŞEYH EL MAHŞE,with_allowed_flags,2,True,True,4,4,3,0,True,"allowed_open_rows_not_in_totals:frying_oil,seasoning_unquantified;frying_oil_not_counted_fat_is_lower_bound;v15_standard_measure_rows:3;v15_proxy_food",,302.05,341.293,29.8465,13.6227,5.1397,5.3946,0.9308,81.25,10.7512,6.7462,3.645,93.525,947.3,71.325,64.15,298.079,3.8866,6.5897,35.3,0.125,0.3745,81.95,21.325,0.2077,0.2625,7.0316,0.5433,2.7625,97.575
+MEB1-283,ŞIRDAN DOLMASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),strict,0,True,True,4,4,0,0,False,unquantified_salt_not_in_totals,,258.9519,349.3523,29.4275,7.1461,2.4871,2.7017,0.8568,81.25,14.7799,8.2838,5.4404,94.6669,1013.1944,81.0794,91.4819,332.7426,4.1493,5.8335,77.0,0.125,1.382,73.7412,41.6496,0.3405,0.4652,9.0698,0.5243,3.4125,116.9881
+MEB1-287,TAVUKLU TİLKİŞEN KAVURMA,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-289,TESTİ KEBABI,strict,0,True,True,6,6,0,0,False,unquantified_salt_not_in_totals,,169.2495,127.7196,17.9336,8.3746,3.999,2.8977,0.5734,64.415,3.8983,2.8802,0.9977,58.5418,433.759,22.7507,33.2412,182.9745,1.8548,3.6256,60.9165,0.0833,0.808,7.7583,47.3055,0.1538,0.2295,5.4106,0.2587,2.2831,36.7172
+MEB1-291,TEPSİ KEBABI,strict,0,True,True,4,4,1,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:1;v15_proxy_food,,147.6612,120.4965,13.2153,8.1377,3.5815,3.6786,0.3757,43.75,4.4784,3.2288,1.8896,74.4356,444.2113,34.4525,24.4913,135.8119,2.2103,2.2127,33.4887,0.3438,1.4661,15.2891,45.7399,0.1534,0.1799,4.0843,0.3648,1.1875,19.2381
+MEB1-293,TEPSİ KIYMA,partial,0,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-295,TONUS KÖFTESİ,partial,0,,,8,8,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-297,TOPALAK,with_allowed_flags,2,True,True,8,8,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals;v15_standard_measure_rows:1,,474.1056,157.4911,19.8376,23.8147,5.4604,8.3769,8.6925,67.0676,42.7367,2.0544,4.3396,84.3108,650.7473,44.5671,77.3471,267.8094,2.7435,3.0123,51.75,0.4688,9.6455,31.0474,24.8131,0.2418,0.2447,5.9242,0.4794,1.2431,35.3534
+MEB1-299,USLU KENKER,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-301,YUVALAMA,partial,0,,,8,8,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-303,YOĞURTLU KÖFTE,strict,0,True,True,4,4,0,0,False,,,528.5535,197.7578,29.0469,13.9241,4.5849,3.6635,4.4613,48.5235,67.2029,10.1735,8.1239,1082.4724,832.2389,232.7098,143.8095,524.7691,3.1552,4.6631,63.9229,0.35,3.6797,4.9354,1.9604,0.3889,0.4417,7.9781,0.4513,3.055,92.6243
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,strict,0,True,True,,,1,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-307,YÖRESEL KEŞKEK,strict,0,False,False,,,3,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:3;v15_proxy_food,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB1-309,ZEYTİNYAĞLI TEPSİ ORUĞU,strict,0,False,False,,,3,0,False,v15_standard_measure_rows:3,large_oil_method_not_checked:row4=210g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-003,BASMA PİDE,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-005,BATMA,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-007,BAZLAMA,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-009,BİDELEME,strict,0,True,True,,,1,0,False,v15_standard_measure_rows:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),with_allowed_flags,1,True,True,10,10,1,0,False,allowed_open_rows_not_in_totals:water_unquantified;unquantified_salt_not_in_totals;v15_standard_measure_rows:1,large_oil_method_not_checked:row4=210g,664.595,30.3739,13.7958,32.3558,5.9264,9.4416,15.1096,39.6246,74.556,0.345,3.0187,240.5146,155.1205,126.6658,28.8399,189.8539,1.6578,1.3988,65.695,0.188,15.8507,45.9956,11.925,0.1562,0.2419,1.5499,0.1508,0.377,46.4575
+MEB2-013,CEVİZLİ GÖMEÇ,partial,0,,,12,12,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-015,CİMCİK,strict,0,True,True,4,4,1,0,False,v15_standard_measure_rows:1,,660.415,386.8548,22.2913,18.8532,9.7588,5.8874,1.8982,176.6375,94.5132,2.4923,3.3908,1050.795,263.2275,111.0275,40.6975,281.3505,2.1426,1.6458,158.47,0.75,0.8049,1.4977,0.234,0.1787,0.366,1.7059,0.1599,0.733,53.075
+MEB2-017,CİMCİK,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:water_unquantified,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-019,CİNCİNELİ SU BÖREĞİ,strict,0,True,True,4,4,2,0,False,v15_standard_measure_rows:2;v15_proxy_food,portion_energy_over_1000_kcal_check_servings,1394.875,223.07,34.1475,68.3787,20.8463,19.7359,23.6766,303.3012,152.27,5.0713,6.65,1085.3088,757.559,110.792,67.2771,483.6519,4.1561,3.0294,356.875,2.5,23.4887,5.7875,3.0,0.3788,0.9856,7.0956,0.3461,0.7063,105.125
+MEB2-021,ÇAKMAK,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-023,Çİ BÖREK,with_allowed_flags,1,True,True,4,6,0,0,True,allowed_open_rows_not_in_totals:water_unquantified;frying_oil_not_counted_fat_is_lower_bound,,573.6094,80.3918,24.9053,9.0636,3.718,3.6843,0.8113,43.75,91.9644,1.0874,3.5953,1024.775,356.0406,31.2094,37.8969,245.1866,2.744,2.9051,3.2094,0.3438,0.5825,1.4766,0.925,0.2332,0.2007,5.1204,0.2776,1.1875,36.6031
+MEB2-025,ÇİĞDEM PİLAVI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-027,ÇİLLİ,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-029,ÇINGILLI PİLAV,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-031,DOLMA İÇİ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-033,EL KÖFTESİ,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-035,ETLİ EKMEK,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:water_unquantified,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-037,ETLİ EKMEK,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-039,ERZURUM KETESİ,strict,0,True,True,,,0,0,False,,large_oil_method_not_checked:row11=500g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-041,FELLAH KÖFTESİ,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-043,GÖBETE BÖREĞİ,partial,0,,,4,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-045,GÖZLEME (YAĞLI EKMEK),strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-047,HALUŞKA,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-049,HAMSİLİ PİLAV,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-051,HAMSİLİ EKMEK,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-053,HANGEL,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-055,HAŞHAŞLI KÖMBE,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-057,HIDIRELLEZ PİLAVI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-059,HINGAL,with_allowed_flags,1,True,True,4,4,1,0,False,allowed_open_rows_not_in_totals:water_unquantified;v15_standard_measure_rows:1,,540.0005,60.1936,14.8325,8.823,4.8846,2.258,0.8617,21.8725,94.6431,2.7772,3.6555,26.624,233.6785,82.6948,35.2418,187.221,1.5818,1.2026,83.4698,0.05,0.5767,2.2335,1.0306,0.1682,0.1328,1.6912,0.0959,0.1972,37.4058
+MEB2-061,ISLAMA,strict,0,True,True,,,1,0,False,v15_standard_measure_rows:1;v15_proxy_food,large_oil_method_not_checked:row3=200g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-065,İÇ ETLİ HAMUR,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-067,KABAK BÖREĞİ,strict,0,True,True,4,4,0,0,False,,"portion_energy_over_1000_kcal_check_servings;large_oil_method_not_checked:row7=250g,row8=210g",2915.9925,456.742,34.9208,156.0071,43.3632,38.217,66.8414,140.3717,347.5925,198.6366,10.8651,288.8235,1063.3538,224.5213,185.6367,586.4101,5.6035,4.3879,987.2,0.0575,34.4396,12.725,14.4986,0.5802,0.4824,4.0828,0.589,0.365,149.475
+MEB2-069,KABAKLI GÖZLEME,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-071,KAÇAMAK,partial,1,,,5,5,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-073,KAHA,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-075,KALIN KIYI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-077,KANDİLLİ MANTI,partial,0,,,10,10,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-079,KANGIRLI POĞACASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-081,KAŞIK HAMURU,strict,0,True,True,4,4,0,0,False,,,170.9167,14.6132,4.5431,7.2632,4.0443,2.1565,0.5705,61.8725,20.6853,0.136,0.7661,261.5153,52.9522,15.0273,7.9805,57.8873,0.5631,0.3739,68.906,0.25,0.3145,0.6396,0.351,0.0406,0.0718,0.364,0.0475,0.1234,13.2732
+MEB2-083,KAYPANCAK,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-085,KAYTAZ BÖREĞİ,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-087,KIYMALI NOKUL,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-089,KİRAZ YAPRAĞI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-091,KOZA KABUĞU,strict,0,False,False,,,2,0,False,v15_standard_measure_rows:2,large_oil_method_not_checked:row13=420g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-093,KURU ÜZÜMLÜ PİLAV,strict,0,False,False,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-095,KUYMAK (KAZI KALDIRAN),partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-097,LEPE,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-099,LOKUM PİLAVI,with_allowed_flags,1,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:water_unquantified,portion_energy_over_1000_kcal_check_servings,1007.175,572.7874,26.7503,57.0446,24.9976,18.3385,10.6308,170.9426,92.1425,0.4063,3.375,1560.1354,359.3397,69.1736,43.1612,275.8632,2.8847,3.0929,300.1,0.5938,10.2825,7.0562,0.005,0.234,0.2689,5.1207,0.2913,1.365,42.025
+MEB2-101,MANTI,with_allowed_flags,2,True,True,2,2,0,0,False,"allowed_open_rows_not_in_totals:seasoning_unquantified,water_unquantified;unquantified_salt_not_in_totals",portion_energy_over_1000_kcal_check_servings,1048.3725,216.1438,26.9657,70.996,12.5892,22.6908,32.6277,143.8702,70.3953,9.1491,4.0309,202.628,730.5278,218.1313,58.4192,373.7963,3.6973,3.533,172.6513,0.895,36.298,114.1316,50.4769,0.2883,0.5135,4.5997,0.4131,1.6165,81.1811
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-105,MERCİMEKLİ BÜKME,partial,2,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-107,MERCİMEKLİ MANTI,with_allowed_flags,3,True,True,,,0,0,False,"allowed_open_rows_not_in_totals:seasoning_unquantified,water_unquantified;unquantified_salt_not_in_totals",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-109,MOR HAVUÇ PİLAVI,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals;low_confidence_nutrient_fill:1,large_oil_method_not_checked:row5=200g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-111,MUHAŞERLİ PİLAVI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-113,NOKUL,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-115,OTLU GÖZLEME (OTLU BÖREK),partial,2,,,12,12,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-117,OVMAÇ,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-119,PAT PAT,with_allowed_flags,2,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals,,394.625,105.0812,12.3335,2.225,0.5551,0.5499,0.6714,46.5,75.9537,2.57,3.225,993.225,189.8,34.625,27.725,145.255,1.6539,0.943,20.0,0.25,0.2062,0.4875,2.775,0.1475,0.1046,1.3719,0.0908,0.1113,37.5
+MEB2-121,PAZILI BURMALI BÖREK,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-123,PEHLİLİ PİLAV,with_allowed_flags,1,False,False,4,4,1,0,True,allowed_open_rows_not_in_totals:frying_oil;frying_oil_not_counted_fat_is_lower_bound;v15_standard_measure_rows:1,,824.862,366.4549,65.9484,28.6575,12.5417,10.828,1.2816,163.0125,72.7698,2.3409,4.7217,1076.3292,1147.1967,55.0212,116.2765,609.5866,6.8966,16.5574,108.2862,,,,0.8679,0.2653,0.55,18.053,1.4318,3.6654,88.4833
+MEB2-125,PERDE PİLAVI,partial,0,,,8,10,2,1,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-127,PERİŞKA,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-129,SAÇAKLI MANTI,partial,2,,,10,10,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-131,SARIMSAKLI TAVUK BULGURU,partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-133,SEMSEK,with_allowed_flags,2,True,True,4,4,1,0,True,"allowed_open_rows_not_in_totals:frying_oil,seasoning_unquantified;frying_oil_not_counted_fat_is_lower_bound;v15_standard_measure_rows:1",portion_energy_over_1000_kcal_check_servings,1786.975,297.0147,64.1905,27.3257,6.7543,9.2477,8.0419,81.3029,303.589,3.9505,11.415,616.6326,944.0117,81.2545,143.9499,687.8281,6.7922,11.8371,14.8138,0.125,7.72,3.1611,15.4559,0.5853,0.3212,11.6539,0.7034,2.7625,102.4173
+MEB2-135,SIRIN,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-137,SİRON,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-139,SU BÖREĞİ,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:water_unquantified,large_oil_method_not_checked:row9=250g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-141,ŞAM BÖREĞİ,with_allowed_flags,1,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals,portion_energy_over_1000_kcal_check_servings;large_oil_method_not_checked:row8=210g,1072.1537,179.506,28.8521,55.9139,6.722,16.8812,29.8985,36.4967,107.0142,1.3744,5.1428,76.7977,512.5052,57.3351,62.3335,305.0869,3.7045,4.8982,113.295,0.25,31.7272,113.8609,31.3105,0.3776,0.302,7.1403,0.2576,3.125,84.2156
+MEB2-143,TAN PİLAVI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-145,TAS PİLAVI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-147,TAŞ EKMEĞİ,strict,0,False,False,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-149,TATAR GÖBETESİ,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-151,TAVŞAN İÇLİ PİLAV,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-153,TIK TIK MANTI,with_allowed_flags,1,True,True,6,6,0,0,False,allowed_open_rows_not_in_totals:water_unquantified,,399.2612,162.1332,19.1631,13.9711,7.1189,4.9049,0.9826,112.2483,46.2722,5.6022,2.1541,751.2185,459.7848,130.9348,35.7995,255.0818,1.9247,2.509,103.5207,0.6458,1.2111,3.7639,16.7297,0.1782,0.3265,3.3731,0.2763,1.2564,39.9488
+MEB2-155,VELİBAĞI,strict,0,True,True,,,0,0,False,low_confidence_nutrient_fill:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-157,YAĞLAMA,partial,0,,,2,2,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-159,YAĞLI PİDE,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-161,YOĞURT BÖREĞİ,strict,0,True,True,8,8,0,0,False,unquantified_salt_not_in_totals,large_oil_method_not_checked:row7=210g,583.105,126.9331,12.4412,34.6211,6.2713,10.5123,16.3126,62.8851,52.4733,6.042,1.7078,76.8859,278.8569,167.8847,30.5125,211.9264,1.0417,1.3573,53.75,0.375,17.2067,2.7772,0.625,0.1171,0.2599,0.8938,0.0891,0.5737,31.07
+MEB2-163,YOĞURTLU KÂA,partial,2,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-165,YUMRU MANTI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-169,ANTALYA USULÜ TAHİNLİ KABAK TATLISI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-171,BİCİ BİCİ,with_allowed_flags,2,False,False,4,4,1,0,False,allowed_open_rows_not_in_totals:garnish_or_negligible;v15_standard_measure_rows:1,,187.9375,253.2287,0.1131,0.0368,0.0045,0.0039,0.0173,0.0,46.6562,25.0,0.315,7.525,5.25,13.4,2.775,7.9775,0.0425,,0.0,0.0,0.0,,0.0,0.0,0.0021,0.0079,0.0013,0.0,0.0
+MEB2-173,CENNET KÜNKÜ,partial,2,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-175,ÇAKAL HELVA,strict,0,True,True,,,1,0,False,v15_standard_measure_rows:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-177,ÇITIRMAK,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:garnish_or_negligible,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-179,DUT UNU,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-181,DOLAZ,strict,0,True,True,6,6,0,0,False,unquantified_salt_not_in_totals,large_oil_method_not_checked:row5=210g,639.6833,45.5987,6.9887,37.4952,4.8965,11.471,19.5333,34.9978,67.2906,33.6938,1.2375,30.0015,111.9934,55.3542,15.0353,98.3418,0.7343,0.5926,30.9667,0.205,20.7918,3.0775,0.0,0.076,0.1272,0.6133,0.0481,0.2467,17.75
+MEB2-183,EV BAKLAVASI,strict,0,False,False,8,12,0,0,False,,,1325.7587,140.9506,12.678,47.8968,18.522,,16.127,93.3125,214.8592,121.0444,4.3376,274.3794,266.3171,88.5847,67.9701,345.2321,1.7502,1.619,237.2875,0.1537,,,,,,,,0.2381,50.825
+MEB2-185,EKMEK KADAYIFI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-187,FINDIKLI YUFKA TATLISI,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-189,FIRINDA PORTAKALLI VE ELMALI TAHİN HELVA,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-191,GASEFE TATLISI,strict,0,True,True,4,4,0,0,False,,,720.95,269.5107,9.4162,42.9988,9.3826,7.4322,24.0003,26.875,78.673,75.4375,7.0,13.6,805.95,93.225,97.5,211.5275,2.8113,1.7585,176.0,0.0,2.805,3.775,1.15,0.1786,0.1253,1.8622,0.3404,0.0213,54.375
+MEB2-193,GEREBİÇ,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-195,HAMURSUZ TATLISI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-197,HELVA,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-199,HÖŞMERİM,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-201,HÖŞMERİM,strict,0,True,True,4,4,0,0,False,,portion_energy_over_1000_kcal_check_servings,1069.975,79.1475,9.0763,74.9937,32.1067,20.5567,18.2184,141.3851,90.7637,51.5602,3.6627,519.9309,186.6044,93.1272,29.48,181.6764,1.239,0.7251,518.71,2.0,18.594,6.4755,0.75,0.1944,0.2953,1.022,0.0744,0.2,15.281
+MEB2-203,HÖŞMERİM TATLISI,strict,0,True,True,4,4,0,0,False,,portion_energy_over_1000_kcal_check_servings,1089.325,246.9964,16.9491,59.7975,25.4546,21.6336,9.3779,92.9375,120.7648,60.6502,2.2275,1163.8552,442.35,312.5625,45.475,314.4625,1.0954,1.5644,588.1375,0.2575,3.7673,32.27,0.0625,0.2221,0.4994,1.2807,0.1328,1.2431,35.575
+MEB2-205,İZMİR LOKMA,with_allowed_flags,2,True,True,,,0,0,True,"allowed_open_rows_not_in_totals:frying_oil,water_unquantified;frying_oil_not_counted_fat_is_lower_bound",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-207,KADAYIF DOLMASI,strict,0,True,True,,,0,0,True,frying_oil_not_counted_fat_is_lower_bound,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-209,KADI GÖBEĞİ,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-211,KARS HELVASI (UMAÇ),strict,0,True,True,,,0,0,False,,large_oil_method_not_checked:row5=200g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-213,KAŞIK HAMURU (MAMALİKA),strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-215,KATMER,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-217,KATMER TATLISI,strict,0,False,False,,,0,0,False,,large_oil_method_not_checked:row7=210g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-219,KAVŞAK TATLISI,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-221,"KAVUT (PIHTI, HELVA)",strict,0,True,True,4,4,0,0,False,,portion_energy_over_1000_kcal_check_servings,2456.875,121.3875,50.9887,43.2375,3.8731,31.9538,5.4981,0.0,441.8575,156.6312,17.97,37.5,1814.375,259.375,254.375,705.0,8.1313,4.315,16.25,0.0,14.8975,8.0625,0.0,0.755,0.2938,7.3725,0.7925,0.0,153.5
+MEB2-223,KAYGANA,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-225,KAYISI MUSAKKASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-227,KAYISI TATLISI (ÇİR TATLISI),strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-229,KAYSEFE,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-231,KEDİ BATMAZ,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-233,KEDİ BATMAZ,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-235,KÜNEFE,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-237,KURU TAVA TATLISI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-239,KÖY USULÜ TEL KADAYIF,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-241,MAFİŞ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-243,MALAK,strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-245,MAMALİNGA,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-247,OKLAVA ÇEKMESİ,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-249,ÖKSÜZ HELVASI,strict,0,True,True,4,4,1,0,False,v15_standard_measure_rows:1,portion_energy_over_1000_kcal_check_servings;large_oil_method_not_checked:row4=500g,1185.35,69.2105,4.4898,101.657,63.1539,29.3114,3.8761,268.75,66.0124,43.0487,1.6091,23.275,324.775,66.25,28.375,93.3028,0.7948,0.4144,859.2,0.0,3.1398,8.8325,0.0,0.0442,0.0675,0.8995,0.0761,0.2125,10.9
+MEB2-251,PEKMEZ BULAMACI (ÇAKAL ÇÖKTÜ),strict,0,True,True,4,4,0,0,False,,,458.3,175.109,8.738,15.1705,2.1297,5.6516,6.6455,0.0,68.7796,42.4509,5.1367,15.58,431.635,334.935,132.02,251.5365,5.1284,2.6266,4.14,0.0,0.3116,0.0825,0.0,0.2751,0.0989,2.1944,0.3084,0.0,36.25
+MEB2-253,PEKMEZ HELVASI,with_allowed_flags,1,True,True,4,4,1,0,False,allowed_open_rows_not_in_totals:garnish_or_negligible;v15_standard_measure_rows:1;v15_proxy_food,portion_energy_over_1000_kcal_check_servings;large_oil_method_not_checked:row1=250g,1076.375,59.7413,8.8063,51.3675,31.6622,14.7036,2.1652,134.375,142.0336,86.0221,3.5894,25.05,619.1625,86.9125,55.575,156.45,1.7129,0.7559,435.9,0.0,1.9379,4.5812,0.0,0.0954,0.0768,1.8922,0.1525,0.1062,19.75
+MEB2-255,PESTİLLİ YUMURTA,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-257,PEPEÇURA,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-259,PEYNİR HELVASI,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-261,PEYNİR SÜNDÜRMESİ,strict,0,True,True,12,12,0,0,False,,,516.2128,52.0501,16.1868,20.5349,13.9617,4.8495,0.554,46.0196,68.4755,63.2277,0.189,383.6666,31.2813,119.208,14.9448,221.7513,1.6976,0.8252,264.453,0.3333,0.2371,1.7712,0.0,0.0669,0.3327,0.4473,0.2115,0.1644,11.9273
+MEB2-263,PEYNİR TOPAĞI,strict,0,True,True,4,4,0,0,False,,portion_energy_over_1000_kcal_check_servings,1777.2,354.8992,52.1367,31.0906,15.4784,9.0917,4.56,207.0235,322.1486,239.467,3.7519,575.7285,342.7437,968.5319,78.6857,867.7477,2.4495,5.4206,231.25,1.125,3.7032,2.9275,0.0,0.2688,0.71,2.7896,0.2478,1.4837,85.025
+MEB2-265,SAMAKSA,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-267,SÜTLÜ İNCİR TATLISI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-269,ŞEKER İŞİ,partial,1,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-271,ŞEKERPARE,partial,0,,,,,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-273,ŞILLIK,with_allowed_flags,1,True,True,4,4,0,0,True,allowed_open_rows_not_in_totals:frying_oil;frying_oil_not_counted_fat_is_lower_bound,,684.2,264.508,10.0295,19.641,3.0373,3.1813,12.2581,52.25,119.8148,98.4868,2.4175,49.075,235.125,112.15,54.6,189.272,1.3328,1.3505,46.7,0.3075,0.363,0.9675,0.325,0.1497,0.2209,0.6855,0.1883,0.37,40.4
+MEB2-275,TATLI ÇORBA,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-277,TIRTIL TATLISI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-279,TOSMANKARA,strict,0,True,True,4,4,0,0,False,,,932.3091,40.7817,16.2681,45.6595,6.6238,6.8887,29.8785,11.5294,113.5368,65.217,6.9943,15.3899,729.632,116.552,140.2672,328.237,3.1433,2.493,43.5145,0.0,0.926,2.2324,0.8125,0.2884,0.1389,2.1558,0.4497,0.0091,76.1009
+MEB2-281,UN HELVASI,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-283,YUFKA TATLISI,partial,0,,,2,2,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-285,YUMURTA HELVASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-287,YUMURTA TATLISI,strict,0,False,False,4,4,3,0,False,v15_standard_measure_rows:3;v15_proxy_food,large_oil_method_not_checked:row4=250g,2414.0875,322.0244,33.0822,57.7999,33.4718,,3.8043,320.375,439.1974,277.8266,7.9238,576.6475,444.623,98.6895,89.4427,622.7006,3.8553,2.7338,507.65,1.0,,,,,,,,0.5513,139.325
+MEB2-289,ZERDE,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-291,ZERDE,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-293,ZERDE,strict,0,False,False,,,1,0,False,v15_standard_measure_rows:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB2-295,ZERDE TATLISI,partial,0,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-003,ADIK SALATASI (KAZAYAĞI),partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-005,AKKIZ,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-007,ANTALYA PİYAZI,strict,0,True,True,,,2,0,False,v15_standard_measure_rows:2;v15_proxy_food,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-009,ARAPSAÇI KAVURMASI,partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-011,BABAGANNUŞ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-013,BALCAN SOĞAN,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-015,BAKLA,partial,0,,,8,8,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-017,BAKLA DOLMASI,partial,1,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-019,BAKLA EZMESİ,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-021,BAKLA KIZARTMASI (YALANCI BALIK KIZARTMASI),with_allowed_flags,1,False,False,4,4,1,0,True,allowed_open_rows_not_in_totals:frying_oil;frying_oil_not_counted_fat_is_lower_bound;v15_standard_measure_rows:1,,305.19,150.2998,13.9166,3.8984,0.9227,1.0821,1.5221,47.345,47.1037,2.8359,13.0904,694.3626,501.875,55.15,70.4075,324.6478,3.4641,1.5352,46.675,0.2565,1.5776,,60.0325,0.4047,0.272,3.5859,0.1355,0.1353,175.092
+MEB3-023,BAT,partial,0,,,,,4,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-025,BATIRIK,partial,0,,,10,10,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-027,BATIRIK,partial,0,,,4,4,5,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-029,BATIRMA (BATIRIK),partial,0,,,6,6,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-031,BELLO (MERCİMEKLİ KÖFTE),strict,0,True,True,8,8,1,0,False,v15_standard_measure_rows:1,,261.7962,128.6221,15.2398,4.3883,0.5538,1.2935,2.1809,0.0117,37.4859,1.8047,6.3032,511.7791,510.1981,69.6497,65.1872,233.0868,5.2792,2.1552,59.48,0.0,2.8083,78.4271,19.053,0.3101,0.1139,1.9955,0.2944,0.0,109.4675
+MEB3-033,BEZELYE DİBLESİ,strict,0,True,True,4,4,0,0,False,unquantified_salt_not_in_totals,,511.875,324.5625,10.5096,31.1769,19.0843,8.9259,1.448,80.625,42.4369,11.2544,7.7,23.4513,581.7575,127.0375,78.48,190.328,5.4451,1.8862,391.5,0.0,1.8724,65.2375,151.3875,0.4354,0.2184,2.0595,0.4319,0.0638,113.175
+MEB3-035,BEZELYE KIZARTMASI,partial,0,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-037,BEZELYE TURŞUSU,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-039,BİBER TATARI,with_allowed_flags,1,True,True,6,6,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:1;v15_proxy_food,,196.9195,17.1479,5.1149,10.8025,3.5775,4.7414,1.5582,12.4179,14.6184,14.3637,9.5824,36.8806,651.0394,34.1778,31.4832,77.8956,2.0325,0.4415,475.0623,0.0,2.0014,38.8298,10.7007,0.0326,0.4504,2.9316,0.2899,0.1331,17.9988
+MEB3-041,BİBER TURŞUSU KAVURMASI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-043,BORANA,partial,1,,,4,4,3,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-045,BORANİ,partial,1,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-047,BÖRÜLCE GEVREĞİ,with_allowed_flags,1,False,False,4,4,2,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:2;v15_proxy_food,,445.9875,75.7903,5.5382,29.4612,3.9444,21.2051,2.5042,0.0181,34.745,2.7162,4.25,245.5161,328.4689,87.4359,40.8376,75.4472,2.4128,0.9143,30.6125,0.0,,,2.4875,0.3468,0.2636,2.9803,0.0654,0.0,175.375
+MEB3-049,BÖRÜLCE SALATASI,strict,0,True,True,4,4,2,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:2,,566.1052,69.185,31.1995,15.6303,2.0896,10.541,1.7691,0.0095,64.6102,10.3078,15.1201,57.1008,1661.5748,214.4143,250.8112,566.1002,12.5436,4.5992,166.2578,0.0,4.1172,288.7857,57.5715,1.0945,0.4056,3.2107,0.5454,0.0,854.8913
+MEB3-051,CEVİZLİ YAPRAK SARMA,with_allowed_flags,1,True,True,,,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:1;low_confidence_nutrient_fill:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-053,CİBEZ SALATASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-055,ÇINTAR KAVURMASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-057,ÇINTAR KIZARTMASI,partial,2,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-061,ÇORTUTU PANCARI,partial,0,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-063,ÇÖKELEKLİ BİBER DOLMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-065,ÇÜRÜTME,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-067,DEVE PANCARI KAVURMASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-069,DIVIL,partial,2,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-071,DİKENUCU KAVURMASI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-073,DİKENUCU SALATASI (KASİKE),partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-075,DOMATESLİ BULGUR YEMEĞİ,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-077,DÖNDERME (ISIRGAN OTU),partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-079,EBEGÜMECİ SARMASI,partial,2,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-081,EBEGÜMECİ YEMEĞİ,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-083,EKŞİLİ BAKLA YAPRAĞI SALATASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-085,EKŞİLİ PATLICAN,strict,0,True,True,4,4,1,0,False,v15_standard_measure_rows:1;v15_proxy_food,,88.5444,169.9587,1.4182,5.285,0.6161,1.5699,2.8578,0.0235,6.9329,5.8479,2.5211,498.817,357.1718,21.3312,21.4838,40.7876,0.4618,0.2457,37.8518,0.0,3.5354,11.4938,40.8616,0.078,0.0626,0.9738,0.188,0.0,55.6112
+MEB3-087,ENGİNAR DOLMASI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-091,FASULYE TURŞUSU,partial,1,,,6,6,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-093,FELLAH KÖFTESİ,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-097,GALDİRİK DİBLESİ,partial,1,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-099,GALDİRİK TURŞUSU,partial,2,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-101,HAMSİ KUŞU,strict,0,True,False,4,4,1,0,False,v15_standard_measure_rows:1,portion_energy_over_1000_kcal_check_servings;large_oil_method_not_checked:row10=210g,1164.0619,239.6667,59.5973,92.5107,18.2837,29.2128,38.7864,458.7468,20.9719,0.9047,3.5043,819.181,852.4195,251.9669,74.9361,768.9738,8.5135,3.2834,267.2275,81.0,36.1776,31.3148,5.9307,0.3409,0.9599,30.7507,1.3862,24.695,56.7235
+MEB3-103,HARŞO,strict,0,True,True,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-105,HARDAL EKŞİLEMESİ,strict,0,True,True,4,4,0,0,False,,,166.6837,124.6785,3.6638,14.9176,1.7429,10.8539,1.1156,0.0099,2.8452,1.9536,4.051,509.9342,495.3983,146.1459,41.0214,74.9466,2.0953,0.3348,191.4812,0.0,5.4352,330.2252,92.2812,0.1043,0.1401,1.0159,0.2397,0.0,17.3725
+MEB3-107,HİBEŞ,strict,0,True,True,,,3,0,False,v15_standard_measure_rows:3,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-109,ISIRGAN KUYMAĞI,partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-111,ISIRGAN SIZBALI,strict,0,False,False,4,4,1,0,False,v15_standard_measure_rows:1,,196.935,562.5303,20.4873,8.2373,1.8402,2.0405,3.6988,6.5235,6.4723,5.0401,8.3108,,1330.8562,1868.4206,212.5944,399.192,10.6558,2.9217,32.2525,0.05,,1267.8927,836.2055,,,,,0.185,10.72
+MEB3-113,ISIRGAN YAĞLACI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-115,ISPANAK BAŞI YEMEĞİ,with_allowed_flags,1,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:water_unquantified,,213.106,327.1226,12.8516,8.3027,0.9694,2.177,4.3012,0.0294,16.0475,5.7853,10.915,697.9923,1734.357,279.0207,230.243,235.6301,8.7355,2.2345,1204.5042,0.0,9.6828,1212.364,98.3258,0.3077,0.5259,2.5357,0.6475,0.0,598.9642
+MEB3-117,ISPANAK KÖKÜ TURŞUSU,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-119,ISPIT KAVURMASI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-121,IŞTIR YEMEĞİ,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-123,KABAK MANTARI,strict,0,True,True,4,4,3,0,False,v15_standard_measure_rows:3;v15_unsourced_density_assumption,,172.5983,236.8509,7.4984,11.5966,2.1962,7.0238,1.5242,139.5052,7.5136,5.6279,2.8492,544.6667,607.225,71.6496,57.7765,161.0592,1.8897,1.003,119.9128,0.75,2.9874,83.8715,40.6858,0.0947,0.2227,0.9789,0.2031,0.3337,102.9677
+MEB3-125,KABALAK TURŞUSU KAVURMASI,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-127,KALAMAR DOLMASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-129,KALDİREK (HODAN),partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-131,KALDİRİK DOLMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-133,KALDİRİK KAVURMASI,partial,0,,,6,6,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-135,KAPAMA (YAPRAK BUĞULAMASI),partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-137,KAYA KORUĞU YOĞURTLAMASI,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-139,KAYIK,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-141,KAZAYAĞI KAVURMASI,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-143,KAZ AYAĞI SALATASI,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-145,KELEM (LAHANA) DOLMASI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-147,KELLE PEYNİRLİ PATLICAN,strict,0,True,True,,,0,0,False,low_confidence_nutrient_fill:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-149,KENGER DOLMASI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-151,KISIR,partial,0,,,8,8,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-153,KISIR,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-155,KİRAZ TUZLUSU KAVURMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-157,KURU BİBER KIZARTMASI,partial,3,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-159,KURUTULMUŞ PATLICAN YEMEĞİ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),partial,0,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-163,KOFİK DOLMA,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-165,KÖLLE,partial,0,,,4,4,5,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),partial,0,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-169,LOR DOLMASI,strict,0,True,True,4,4,0,0,False,,large_oil_method_not_checked:row4=250g,841.7425,349.6418,22.1164,59.4225,36.1957,16.917,2.8156,161.875,54.2447,7.0887,8.2033,1121.4775,1379.3575,409.7825,298.325,486.7725,5.5231,3.035,1276.25,0.125,6.3444,2079.9502,75.5465,0.2859,0.5077,4.2521,0.4786,0.5188,66.2725
+MEB3-171,MADIMAK,partial,1,,,8,8,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-173,MADIMAK,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-175,MIHLAMA (MIKLA),strict,0,True,True,,,0,0,False,unquantified_salt_not_in_totals,large_oil_method_not_checked:row2=250g,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-177,MERCİMEKLİ KÖFTE,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-179,MERCİMEKLİ YAPRAK SARMA,partial,2,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-183,MEREVCEN MÜCVERİ,partial,1,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-189,NİVİK,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-191,OT BULGURLAMASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-193,OTLU ENGİNAR DOLMASI,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-195,OTLU KAYGANA,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-197,ÖVELEMEÇ,partial,0,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-199,ÖZEK KAVURMA,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-201,PANCAR ÇIRPMASI,partial,2,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-203,PANCAR ÇİÇEĞİ KAVURMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-205,PANCAR YEMEĞİ,strict,0,True,True,4,4,1,0,False,v15_standard_measure_rows:1;v15_proxy_food,,389.103,323.1524,24.4283,16.7269,8.0223,6.1085,1.2982,67.8725,31.448,5.3643,7.8563,1113.399,1396.041,226.391,229.9055,355.928,8.9872,3.8617,661.156,0.4125,3.1684,2076.473,103.652,0.3351,0.3271,8.042,0.6125,1.4372,423.752
+MEB3-207,PATATESLİ İÇLİ KÖFTE,with_allowed_flags,1,True,True,5,5,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,615.0986,201.8491,20.8337,12.1977,6.064,3.757,1.2437,69.647,100.2704,4.2084,8.437,828.1338,1174.3992,56.9892,140.9216,345.8524,3.533,2.838,79.0872,0.31,0.9863,3.7126,39.6108,0.4374,0.1944,5.9476,0.643,0.4836,75.0974
+MEB3-209,PATLICAN BORANA,with_allowed_flags,1,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,133.3638,110.294,2.9622,11.5631,6.9474,3.4797,0.5779,30.125,4.182,3.5406,1.3361,14.0663,206.8237,37.5363,15.0,58.5337,0.2091,0.2574,89.375,0.0,0.3215,1.8316,4.1854,0.0442,0.1172,0.6276,0.0938,0.2087,40.0962
+MEB3-211,PATLICANLI CİVE,strict,0,True,True,6,6,3,0,False,v15_standard_measure_rows:3,,211.6892,164.4822,2.1097,17.8756,2.1867,13.116,1.4756,0.0121,8.8292,5.3255,3.1175,333.5896,387.51,49.1739,30.5504,52.6052,1.5204,0.4602,63.4875,0.0,4.4984,65.0593,29.8079,0.0871,0.0719,1.0373,0.1841,0.0,62.2472
+MEB3-213,PIRASA DOLMASI,partial,1,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-215,PEZİK MIHLAMASI,partial,0,,,,,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-217,PEZİK DÖŞEMESİ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-219,PEZİK KÖKÜ TURŞUSU,partial,0,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-221,PİRİNÇLİ SEMİZOTU,partial,0,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-223,SAKARCA KIZARTMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-225,SAKARCA TAVA,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-229,SETİK KÖFTE,with_allowed_flags,1,True,True,4,4,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified,,299.7,142.4355,10.659,1.6887,0.2475,0.2202,0.7219,0.0,56.8875,5.4975,6.6775,32.3,527.9165,41.9719,108.6742,250.8933,1.2789,1.2371,37.5638,0.0,1.232,4.1786,36.9609,0.2499,0.0934,4.3676,0.3461,0.0,41.9423
+MEB3-231,SOĞAN AŞI,with_allowed_flags,1,True,True,,,0,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;unquantified_salt_not_in_totals,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-233,ŞAKŞUKA,strict,0,True,True,4,4,0,0,False,,,307.684,579.3213,8.2091,18.5044,4.4205,11.4414,1.461,16.2595,22.8481,21.6843,6.7736,562.3808,1233.561,198.6281,76.6549,228.6166,1.1044,1.3831,172.8578,0.125,5.149,25.7296,73.101,0.2435,0.3289,2.8516,0.3939,0.4625,176.2837
+MEB3-235,TAFLAN (KİRAZ) TUZLUSU,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-237,TAFLAN TUZLUSU DİBLESİ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-239,TARATORLU PİYAZ,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-241,TARHANA YOĞURDU (DORAK AŞI),partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-243,TAZE FASULYE KAVURMASI,strict,0,True,True,4,4,0,0,False,,,396.9062,156.8557,5.1005,37.2575,4.2967,22.6119,8.2136,0.0198,8.9528,7.0097,5.2909,517.794,445.3618,81.9012,59.8321,114.22,2.3396,0.8739,98.745,0.0,6.8448,124.9811,44.0861,0.1763,0.1898,1.3423,0.3165,0.0,75.0892
+MEB3-245,TİLKİŞEN KAVURMASI (SARMAŞIK),partial,0,,,,,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-247,TOLİK (EBEGÜMECİ),partial,1,,,8,8,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-249,TOMARA TAVASI,partial,1,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-251,TUMBİ,partial,3,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-253,TURP OTU SALATASI,partial,1,,,6,6,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-255,YALANCI KURU PATLICAN DOLMASI,partial,0,,,,,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-257,YAPRAK SARMASI,strict,0,True,True,,,1,0,False,unquantified_salt_not_in_totals;v15_standard_measure_rows:1;low_confidence_nutrient_fill:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),partial,4,,,4,4,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-261,YOĞURTLU TAZE FASULYE,with_allowed_flags,1,True,True,,,1,0,False,allowed_open_rows_not_in_totals:seasoning_unquantified;v15_standard_measure_rows:1,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-263,YUMURTA DOLMASI,partial,2,,,6,6,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-265,YUVALAK,partial,1,,,4,4,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-267,ZEYTİNYAĞLI ENGİNAR,partial,0,,,6,6,2,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-269,ZEYTİNYAĞLI RADİKA (KARAHİNDİBA),strict,0,True,True,4,4,0,0,False,,,424.0031,266.3008,11.3746,33.006,5.0784,22.5801,3.1327,6.5198,17.4218,4.0842,8.8128,1177.219,1080.9422,521.2473,96.791,236.1663,7.8279,1.3215,1276.4625,0.0,14.4326,1962.6973,92.4567,0.4919,0.7922,2.1389,0.6806,0.375,72.3894
+MEB3-271,ZEYTİNYAĞLI TOP KABAK,partial,1,,,5,5,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+MEB3-273,ZILBIT TAVA,partial,0,,,4,4,1,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+TEZ656367-001,ALABALIK KIZARTMA,strict,0,True,True,1,1,0,0,False,,,791.0925,258.5486,54.1565,56.8767,7.3407,20.5442,25.7064,145.188,10.849,2.8952,2.019,731.155,1160.3466,156.3418,68.6706,654.07,4.3706,1.934,377.7825,9.75,24.7887,25.216,23.1729,1.1073,0.8701,11.6792,0.5948,19.475,69.1875
+TEZ656367-002,ALABALIK KIZARTMA,strict,0,True,True,1,1,0,0,False,,,482.1625,255.0316,53.2916,26.7667,4.0205,11.2558,9.2892,145.047,2.8409,2.2312,1.578,730.398,1136.7694,167.6982,67.1289,642.4985,4.3088,1.8471,299.5225,9.75,7.2042,30.816,27.0509,1.0975,0.8773,11.5832,0.5792,19.475,73.4875
+TEZ656367-003,ALABALIK KIZARTMA,strict,0,True,True,1,1,0,0,False,,,481.1325,256.2372,53.4931,26.7607,4.1195,15.6302,4.5764,145.0069,2.4527,1.849,1.523,731.156,1138.352,181.5242,68.416,643.4938,4.4056,1.8559,260.9625,9.75,3.4777,44.246,31.0577,1.1042,0.8891,11.6202,0.5747,19.475,81.2675
+TEZ656367-004,BAHÇIVAN KEBABI,strict,0,True,True,1,1,0,0,False,,,369.605,276.8522,28.0344,24.4997,3.1132,7.6097,12.7328,78.8581,8.0487,4.4327,1.9639,729.8165,865.551,41.2088,43.0739,296.0105,3.3313,6.8012,91.467,0.5,15.2167,14.4622,18.3291,0.2834,0.3719,8.6773,0.6175,1.5,42.068
+TEZ656367-005,BAHÇIVAN KEBABI,strict,0,True,True,1,1,0,0,False,,,203.429,279.8132,28.0164,6.5172,1.1366,2.0482,2.917,78.7735,6.9952,4.5042,1.9427,729.2205,860.2557,42.2976,44.1915,297.824,3.2909,6.7823,83.645,0.5,4.6148,16.0214,18.7062,0.2797,0.3733,8.6945,0.61,1.5,45.04
+TEZ656367-006,BAHÇIVAN KEBABI,strict,0,True,True,1,1,0,0,False,,,229.759,278.5198,27.3885,10.0347,2.7496,5.781,0.8708,87.5035,6.4302,4.6027,1.9559,734.2945,793.82,43.5736,43.972,281.4966,3.3208,4.6967,87.235,0.55,3.2987,18.5029,18.1603,0.2735,0.364,8.565,0.5881,2.5,46.53
+TEZ656367-007,DALYAN KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,431.513,195.3839,25.3613,25.1035,9.7359,9.5425,4.3107,130.2082,24.0408,5.6252,3.3562,807.0709,843.3039,73.3192,47.7928,281.3751,3.6291,4.1396,195.712,0.825,5.9412,8.446,26.5431,0.3224,0.3787,6.6312,0.5966,2.112,38.981
+TEZ656367-008,DALYAN KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,368.773,194.6945,25.3463,18.1173,8.0043,7.4405,1.4915,124.9267,23.9256,5.456,3.3562,805.6064,848.5927,73.4736,47.9559,283.1749,3.6226,4.1251,176.032,0.805,2.9402,7.906,26.7431,0.3131,0.3662,6.6889,0.5981,2.1714,38.561
+TEZ656367-009,DALYAN KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,255.053,200.5705,27.6288,5.9695,1.9349,2.1077,1.393,106.4727,20.5498,5.1892,3.0893,750.3434,882.5646,66.1508,54.4456,295.5408,3.8498,5.1578,174.702,0.655,2.1236,8.314,26.7291,0.4119,0.3846,8.478,0.4405,5.2663,36.8365
+TEZ656367-010,DANA ROSTO,strict,0,True,True,1,1,0,0,False,,,230.4902,140.274,32.4055,9.6132,1.5381,3.0593,4.4928,94.5376,2.8732,2.5965,1.0848,747.6438,768.6957,33.1008,30.2391,320.867,3.5276,7.9118,123.624,0.6,6.3935,5.2925,7.9148,0.2839,0.4193,9.9146,0.6565,1.8,15.8794
+TEZ656367-011,DANA ROSTO,strict,0,True,True,1,1,0,0,False,,,167.4902,140.274,32.4055,2.6132,0.7681,0.8963,0.6708,94.5047,2.8732,2.5965,1.0848,747.5535,768.652,33.0649,30.2154,320.8387,3.5226,7.9079,123.624,0.6,2.2635,4.7325,7.9148,0.2839,0.4193,9.9146,0.6565,1.8,15.8794
+TEZ656367-012,DANA ROSTO,strict,0,True,True,1,1,0,0,False,,,202.0302,136.9345,31.769,6.8232,2.6494,3.1801,0.567,105.0007,2.8936,2.6035,1.0148,752.7705,695.9039,34.4071,30.8701,301.8646,3.6285,5.4215,80.314,0.66,2.6039,5.1275,16.8038,0.2769,0.4096,9.7751,0.6395,3.0,15.9294
+TEZ656367-013,ELMA KOMPOSTOSU,strict,0,True,True,1,1,0,0,False,,,178.0,173.4296,0.1696,0.2,0.0804,0.0088,0.0976,0.0,44.672,44.1148,0.91,4.02,45.48,9.82,3.26,4.2274,0.06,0.0174,0.8,0.0,0.0688,2.0,4.064,0.0044,0.0236,0.04,0.0232,0.0,2.0
+TEZ656367-014,ELMA KOMPOSTOSU,strict,0,True,True,1,1,0,0,False,,,100.6,173.4256,0.1696,0.2,0.0804,0.0088,0.0976,0.0,24.676,24.1548,0.91,3.82,45.08,9.62,3.26,4.2274,0.05,0.0154,0.8,0.0,0.0688,2.0,4.064,0.0044,0.0198,0.04,0.0232,0.0,2.0
+TEZ656367-015,ELMA KOMPOSTOSU,strict,0,True,True,1,1,0,0,False,,,34.8,190.1324,0.2544,0.3,0.1206,0.0132,0.1464,0.0,7.02,6.2922,1.365,3.82,66.88,10.42,4.26,6.3334,0.06,0.0194,1.2,0.0,0.1032,3.0,6.096,0.0066,0.024,0.06,0.0348,0.0,3.0
+TEZ656367-016,EZOGELİN ÇORBA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,183.906,216.3216,6.293,6.7034,1.2509,3.039,2.1366,0.0,23.2738,1.6626,2.677,664.1008,229.2585,34.158,30.772,93.9272,1.978,0.9717,72.946,0.0,1.5882,24.8508,4.3,0.1451,0.0436,0.966,0.1241,0.0075,36.9655
+TEZ656367-017,EZOGELİN ÇORBA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,169.356,215.4851,6.5182,5.2424,0.7735,1.8743,2.3237,0.0117,22.4198,1.7268,3.2605,626.3988,248.5186,35.5908,36.3485,107.2943,2.1027,1.0133,31.996,0.0,2.6438,20.4309,4.29,0.1655,0.0464,1.2499,0.1507,0.0025,38.818
+TEZ656367-018,EZOGELİN ÇORBA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,151.406,215.0747,6.5142,3.2221,0.4188,1.9974,0.5362,0.0017,22.4023,1.7268,3.2605,607.6288,248.0857,35.5088,36.2853,107.2217,2.1027,1.0131,11.996,0.0,1.4489,19.3559,4.285,0.1652,0.0455,1.2493,0.1505,0.0,38.793
+TEZ656367-019,HASANPAŞA KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,482.492,223.2184,29.5012,28.6242,12.7743,10.397,3.7538,112.3835,24.8416,6.2562,3.3618,942.949,907.2437,223.7941,55.0634,365.8755,3.7022,4.6662,206.55,0.755,5.4489,19.1465,47.2803,0.3202,0.4126,6.7283,0.6204,2.3283,41.499
+TEZ656367-020,HASANPAŞA KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,407.328,228.0686,29.247,20.8367,9.9946,8.0997,1.4368,104.3067,23.5778,6.27,3.3793,923.7301,909.6163,228.8332,55.2009,367.2023,3.7567,4.6255,177.957,0.695,3.2853,42.3185,61.0401,0.3011,0.4119,6.8107,0.6285,2.3877,48.228
+TEZ656367-021,HASANPAŞA KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,289.918,237.4866,31.5696,8.7047,3.9243,2.7651,1.3411,85.8527,19.1983,6.544,3.1771,872.4811,952.6332,226.1204,62.75,381.8084,4.1037,5.651,195.017,0.545,2.5919,60.2186,82.7939,0.3978,0.4454,8.667,0.4905,5.4826,51.5485
+TEZ656367-022,HAŞLAMA ET,strict,0,True,True,1,1,0,0,False,,,267.261,479.5054,34.0459,7.0813,1.3683,2.314,2.9362,110.7985,15.848,2.1691,1.7255,724.9795,882.0527,50.4536,42.2735,345.6437,3.8114,8.176,84.944,0.681,3.5563,3.8935,13.8126,0.2786,0.4237,9.87,0.7571,1.8293,25.172
+TEZ656367-023,HAŞLAMA ET,strict,0,True,True,1,1,0,0,False,,,224.791,481.8348,34.1524,2.8764,0.8343,0.9612,0.7383,100.0847,14.4902,2.7084,2.2325,726.6479,897.7852,51.1781,46.6174,353.7101,3.9408,8.2355,82.904,0.63,1.2285,4.2331,28.6956,0.2969,0.4328,10.1263,0.7879,1.8134,26.217
+TEZ656367-024,HAŞLAMA ET,strict,0,True,True,1,1,0,0,False,,,252.501,478.2533,33.2027,7.0608,2.7149,3.2463,0.6214,110.5807,13.2546,2.6935,1.9871,732.6359,818.3481,52.0173,44.7301,328.403,3.9388,5.7003,86.094,0.69,1.5779,4.6991,28.6956,0.2812,0.4175,9.8473,0.7562,3.0133,25.093
+TEZ656367-025,İRMİK HELVA,strict,0,True,True,1,1,0,0,False,,,512.6,43.0985,7.8276,17.7125,8.7731,5.9303,1.5952,36.275,79.987,52.7648,2.2185,37.88,144.9172,62.768,37.573,127.268,0.9713,0.8507,121.62,0.04,0.9556,2.908,0.366,0.1767,0.1288,1.5144,0.1341,0.2055,35.13
+TEZ656367-026,İRMİK HELVA,strict,0,True,True,1,1,0,0,False,,,382.35,40.7445,7.7466,13.8735,3.9306,4.9555,3.9662,12.8825,54.758,27.4728,2.2185,34.2345,153.6485,61.4636,37.8299,129.4882,0.9551,0.8219,41.22,0.0,3.6644,2.608,0.766,0.1578,0.0971,1.6274,0.1371,0.3141,34.11
+TEZ656367-027,İRMİK HELVA,strict,0,True,True,1,1,0,0,False,,,275.2,39.8903,7.3761,8.575,1.3694,5.6607,0.9424,2.1124,39.634,12.4198,2.0905,29.9845,139.3467,59.8816,32.4055,117.7249,0.8535,0.6952,7.95,0.0,1.3846,3.68,0.75,0.1465,0.0879,1.5493,0.1338,0.3056,32.98
+TEZ656367-028,KADINBUDU KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,639.069,161.8387,25.4362,47.5384,12.3309,16.5652,16.4299,162.1176,26.3662,2.2446,1.5777,709.3522,656.3537,60.8484,40.6259,275.3626,3.2456,4.2389,83.383,0.996,17.7442,5.0409,12.4931,0.2192,0.381,6.1442,0.5051,2.1881,28.462
+TEZ656367-029,KADINBUDU KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,458.354,161.3411,25.6487,27.8202,9.2088,10.5361,6.6163,156.775,24.9967,2.156,2.4454,706.4361,705.1058,63.1587,53.5719,307.7127,3.5115,4.2763,63.703,0.976,7.1682,3.5198,12.6931,0.2696,0.381,6.8807,0.5606,2.2475,31.197
+TEZ656367-030,KADINBUDU KÖFTE (PÜRELİ),strict,0,True,True,1,1,0,0,False,,,354.269,167.3303,28.1922,15.8174,3.2696,9.1963,2.2799,138.2849,23.4504,2.1356,2.1387,689.1086,739.1494,56.5882,59.194,318.917,3.7199,5.2943,64.083,0.826,2.8833,8.446,12.6931,0.3644,0.4007,8.5999,0.397,5.3424,28.702
+TEZ656367-031,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),strict,0,True,True,1,1,0,0,False,,,462.258,248.0357,9.9064,34.6353,5.3402,10.9707,16.9554,48.073,25.5362,7.5142,3.394,650.395,652.9432,108.4076,36.9187,171.587,1.224,1.0547,481.36,0.232,18.2913,14.9818,34.0096,0.159,0.2626,0.7538,0.3211,0.5593,55.122
+TEZ656367-032,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),strict,0,True,True,1,1,0,0,False,,,187.53,238.2462,8.5026,8.7488,2.1788,2.9527,3.2321,29.3645,16.1571,7.2814,4.5715,660.5655,682.2992,104.4786,35.912,170.2078,1.0606,0.9793,466.1,0.12,3.6381,24.8356,30.9566,0.1474,0.2382,1.0808,0.3399,0.5048,71.09
+TEZ656367-033,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),strict,0,True,True,1,1,0,0,False,,,178.87,237.0936,9.5597,8.8986,2.2692,5.1276,0.9574,29.5235,12.879,4.8314,4.4341,661.9655,695.5815,111.4586,41.3735,166.2374,1.317,1.1332,43.57,0.127,2.4127,116.0076,69.786,0.1628,0.2905,1.2508,0.3077,0.4599,103.936
+TEZ656367-034,KARIŞIK YAZ KIZARTMA (YOĞURTLU),strict,0,True,True,1,1,0,0,False,,,398.46,277.9279,7.0208,32.8827,4.5993,10.3745,16.7718,6.641,17.1596,6.0304,2.864,606.3718,604.4856,78.0676,45.7083,130.7854,1.0187,0.7751,19.616,0.0,18.0706,24.384,52.3464,0.1169,0.1897,1.0213,0.2822,0.375,60.98
+TEZ656367-035,KARIŞIK YAZ KIZARTMA (YOĞURTLU),strict,0,True,True,1,1,0,0,False,,,159.865,283.5794,6.8113,7.9129,1.8552,2.6504,3.1423,6.5235,13.8783,6.4191,2.8975,605.9607,569.0783,79.0866,44.9299,130.7528,0.8793,0.7059,22.659,0.0,3.3654,25.375,57.0966,0.1099,0.1958,1.0776,0.2757,0.375,65.37
+TEZ656367-036,KARIŞIK YAZ KIZARTMA (YOĞURTLU),strict,0,True,True,1,1,0,0,False,,,156.83,285.9059,6.758,7.9184,1.9055,4.8394,0.7908,6.5034,13.0929,6.9087,2.989,605.8282,559.5651,79.1176,44.5967,130.5737,0.8495,0.6905,44.504,0.0,1.77,28.202,70.0725,0.1104,0.2007,1.1001,0.2938,0.375,69.18
+TEZ656367-037,KARNIYARIK,strict,0,True,True,1,1,0,0,False,,,234.883,265.7509,11.3618,16.6282,3.9918,5.9832,5.8574,35.047,8.0058,7.3682,3.3274,666.812,652.2354,34.7582,38.1699,139.288,1.87,1.9237,34.673,0.275,7.6608,15.6679,38.0037,0.199,0.2179,4.2723,0.3512,0.95,82.728
+TEZ656367-038,KARNIYARIK,strict,0,True,True,1,1,0,0,False,,,191.071,268.8055,11.509,11.6412,3.4434,4.4384,3.1344,35.0235,8.053,7.3988,3.4804,671.2655,668.2242,39.7006,39.5209,142.4101,2.0029,1.9509,50.549,0.275,4.7378,36.0039,43.7277,0.1999,0.2287,4.3209,0.3584,0.95,88.074
+TEZ656367-039,KARNIYARIK,strict,0,True,True,1,1,0,0,False,,,152.017,276.336,12.9193,6.8824,1.2341,4.1223,1.0242,29.0035,7.631,6.9836,3.4077,649.2985,658.3425,37.7306,42.8205,151.8195,2.0726,2.4915,68.803,0.2,2.167,49.1779,44.8468,0.2297,0.2421,5.1772,0.2789,2.5,90.013
+TEZ656367-040,KIYMALI KABAK DOLMA,strict,0,True,True,1,1,0,0,False,,,261.666,296.6609,16.9092,14.1923,4.6622,5.5281,3.3955,41.5235,15.2715,6.3852,2.309,874.5465,683.9782,95.4756,56.36,227.2419,1.8991,2.5336,42.241,0.275,4.8951,47.7096,32.0784,0.1829,0.298,3.8613,0.3132,1.325,62.331
+TEZ656367-041,KIYMALI KABAK DOLMA,strict,0,True,True,1,1,0,0,False,,,225.266,302.9149,16.9992,10.4111,4.2578,4.3737,1.2887,41.5047,14.5224,6.0466,2.4693,862.1105,684.8966,99.4131,63.7484,245.5582,2.0127,2.4849,58.238,0.275,2.1343,68.3916,36.1834,0.1925,0.314,4.2104,0.3364,1.325,68.463
+TEZ656367-042,KIYMALI KABAK DOLMA,strict,0,True,True,1,1,0,0,False,,,188.15,297.4858,18.9183,5.589,1.9896,2.2288,1.0593,35.5007,14.003,6.1789,2.8158,856.3509,718.7771,100.6843,69.3171,257.5492,2.1819,2.9377,75.866,0.2,1.5562,79.3196,39.0454,0.2253,0.3308,5.1387,0.2665,2.875,71.316
+TEZ656367-043,KIYMALI LAHANA SARMA,strict,0,True,True,1,1,0,0,False,,,271.736,250.7594,14.8891,14.7199,4.2736,5.5684,4.3071,34.5329,18.1071,6.4746,3.0747,163.0298,485.8907,102.3558,33.7152,184.9826,1.6239,2.2294,21.998,0.22,5.6884,73.3782,39.9864,0.1889,0.2832,3.0505,0.3088,1.135,48.604
+TEZ656367-044,KIYMALI LAHANA SARMA,strict,0,True,True,1,1,0,0,False,,,229.274,243.9997,15.1042,10.0448,3.7769,4.1461,1.6908,34.5094,17.6037,6.5727,3.4527,688.7067,537.4491,108.4122,46.0628,213.3756,1.9459,2.1629,37.874,0.22,2.8438,93.7292,45.7104,0.2387,0.3069,3.6841,0.35,1.135,55.285
+TEZ656367-045,KIYMALI LAHANA SARMA,strict,0,True,True,1,1,0,0,False,,,199.198,247.7181,16.9354,6.1383,1.9608,2.9017,0.9357,29.7014,16.8128,6.7635,3.9342,685.2338,568.8982,111.6206,51.4112,223.9386,2.0661,2.4566,53.792,0.16,1.888,105.1312,48.5724,0.2501,0.3213,4.4176,0.2966,2.375,58.578
+TEZ656367-046,KIYMALI MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,369.876,240.1437,15.893,12.9616,3.2012,4.5571,4.3675,28.0329,44.1362,2.7032,2.5677,651.4973,366.9197,41.6958,45.5287,189.7055,2.1278,2.2017,16.82,0.22,5.4397,19.6188,8.2698,0.148,0.1477,3.5298,0.2518,0.76,19.761
+TEZ656367-047,KIYMALI MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,305.862,242.6934,16.5627,7.8287,2.6336,2.8174,1.4428,28.0047,39.8112,2.7809,6.3462,656.6909,512.1722,52.2611,92.1044,285.7472,3.6748,3.1692,35.342,0.22,2.1412,44.1108,14.9478,0.3392,0.2551,7.7811,0.3448,0.76,56.598
+TEZ656367-048,KIYMALI MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,306.842,245.2399,16.6854,7.8385,2.6449,3.2556,0.9765,28.0007,39.8505,2.8064,6.4737,660.4579,525.5291,56.3983,93.2491,288.3867,3.7891,3.194,48.762,0.22,1.7757,61.8908,19.7178,0.34,0.2641,7.8216,0.3508,0.76,61.053
+TEZ656367-049,KIYMALI PIRASA,strict,0,True,True,1,1,0,0,False,,,200.8645,239.2927,12.2347,11.6143,3.4333,4.4428,3.092,35.0235,10.2892,4.9827,2.9546,636.22,509.8112,57.4226,20.1079,120.9373,1.5092,2.0042,197.0665,0.275,4.0328,53.0554,27.4985,0.1456,0.1523,3.2605,0.3407,0.95,67.1065
+TEZ656367-050,KIYMALI PIRASA,strict,0,True,True,1,1,0,0,False,,,165.3145,239.3537,12.2573,7.7183,3.0106,3.2476,0.9436,35.0047,10.1057,5.0052,3.0296,635.5752,521.6134,57.8421,23.7854,129.3451,1.5679,1.9703,197.0665,0.275,1.699,52.7404,27.4985,0.1619,0.1566,3.4555,0.352,0.95,67.5515
+TEZ656367-051,KIYMALI PIRASA,strict,0,True,True,1,1,0,0,False,,,127.9545,242.5722,13.9021,2.9248,0.7513,1.141,0.7149,29.0007,9.8342,5.0637,3.1646,627.4319,545.5621,56.2493,28.2751,139.316,1.6899,2.4592,206.7565,0.2,1.1292,53.3104,27.4985,0.2048,0.1681,4.3695,0.2773,2.5,67.3915
+TEZ656367-052,KIYMALI SEMİZOTU,strict,0,True,True,1,1,0,0,False,,,278.442,260.4925,16.6727,19.2297,5.1252,7.0306,5.9512,41.547,8.3983,4.0633,2.6382,677.8595,828.8454,180.7412,152.3929,210.0563,5.659,2.3407,116.1,0.275,7.5538,458.8152,93.462,0.1746,0.3885,3.8714,0.4139,1.325,78.205
+TEZ656367-053,KIYMALI SEMİZOTU,strict,0,True,True,1,1,0,0,False,,,233.892,250.5535,16.6953,14.3337,4.5925,5.5264,3.2568,41.5235,8.2148,4.0858,2.7132,676.9718,840.6214,180.6256,155.977,218.459,5.717,2.3062,116.1,0.275,4.6299,458.4202,93.462,0.1909,0.3928,4.0664,0.4252,1.325,78.65
+TEZ656367-054,KIYMALI SEMİZOTU,strict,0,True,True,1,1,0,0,False,,,196.492,253.7763,18.3401,9.5362,2.3732,5.1718,1.1401,35.5035,7.9433,4.1443,2.8482,668.8365,864.5975,179.0216,160.4855,228.5136,5.8414,2.7947,126.55,0.2,2.5084,460.9902,93.462,0.2338,0.4043,4.9804,0.3505,2.875,78.49
+TEZ656367-055,KIYMALI YAPRAK SARMA,strict,0,False,False,1,1,0,0,False,,,285.936,273.9592,15.9848,15.6237,4.402,5.5926,4.7878,34.5329,16.3325,,5.9947,1576.2938,362.4707,217.5558,31.5112,180.8772,2.7322,2.2839,149.438,0.22,6.4616,60.3162,15.9172,0.1713,0.4327,5.113,0.2761,1.135,52.688
+TEZ656367-056,KIYMALI YAPRAK SARMA,strict,0,False,False,1,1,0,0,False,,,243.474,267.1995,16.1999,10.9486,3.9053,4.1702,2.1715,34.5094,15.8291,,6.3727,2101.9707,414.0291,223.6122,43.8588,209.2702,3.0543,2.2173,165.314,0.22,3.617,80.6672,21.6412,0.2211,0.4564,5.7466,0.3173,1.135,59.369
+TEZ656367-057,KIYMALI YAPRAK SARMA,strict,0,False,False,1,1,0,0,False,,,213.398,270.9179,18.0311,7.0421,2.0892,2.9259,1.4164,29.7014,15.0382,,6.8542,2098.4978,445.4782,226.8206,49.2072,219.8332,3.1744,2.511,181.232,0.16,2.6612,92.0692,24.5032,0.2326,0.4709,6.4801,0.2639,2.375,62.662
+TEZ656367-058,MANTAR ÇORBA,strict,0,True,True,1,1,0,0,False,,,195.527,178.7134,1.7103,17.1394,2.8802,5.204,8.3535,5.3705,8.2478,0.7443,0.5175,590.5635,63.5626,24.2398,6.5248,28.8514,0.2335,0.178,24.604,0.028,9.0029,2.132,0.4182,0.0253,0.0611,0.4889,0.0256,0.052,5.059
+TEZ656367-059,MANTAR ÇORBA,strict,0,True,True,1,1,0,0,False,,,94.817,177.9145,1.5545,7.3618,0.9045,2.2243,3.9286,0.5539,5.1532,0.6842,1.1064,589.4993,81.2867,24.8518,10.9897,39.0869,0.339,0.26,7.924,0.018,4.2722,1.3886,0.5182,0.0423,0.0568,0.7494,0.0542,0.08,6.153
+TEZ656367-060,MANTAR ÇORBA,strict,0,True,True,1,1,0,0,False,,,87.967,177.6649,1.2993,7.3192,0.9701,5.2864,0.6077,0.5258,3.9176,0.6693,0.861,589.4993,73.8907,24.1742,9.1307,33.4055,0.2776,0.2127,9.254,0.018,1.544,4.8696,0.5182,0.0326,0.055,0.6474,0.045,0.08,5.029
+TEZ656367-061,PEYNİRLİ MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,393.796,229.6257,13.6602,16.5356,6.266,4.1183,4.4115,35.6329,44.6322,1.6712,2.1917,1048.2973,176.1997,230.3358,44.0087,250.9855,1.3861,2.0329,59.22,0.16,4.3224,19.7188,2.8666,0.1172,0.3833,1.4654,0.2662,0.676,27.841
+TEZ656367-062,PEYNİRLİ MAKARNA,partial,0,,,1,1,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+TEZ656367-063,PEYNİRLİ MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,279.962,242.3979,13.3246,5.9805,2.3605,1.8932,0.8881,12.4007,40.8505,1.8984,6.0977,641.2579,360.0091,156.6383,90.1291,288.0667,2.9634,2.4092,83.962,0.04,0.6144,61.5508,14.3146,0.256,0.2361,5.392,0.2036,0.116,61.533
+TEZ656367-064,SEBZELİ BULGUR PİLAVI,strict,0,True,True,1,1,0,0,False,,,375.967,133.1599,8.355,17.4118,6.1176,4.9864,5.2192,21.5376,44.1381,4.2479,5.1725,625.5452,441.7229,39.267,86.5541,196.3301,1.2683,0.9708,82.096,0.0,6.2553,4.6763,26.3703,0.222,0.0857,3.5084,0.252,0.017,32.796
+TEZ656367-065,SEBZELİ BULGUR PİLAVI,strict,0,True,True,1,1,0,0,False,,,313.117,132.3514,8.3125,10.3563,3.2631,2.8879,3.4307,10.7735,44.1351,4.2449,5.1725,624.9565,440.5042,38.0516,86.444,195.1179,1.2651,0.9647,47.896,0.0,4.3693,4.0863,26.3703,0.2218,0.084,3.5063,0.2518,0.0085,32.646
+TEZ656367-066,SEBZELİ BULGUR PİLAVI,strict,0,True,True,1,1,0,0,False,,,277.217,131.5482,8.27,6.2958,0.7887,3.9064,0.9202,0.0035,44.1321,4.2419,5.1725,624.4165,439.3385,36.8376,86.3675,194.0226,1.2672,0.9597,14.646,0.0,2.3136,6.2363,26.3703,0.2215,0.0823,3.5042,0.2517,0.0,32.496
+TEZ656367-067,SEBZELİ PİRİNÇ PİLAVI,strict,0,True,True,1,1,0,0,False,,,335.942,112.9351,5.8578,12.7147,7.6771,3.6857,0.6646,32.25,48.6129,1.6129,2.4732,402.024,136.4104,16.0024,32.2042,93.7503,0.4285,2.0426,106.651,0.0,0.4003,3.6752,5.8512,0.1232,0.0351,1.1917,0.0741,0.0255,16.54
+TEZ656367-068,SEBZELİ PİRİNÇ PİLAVI,strict,0,True,True,1,1,0,0,False,,,303.942,115.4449,5.3616,10.7354,3.3723,3.3468,3.4741,10.7735,45.1919,1.4389,2.7732,393.6781,265.9456,19.0256,74.4179,180.0013,1.0413,1.5025,36.26,0.0,3.4491,4.2052,2.8202,0.2835,0.0646,3.2493,0.1839,0.0085,21.89
+TEZ656367-069,SEBZELİ PİRİNÇ PİLAVI,strict,0,True,True,1,1,0,0,False,,,268.042,114.6417,5.3191,6.6749,0.8979,4.3653,0.9636,0.0035,45.1889,1.4359,2.7732,393.1381,264.7799,17.8116,74.3415,178.9059,1.0434,1.4975,3.01,0.0,1.3934,6.3552,2.8202,0.2833,0.0629,3.2472,0.1838,0.0,21.74
+TEZ656367-070,SİGARA BÖREĞİ,strict,0,True,True,1,1,0,0,False,,,515.746,44.1636,9.9916,30.7768,6.8485,10.1699,11.9008,22.344,46.6157,0.1722,1.761,798.73,87.5808,134.9564,18.7758,152.8784,3.1119,1.1822,36.542,0.1,11.926,11.212,1.908,0.5257,0.5215,3.9297,0.1354,0.4225,133.082
+TEZ656367-071,SİGARA BÖREĞİ,partial,0,,,1,1,0,0,False,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+TEZ656367-072,SİGARA BÖREĞİ,strict,0,True,True,1,1,0,0,False,,,350.53,53.0392,9.4828,12.3941,3.1573,7.148,1.2772,7.7534,46.9936,0.2905,1.965,544.5705,124.6315,86.2396,19.5725,118.6121,3.2337,0.8283,54.16,0.025,1.1447,39.885,9.54,0.4937,0.3711,3.7662,0.044,0.0725,135.46
+TEZ656367-073,SOSLU MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,296.036,220.8897,8.3242,7.9644,0.951,2.2715,4.185,0.0329,44.3962,2.9632,2.6717,618.6173,259.6397,38.0958,40.8887,123.0432,1.3938,0.9289,18.9,0.0,5.1909,19.7508,10.2506,0.1023,0.0541,1.309,0.1205,0.0,20.241
+TEZ656367-074,SOSLU MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,232.022,223.4394,8.9939,2.8315,0.3834,0.5318,1.2603,0.0047,40.0712,3.0409,6.4502,623.8109,404.8922,48.6611,87.4644,219.0849,2.9408,1.8964,37.422,0.0,1.8924,44.2428,16.9286,0.2936,0.1615,5.5603,0.2135,0.0,57.078
+TEZ656367-075,SOSLU MAKARNA,strict,0,True,True,1,1,0,0,False,low_confidence_nutrient_fill:1,,233.002,225.9859,9.1166,2.8413,0.3947,0.97,0.794,0.0007,40.1105,3.0664,6.5777,627.5779,418.2491,52.7983,88.6091,221.7244,3.0551,1.9212,50.842,0.0,1.5269,62.0228,21.6986,0.2943,0.1705,5.6008,0.2195,0.0,61.533
+TEZ656367-076,SUPANGLE,strict,0,True,True,1,1,0,0,False,,,287.678,172.2765,5.5611,11.0601,3.9968,4.4442,1.9017,12.511,41.8772,36.4431,1.6094,121.6808,294.8438,156.048,44.605,154.5566,2.5771,0.8756,106.9041,0.2065,0.7622,6.4289,0.166,0.0793,0.2331,0.2468,0.0958,0.6285,9.786
+TEZ656367-077,SUPANGLE,strict,0,True,True,1,1,0,0,False,,,206.218,169.4809,5.5895,6.3758,3.5264,2.262,0.3526,12.9735,31.1265,25.4149,1.6094,69.4758,330.5337,160.613,45.86,169.3516,2.5528,0.8148,40.7841,0.0815,0.2631,1.0589,1.404,0.0213,0.1562,0.613,0.1054,1.0201,7.566
+TEZ656367-078,SUPANGLE,strict,0,True,True,1,1,0,0,False,,,146.008,168.9938,5.564,3.9425,2.0117,1.5591,0.2623,6.5235,21.1267,15.4331,1.6094,69.0458,329.6137,159.793,45.8,168.6316,2.5472,0.8111,20.2641,0.0815,0.1935,0.8489,1.404,0.0212,0.1533,0.6117,0.1053,1.015,7.476
+TEZ656367-079,ŞEHRİYELİ PİRİNÇ PİLAVI,strict,0,True,True,1,1,0,0,False,,,336.7,90.0515,5.5381,12.614,7.6652,3.658,0.6189,32.25,49.8425,0.3105,1.66,594.622,79.002,12.25,27.973,81.1708,0.2475,1.9061,102.6,0.0,0.3853,1.115,0.0,0.0809,0.0111,0.8713,0.0364,0.0255,8.13
+TEZ656367-080,ŞEHRİYELİ PİRİNÇ PİLAVI,strict,0,True,True,1,1,0,0,False,,,315.4,89.1665,5.7249,10.751,3.3733,3.3496,3.4751,10.7735,47.6345,0.5745,2.56,586.4681,218.5596,15.1556,72.0819,179.879,0.9877,1.52,34.2,0.0,3.4171,0.875,0.0,0.2759,0.0593,3.2071,0.1723,0.0085,13.17
+TEZ656367-081,ŞEHRİYELİ PİRİNÇ PİLAVI,strict,0,True,True,1,1,0,0,False,,,279.5,88.3633,5.6824,6.6905,0.8988,4.3681,0.9646,0.0035,47.6315,0.5715,2.56,585.9281,217.3939,13.9416,72.0055,178.7837,0.9898,1.5151,0.95,0.0,1.3613,3.025,0.0,0.2757,0.0576,3.205,0.1721,0.0,13.02
+TEZ656367-082,TAVUK HAŞLAMA,strict,0,True,True,1,1,0,0,False,,,458.472,266.0332,27.4163,34.0977,6.4398,11.1783,9.5026,146.747,9.3956,2.5671,1.7895,702.983,723.1789,29.1542,48.3214,286.1266,1.7593,2.3237,110.023,0.525,7.1084,7.174,22.5446,0.3235,0.2807,14.2677,0.4872,0.21,29.897
+TEZ656367-083,TAVUK HAŞLAMA,strict,0,True,True,1,1,0,0,False,,,382.527,270.9199,27.3807,26.1051,5.5563,8.7013,5.1311,146.7094,8.4948,3.4076,1.7344,702.9225,729.0866,29.9668,49.1773,286.6791,1.8049,2.2865,99.928,0.525,2.6044,6.839,53.6269,0.3216,0.2917,14.333,0.5189,0.21,32.054
+TEZ656367-084,TAVUK HAŞLAMA,strict,0,True,True,1,1,0,0,False,,,382.632,276.1423,27.4,26.1192,5.5793,9.5757,4.199,146.7014,8.3715,3.3669,1.9724,710.0328,765.6607,33.0731,49.6662,290.5506,1.8178,2.294,79.698,0.525,1.859,11.226,53.4904,0.3172,0.2957,14.3755,0.5312,0.21,37.822
+TEZ656367-085,UN HELVA,strict,0,True,True,1,1,0,0,False,,,570.75,65.262,5.2595,31.1375,6.2032,14.2755,9.2416,4.0,68.0365,42.1145,1.073,285.17,110.226,53.178,18.278,83.8202,0.5587,0.5174,305.07,0.04,3.423,33.853,0.086,0.0749,0.1068,0.5571,0.036,0.215,12.43
+TEZ656367-086,UN HELVA,strict,0,True,True,1,1,0,0,False,,,388.55,60.6865,6.143,20.552,6.7154,5.9636,6.5898,23.631,43.433,21.9904,4.4225,20.534,210.4084,61.9642,43.3119,153.3007,1.2715,1.0811,74.82,0.0,6.595,3.0312,0.416,0.1799,0.0877,2.018,0.182,0.3226,22.23
+TEZ656367-087,UN HELVA,strict,0,True,True,1,1,0,0,False,,,278.19,59.1161,6.055,12.459,1.7851,8.6994,1.1818,2.0909,33.389,12.0014,4.4465,15.794,209.941,62.1982,41.071,146.202,1.243,0.9915,8.34,0.0,2.7034,6.4752,0.4,0.1775,0.0808,1.9662,0.1918,0.3056,22.742
+TEZ656367-088,ÜZÜM HOŞAFI,strict,0,True,True,1,1,0,0,False,,,198.0,202.858,0.405,0.15,0.03,0.0,0.075,0.0,49.262,49.055,0.81,6.65,117.15,18.8,6.6,15.172,0.374,0.0435,0.0,0.0,0.0435,0.6,0.15,0.0165,0.0091,0.105,0.03,0.0,4.8
+TEZ656367-089,ÜZÜM HOŞAFI,strict,0,True,True,1,1,0,0,False,,,120.6,202.854,0.405,0.15,0.03,0.0,0.075,0.0,29.266,29.095,0.81,6.45,116.75,18.6,6.6,15.172,0.364,0.0415,0.0,0.0,0.0435,0.6,0.15,0.0165,0.0053,0.105,0.03,0.0,4.8
+TEZ656367-090,ÜZÜM HOŞAFI,strict,0,True,True,1,1,0,0,False,,,57.6,203.8,0.54,0.2,0.04,0.0,0.1,0.0,12.36,12.18,1.08,6.8,155.0,21.0,8.2,20.222,0.472,0.052,0.0,0.0,0.058,0.8,0.2,0.022,0.002,0.14,0.04,0.0,6.4

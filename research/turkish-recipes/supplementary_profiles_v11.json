@@ -1,0 +1,60 @@
+{
+  "version": 11,
+  "release_approved": false,
+  "note": "Research-only supplementary profile; loaded only by integrated_handoff_audit.v11_scenarios.",
+  "basis": "AUDIT_09_MEB_SOURCE_CHECK.md (MEB original pages checked by Kemal/ChatGPT, 2026-12-12)",
+  "profiles": {
+    "RES_V11:CHESTNUT_DRIED_IN_SHELL": {
+      "tier": "cited_by_audit09",
+      "row": {
+        "kaynak": "RES_V11",
+        "kaynak_id": "CHESTNUT_DRIED_IN_SHELL",
+        "ad_en": "Chestnuts, european, dried, weighed with shell (0.80 x USDA SR 170576)",
+        "ad_de": "",
+        "ad_tr": "Kabuklu kuru kestane (kabukla tartılmış)",
+        "grup": "",
+        "grup_ad": "",
+        "alt_grup": "",
+        "alt_grup_ad": "",
+        "durum": "cig",
+        "gizli": "True",
+        "markali": "False",
+        "veri_kokeni": "research_v11_derived",
+        "karbonhidrat_yontemi": "as_source",
+        "enerji_kcal": 299.2,
+        "su_g": 7.56,
+        "protein_g": 5.112,
+        "yag_g": 3.56,
+        "doymus_yag_g": 0.6696,
+        "tekli_doymamis_g": 1.228,
+        "coklu_doymamis_g": 1.4064,
+        "kolesterol_mg": 0.0,
+        "karbonhidrat_g": 52.488,
+        "seker_g": "",
+        "lif_g": 9.36,
+        "sodyum_mg": 29.6,
+        "potasyum_mg": 788.8,
+        "kalsiyum_mg": 53.6,
+        "magnezyum_mg": 59.2,
+        "fosfor_mg": 140.0,
+        "demir_mg": 1.904,
+        "cinko_mg": 0.28,
+        "vit_a_ug_rae": 0.0,
+        "vit_d_ug": 0.0,
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": 12.0,
+        "tiamin_mg": 0.236,
+        "riboflavin_mg": 0.288,
+        "niasin_mg": 0.68,
+        "vit_b6_mg": 0.5304,
+        "vit_b12_ug": 0.0,
+        "folat_ug_dfe": 87.2
+      },
+      "sources": [
+        "https://www.ars.usda.gov/ARSUserFiles/80400525/Data/SR27/reports/sr27fg12.pdf#page=92"
+      ],
+      "reason": "Source weighs 500 g whole chestnuts and shells them before soaking. Edible part = 80 % (USDA SR NDB 12099 refuse 20 % shells, cited in AUDIT_09; not re-read by Claude). Nutrients scaled once; per 100 g as purchased the components sum to about 80 g because the rest is shell. Sugar, vitamin E and vitamin K stay unknown as in 170576."
+    }
+  }
+}

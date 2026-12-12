@@ -1,0 +1,998 @@
+[
+  {
+    "id": "MEB1-047",
+    "name": "ISIRGAN OTU ÇORBASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 70.5058,
+    "source_fills": [
+      {
+        "row": 8,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB1-077",
+    "name": "SIKICIK ÇORBASI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 4100.9411,
+    "source_fills": [
+      {
+        "row": 2,
+        "food_id": "RES_V20:TARHANA",
+        "mg_per_100g": 2222.71,
+        "source_url": "https://www.scielo.br/j/cta/a/3nVmrQ63f5r8VKX5pc3dQ3m/?format=html&lang=en",
+        "note": "Dried conventional tarhana study Table 2, salt 5.65g/100g; product proxy, not measured home tarhana"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB1-085",
+    "name": "TARHANA ÇORBASI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 4996.6897,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:TARHANA",
+        "mg_per_100g": 1652.28,
+        "source_url": "https://dergipark.org.tr/en/download/article-file/278068",
+        "note": "Maras tarhana, 13 samples mean 4.20g NaCl/100g (range 3.29-5.59), estimated sodium from NaCl; product variability"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB1-245",
+    "name": "KUZU ETLİ ŞEVKETİ BOSTAN",
+    "status": "still_unknown",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": null,
+    "source_fills": [],
+    "remaining": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SCOLYMUS"
+      }
+    ],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB2-029",
+    "name": "ÇINGILLI PİLAV",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2484.584,
+    "source_fills": [
+      {
+        "row": 3,
+        "food_id": "RES_V20:TARHANA",
+        "mg_per_100g": 2222.71,
+        "source_url": "https://www.scielo.br/j/cta/a/3nVmrQ63f5r8VKX5pc3dQ3m/?format=html&lang=en",
+        "note": "Dried conventional tarhana study Table 2, salt 5.65g/100g; product proxy"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB2-173",
+    "name": "CENNET KÜNKÜ",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 290.4772,
+    "source_fills": [
+      {
+        "row": 9,
+        "food_id": "RES_V20:KAYMAK",
+        "mg_per_100g": 40,
+        "source_url": "https://44beydaggida.com/urun/sut-kaymak/",
+        "note": "Label salt 0.1g/100g divided by 2.5; different producer from profile; proxy, rounded salt label"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "source_portion_energy_review",
+      "syrup_retention_review",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB2-199",
+    "name": "HÖŞMERİM",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 265.573,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KAYMAK",
+        "mg_per_100g": 40,
+        "source_url": "https://44beydaggida.com/urun/sut-kaymak/",
+        "note": "Label salt 0.1g/100g divided by 2.5; different producer from profile; proxy, rounded salt label"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB2-215",
+    "name": "KATMER",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 4899.16,
+    "source_fills": [
+      {
+        "row": 2,
+        "food_id": "RES_V20:KAYMAK",
+        "mg_per_100g": 40,
+        "source_url": "https://44beydaggida.com/urun/sut-kaymak/",
+        "note": "Label salt 0.1g/100g divided by 2.5; different producer from profile; proxy, rounded salt label"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "manual_source_review",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB2-225",
+    "name": "KAYISI MUSAKKASI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 1720.9367,
+    "source_fills": [
+      {
+        "row": 7,
+        "food_id": "RES_V20:KAYMAK",
+        "mg_per_100g": 40,
+        "source_url": "https://44beydaggida.com/urun/sut-kaymak/",
+        "note": "Label salt 0.1g/100g divided by 2.5; different producer from profile; proxy, rounded salt label"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "source_portion_energy_review",
+      "unknown_micronutrients",
+      "water_or_nutrient_loss_unquantified"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-005",
+    "name": "AKKIZ",
+    "status": "still_unknown",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": null,
+    "source_fills": [],
+    "remaining": [
+      {
+        "row": 2,
+        "food_id": "RES_V21:SCOLYMUS"
+      }
+    ],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-015",
+    "name": "BAKLA",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 209.4354,
+    "source_fills": [
+      {
+        "row": 8,
+        "food_id": "BLS_4_0:R552000",
+        "mg_per_100g": 0,
+        "source_url": "https://pubchem.ncbi.nlm.nih.gov/compound/Citric_acid",
+        "note": "Pure citric acid C6H8O7 contains no Na; ordinary added salt separate and unknown, not zero for whole dish"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "qc_failed",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-059",
+    "name": "ÇİRİŞ (KÖRMEN) KAVURMA",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 44.198,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:CIRIS",
+        "mg_per_100g": 1.48,
+        "source_url": "https://dergipark.org.tr/en/download/issue-full-file/34063#page=78",
+        "note": "Guzelsoy et al. 2017 Table 2 fresh edible Eremurus spectabilis; mg/100g"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-071",
+    "name": "DİKENUCU KAVURMASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 70.3068,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SMILAX",
+        "mg_per_100g": 4.3022,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 43.022 mg/kg divided by 10; range 29-61 mg/kg; raw shoot not pickled"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "oil_quantity_estimated_or_uncertain",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients",
+      "water_or_nutrient_loss_unquantified"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-073",
+    "name": "DİKENUCU SALATASI (KASİKE)",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2010.929,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SMILAX",
+        "mg_per_100g": 4.3022,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 43.022 mg/kg divided by 10; range 29-61 mg/kg; raw shoot not pickled"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-077",
+    "name": "DÖNDERME (ISIRGAN OTU)",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2102.2414,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-097",
+    "name": "GALDİRİK DİBLESİ",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 48.1922,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "oil_quantity_estimated_or_uncertain",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-099",
+    "name": "GALDİRİK TURŞUSU",
+    "status": "source_estimate",
+    "scope": "brine_retention_unknown",
+    "sodium_ingredient_total_mg": 9.7555,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "brine_sodium_retention_unknown",
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-109",
+    "name": "ISIRGAN KUYMAĞI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 335.9807,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "manual_source_review",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-111",
+    "name": "ISIRGAN SIZBALI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2139.95,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "manual_source_review",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-113",
+    "name": "ISIRGAN YAĞLACI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2082.322,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      },
+      {
+        "row": 7,
+        "food_id": "RES_V20:KAYMAK",
+        "mg_per_100g": 40,
+        "source_url": "https://44beydaggida.com/urun/sut-kaymak/",
+        "note": "Label salt 0.1g/100g divided by 2.5; different producer from profile; proxy, rounded salt label"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-119",
+    "name": "ISPIT KAVURMASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 197.1749,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients",
+      "water_or_nutrient_loss_unquantified"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-129",
+    "name": "KALDİREK (HODAN)",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2182.99,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-131",
+    "name": "KALDİRİK DOLMASI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 350.856,
+    "source_fills": [
+      {
+        "row": 8,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-133",
+    "name": "KALDİRİK KAVURMASI",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 1963.1173,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-149",
+    "name": "KENGER DOLMASI",
+    "status": "still_unknown",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": null,
+    "source_fills": [],
+    "remaining": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SCOLYMUS"
+      }
+    ],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "manual_source_review",
+      "no_verified_cooked_yield",
+      "oil_absorption_uncertain",
+      "oil_quantity_estimated_or_uncertain",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-161",
+    "name": "KUZUKULAK YEMEĞİ (MADIMAK)",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 150.7717,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G263100",
+        "mg_per_100g": 4,
+        "source_url": "https://fdc.nal.usda.gov/food-details/170076/nutrients",
+        "note": "Existing core USDA_SR:170076 Dock raw, 4mg/100g; Rumex proxy, species/part may differ"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-167",
+    "name": "LABADA SARMASI (EFELEK SARMASI)",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2311.8265,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G263100",
+        "mg_per_100g": 4,
+        "source_url": "https://fdc.nal.usda.gov/food-details/170076/nutrients",
+        "note": "Existing core USDA_SR:170076 Dock raw, 4mg/100g; Rumex proxy, species/part may differ"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-181",
+    "name": "MEREVCEN (DİKEN UCU) DİBLESİ",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 99.8815,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SMILAX",
+        "mg_per_100g": 4.3022,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 43.022 mg/kg divided by 10; range 29-61 mg/kg; raw shoot not pickled"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-183",
+    "name": "MEREVCEN MÜCVERİ",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 138.792,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SMILAX",
+        "mg_per_100g": 4.3022,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 43.022 mg/kg divided by 10; range 29-61 mg/kg; raw shoot not pickled"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-185",
+    "name": "MEREVCEN (DİKEN UCU) TURŞUSU",
+    "status": "source_estimate",
+    "scope": "brine_retention_unknown",
+    "sodium_ingredient_total_mg": 46.252,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SMILAX",
+        "mg_per_100g": 4.3022,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 43.022 mg/kg divided by 10; range 29-61 mg/kg; raw shoot not pickled"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "brine_sodium_retention_unknown",
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "manual_source_review",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-187",
+    "name": "MEREVCEN (DİKEN UCU) KAVURMASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 55.345,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V21:SMILAX",
+        "mg_per_100g": 4.3022,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 43.022 mg/kg divided by 10; range 29-61 mg/kg; raw shoot not pickled"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-191",
+    "name": "OT BULGURLAMASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 630.2193,
+    "source_fills": [
+      {
+        "row": 3,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_verified_cooked_yield",
+      "oil_quantity_estimated_or_uncertain",
+      "optional_yogurt_variant_excluded",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-193",
+    "name": "OTLU ENGİNAR DOLMASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 249.3824,
+    "source_fills": [
+      {
+        "row": 9,
+        "food_id": "BLS_4_0:G263100",
+        "mg_per_100g": 4,
+        "source_url": "https://fdc.nal.usda.gov/food-details/170076/nutrients",
+        "note": "Existing core USDA_SR:170076 Dock raw, 4mg/100g; Rumex proxy, species/part may differ"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-195",
+    "name": "OTLU KAYGANA",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2172.803,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "BLS_4_0:G261100",
+        "mg_per_100g": 4.2832,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 42.832 mg/kg divided by 10; range 26-66 mg/kg; same species, different sample"
+      },
+      {
+        "row": 2,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "manual_source_review",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-249",
+    "name": "TOMARA TAVASI",
+    "status": "source_estimate",
+    "scope": "excludes_unquantified_added_salt",
+    "sodium_ingredient_total_mg": 148.2363,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "excluded_ingredients",
+      "no_source_serving",
+      "no_verified_cooked_yield",
+      "served_yogurt_quantity_unknown",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  },
+  {
+    "id": "MEB3-273",
+    "name": "ZILBIT TAVA",
+    "status": "source_estimate",
+    "scope": "ingredient_sodium_estimate_only",
+    "sodium_ingredient_total_mg": 2177.6645,
+    "source_fills": [
+      {
+        "row": 1,
+        "food_id": "RES_V20:KALDIRIK",
+        "mg_per_100g": 3.4432,
+        "source_url": "https://earsiv.odu.edu.tr/jspui/bitstream/11489/1152/1/33-276148%20AYL%C4%B0N%20%C5%9E%C4%B0M%C5%9EEK%20%281%29.pdf",
+        "note": "Fresh-weight Na mean 34.432 mg/kg divided by 10; range 11-56 mg/kg; same species, different sample"
+      }
+    ],
+    "remaining": [],
+    "prior_flags": [
+      "estimated_or_proxy_inputs",
+      "no_verified_cooked_yield",
+      "sodium_incomplete",
+      "sodium_requires_scope_notice",
+      "unknown_micronutrients"
+    ],
+    "finished_dish_sodium_mg": null,
+    "release_approved": false
+  }
+]

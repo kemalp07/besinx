@@ -1,0 +1,4793 @@
+{
+  "rows": {
+    "MEB1-033": {
+      "4": {
+        "ingredient": "Chard, swiss, raw",
+        "normalized_label": "Chard, swiss, raw",
+        "food_id": "USDA_SR:169991",
+        "g": 180,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "6 chard leaves at 30g each",
+        "food_note": "6 chard leaves at 30g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page43.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page43.html",
+        "source_row_sha256": "47962ae2763755c9d60cdbf73e9b5152f38d8a6fc67889707cfd4d006cebea61",
+        "omitted_components": [],
+        "reason": "6 chard leaves at 30g each",
+        "mass_range_g": [
+          126.0,
+          234.0
+        ]
+      }
+    },
+    "MEB1-043": {
+      "1": {
+        "ingredient": "Squash, winter, all varieties, raw",
+        "normalized_label": "Squash, winter, all varieties, raw",
+        "food_id": "USDA_SR:170489",
+        "g": 350,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "3-4 slices (100g each); winter squash mix, source unspecified variety; prior BLS raw water inconsistent",
+        "food_note": "3-4 slices (100g each); winter squash mix, source unspecified variety; prior BLS raw water inconsistent",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html",
+        "source_row_sha256": "d29dec08e0829eaff3daea5b5133e6d8ff2fba3cc0e89d46c82258a4b91c1d1d",
+        "omitted_components": [],
+        "reason": "3-4 slices (100g each); winter squash mix, source unspecified variety; prior BLS raw water inconsistent",
+        "mass_range_g": [
+          245.0,
+          455.0
+        ]
+      },
+      "3": {
+        "ingredient": "Leek raw",
+        "normalized_label": "Leek raw",
+        "food_id": "BLS_4_0:G470100",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch leek greens estimated 100g; whole leek profile proxy",
+        "food_note": "one bunch leek greens estimated 100g; whole leek profile proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page53.html",
+        "source_row_sha256": "e2c44ac75337941c4bab72acc4253887bcdccfba0d4b5026dbc676e6a9ff4d53",
+        "omitted_components": [],
+        "reason": "one bunch leek greens estimated 100g; whole leek profile proxy",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB1-047": {
+      "7": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 21,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "7 young garlic leaves at 3g each; scallion leaf proxy, Foundation profile lacked macros",
+        "food_note": "7 young garlic leaves at 3g each; scallion leaf proxy, Foundation profile lacked macros",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page57.html",
+        "source_row_sha256": "ec554a7df81bda767252cc17302ce29a0f28896e9d2598a16c25c71f73950847",
+        "omitted_components": [],
+        "reason": "7 young garlic leaves at 3g each; scallion leaf proxy, Foundation profile lacked macros",
+        "mass_range_g": [
+          14.7,
+          27.3
+        ]
+      }
+    },
+    "MEB1-093": {
+      "2": {
+        "ingredient": "Beef, grass-fed, ground, raw",
+        "normalized_label": "Beef, grass-fed, ground, raw",
+        "food_id": "USDA_SR:168608",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "1-2 walnut sized meatballs, 20g each",
+        "food_note": "1-2 walnut sized meatballs, 20g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page103.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page103.html",
+        "source_row_sha256": "a6b96c1a624c4b9a22e6e337b74696d418ed318dddaef4e86adcaa39dd5cefe6",
+        "omitted_components": [],
+        "reason": "1-2 walnut sized meatballs, 20g each",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      },
+      "10": {
+        "ingredient": "Bread, pita, white, unenriched",
+        "normalized_label": "Bread, pita, white, unenriched",
+        "food_id": "USDA_SR:172816",
+        "g": 120,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "stale bread as four 30g portions, pita proxy",
+        "food_note": "stale bread as four 30g portions, pita proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page103.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page103.html",
+        "source_row_sha256": "7b56f157bf9b94199428b61e592a6c378440cf460998fb1599d37cafdafff829",
+        "omitted_components": [],
+        "reason": "stale bread as four 30g portions, pita proxy",
+        "mass_range_g": [
+          84.0,
+          156.0
+        ]
+      }
+    },
+    "MEB1-115": {
+      "1": {
+        "ingredient": "Lamb, New Zealand, imported, fore-shank, separable lean and fat, raw",
+        "normalized_label": "Lamb, New Zealand, imported, fore-shank, separable lean and fat, raw",
+        "food_id": "USDA_SR:172513",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two lamb shanks, estimated 500g edible; matching New Zealand fore-shank with water and fibre known",
+        "food_note": "two lamb shanks, estimated 500g edible; matching New Zealand fore-shank with water and fibre known",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+        "source_row_sha256": "e4bc382cbfac8ba34643450120e0be8e5baa876c6859705b1f1ed74b982e87aa",
+        "omitted_components": [],
+        "reason": "two lamb shanks, estimated 500g edible; matching New Zealand fore-shank with water and fibre known",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB1-127": {
+      "2": {
+        "ingredient": "Chicken, broilers or fryers, meat and skin, raw",
+        "normalized_label": "Chicken, broilers or fryers, meat and skin, raw",
+        "food_id": "USDA_SR:171447",
+        "g": 750,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "small chicken 1.1kg whole, approximately 68% edible",
+        "food_note": "small chicken 1.1kg whole, approximately 68% edible",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page137.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page137.html",
+        "source_row_sha256": "2c71c2bcc34f0544f636324e85212443053939a162ea83420f429aded0d1eafb",
+        "omitted_components": [],
+        "reason": "small chicken 1.1kg whole, approximately 68% edible",
+        "mass_range_g": [
+          525.0,
+          975.0
+        ]
+      }
+    },
+    "MEB1-143": {
+      "1": {
+        "ingredient": "Lamb liver, raw",
+        "normalized_label": "Lamb liver, raw",
+        "food_id": "BLS_4_0:V535100",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one lamb liver 500g scenario",
+        "food_note": "one lamb liver 500g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html",
+        "source_row_sha256": "7135716ee515381a99fe7404593504ab17067151602a96a4dad88decbc1faaeb",
+        "omitted_components": [],
+        "reason": "one lamb liver 500g scenario",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB1-149": {
+      "4": {
+        "ingredient": "Wheat flatbread",
+        "normalized_label": "Wheat flatbread",
+        "food_id": "BLS_4_0:B782100",
+        "g": 90,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "3 flatbread slices at 30g",
+        "food_note": "3 flatbread slices at 30g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page159.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page159.html",
+        "source_row_sha256": "63d661222f5543389c21d7ba1e1a3759e776feeadcb7e11c71e2fac1f0c44b2a",
+        "omitted_components": [],
+        "reason": "3 flatbread slices at 30g",
+        "mass_range_g": [
+          63.0,
+          117.0
+        ]
+      }
+    },
+    "MEB1-163": {
+      "1": {
+        "ingredient": "Taro, raw",
+        "normalized_label": "Taro, raw",
+        "food_id": "USDA_SR:169308",
+        "g": 600,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "four taro corms 150g edible each; same species",
+        "food_note": "four taro corms 150g edible each; same species",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html",
+        "source_row_sha256": "0c4abcb83d90c511ce7e1e4bb9e4253bc402703d16c5db48a5de0be41aabdf81",
+        "omitted_components": [],
+        "reason": "four taro corms 150g edible each; same species",
+        "mass_range_g": [
+          420.0,
+          780.0
+        ]
+      },
+      "3": {
+        "ingredient": "Beef, chuck for stew, separable lean and fat, all grades, raw",
+        "normalized_label": "Beef, chuck for stew, separable lean and fat, all grades, raw",
+        "food_id": "USDA_SR:171206",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bowl cubed beef 150g scenario",
+        "food_note": "one bowl cubed beef 150g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html",
+        "source_row_sha256": "d99045d66365597235cc515565c36a1a58a671cff91022e4cb0322d8e2f92431",
+        "omitted_components": [],
+        "reason": "one bowl cubed beef 150g scenario",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB1-177": {
+      "3": {
+        "ingredient": "Wheat flatbread",
+        "normalized_label": "Wheat flatbread",
+        "food_id": "BLS_4_0:B782100",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one tandir flatbread 150g scenario",
+        "food_note": "one tandir flatbread 150g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page187.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page187.html",
+        "source_row_sha256": "d0c0cc6a775cf344bc67eb9b2300c453d117ecb7c4c2caf5da4d809dd70b0440",
+        "omitted_components": [],
+        "reason": "one tandir flatbread 150g scenario",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB1-187": {
+      "1": {
+        "ingredient": "Leek raw",
+        "normalized_label": "Leek raw",
+        "food_id": "BLS_4_0:G470100",
+        "g": 250,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch leek 250g scenario",
+        "food_note": "one bunch leek 250g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html",
+        "source_row_sha256": "033c57c47fa9ba4600633382e10c19c49792f34917fc09c943ccc9268c067a35",
+        "omitted_components": [],
+        "reason": "one bunch leek 250g scenario",
+        "mass_range_g": [
+          175.0,
+          325.0
+        ]
+      },
+      "4": {
+        "ingredient": "Beef sucuk label model",
+        "normalized_label": "Beef sucuk label model",
+        "food_id": "RES_V21:SUCUK",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "quarter 400g coil scenario",
+        "food_note": "quarter 400g coil scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html",
+        "source_row_sha256": "e9e3e607dba4a075b8091ccef1829f3104913ca8fed3fd7e7804591c3b5a0e0d",
+        "omitted_components": [],
+        "reason": "quarter 400g coil scenario",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB1-199": {
+      "1": {
+        "ingredient": "Beef stomach/tripe, raw",
+        "normalized_label": "Beef stomach/tripe, raw",
+        "food_id": "BLS_4_0:V551100",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one cleaned sheep tripe 500g, beef tripe proxy",
+        "food_note": "one cleaned sheep tripe 500g, beef tripe proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page209.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page209.html",
+        "source_row_sha256": "efa1f9fae1ca734b6f5e006591517f7f924cbe63f7fb7794df14581813f45271",
+        "omitted_components": [],
+        "reason": "one cleaned sheep tripe 500g, beef tripe proxy",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB1-201": {
+      "1": {
+        "ingredient": "Beef stomach/tripe, raw",
+        "normalized_label": "Beef stomach/tripe, raw",
+        "food_id": "BLS_4_0:V551100",
+        "g": 1200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "three cleaned lamb tripe 400g each, beef tripe proxy",
+        "food_note": "three cleaned lamb tripe 400g each, beef tripe proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page211.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page211.html",
+        "source_row_sha256": "3cd812270c7799a176c77ce47faddf00c43f540c14e7c18975cde7e41a6cc3d4",
+        "omitted_components": [],
+        "reason": "three cleaned lamb tripe 400g each, beef tripe proxy",
+        "mass_range_g": [
+          840.0,
+          1560.0
+        ]
+      }
+    },
+    "MEB1-223": {
+      "1": {
+        "ingredient": "Goose, domesticated, meat and skin, raw",
+        "normalized_label": "Goose, domesticated, meat and skin, raw",
+        "food_id": "USDA_SR:174470",
+        "g": 2500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "large goose 4kg whole, 62.5% edible scenario",
+        "food_note": "large goose 4kg whole, 62.5% edible scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html",
+        "source_row_sha256": "a1e518b80769008523a1eb9f436a532006f77514000ea31ecf178ee5150c8302",
+        "omitted_components": [],
+        "reason": "large goose 4kg whole, 62.5% edible scenario",
+        "mass_range_g": [
+          1750.0,
+          3250.0
+        ]
+      },
+      "7": {
+        "ingredient": "Wheat flatbread",
+        "normalized_label": "Wheat flatbread",
+        "food_id": "BLS_4_0:B782100",
+        "g": 300,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "six tirit flatbreads 50g each",
+        "food_note": "six tirit flatbreads 50g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html",
+        "source_row_sha256": "23fb250bde66c6746293637c1b29a323543b3a1a832d338b2f3ba6d00525683f",
+        "omitted_components": [],
+        "reason": "six tirit flatbreads 50g each",
+        "mass_range_g": [
+          210.0,
+          390.0
+        ]
+      }
+    },
+    "MEB1-233": {
+      "15": {
+        "ingredient": "Plums, dried (prunes), uncooked",
+        "normalized_label": "Plums, dried (prunes), uncooked",
+        "food_id": "USDA_SR:168162",
+        "g": 170,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one cup dried plums scenario; source explicitly permits dried",
+        "food_note": "one cup dried plums scenario; source explicitly permits dried",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html",
+        "source_row_sha256": "0ee8c9991cd6dc168c9cb009851b77ff076e5039d77ca9b285cdfb7aa73569c7",
+        "omitted_components": [],
+        "reason": "one cup dried plums scenario; source explicitly permits dried",
+        "mass_range_g": [
+          119.0,
+          221.0
+        ]
+      }
+    },
+    "MEB1-247": {
+      "1": {
+        "ingredient": "Lamb shoulder, raw",
+        "normalized_label": "Lamb shoulder, raw",
+        "food_id": "BLS_4_0:U867100",
+        "g": 700,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bone-in lamb forequarter 1kg, 70% edible",
+        "food_note": "one bone-in lamb forequarter 1kg, 70% edible",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html",
+        "source_row_sha256": "e1b31f1a6dd562e87146d95a1b354e15265c03c93bb03a001ffda39a716889c7",
+        "omitted_components": [],
+        "reason": "one bone-in lamb forequarter 1kg, 70% edible",
+        "mass_range_g": [
+          490.0,
+          910.0
+        ]
+      },
+      "2": {
+        "ingredient": "Shallots, raw",
+        "normalized_label": "Shallots, raw",
+        "food_id": "USDA_SR:170499",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "ten shallots 15g edible each",
+        "food_note": "ten shallots 15g edible each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html",
+        "source_row_sha256": "3ed0504977f7404388592700556b34182715472f51919b6c01de713fdd739be6",
+        "omitted_components": [],
+        "reason": "ten shallots 15g edible each",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB1-259": {
+      "6": {
+        "ingredient": "Wheat flatbread",
+        "normalized_label": "Wheat flatbread",
+        "food_id": "BLS_4_0:B782100",
+        "g": 120,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "four 30g bread servings scenario",
+        "food_note": "four 30g bread servings scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html",
+        "source_row_sha256": "2b06cc6e0ba2b214c101979a27b6b5c32cfa291784d330a2e475592f1ac73904",
+        "omitted_components": [],
+        "reason": "four 30g bread servings scenario",
+        "mass_range_g": [
+          84.0,
+          156.0
+        ]
+      }
+    },
+    "MEB1-263": {
+      "3": {
+        "ingredient": "Beef sucuk label model",
+        "normalized_label": "Beef sucuk label model",
+        "food_id": "RES_V21:SUCUK",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "source explicit 150g sucuk",
+        "food_note": "source explicit 150g sucuk",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page273.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page273.html",
+        "source_row_sha256": "b172d6958a79b8f97e03434601addbb4a02990abf4735237f13a6b8ce0ee82f0",
+        "omitted_components": [],
+        "reason": "source explicit 150g sucuk",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      },
+      "10": {
+        "ingredient": "Apple cider vinegar",
+        "normalized_label": "Apple cider vinegar",
+        "food_id": "BLS_4_0:R123100",
+        "g": 15,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one tablespoon vinegar scenario",
+        "food_note": "one tablespoon vinegar scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page273.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page273.html",
+        "source_row_sha256": "b7eb612919c9d206a8649c23af646dd99c227e73595d7d2052ed9e13ccadf069",
+        "omitted_components": [],
+        "reason": "one tablespoon vinegar scenario",
+        "mass_range_g": [
+          10.5,
+          19.5
+        ]
+      }
+    },
+    "MEB1-287": {
+      "3": {
+        "ingredient": "Peppers, hot chile, sun-dried",
+        "normalized_label": "Peppers, hot chile, sun-dried",
+        "food_id": "USDA_SR:168570",
+        "g": 26,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "6-7 dried peppers at 4g each",
+        "food_note": "6-7 dried peppers at 4g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "source_row_sha256": "0033b0d3f0eebcab1f08ca5620c043c31c59f6a3500cad3694bbe02817a9355e",
+        "omitted_components": [],
+        "reason": "6-7 dried peppers at 4g each",
+        "mass_range_g": [
+          18.2,
+          33.8
+        ]
+      },
+      "1": {
+        "ingredient": "Asparagus raw",
+        "normalized_label": "Asparagus raw",
+        "food_id": "BLS_4_0:G450100",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "wild asparagus tilkisen (A. acutifolius), cultivated asparagus proxy, one bunch 150g",
+        "food_note": "wild asparagus tilkisen (A. acutifolius), cultivated asparagus proxy, one bunch 150g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+        "source_row_sha256": "645df7755154baf501cf127d82ab75ebad8b8ff5aa037242594def142cffd4c5",
+        "omitted_components": [],
+        "reason": "wild asparagus tilkisen (A. acutifolius), cultivated asparagus proxy, one bunch 150g",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB1-295": {
+      "6": {
+        "ingredient": "Lamb fatty tissue, intermuscular, raw",
+        "normalized_label": "Lamb fatty tissue, intermuscular, raw",
+        "food_id": "BLS_4_0:U807100",
+        "g": 40,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "added sheep fat 40g scenario; not measured",
+        "food_note": "added sheep fat 40g scenario; not measured",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page305.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page305.html",
+        "source_row_sha256": "7d8f418b4707cc765effb227e4b4f6cdc29db8d6511772723c8d53f2ba82630d",
+        "omitted_components": [],
+        "reason": "added sheep fat 40g scenario; not measured",
+        "mass_range_g": [
+          28.0,
+          52.0
+        ]
+      }
+    },
+    "MEB2-003": {
+      "9": {
+        "ingredient": "Cheese, cottage, creamed, large or small curd",
+        "normalized_label": "Cheese, cottage, creamed, large or small curd",
+        "food_id": "USDA_SR:172179",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "lor cheese topping 150g, fresh curd proxy",
+        "food_note": "lor cheese topping 150g, fresh curd proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html",
+        "source_row_sha256": "1126285dae74ac9f5f1f5992928effefb2414c7dc6851842f994da6d9dbe8cd2",
+        "omitted_components": [],
+        "reason": "lor cheese topping 150g, fresh curd proxy",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB2-005": {
+      "9": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "four spring onions 15g each",
+        "food_note": "four spring onions 15g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "source_row_sha256": "24e33e3e4184b7ed6c507bdd1189314e9cc1a8938deddc63d10284665972f3cd",
+        "omitted_components": [],
+        "reason": "four spring onions 15g each",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      },
+      "10": {
+        "ingredient": "Parsley leaf raw",
+        "normalized_label": "Parsley leaf raw",
+        "food_id": "BLS_4_0:G250100",
+        "g": 15,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "parsley 15g seasoning scenario",
+        "food_note": "parsley 15g seasoning scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+        "source_row_sha256": "f76c0d8b0379b059098fdad289265e260b1235a45b62595fa0444ca0f4d50a5f",
+        "omitted_components": [],
+        "reason": "parsley 15g seasoning scenario",
+        "mass_range_g": [
+          10.5,
+          19.5
+        ]
+      }
+    },
+    "MEB2-041": {
+      "7": {
+        "ingredient": "Spinach raw",
+        "normalized_label": "Spinach raw",
+        "food_id": "BLS_4_0:G211100",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "six spinach stems/leaves 5g each",
+        "food_note": "six spinach stems/leaves 5g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+        "source_row_sha256": "578e167fcb4a82df80ff3c86ce837beb4895958d342fe6e921d1b6580692a4a2",
+        "omitted_components": [],
+        "reason": "six spinach stems/leaves 5g each",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB2-057": {
+      "1": {
+        "ingredient": "Lamb shoulder, raw",
+        "normalized_label": "Lamb shoulder, raw",
+        "food_id": "BLS_4_0:U867100",
+        "g": 700,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bone-in lamb shoulder 1kg, 70% edible",
+        "food_note": "one bone-in lamb shoulder 1kg, 70% edible",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+        "source_row_sha256": "be5f6036137382e6339a4d1bd12f3ba86886b0c7fb2b6a34594dc7e38ccbedda",
+        "omitted_components": [],
+        "reason": "one bone-in lamb shoulder 1kg, 70% edible",
+        "mass_range_g": [
+          490.0,
+          910.0
+        ]
+      },
+      "4": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two spring onions greens 15g each",
+        "food_note": "two spring onions greens 15g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+        "source_row_sha256": "74fc83b494bd3422e7955a00132073cd1ba9cd2451b7775f152ab82c0541d027",
+        "omitted_components": [],
+        "reason": "two spring onions greens 15g each",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB2-117": {
+      "2": {
+        "ingredient": "Wheat flatbread",
+        "normalized_label": "Wheat flatbread",
+        "food_id": "BLS_4_0:B782100",
+        "g": 400,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "four bazlama breads 100g each, flatbread proxy",
+        "food_note": "four bazlama breads 100g each, flatbread proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page127.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page127.html",
+        "source_row_sha256": "f174b20199d6e0dd091e2adf561fd79aa53e9da1b37d0cc8c516c4250c23a1c9",
+        "omitted_components": [],
+        "reason": "four bazlama breads 100g each, flatbread proxy",
+        "mass_range_g": [
+          280.0,
+          520.0
+        ]
+      }
+    },
+    "MEB2-163": {
+      "7": {
+        "ingredient": "Yogurt, plain, whole milk",
+        "normalized_label": "Yogurt, plain, whole milk",
+        "food_id": "USDA_SR:171284",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "200g yogurt sauce scenario; garlic also separate below",
+        "food_note": "200g yogurt sauce scenario; garlic also separate below",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "source_row_sha256": "e5e081ef1ae2e014de2f72baf23f218eb0f75bb36434912fbe0bc638f3cdfdad",
+        "omitted_components": [],
+        "reason": "200g yogurt sauce scenario; garlic also separate below",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      },
+      "8": {
+        "ingredient": "Garlic raw",
+        "normalized_label": "Garlic raw",
+        "food_id": "BLS_4_0:G490100",
+        "g": 6,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two garlic cloves 3g each",
+        "food_note": "two garlic cloves 3g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+        "source_row_sha256": "d74b966166e74e6c6ae7979621157ddf6ef284d8c1216b4bba7d98310ff41f82",
+        "omitted_components": [],
+        "reason": "two garlic cloves 3g each",
+        "mass_range_g": [
+          4.2,
+          7.8
+        ]
+      }
+    },
+    "MEB2-185": {
+      "6": {
+        "ingredient": "Clotted cream 60% fat label proxy",
+        "normalized_label": "Clotted cream 60% fat label proxy",
+        "food_id": "RES_V20:KAYMAK",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two lule portions 50g each scenario",
+        "food_note": "two lule portions 50g each scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page195.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page195.html",
+        "source_row_sha256": "ce038da1479820b25e4eeae88c43eedb42e8395e4bbb0cd59cb0b2fd78dbe377",
+        "omitted_components": [],
+        "reason": "two lule portions 50g each scenario",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB2-187": {
+      "1": {
+        "ingredient": "Dried wheat flatbread model",
+        "normalized_label": "Dried wheat flatbread model",
+        "food_id": "RES_V21:DRY_YUFKA",
+        "g": 400,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "50g per dry sheet assumption; flour/salt dry-yufka model",
+        "food_note": "50g per dry sheet assumption; flour/salt dry-yufka model",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "source_row_sha256": "94408ec656aeb7f5a1ac7454c461028c5fa33576d49d9d6d74cc77ab195acbd5",
+        "omitted_components": [],
+        "reason": "50g per dry sheet assumption; flour/salt dry-yufka model",
+        "mass_range_g": [
+          280.0,
+          520.0
+        ]
+      },
+      "2": {
+        "ingredient": "Hazelnut ground",
+        "normalized_label": "Hazelnut ground",
+        "food_id": "BLS_4_0:H130400",
+        "g": 120,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one cup ground hazelnuts 120g",
+        "food_note": "one cup ground hazelnuts 120g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+        "source_row_sha256": "f8453de315bed88021bda5c3a9aee952b524c3e54acf9ce3ad669c0de7807af4",
+        "omitted_components": [],
+        "reason": "one cup ground hazelnuts 120g",
+        "mass_range_g": [
+          84.0,
+          156.0
+        ]
+      }
+    },
+    "MEB2-195": {
+      "1": {
+        "ingredient": "Dried wheat flatbread model",
+        "normalized_label": "Dried wheat flatbread model",
+        "food_id": "RES_V21:DRY_YUFKA",
+        "g": 750,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "50g per dry sheet assumption; flour/salt dry-yufka model",
+        "food_note": "50g per dry sheet assumption; flour/salt dry-yufka model",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+        "source_row_sha256": "00cf0ced1c4ebcf8d473653401fbf02e1582b74d0910cc68abe48f644a23acb7",
+        "omitted_components": [],
+        "reason": "50g per dry sheet assumption; flour/salt dry-yufka model",
+        "mass_range_g": [
+          525.0,
+          975.0
+        ]
+      },
+      "5": {
+        "ingredient": "Sugars, granulated",
+        "normalized_label": "Sugars, granulated",
+        "food_id": "USDA_SR:169655",
+        "g": 510,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "three cups sugar 170g each; two cups water 400g separately",
+        "food_note": "three cups sugar 170g each; two cups water 400g separately",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+        "source_row_sha256": "0087aa32a8c3b9301da3380e519d92857650e6af7dcb1d1ef410d7bb5aa79a69",
+        "omitted_components": [],
+        "reason": "three cups sugar 170g each; two cups water 400g separately",
+        "mass_range_g": [
+          357.0,
+          663.0
+        ]
+      }
+    },
+    "MEB2-215": {
+      "8": {
+        "ingredient": "Pistachio nut",
+        "normalized_label": "Pistachio nut",
+        "food_id": "BLS_4_0:H250100",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "half cup ground pistachio 60g",
+        "food_note": "half cup ground pistachio 60g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html",
+        "source_row_sha256": "8308b63ad90dd3d657a8c74f91ee72475bff0f8f00f4d976cf2ce7afb0b2422a",
+        "omitted_components": [],
+        "reason": "half cup ground pistachio 60g",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      }
+    },
+    "MEB2-229": {
+      "1": {
+        "ingredient": "Plums, dried (prunes), uncooked",
+        "normalized_label": "Plums, dried (prunes), uncooked",
+        "food_id": "USDA_SR:168162",
+        "g": 340,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two cups dried tamas plum 170g each",
+        "food_note": "two cups dried tamas plum 170g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page239.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page239.html",
+        "source_row_sha256": "0c4c3343ebab250adaa9796bd5d32349e5a6c3afa8f67810765aeb053fa63912",
+        "omitted_components": [],
+        "reason": "two cups dried tamas plum 170g each",
+        "mass_range_g": [
+          238.0,
+          442.0
+        ]
+      }
+    },
+    "MEB2-239": {
+      "5": {
+        "ingredient": "Nuts, walnuts, english",
+        "normalized_label": "Nuts, walnuts, english",
+        "food_id": "USDA_SR:170187",
+        "g": 50,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "100g mixed nut filling, equal walnut/hazelnut scenario",
+        "food_note": "100g mixed nut filling, equal walnut/hazelnut scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page249.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page249.html",
+        "source_row_sha256": "aa9955463c47119946e2c803f66062dc2b3183e08e65dd52cf57342ce29c150e",
+        "omitted_components": [],
+        "reason": "100g mixed nut filling, equal walnut/hazelnut scenario",
+        "mass_range_g": [
+          35.0,
+          65.0
+        ]
+      }
+    },
+    "MEB3-009": {
+      "2": {
+        "ingredient": "Fennel/Florence fennel, raw",
+        "normalized_label": "Fennel/Florence fennel, raw",
+        "food_id": "BLS_4_0:G430100",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch wild fennel 100g; fennel profile proxy, bulb vs leaf uncertainty",
+        "food_note": "one bunch wild fennel 100g; fennel profile proxy, bulb vs leaf uncertainty",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page19.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page19.html",
+        "source_row_sha256": "cc369353677512b9925c001af8bf856accd86bd44a9c3df74e9be6c5dfa75a18",
+        "omitted_components": [],
+        "reason": "one bunch wild fennel 100g; fennel profile proxy, bulb vs leaf uncertainty",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB3-025": {
+      "13": {
+        "ingredient": "Seeds, hemp seed, hulled",
+        "normalized_label": "Seeds, hemp seed, hulled",
+        "food_id": "USDA_SR:170148",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one tea glass hemp seeds 60g, hulled proxy",
+        "food_note": "one tea glass hemp seeds 60g, hulled proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "source_row_sha256": "0b2123d41dba50997782694099b85ec44ef72ea98018adb0eb6d9812e647eb23",
+        "omitted_components": [],
+        "reason": "one tea glass hemp seeds 60g, hulled proxy",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      },
+      "15": {
+        "ingredient": "Peppers, hot chile, sun-dried",
+        "normalized_label": "Peppers, hot chile, sun-dried",
+        "food_id": "USDA_SR:168570",
+        "g": 8,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two dried peppers 4g each",
+        "food_note": "two dried peppers 4g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "source_row_sha256": "7806f76be1542dd931dcd08b7ec32c324d082db5bc7289db7e64c038614566d5",
+        "omitted_components": [],
+        "reason": "two dried peppers 4g each",
+        "mass_range_g": [
+          5.6,
+          10.4
+        ]
+      },
+      "16": {
+        "ingredient": "Peppers, sweet, red, raw",
+        "normalized_label": "Peppers, sweet, red, raw",
+        "food_id": "USDA_SR:170108",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one fresh pepper 60g; sweet red profile proxy",
+        "food_note": "one fresh pepper 60g; sweet red profile proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "source_row_sha256": "a02915e3f2b80fb7f40935d7ac35c55eff5fbd884908c33dbbc24d56a9602a32",
+        "omitted_components": [],
+        "reason": "one fresh pepper 60g; sweet red profile proxy",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      },
+      "17": {
+        "ingredient": "Grape leaves, raw",
+        "normalized_label": "Grape leaves, raw",
+        "food_id": "USDA_SR:168575",
+        "g": 40,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "ten fresh grape leaves 4g each",
+        "food_note": "ten fresh grape leaves 4g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page35.html",
+        "source_row_sha256": "fe815e020761aea329366ab2383cd95cf4355e656025ed2b5f1e01bf831e65de",
+        "omitted_components": [],
+        "reason": "ten fresh grape leaves 4g each",
+        "mass_range_g": [
+          28.0,
+          52.0
+        ]
+      }
+    },
+    "MEB3-027": {
+      "2": {
+        "ingredient": "Peanuts, all types, raw",
+        "normalized_label": "Peanuts, all types, raw",
+        "food_id": "USDA_SR:172430",
+        "g": 300,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "five tea glasses crushed peanuts 60g each; regional Batirik peanut scenario",
+        "food_note": "five tea glasses crushed peanuts 60g each; regional Batirik peanut scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "78c91a4246aedc72e07f014a674d7567bfb30f49496d206cc3ed683998aaa259",
+        "omitted_components": [],
+        "reason": "five tea glasses crushed peanuts 60g each; regional Batirik peanut scenario",
+        "mass_range_g": [
+          210.0,
+          390.0
+        ]
+      },
+      "5": {
+        "ingredient": "Butterhead lettuce raw",
+        "normalized_label": "Butterhead lettuce raw",
+        "food_id": "BLS_4_0:G105100",
+        "g": 300,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one medium lettuce 300g",
+        "food_note": "one medium lettuce 300g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "09ac49042a82c49b0b58f133ef79d5da70a31ee48451fc8f1f1b95c66325ebea",
+        "omitted_components": [],
+        "reason": "one medium lettuce 300g",
+        "mass_range_g": [
+          210.0,
+          390.0
+        ]
+      },
+      "15": {
+        "ingredient": "Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",
+        "normalized_label": "Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",
+        "food_id": "USDA_SR:169980",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "boiled cabbage serving garnish 150g; cabbage proxy",
+        "food_note": "boiled cabbage serving garnish 150g; cabbage proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "0538f812899b9c3c57cd4a4daa067aa63a32b9ea45c366e0b48899f2484507cb",
+        "omitted_components": [],
+        "reason": "boiled cabbage serving garnish 150g; cabbage proxy",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      },
+      "16": {
+        "ingredient": "Butterhead lettuce raw",
+        "normalized_label": "Butterhead lettuce raw",
+        "food_id": "BLS_4_0:G105100",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "additional chopped lettuce 100g scenario",
+        "food_note": "additional chopped lettuce 100g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page37.html",
+        "source_row_sha256": "aa42a5f362c2954bbd775489d4031f02207b2af7e68d08d711f3b62a203f47f2",
+        "omitted_components": [],
+        "reason": "additional chopped lettuce 100g scenario",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB3-029": {
+      "5": {
+        "ingredient": "Peanuts, all types, raw",
+        "normalized_label": "Peanuts, all types, raw",
+        "food_id": "USDA_SR:172430",
+        "g": 145,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one cup raw peanuts 145g, Batirik peanut scenario",
+        "food_note": "one cup raw peanuts 145g, Batirik peanut scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html",
+        "source_row_sha256": "7bb41859c434f385048d8ab4fe82120d04b2ed41f2a79fae732c952f4cf3375c",
+        "omitted_components": [],
+        "reason": "one cup raw peanuts 145g, Batirik peanut scenario",
+        "mass_range_g": [
+          101.5,
+          188.5
+        ]
+      },
+      "9": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 97.5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "6-7 spring onions 15g each",
+        "food_note": "6-7 spring onions 15g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page39.html",
+        "source_row_sha256": "e420342c618eefe009cb86ef77e5b232f42ee6c63c090b220bb64e4e3bde8ee3",
+        "omitted_components": [],
+        "reason": "6-7 spring onions 15g each",
+        "mass_range_g": [
+          68.25,
+          126.75
+        ]
+      }
+    },
+    "MEB3-041": {
+      "3": {
+        "ingredient": "Cheese, cottage, lowfat, 1% milkfat",
+        "normalized_label": "Cheese, cottage, lowfat, 1% milkfat",
+        "food_id": "USDA_SR:173417",
+        "g": 250,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "ekşimik acidic curd; low-fat cottage cheese proxy, not identical",
+        "food_note": "ekşimik acidic curd; low-fat cottage cheese proxy, not identical",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page51.html",
+        "source_row_sha256": "928dc7cad84b2451d9606edc818ffb39d4c1cccfb0533d5e74fe7fc85fae438d",
+        "omitted_components": [],
+        "reason": "ekşimik acidic curd; low-fat cottage cheese proxy, not identical",
+        "mass_range_g": [
+          175.0,
+          325.0
+        ]
+      }
+    },
+    "MEB3-081": {
+      "3": {
+        "ingredient": "Peppers, sweet, red, raw",
+        "normalized_label": "Peppers, sweet, red, raw",
+        "food_id": "USDA_SR:170108",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one red pepper 60g",
+        "food_note": "one red pepper 60g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page91.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page91.html",
+        "source_row_sha256": "0a59b81f23a5b503a521f00ac74327935752a4017f09a1c0d64ae9bc99e8bb2a",
+        "omitted_components": [],
+        "reason": "one red pepper 60g",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      }
+    },
+    "MEB3-089": {
+      "1": {
+        "ingredient": "Grape leaves, raw",
+        "normalized_label": "Grape leaves, raw",
+        "food_id": "USDA_SR:168575",
+        "g": 48,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "12 fresh leaves 4g each; brined state not assumed",
+        "food_note": "12 fresh leaves 4g each; brined state not assumed",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page99.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page99.html",
+        "source_row_sha256": "dd3639962b28bae13ab42eb921b317340cc4d719db958009230999d0fe751395",
+        "omitted_components": [],
+        "reason": "12 fresh leaves 4g each; brined state not assumed",
+        "mass_range_g": [
+          33.6,
+          62.4
+        ]
+      }
+    },
+    "MEB3-109": {
+      "1": {
+        "ingredient": "Stinging nettle raw",
+        "normalized_label": "Stinging nettle raw",
+        "food_id": "BLS_4_0:G261100",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch nettles 100g",
+        "food_note": "one bunch nettles 100g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html",
+        "source_row_sha256": "2d541853c3df83104c9893248786992985b413fbf8abeb90ca9f09fa0259a112",
+        "omitted_components": [],
+        "reason": "one bunch nettles 100g",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      },
+      "2": {
+        "ingredient": "Chard, swiss, raw",
+        "normalized_label": "Chard, swiss, raw",
+        "food_id": "USDA_SR:169991",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch chard 100g",
+        "food_note": "one bunch chard 100g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html",
+        "source_row_sha256": "8fc9a1283925fa6e90212ab252d1d46a5edd7b5917dc96fd6bbcf7c2f69a1a09",
+        "omitted_components": [],
+        "reason": "one bunch chard 100g",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB3-127": {
+      "1": {
+        "ingredient": "Mollusks, squid, mixed species, raw",
+        "normalized_label": "Mollusks, squid, mixed species, raw",
+        "food_id": "USDA_SR:174223",
+        "g": 350,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one cleaned large squid 350g",
+        "food_note": "one cleaned large squid 350g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html",
+        "source_row_sha256": "45468ffeddff58b9da300dc0706c9b5ee9879daccb3a9271028d8f51b119b277",
+        "omitted_components": [],
+        "reason": "one cleaned large squid 350g",
+        "mass_range_g": [
+          245.0,
+          455.0
+        ]
+      },
+      "3": {
+        "ingredient": "Nuts, pine nuts, dried",
+        "normalized_label": "Nuts, pine nuts, dried",
+        "food_id": "USDA_SR:170591",
+        "g": 50,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "pilaf currants and nuts sauteed; pine nut scenario typical dolma",
+        "food_note": "pilaf currants and nuts sauteed; pine nut scenario typical dolma",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html",
+        "source_row_sha256": "bcc531795b0bd60fb7e6974620f0c998ca2c6caa55a9fd1a30dedf2d8ed32be4",
+        "omitted_components": [],
+        "reason": "pilaf currants and nuts sauteed; pine nut scenario typical dolma",
+        "mass_range_g": [
+          35.0,
+          65.0
+        ]
+      }
+    },
+    "MEB3-157": {
+      "1": {
+        "ingredient": "Peppers, hot chile, sun-dried",
+        "normalized_label": "Peppers, hot chile, sun-dried",
+        "food_id": "USDA_SR:168570",
+        "g": 80,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "20 dried red peppers 4g each",
+        "food_note": "20 dried red peppers 4g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html",
+        "source_row_sha256": "6b3132730e88a9014673f94962d024fad59242bbcaafb4eb33910a64f3cb4ab0",
+        "omitted_components": [],
+        "reason": "20 dried red peppers 4g each",
+        "mass_range_g": [
+          56.0,
+          104.0
+        ]
+      }
+    },
+    "MEB3-159": {
+      "3": {
+        "ingredient": "Peppers, hot chile, sun-dried",
+        "normalized_label": "Peppers, hot chile, sun-dried",
+        "food_id": "USDA_SR:168570",
+        "g": 8,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "2 dried peppers 4g each",
+        "food_note": "2 dried peppers 4g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html",
+        "source_row_sha256": "9c1ef13d45a95dd0ee0b894fe5ea79557ad5714f35646d9575ae451aec52ed5e",
+        "omitted_components": [],
+        "reason": "2 dried peppers 4g each",
+        "mass_range_g": [
+          5.6,
+          10.4
+        ]
+      },
+      "1": {
+        "ingredient": "Dried eggplant dry matter model",
+        "normalized_label": "Dried eggplant dry matter model",
+        "food_id": "RES_V21:DRY_EGGPLANT",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Source dried eggplant 500g",
+        "food_note": "Source dried eggplant 500g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html",
+        "source_row_sha256": "6ae5978d2ebeb645baebc932478bd968b156ca8a1e6faca242f695a596d7eaa1",
+        "omitted_components": [],
+        "reason": "Source dried eggplant 500g",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB3-161": {
+      "7": {
+        "ingredient": "Tomatoes, red, ripe, raw, year round average",
+        "normalized_label": "Tomatoes, red, ripe, raw, year round average",
+        "food_id": "USDA_SR:170457",
+        "g": 120,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one tomato 120g; corrected to tomato ID below",
+        "food_note": "one tomato 120g; corrected to tomato ID below",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html",
+        "source_row_sha256": "dc2a1cbafc444a6901a35ffb4e23a27210337bc8d3441d4d5407fb80879a3547",
+        "omitted_components": [],
+        "reason": "one tomato 120g; corrected to tomato ID below",
+        "mass_range_g": [
+          84.0,
+          156.0
+        ]
+      },
+      "8": {
+        "ingredient": "Lemon juice, raw",
+        "normalized_label": "Lemon juice, raw",
+        "food_id": "USDA_SR:167747",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one lemon juice 30g scenario",
+        "food_note": "one lemon juice 30g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html",
+        "source_row_sha256": "34c006dbd85e537e07ecd276ec7849f771190fdaeaa021ea4e714c8cb82e2284",
+        "omitted_components": [],
+        "reason": "one lemon juice 30g scenario",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB3-167": {
+      "1": {
+        "ingredient": "Sorrel raw",
+        "normalized_label": "Sorrel raw",
+        "food_id": "BLS_4_0:G263100",
+        "g": 160,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "16 dock leaves 10g each, sorrel same genus proxy",
+        "food_note": "16 dock leaves 10g each, sorrel same genus proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+        "source_row_sha256": "d9660de70a6d13e5a1420a73cdec5f0ef4c3b9881472eb6412f51c411b5a897b",
+        "omitted_components": [],
+        "reason": "16 dock leaves 10g each, sorrel same genus proxy",
+        "mass_range_g": [
+          112.0,
+          208.0
+        ]
+      },
+      "11": {
+        "ingredient": "Yogurt, plain, whole milk",
+        "normalized_label": "Yogurt, plain, whole milk",
+        "food_id": "USDA_SR:171284",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "yogurt sauce 200g",
+        "food_note": "yogurt sauce 200g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+        "source_row_sha256": "e5e081ef1ae2e014de2f72baf23f218eb0f75bb36434912fbe0bc638f3cdfdad",
+        "omitted_components": [],
+        "reason": "yogurt sauce 200g",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      },
+      "12": {
+        "ingredient": "Garlic raw",
+        "normalized_label": "Garlic raw",
+        "food_id": "BLS_4_0:G490100",
+        "g": 6,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two cloves 3g each",
+        "food_note": "two cloves 3g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+        "source_row_sha256": "d74b966166e74e6c6ae7979621157ddf6ef284d8c1216b4bba7d98310ff41f82",
+        "omitted_components": [],
+        "reason": "two cloves 3g each",
+        "mass_range_g": [
+          4.2,
+          7.8
+        ]
+      }
+    },
+    "MEB3-197": {
+      "1": {
+        "ingredient": "Wheat flatbread",
+        "normalized_label": "Wheat flatbread",
+        "food_id": "BLS_4_0:B782100",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "3 sac breads 50g each",
+        "food_note": "3 sac breads 50g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page207.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page207.html",
+        "source_row_sha256": "499ab040678ebfc6e870184844959d33ce73b89ec2aab12ec354e3078abb20f0",
+        "omitted_components": [],
+        "reason": "3 sac breads 50g each",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB3-199": {
+      "1": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two onion scape bunches 100g each, scallion proxy",
+        "food_note": "two onion scape bunches 100g each, scallion proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html",
+        "source_row_sha256": "438a061461a15579a4e71a452547599f4353f907f05d615edbdcd58e587912cf",
+        "omitted_components": [],
+        "reason": "two onion scape bunches 100g each, scallion proxy",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      }
+    },
+    "MEB3-215": {
+      "1": {
+        "ingredient": "Beet greens, raw",
+        "normalized_label": "Beet greens, raw",
+        "food_id": "USDA_SR:170375",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch pezik beet greens/stalks 200g",
+        "food_note": "one bunch pezik beet greens/stalks 200g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page225.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page225.html",
+        "source_row_sha256": "232b01d5dc280808ee7978795a8a401328de0b08f5dbdf43841829a24fc3747e",
+        "omitted_components": [],
+        "reason": "one bunch pezik beet greens/stalks 200g",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      }
+    },
+    "MEB3-217": {
+      "1": {
+        "ingredient": "Beet greens, raw",
+        "normalized_label": "Beet greens, raw",
+        "food_id": "USDA_SR:170375",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch pezik 200g",
+        "food_note": "one bunch pezik 200g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html",
+        "source_row_sha256": "232b01d5dc280808ee7978795a8a401328de0b08f5dbdf43841829a24fc3747e",
+        "omitted_components": [],
+        "reason": "one bunch pezik 200g",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      },
+      "5": {
+        "ingredient": "Butter, without salt",
+        "normalized_label": "Butter, without salt",
+        "food_id": "USDA_SR:173430",
+        "g": 5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one tablespoon mixed butter and hazelnut oil 10g total, equal ratio scenario",
+        "food_note": "one tablespoon mixed butter and hazelnut oil 10g total, equal ratio scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html",
+        "source_row_sha256": "fc9578572398867b33abf65cdb56c937fd14f8212acffc349e995d2b18f6e3a6",
+        "omitted_components": [],
+        "reason": "one tablespoon mixed butter and hazelnut oil 10g total, equal ratio scenario",
+        "mass_range_g": [
+          3.5,
+          6.5
+        ]
+      }
+    },
+    "MEB3-271": {
+      "1": {
+        "ingredient": "Squash, summer, zucchini, includes skin, raw",
+        "normalized_label": "Squash, summer, zucchini, includes skin, raw",
+        "food_id": "USDA_SR:169291",
+        "g": 750,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "five round summer squashes 150g edible each",
+        "food_note": "five round summer squashes 150g edible each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page281.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page281.html",
+        "source_row_sha256": "eca5b8decb539c46c1e73bbcb78e9a19a2324921b739662347d50ed1ac679bb2",
+        "omitted_components": [],
+        "reason": "five round summer squashes 150g edible each",
+        "mass_range_g": [
+          525.0,
+          975.0
+        ]
+      }
+    },
+    "MEB3-273": {
+      "1": {
+        "ingredient": "Trachystemon orientalis fresh model",
+        "normalized_label": "Trachystemon orientalis fresh model",
+        "food_id": "RES_V20:KALDIRIK",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one bunch zılbıt 100g, same species Trachystemon orientalis",
+        "food_note": "one bunch zılbıt 100g, same species Trachystemon orientalis",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page283.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page283.html",
+        "source_row_sha256": "c2612078854dbc763917a687e0754fc313add64571784fd61e07017cc1c6a6da",
+        "omitted_components": [],
+        "reason": "one bunch zılbıt 100g, same species Trachystemon orientalis",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB3-153": {
+      "3": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One bunch each spring onion, parsley, mint; reference scenario 100/50/30g",
+        "food_note": "One bunch each spring onion, parsley, mint; reference scenario 100/50/30g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html",
+        "source_row_sha256": "541e7523bfba82c2caa36ff7c6d9316b66a938905cd075824fececcb3e843819",
+        "omitted_components": [],
+        "reason": "One bunch each spring onion, parsley, mint; reference scenario 100/50/30g",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB1-055": {
+      "1": {
+        "ingredient": "Cornelian cherry tarhana recipe model (red currant proxy)",
+        "normalized_label": "Cornelian cherry tarhana recipe model (red currant proxy)",
+        "food_id": "RES_V21:CORNEL_TARHANA",
+        "g": 50,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Five tablespoons dried tarhana at 10g each, GI recipe model",
+        "food_note": "Five tablespoons dried tarhana at 10g each, GI recipe model",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page65.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page65.html",
+        "source_row_sha256": "0d1fc5ae16f83d38ed6df49e1e2fd7f609b8ad2223d0677042179a60bf7ebbff",
+        "omitted_components": [],
+        "reason": "Five tablespoons dried tarhana at 10g each, GI recipe model",
+        "mass_range_g": [
+          35.0,
+          65.0
+        ]
+      }
+    },
+    "MEB1-057": {
+      "1": {
+        "ingredient": "Cornelian cherry tarhana recipe model (red currant proxy)",
+        "normalized_label": "Cornelian cherry tarhana recipe model (red currant proxy)",
+        "food_id": "RES_V21:CORNEL_TARHANA",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One tea glass dried tarhana at 60g, GI recipe model",
+        "food_note": "One tea glass dried tarhana at 60g, GI recipe model",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page67.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page67.html",
+        "source_row_sha256": "dc379e46beb4a1d872ed5f14f884c80edac74b98959a880facf65d37095bbab7",
+        "omitted_components": [],
+        "reason": "One tea glass dried tarhana at 60g, GI recipe model",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      }
+    },
+    "MEB3-223": {
+      "1": {
+        "ingredient": "Ornithogalum umbellatum edible sample",
+        "normalized_label": "Ornithogalum umbellatum edible sample",
+        "food_id": "RES_V21:SAKARCA",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One bunch 150g scenario; O. umbellatum per official Ordu recipe",
+        "food_note": "One bunch 150g scenario; O. umbellatum per official Ordu recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page233.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page233.html",
+        "source_row_sha256": "9d9e35d149204b996d21d6146aed41a3f55c463ec3ce1d3dc5fadb9b4b3378aa",
+        "omitted_components": [],
+        "reason": "One bunch 150g scenario; O. umbellatum per official Ordu recipe",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB3-225": {
+      "1": {
+        "ingredient": "Ornithogalum umbellatum edible sample",
+        "normalized_label": "Ornithogalum umbellatum edible sample",
+        "food_id": "RES_V21:SAKARCA",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One bunch 150g scenario; O. umbellatum per official Ordu recipe",
+        "food_note": "One bunch 150g scenario; O. umbellatum per official Ordu recipe",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page235.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page235.html",
+        "source_row_sha256": "9d9e35d149204b996d21d6146aed41a3f55c463ec3ce1d3dc5fadb9b4b3378aa",
+        "omitted_components": [],
+        "reason": "One bunch 150g scenario; O. umbellatum per official Ordu recipe",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB1-125": {
+      "1": {
+        "ingredient": "Dried okra dry matter model",
+        "normalized_label": "Dried okra dry matter model",
+        "food_id": "RES_V21:DRY_OKRA",
+        "g": 300,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Source dry okra 300g; drying concentration model",
+        "food_note": "Source dry okra 300g; drying concentration model",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page135.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page135.html",
+        "source_row_sha256": "2524bbec19e5337ff82464a93d8ac69ba68e7c4886453514d6fe13895d8b9f11",
+        "omitted_components": [],
+        "reason": "Source dry okra 300g; drying concentration model",
+        "mass_range_g": [
+          210.0,
+          390.0
+        ]
+      }
+    },
+    "MEB1-241": {
+      "1": {
+        "ingredient": "Dried pumpkin dry matter model",
+        "normalized_label": "Dried pumpkin dry matter model",
+        "food_id": "RES_V21:DRY_PUMPKIN",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Source dry squash 200g, dry matter model",
+        "food_note": "Source dry squash 200g, dry matter model",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html",
+        "source_row_sha256": "693eb01d4edc25d638423b80b10b964f543312dbaefbe8761ded5d21428571a3",
+        "omitted_components": [],
+        "reason": "Source dry squash 200g, dry matter model",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      }
+    },
+    "MEB3-163": {
+      "1": {
+        "ingredient": "Dried eggplant dry matter model",
+        "normalized_label": "Dried eggplant dry matter model",
+        "food_id": "RES_V21:DRY_EGGPLANT",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "25 dry eggplant and 25 dry peppers at assumed 4g each",
+        "food_note": "25 dry eggplant and 25 dry peppers at assumed 4g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page173.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page173.html",
+        "source_row_sha256": "63107288e72945619edc89a7c8d990ee5c1b1e31c3c077ef48abe04037bd2ef3",
+        "omitted_components": [],
+        "reason": "25 dry eggplant and 25 dry peppers at assumed 4g each",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB1-097": {
+      "8": {
+        "ingredient": "Beef stock canned",
+        "normalized_label": "Beef stock canned",
+        "food_id": "BLS_4_0:U985200",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "1L stock scenario for 500g yogurt soup; stock profile proxy",
+        "food_note": "1L stock scenario for 500g yogurt soup; stock profile proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page107.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page107.html",
+        "source_row_sha256": "a55886112bf07c13345abb6c9672c4c22b517bae75cef89f525b892c03608dc2",
+        "omitted_components": [],
+        "reason": "1L stock scenario for 500g yogurt soup; stock profile proxy",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB1-137": {
+      "1": {
+        "ingredient": "Lamb shoulder, raw",
+        "normalized_label": "Lamb shoulder, raw",
+        "food_id": "BLS_4_0:U867100",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "1kg edible lamb scenario; source alternative goat",
+        "food_note": "1kg edible lamb scenario; source alternative goat",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page147.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page147.html",
+        "source_row_sha256": "e1c03d54495624e8fa8207bacf8bd21d65ae31b7be1b8fe19c6cccc85c79b0d3",
+        "omitted_components": [],
+        "reason": "1kg edible lamb scenario; source alternative goat",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB1-139": {
+      "1": {
+        "ingredient": "Lamb liver, raw",
+        "normalized_label": "Lamb liver, raw",
+        "food_id": "BLS_4_0:V535100",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one lamb organ set scenario, liver 500g plus heart/lungs separately",
+        "food_note": "one lamb organ set scenario, liver 500g plus heart/lungs separately",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "d7f3219df648c73154c3cd51c969f547e53bea8df9535de9f27391b645193847",
+        "omitted_components": [],
+        "reason": "one lamb organ set scenario, liver 500g plus heart/lungs separately",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      },
+      "2": {
+        "ingredient": "Lamb fatty tissue, intermuscular, raw",
+        "normalized_label": "Lamb fatty tissue, intermuscular, raw",
+        "food_id": "BLS_4_0:U807100",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "caul fat 150g scenario, sheep fat proxy",
+        "food_note": "caul fat 150g scenario, sheep fat proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "c706330074f472b93eab94675fe6e6dffda51cbc5c8b10f4dd7177981a4f6ed1",
+        "omitted_components": [],
+        "reason": "caul fat 150g scenario, sheep fat proxy",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      },
+      "5": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two scallions at 15g each",
+        "food_note": "two scallions at 15g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+        "source_row_sha256": "b84581ba0d4a2b52b0c4b8f1f1c19bf2858bba5ce1ed60ff032b2e171d40329d",
+        "omitted_components": [],
+        "reason": "two scallions at 15g each",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB1-141": {
+      "1": {
+        "ingredient": "Lamb liver, raw",
+        "normalized_label": "Lamb liver, raw",
+        "food_id": "BLS_4_0:V535100",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "organ set 500g liver, 150g heart, 250g lungs scenario",
+        "food_note": "organ set 500g liver, 150g heart, 250g lungs scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "source_row_sha256": "3855978201b092d89917128bd6239309910960192b00934e7561785c6796d8ee",
+        "omitted_components": [],
+        "reason": "organ set 500g liver, 150g heart, 250g lungs scenario",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      },
+      "2": {
+        "ingredient": "Lamb fatty tissue, intermuscular, raw",
+        "normalized_label": "Lamb fatty tissue, intermuscular, raw",
+        "food_id": "BLS_4_0:U807100",
+        "g": 300,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two caul fat pieces at 150g each, sheep fat proxy",
+        "food_note": "two caul fat pieces at 150g each, sheep fat proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+        "source_row_sha256": "f27372abc3db3da00e26c54d55433e49d391a630092cd4c2f9ca15ee8c66b18a",
+        "omitted_components": [],
+        "reason": "two caul fat pieces at 150g each, sheep fat proxy",
+        "mass_range_g": [
+          210.0,
+          390.0
+        ]
+      }
+    },
+    "MEB1-145": {
+      "1": {
+        "ingredient": "Chicken, broilers or fryers, meat and skin, raw",
+        "normalized_label": "Chicken, broilers or fryers, meat and skin, raw",
+        "food_id": "USDA_SR:171447",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "1.5kg whole village chicken, approx 67% edible",
+        "food_note": "1.5kg whole village chicken, approx 67% edible",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "source_row_sha256": "61edaff7b031c7bb8958684b34f554746a7aa9028f1f700cfb2ca23b8f3c6e0c",
+        "omitted_components": [],
+        "reason": "1.5kg whole village chicken, approx 67% edible",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      },
+      "6": {
+        "ingredient": "Plums, dried (prunes), uncooked",
+        "normalized_label": "Plums, dried (prunes), uncooked",
+        "food_id": "USDA_SR:168162",
+        "g": 15,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One tbsp plum sour paste 15g; dried plum proxy for concentrated plum, acidity not modeled",
+        "food_note": "One tbsp plum sour paste 15g; dried plum proxy for concentrated plum, acidity not modeled",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+        "source_row_sha256": "415b2cd01a2f945803d5c46c6281af0a4e439c145c36cc10c7c7c33561b0a13a",
+        "omitted_components": [],
+        "reason": "One tbsp plum sour paste 15g; dried plum proxy for concentrated plum, acidity not modeled",
+        "mass_range_g": [
+          10.5,
+          19.5
+        ]
+      }
+    },
+    "MEB1-189": {
+      "1": {
+        "ingredient": "Beef, round, eye of round roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+        "normalized_label": "Beef, round, eye of round roast, boneless, separable lean and fat, trimmed to 0\" fat, all grades, raw",
+        "food_id": "USDA_SR:171745",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "source Nuar (beef eye of round); half kg interpretation, unit omitted",
+        "food_note": "source Nuar (beef eye of round); half kg interpretation, unit omitted",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page199.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page199.html",
+        "source_row_sha256": "040b179e6a367bf02232705bfe46128cf3b6ba466bdd85ab5f9d7b068d9186d5",
+        "omitted_components": [],
+        "reason": "source Nuar (beef eye of round); half kg interpretation, unit omitted",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB1-275": {
+      "2": {
+        "ingredient": "Fish, roe, mixed species, raw",
+        "normalized_label": "Fish, roe, mixed species, raw",
+        "food_id": "USDA_SR:175132",
+        "g": 250,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "roe from 5kg carp: 5% whole weight assumed; actual variable",
+        "food_note": "roe from 5kg carp: 5% whole weight assumed; actual variable",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html",
+        "source_row_sha256": "bfe3ebf95e1b2ff8dd72d376be4c61c7aeb283f94916517011db10623ab7dc9b",
+        "omitted_components": [],
+        "reason": "roe from 5kg carp: 5% whole weight assumed; actual variable",
+        "mass_range_g": [
+          175.0,
+          325.0
+        ]
+      },
+      "8": {
+        "ingredient": "Lemon juice, raw",
+        "normalized_label": "Lemon juice, raw",
+        "food_id": "USDA_SR:167747",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "source one lemon juice 30g and coffee cup oil 60g",
+        "food_note": "source one lemon juice 30g and coffee cup oil 60g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html",
+        "source_row_sha256": "271df3cc6f8857a1c16f6d861c822446f2ca480f4f435eddfcae23bc2a02b4de",
+        "omitted_components": [],
+        "reason": "source one lemon juice 30g and coffee cup oil 60g",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB2-095": {
+      "2": {
+        "ingredient": "Cheese, mozzarella, whole milk, low moisture",
+        "normalized_label": "Cheese, mozzarella, whole milk, low moisture",
+        "food_id": "USDA_SR:170846",
+        "g": 350,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Trabzon melting cheese, low-moisture whole milk mozzarella proxy; not measured",
+        "food_note": "Trabzon melting cheese, low-moisture whole milk mozzarella proxy; not measured",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page105.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page105.html",
+        "source_row_sha256": "f6addcd5892b3c25cec28db81e1be77aa1c7f3beeca65358e7e6598d92670d76",
+        "omitted_components": [],
+        "reason": "Trabzon melting cheese, low-moisture whole milk mozzarella proxy; not measured",
+        "mass_range_g": [
+          245.0,
+          455.0
+        ]
+      }
+    },
+    "MEB2-209": {
+      "2": {
+        "ingredient": "Egg, whole, raw, fresh",
+        "normalized_label": "Egg, whole, raw, fresh",
+        "food_id": "USDA_SR:171287",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "two whole eggs 50g each plus five yolks 17g each",
+        "food_note": "two whole eggs 50g each plus five yolks 17g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html",
+        "source_row_sha256": "d712bc8ab890e537491ec07b6da55918dcf220e461b91fa89ada3b5bd2bfd51f",
+        "omitted_components": [],
+        "reason": "two whole eggs 50g each plus five yolks 17g each",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      },
+      "6": {
+        "ingredient": "Wheat flour, white, all-purpose, unenriched",
+        "normalized_label": "Wheat flour, white, all-purpose, unenriched",
+        "food_id": "USDA_SR:169761",
+        "g": 250,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "flour quantity scenario for 750g drained cheese, 7 eggs, semolina; 250g assumed",
+        "food_note": "flour quantity scenario for 750g drained cheese, 7 eggs, semolina; 250g assumed",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html",
+        "source_row_sha256": "9b9f1d9cf31e21f467c00189f9c8509450aec79cfae8a67428bf051246a0c1ea",
+        "omitted_components": [],
+        "reason": "flour quantity scenario for 750g drained cheese, 7 eggs, semolina; 250g assumed",
+        "mass_range_g": [
+          175.0,
+          325.0
+        ]
+      }
+    },
+    "MEB2-277": {
+      "7": {
+        "ingredient": "Wheat flour, white, all-purpose, unenriched",
+        "normalized_label": "Wheat flour, white, all-purpose, unenriched",
+        "food_id": "USDA_SR:169761",
+        "g": 400,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "flour to form pliable dough with 2 eggs, 100g milk, 100g oil; 400g scenario",
+        "food_note": "flour to form pliable dough with 2 eggs, 100g milk, 100g oil; 400g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "source_row_sha256": "9b9f1d9cf31e21f467c00189f9c8509450aec79cfae8a67428bf051246a0c1ea",
+        "omitted_components": [],
+        "reason": "flour to form pliable dough with 2 eggs, 100g milk, 100g oil; 400g scenario",
+        "mass_range_g": [
+          280.0,
+          520.0
+        ]
+      },
+      "13": {
+        "ingredient": "Butter, without salt",
+        "normalized_label": "Butter, without salt",
+        "food_id": "USDA_SR:173430",
+        "g": 250,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "standard 250g butter pack scenario",
+        "food_note": "standard 250g butter pack scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+        "source_row_sha256": "ba35e2a1333c978513a011da11ef9dafce9b4858feade1e4c681afd6d6cb54c5",
+        "omitted_components": [],
+        "reason": "standard 250g butter pack scenario",
+        "mass_range_g": [
+          175.0,
+          325.0
+        ]
+      }
+    },
+    "MEB3-053": {
+      "2": {
+        "ingredient": "Curly kale raw",
+        "normalized_label": "Curly kale raw",
+        "food_id": "BLS_4_0:G322100",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "cibez cabbage/kale shoots (Brassica oleracea), raw kale proxy",
+        "food_note": "cibez cabbage/kale shoots (Brassica oleracea), raw kale proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page63.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page63.html",
+        "source_row_sha256": "33d66edd5afcb0db31d3c21be0494328757ffaba2dda1b99832c42251121c31c",
+        "omitted_components": [],
+        "reason": "cibez cabbage/kale shoots (Brassica oleracea), raw kale proxy",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-065": {
+      "6": {
+        "ingredient": "Dried wheat flatbread model",
+        "normalized_label": "Dried wheat flatbread model",
+        "food_id": "RES_V21:DRY_YUFKA",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "3 dry yufka sheets at 50g each",
+        "food_note": "3 dry yufka sheets at 50g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page75.html",
+        "source_row_sha256": "f4b128cd306fa972b04b08f156ec5c175dc8a8d9881159d9211b0ae4262690e5",
+        "omitted_components": [],
+        "reason": "3 dry yufka sheets at 50g each",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB3-193": {
+      "3": {
+        "ingredient": "Onion raw",
+        "normalized_label": "Onion raw",
+        "food_id": "BLS_4_0:G480100",
+        "g": 110,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one medium onion 110g + six scallions 90g separately",
+        "food_note": "one medium onion 110g + six scallions 90g separately",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+        "source_row_sha256": "970c75861d097233ee145ca42fa175eb95965a637932a86f5f17853d7bdccbdf",
+        "omitted_components": [],
+        "reason": "one medium onion 110g + six scallions 90g separately",
+        "mass_range_g": [
+          77.0,
+          143.0
+        ]
+      },
+      "5": {
+        "ingredient": "Spring onion raw",
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 3,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "one spring onion leaf 3g",
+        "food_note": "one spring onion leaf 3g",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+        "source_row_sha256": "4134b112c55b26a8ba4e57ec1c01178830ae5438409c9afbbaa4c5b9db9080c2",
+        "omitted_components": [],
+        "reason": "one spring onion leaf 3g",
+        "mass_range_g": [
+          2.1,
+          3.9
+        ]
+      },
+      "9": {
+        "ingredient": "Sorrel raw",
+        "normalized_label": "Sorrel raw",
+        "food_id": "BLS_4_0:G263100",
+        "g": 50,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "half bunch sour herb 50g; sorrel proxy scenario",
+        "food_note": "half bunch sour herb 50g; sorrel proxy scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+        "source_row_sha256": "8123c53aa7523e5c6c9bf5560c851a21544612d945bfbb4acb04707893926832",
+        "omitted_components": [],
+        "reason": "half bunch sour herb 50g; sorrel proxy scenario",
+        "mass_range_g": [
+          35.0,
+          65.0
+        ]
+      }
+    },
+    "MEB3-227": {
+      "4": {
+        "ingredient": "Garlic raw",
+        "normalized_label": "Garlic raw",
+        "food_id": "BLS_4_0:G490100",
+        "g": 12,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "four cloves 3g each",
+        "food_note": "four cloves 3g each",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html",
+        "source_row_sha256": "d74b966166e74e6c6ae7979621157ddf6ef284d8c1216b4bba7d98310ff41f82",
+        "omitted_components": [],
+        "reason": "four cloves 3g each",
+        "mass_range_g": [
+          8.4,
+          15.6
+        ]
+      },
+      "5": {
+        "ingredient": "Beef, New Zealand, imported, brisket navel end, separable lean and fat, cooked, braised",
+        "normalized_label": "Beef, New Zealand, imported, brisket navel end, separable lean and fat, cooked, braised",
+        "food_id": "USDA_SR:174739",
+        "g": 120,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Kavurma sauce meat scenario 120g; braised beef cut proxy, actual fat and salt vary",
+        "food_note": "Kavurma sauce meat scenario 120g; braised beef cut proxy, actual fat and salt vary",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html",
+        "source_row_sha256": "d77e664b35ec37c8abea4ca8e39faf1802766e5877c3a437690405e3f631caaf",
+        "omitted_components": [],
+        "reason": "Kavurma sauce meat scenario 120g; braised beef cut proxy, actual fat and salt vary",
+        "mass_range_g": [
+          84.0,
+          156.0
+        ]
+      }
+    },
+    "MEB3-249": {
+      "1": {
+        "ingredient": "Trachystemon orientalis fresh model",
+        "normalized_label": "Trachystemon orientalis fresh model",
+        "food_id": "RES_V20:KALDIRIK",
+        "g": 150,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "tomara = Trachystemon orientalis; source 15-20 leaves 150g scenario",
+        "food_note": "tomara = Trachystemon orientalis; source 15-20 leaves 150g scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+        "source_row_sha256": "5523696f47acc4f0ff31c7b91c6706a62cbeeac64fec71d9ed08a12da6edd5ac",
+        "omitted_components": [],
+        "reason": "tomara = Trachystemon orientalis; source 15-20 leaves 150g scenario",
+        "mass_range_g": [
+          105.0,
+          195.0
+        ]
+      }
+    },
+    "MEB3-239": {
+      "1": {
+        "ingredient": "Beans, white, mature seeds, cooked, boiled, without salt",
+        "normalized_label": "Beans, white, mature seeds, cooked, boiled, without salt",
+        "food_id": "USDA_SR:175203",
+        "g": 1100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: 500g dry beans yield 1100g cooked scenario",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: 500g dry beans yield 1100g cooked scenario",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "9480d967f15f94526ae95cb051fa0b3390a8b39368df4aa4f77d169392f22da1",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: 500g dry beans yield 1100g cooked scenario",
+        "mass_range_g": [
+          770.0,
+          1430.0
+        ]
+      },
+      "2": {
+        "ingredient": "Apple cider vinegar",
+        "normalized_label": "Apple cider vinegar",
+        "food_id": "BLS_4_0:R123100",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: one coffee cup vinegar 60g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: one coffee cup vinegar 60g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "b7eb612919c9d206a8649c23af646dd99c227e73595d7d2052ed9e13ccadf069",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: one coffee cup vinegar 60g",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      },
+      "3": {
+        "ingredient": "Tomatoes, red, ripe, raw, year round average",
+        "normalized_label": "Tomatoes, red, ripe, raw, year round average",
+        "food_id": "USDA_SR:170457",
+        "g": 360,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: three tomatoes 120g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: three tomatoes 120g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "dc2a1cbafc444a6901a35ffb4e23a27210337bc8d3441d4d5407fb80879a3547",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: three tomatoes 120g",
+        "mass_range_g": [
+          252.0,
+          468.0
+        ]
+      },
+      "4": {
+        "ingredient": "Egg, whole, cooked, hard-boiled",
+        "normalized_label": "Egg, whole, cooked, hard-boiled",
+        "food_id": "USDA_SR:173424",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: four boiled eggs 50g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: four boiled eggs 50g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "0f9e361415b8ca2399d52a665d2fb74ce5175d090ae4cef191fc7f422d0e3267",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: four boiled eggs 50g",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      },
+      "5": {
+        "ingredient": "Parsley leaf raw",
+        "normalized_label": "Parsley leaf raw",
+        "food_id": "BLS_4_0:G250100",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: half bunch parsley 30g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: half bunch parsley 30g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "f76c0d8b0379b059098fdad289265e260b1235a45b62595fa0444ca0f4d50a5f",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: half bunch parsley 30g",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      },
+      "6": {
+        "ingredient": "Onion raw",
+        "normalized_label": "Onion raw",
+        "food_id": "BLS_4_0:G480100",
+        "g": 110,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: one dry onion 110g instead of source reference spring onion",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: one dry onion 110g instead of source reference spring onion",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "aa6a7cd122c3d4855f3dc7da9b0e139e24ba7c3d184a7bcb5a8d3a8b74413a4b",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: one dry onion 110g instead of source reference spring onion",
+        "mass_range_g": [
+          77.0,
+          143.0
+        ]
+      },
+      "7": {
+        "ingredient": "Garlic raw",
+        "normalized_label": "Garlic raw",
+        "food_id": "BLS_4_0:G490100",
+        "g": 16.5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: 5-6 garlic cloves 3g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: 5-6 garlic cloves 3g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "d74b966166e74e6c6ae7979621157ddf6ef284d8c1216b4bba7d98310ff41f82",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: 5-6 garlic cloves 3g",
+        "mass_range_g": [
+          11.55,
+          21.45
+        ]
+      },
+      "8": {
+        "ingredient": "Lemon juice, raw",
+        "normalized_label": "Lemon juice, raw",
+        "food_id": "USDA_SR:167747",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: one lemon juice 30g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: one lemon juice 30g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "9e3697fae80de9e7308dcdd6bdb44ce7f5aea807deccd16ebbae6c3f5134f11d",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: one lemon juice 30g",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      },
+      "9": {
+        "ingredient": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+        "normalized_label": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+        "food_id": "USDA_SR:170189",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: one coffee cup tahini 60g",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: one coffee cup tahini 60g",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "ef0d26f8e94f63e71651b23289d86c154ef3529c445423f317cb5ee643f16472",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: one coffee cup tahini 60g",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      },
+      "10": {
+        "ingredient": "Nuts, walnuts, english",
+        "normalized_label": "Nuts, walnuts, english",
+        "food_id": "USDA_SR:170187",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB ingredient list + Antalya official 6-person reference: walnuts 30g estimate not Antalya reference",
+        "food_note": "MEB ingredient list + Antalya official 6-person reference: walnuts 30g estimate not Antalya reference",
+        "source_url": "https://antalya.ktb.gov.tr/TR-307250/antalya-piyazi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+        "source_row_sha256": "aaf60a8f513ce71d7dd3e24b11eb85b84a6184c48ed8fef87e6a72dcf27ac1ce",
+        "omitted_components": [],
+        "reason": "MEB ingredient list + Antalya official 6-person reference: walnuts 30g estimate not Antalya reference",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB1-019": {
+      "1": {
+        "ingredient": "Fish, carp, raw",
+        "normalized_label": "Fish, carp, raw",
+        "food_id": "USDA_SR:171952",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "1kg whole fish with edible fraction 65%; carp representative scenario, species unknown",
+        "food_note": "1kg whole fish with edible fraction 65%; carp representative scenario, species unknown",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page29.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page29.html",
+        "source_row_sha256": "bdbb7ebf91294b0441944393d011f773eb739432db68ecac9d393c189c9ea7da",
+        "omitted_components": [],
+        "reason": "1kg whole fish with edible fraction 65%; carp representative scenario, species unknown",
+        "mass_range_g": [
+          455.0,
+          845.0
+        ]
+      },
+      "2": {
+        "ingredient": "Dill weed, fresh",
+        "normalized_label": "Dill weed, fresh",
+        "food_id": "USDA_SR:172233",
+        "g": 20,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "half bunch each herb assumed 20g; 2 celery stalk leaves and 1 carrot separately",
+        "food_note": "half bunch each herb assumed 20g; 2 celery stalk leaves and 1 carrot separately",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page29.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page29.html",
+        "source_row_sha256": "e71f660581a71e4d687d94f41abe90649c1a43bb189a38094e4716ec7f4027d4",
+        "omitted_components": [],
+        "reason": "half bunch each herb assumed 20g; 2 celery stalk leaves and 1 carrot separately",
+        "mass_range_g": [
+          14.0,
+          26.0
+        ]
+      }
+    },
+    "MEB1-245": {
+      "1": {
+        "ingredient": "Scolymus hispanicus fresh edible leaves",
+        "normalized_label": "Scolymus hispanicus fresh edible leaves",
+        "food_id": "RES_V21:SCOLYMUS",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "500g source; same species edible leaf reference; root/leaf ratio unknown",
+        "food_note": "500g source; same species edible leaf reference; root/leaf ratio unknown",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html",
+        "source_row_sha256": "dfc8e75d49fd1979192e49efb36d206e3a84bd30a815644a83a15943537502a6",
+        "omitted_components": [],
+        "reason": "500g source; same species edible leaf reference; root/leaf ratio unknown",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB3-005": {
+      "2": {
+        "ingredient": "Scolymus hispanicus fresh edible leaves",
+        "normalized_label": "Scolymus hispanicus fresh edible leaves",
+        "food_id": "RES_V21:SCOLYMUS",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "500g akkiz, regional synonym Scolymus hispanicus",
+        "food_note": "500g akkiz, regional synonym Scolymus hispanicus",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page15.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page15.html",
+        "source_row_sha256": "5c31c4e6e7552a51f3614395110fb1b53eff24263a820f3a91be59c61c2f3f4f",
+        "omitted_components": [],
+        "reason": "500g akkiz, regional synonym Scolymus hispanicus",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      }
+    },
+    "MEB3-149": {
+      "1": {
+        "ingredient": "Scolymus hispanicus fresh edible leaves",
+        "normalized_label": "Scolymus hispanicus fresh edible leaves",
+        "food_id": "RES_V21:SCOLYMUS",
+        "g": 400,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB explicitly says sevketi bostan; 4 edible roots 100g each, leaves proxy",
+        "food_note": "MEB explicitly says sevketi bostan; 4 edible roots 100g each, leaves proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html",
+        "source_row_sha256": "da04bbf45516a6ad9ef4639aeefeba152d2354872defcfeda145a291bf9b2cf5",
+        "omitted_components": [],
+        "reason": "MEB explicitly says sevketi bostan; 4 edible roots 100g each, leaves proxy",
+        "mass_range_g": [
+          280.0,
+          520.0
+        ]
+      }
+    },
+    "MEB3-071": {
+      "1": {
+        "ingredient": "Smilax excelsa shoot mixed measured/model",
+        "normalized_label": "Smilax excelsa shoot mixed measured/model",
+        "food_id": "RES_V21:SMILAX",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "food_note": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page81.html",
+        "source_row_sha256": "58a54a5fb7f5e73c35bb7ed69bc9e114643682b8c7cca9915c62156611767eeb",
+        "omitted_components": [],
+        "reason": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-073": {
+      "1": {
+        "ingredient": "Smilax excelsa shoot mixed measured/model",
+        "normalized_label": "Smilax excelsa shoot mixed measured/model",
+        "food_id": "RES_V21:SMILAX",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "food_note": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page83.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page83.html",
+        "source_row_sha256": "58a54a5fb7f5e73c35bb7ed69bc9e114643682b8c7cca9915c62156611767eeb",
+        "omitted_components": [],
+        "reason": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-181": {
+      "1": {
+        "ingredient": "Smilax excelsa shoot mixed measured/model",
+        "normalized_label": "Smilax excelsa shoot mixed measured/model",
+        "food_id": "RES_V21:SMILAX",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "food_note": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page191.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page191.html",
+        "source_row_sha256": "4c46c6e5024e4c28eeb66bae3135d3e1483e48b48058646eccb55e3fc6e28c44",
+        "omitted_components": [],
+        "reason": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-183": {
+      "1": {
+        "ingredient": "Smilax excelsa shoot mixed measured/model",
+        "normalized_label": "Smilax excelsa shoot mixed measured/model",
+        "food_id": "RES_V21:SMILAX",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "food_note": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page193.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page193.html",
+        "source_row_sha256": "4c46c6e5024e4c28eeb66bae3135d3e1483e48b48058646eccb55e3fc6e28c44",
+        "omitted_components": [],
+        "reason": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-185": {
+      "1": {
+        "ingredient": "Smilax excelsa shoot mixed measured/model",
+        "normalized_label": "Smilax excelsa shoot mixed measured/model",
+        "food_id": "RES_V21:SMILAX",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "food_note": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html",
+        "source_row_sha256": "4c46c6e5024e4c28eeb66bae3135d3e1483e48b48058646eccb55e3fc6e28c44",
+        "omitted_components": [],
+        "reason": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-187": {
+      "1": {
+        "ingredient": "Smilax excelsa shoot mixed measured/model",
+        "normalized_label": "Smilax excelsa shoot mixed measured/model",
+        "food_id": "RES_V21:SMILAX",
+        "g": 1000,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "food_note": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page197.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page197.html",
+        "source_row_sha256": "4c46c6e5024e4c28eeb66bae3135d3e1483e48b48058646eccb55e3fc6e28c44",
+        "omitted_components": [],
+        "reason": "Same species shoot model; source 1kg, pickling salt retention not inferred",
+        "mass_range_g": [
+          700.0,
+          1300.0
+        ]
+      }
+    },
+    "MEB3-137": {
+      "1": {
+        "ingredient": "Crithmum maritimum fresh-like composition",
+        "normalized_label": "Crithmum maritimum fresh-like composition",
+        "food_id": "RES_V21:SEA_FENNEL",
+        "g": 100,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One bunch 100g estimate",
+        "food_note": "One bunch 100g estimate",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page147.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page147.html",
+        "source_row_sha256": "a0bcfd08a9d9d5995f3b9e440fbde2b81a9bc18f11bb9e1b7d1d827066fa8ff8",
+        "omitted_components": [],
+        "reason": "One bunch 100g estimate",
+        "mass_range_g": [
+          70.0,
+          130.0
+        ]
+      }
+    },
+    "MEB1-067": {
+      "1": {
+        "ingredient": "Cornmeal, degermed, unenriched, yellow",
+        "normalized_label": "Cornmeal, degermed, unenriched, yellow",
+        "food_id": "USDA_SR:168929",
+        "g": 160,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One bowl dry broken corn 160g; coarse maize meal proxy",
+        "food_note": "One bowl dry broken corn 160g; coarse maize meal proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page77.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page77.html",
+        "source_row_sha256": "05b31a7205ce29a804df017a0d378b9e8c9eb98271e55fb16c2462f23374e71f",
+        "omitted_components": [],
+        "reason": "One bowl dry broken corn 160g; coarse maize meal proxy",
+        "mass_range_g": [
+          112.0,
+          208.0
+        ]
+      },
+      "2": {
+        "ingredient": "Beans, white, mature seeds, raw",
+        "normalized_label": "Beans, white, mature seeds, raw",
+        "food_id": "USDA_SR:175202",
+        "g": 80,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Half bowl dry white beans 80g scenario, source preparation must soak",
+        "food_note": "Half bowl dry white beans 80g scenario, source preparation must soak",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page77.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page77.html",
+        "source_row_sha256": "5ff8ef592767cc857738c9421160c78be2928e27cb005ebebdccfcbc5ff39574",
+        "omitted_components": [],
+        "reason": "Half bowl dry white beans 80g scenario, source preparation must soak",
+        "mass_range_g": [
+          56.0,
+          104.0
+        ]
+      }
+    },
+    "MEB2-089": {
+      "5": {
+        "ingredient": "Plums, dried (prunes), uncooked",
+        "normalized_label": "Plums, dried (prunes), uncooked",
+        "food_id": "USDA_SR:168162",
+        "g": 15,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One tbsp plum sour paste 15g, dried plum proxy",
+        "food_note": "One tbsp plum sour paste 15g, dried plum proxy",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page99.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page99.html",
+        "source_row_sha256": "415b2cd01a2f945803d5c46c6281af0a4e439c145c36cc10c7c7c33561b0a13a",
+        "omitted_components": [],
+        "reason": "One tbsp plum sour paste 15g, dried plum proxy",
+        "mass_range_g": [
+          10.5,
+          19.5
+        ]
+      }
+    },
+    "MEB2-087": {
+      "3": {
+        "ingredient": "Seeds, sesame seeds, whole, dried",
+        "normalized_label": "Seeds, sesame seeds, whole, dried",
+        "food_id": "USDA_SR:170150",
+        "g": 30,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Package mixed sesame and nigella, 30g sesame assumed and unknown nigella garnish excluded in scenario",
+        "food_note": "Package mixed sesame and nigella, 30g sesame assumed and unknown nigella garnish excluded in scenario",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html",
+        "source_row_sha256": "b71e19b1cb7e8614548370e9b7387de90a5445d5ee8c389f0e5269138d799c56",
+        "omitted_components": [
+          "nigella seed amount unknown"
+        ],
+        "reason": "Package mixed sesame and nigella, 30g sesame assumed and unknown nigella garnish excluded in scenario",
+        "mass_range_g": [
+          21.0,
+          39.0
+        ]
+      }
+    },
+    "MEB1-083": {
+      "1": {
+        "ingredient": "Mugla cracked wheat yogurt tarhana model",
+        "normalized_label": "Mugla cracked wheat yogurt tarhana model",
+        "food_id": "RES_V21:GOCE_TARHANA",
+        "g": 165,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "5-6 dried tarhana cakes at assumed 30g each; GI formulation",
+        "food_note": "5-6 dried tarhana cakes at assumed 30g each; GI formulation",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page93.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page93.html",
+        "source_row_sha256": "fdde0a771dac38d1ad0dde8906b6f0630c6076bab501238b0667a6930c232a0d",
+        "omitted_components": [],
+        "reason": "5-6 dried tarhana cakes at assumed 30g each; GI formulation",
+        "mass_range_g": [
+          115.5,
+          214.5
+        ]
+      }
+    },
+    "MEB1-007": {
+      "1": {
+        "ingredient": "Cornmeal, degermed, unenriched, yellow",
+        "normalized_label": "Cornmeal, degermed, unenriched, yellow",
+        "food_id": "USDA_SR:168929",
+        "g": 50,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Yozgat reference 5 tbsp flour, MEB specifies corn flour, 10g/tbsp estimate",
+        "food_note": "Yozgat reference 5 tbsp flour, MEB specifies corn flour, 10g/tbsp estimate",
+        "source_url": "https://yozgatpedia.bozok.edu.tr/Home/MaddeDetay?madde_guid=BE167DFA-0A9F-480C-B449-F98520F6CE98",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html",
+        "source_row_sha256": "dc3115b029b705f46183c10836f105b7c71871bb2fe94bbeec9d46cb728caddd",
+        "omitted_components": [],
+        "reason": "Yozgat reference 5 tbsp flour, MEB specifies corn flour, 10g/tbsp estimate",
+        "mass_range_g": [
+          35.0,
+          65.0
+        ]
+      },
+      "2": {
+        "ingredient": "Chicken, broilers or fryers, meat and skin, raw",
+        "normalized_label": "Chicken, broilers or fryers, meat and skin, raw",
+        "food_id": "USDA_SR:171447",
+        "g": 500,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB poultry option; 500g edible chicken scenario for four",
+        "food_note": "MEB poultry option; 500g edible chicken scenario for four",
+        "source_url": "https://yozgatpedia.bozok.edu.tr/Home/MaddeDetay?madde_guid=BE167DFA-0A9F-480C-B449-F98520F6CE98",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html",
+        "source_row_sha256": "13b2b5221f5ade41901523886ab64af171e5b4902bfd6569a3458deb244a1b96",
+        "omitted_components": [],
+        "reason": "MEB poultry option; 500g edible chicken scenario for four",
+        "mass_range_g": [
+          350.0,
+          650.0
+        ]
+      },
+      "10": {
+        "ingredient": "Butter, without salt",
+        "normalized_label": "Butter, without salt",
+        "food_id": "USDA_SR:173430",
+        "g": 20,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB finishing oil with pepper; 20g butter scenario, distinct from existing saute oil",
+        "food_note": "MEB finishing oil with pepper; 20g butter scenario, distinct from existing saute oil",
+        "source_url": "https://yozgatpedia.bozok.edu.tr/Home/MaddeDetay?madde_guid=BE167DFA-0A9F-480C-B449-F98520F6CE98",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page17.html",
+        "source_row_sha256": "249e786fd495305152de0af4c80226a143608cba895ad41c70c237d4dddccf73",
+        "omitted_components": [],
+        "reason": "MEB finishing oil with pepper; 20g butter scenario, distinct from existing saute oil",
+        "mass_range_g": [
+          14.0,
+          26.0
+        ]
+      }
+    },
+    "MEB2-125": {
+      "10": {
+        "ingredient": "Wheat flour, white, all-purpose, unenriched",
+        "normalized_label": "Wheat flour, white, all-purpose, unenriched",
+        "food_id": "USDA_SR:169761",
+        "g": 300,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Siirt official recipe 2.5 cups flour at 120g/cup; MEB has slightly different dough",
+        "food_note": "Siirt official recipe 2.5 cups flour at 120g/cup; MEB has slightly different dough",
+        "source_url": "https://siirt.ktb.gov.tr/TR-375748/perde-pilavi.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html",
+        "source_row_sha256": "2f08fd8abfea0a924ed84d2a704c7d049df719f3238b3962449e41eabe95b154",
+        "omitted_components": [],
+        "reason": "Siirt official recipe 2.5 cups flour at 120g/cup; MEB has slightly different dough",
+        "mass_range_g": [
+          210.0,
+          390.0
+        ]
+      }
+    },
+    "MEB2-173": {
+      "4": {
+        "ingredient": "Wheat flour, white, all-purpose, unenriched",
+        "normalized_label": "Wheat flour, white, all-purpose, unenriched",
+        "food_id": "USDA_SR:169761",
+        "g": 450,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB 3 eggs + 3 shell volumes water; 450g flour pliable dough scenario",
+        "food_note": "MEB 3 eggs + 3 shell volumes water; 450g flour pliable dough scenario",
+        "source_url": "https://www.kulturportali.gov.tr/turkiye/bursa/neyenir/cennet-kunku",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+        "source_row_sha256": "4301b7088ea31ef26d5f594a7b1550699a2ec92fc932d86af6c75f7b24991bf1",
+        "omitted_components": [],
+        "reason": "MEB 3 eggs + 3 shell volumes water; 450g flour pliable dough scenario",
+        "mass_range_g": [
+          315.0,
+          585.0
+        ]
+      },
+      "5": {
+        "ingredient": "Sunflower oil",
+        "normalized_label": "Sunflower oil",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 52.5,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Bognar pastry frying analogue 7g/100g of 750g dough (450 flour+150 egg+150 water)",
+        "food_note": "Bognar pastry frying analogue 7g/100g of 750g dough (450 flour+150 egg+150 water)",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+        "source_row_sha256": "e5157c167b2a9f42b4abaf023dea9d8256b77beebd5dfd519904aded87405aa7",
+        "omitted_components": [],
+        "reason": "Bognar pastry frying analogue 7g/100g of 750g dough (450 flour+150 egg+150 water)",
+        "mass_range_g": [
+          36.75,
+          68.25
+        ]
+      },
+      "9": {
+        "ingredient": "Clotted cream 60% fat label proxy",
+        "normalized_label": "Clotted cream 60% fat label proxy",
+        "food_id": "RES_V20:KAYMAK",
+        "g": 90,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Six servings 15g clotted cream each, topping estimate",
+        "food_note": "Six servings 15g clotted cream each, topping estimate",
+        "source_url": "https://www.kulturportali.gov.tr/turkiye/bursa/neyenir/cennet-kunku",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+        "source_row_sha256": "941f35c6fe81f245394378946dbc513d39161eb3907cfe8f90d8d35bfdde0a67",
+        "omitted_components": [],
+        "reason": "Six servings 15g clotted cream each, topping estimate",
+        "mass_range_g": [
+          63.0,
+          117.0
+        ]
+      },
+      "10": {
+        "ingredient": "Nuts, walnuts, english",
+        "normalized_label": "Nuts, walnuts, english",
+        "food_id": "USDA_SR:170187",
+        "g": 60,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Six servings 10g walnuts each, topping estimate",
+        "food_note": "Six servings 10g walnuts each, topping estimate",
+        "source_url": "https://www.kulturportali.gov.tr/turkiye/bursa/neyenir/cennet-kunku",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+        "source_row_sha256": "79e9a27ffe96168748d6397989ac760dae2ec0997367bb0998666210ba9b4c0e",
+        "omitted_components": [],
+        "reason": "Six servings 10g walnuts each, topping estimate",
+        "mass_range_g": [
+          42.0,
+          78.0
+        ]
+      }
+    },
+    "MEB2-269": {
+      "8": {
+        "ingredient": "Drinking water",
+        "normalized_label": "Drinking water",
+        "food_id": "BLS_4_0:N110000",
+        "g": 200,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "MEB 1 cup settled ash water; water-only mass scenario, alkali/mineral contribution not included",
+        "food_note": "MEB 1 cup settled ash water; water-only mass scenario, alkali/mineral contribution not included",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html",
+        "source_row_sha256": "8f5ae1bd2a8e228d828279f79cd728136c8e9a06221004aab11d6846fc18c545",
+        "omitted_components": [
+          "ash-water dissolved minerals unquantified"
+        ],
+        "reason": "MEB 1 cup settled ash water; water-only mass scenario, alkali/mineral contribution not included",
+        "mass_range_g": [
+          140.0,
+          260.0
+        ]
+      }
+    },
+    "MEB2-255": {
+      "1": {
+        "ingredient": "Snacks, fruit leather, pieces",
+        "normalized_label": "Snacks, fruit leather, pieces",
+        "food_id": "USDA_SR:167540",
+        "g": 450,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "Plain fruit leather proxy, 450g specified; exact pestil fruit and sugar not known",
+        "food_note": "Plain fruit leather proxy, 450g specified; exact pestil fruit and sugar not known",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page265.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_food_match",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page265.html",
+        "source_row_sha256": "d0b0828a49c19593ca845cdbffe2c71e632b7ca1a11a8427f5ba46085cb21d63",
+        "omitted_components": [],
+        "reason": "Plain fruit leather proxy, 450g specified; exact pestil fruit and sugar not known",
+        "mass_range_g": [
+          315.0,
+          585.0
+        ]
+      }
+    },
+    "MEB3-083": {
+      "4": {
+        "ingredient": "Pomegranates, raw",
+        "normalized_label": "Pomegranates, raw",
+        "food_id": "USDA_SR:169134",
+        "g": 180,
+        "proxy": true,
+        "unit": "g",
+        "quantity_tier": "v21_reference_scenario",
+        "basis": "One medium pomegranate 180g edible arils estimate",
+        "food_note": "One medium pomegranate 180g edible arils estimate",
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page93.html",
+        "flags": [
+          "v21_estimate_not_measured"
+        ],
+        "expected_status": "missing_quantity",
+        "quantity_method": "v21_reference_scenario",
+        "recipe_source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page93.html",
+        "source_row_sha256": "2f7b0c9c86bec4f51db6da3e0b3db24c415679ee922f2cdebaafd7dae5130374",
+        "omitted_components": [],
+        "reason": "One medium pomegranate 180g edible arils estimate",
+        "mass_range_g": [
+          126.0,
+          234.0
+        ]
+      }
+    }
+  },
+  "allowed_overrides": {
+    "MEB1-045": {
+      "8": {
+        "kind": "seasoning_unquantified",
+        "reason": "Aromatic seasoning or removable leaf, source-listed; excluded only in flagged estimate, contribution not asserted zero.",
+        "labels": [
+          "absent_in_core:haspir otu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page55.html"
+      }
+    },
+    "MEB2-193": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Aromatic seasoning or removable leaf, source-listed; excluded only in flagged estimate, contribution not asserted zero.",
+        "labels": [
+          "absent_in_core:gerebiç kokusu"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html"
+      }
+    },
+    "MEB3-255": {
+      "7": {
+        "kind": "seasoning_unquantified",
+        "reason": "Aromatic seasoning or removable leaf, source-listed; excluded only in flagged estimate, contribution not asserted zero.",
+        "labels": [
+          "shared_measure_not_assignable:karabiber+renk biberi"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page265.html"
+      }
+    },
+    "MEB2-125": {
+      "4": {
+        "kind": "seasoning_unquantified",
+        "reason": "Aromatic seasoning or removable leaf, source-listed; excluded only in flagged estimate, contribution not asserted zero.",
+        "labels": [
+          "identity_ambiguous:türlü baharat"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html"
+      }
+    },
+    "MEB2-151": {
+      "5": {
+        "kind": "seasoning_unquantified",
+        "reason": "Aromatic seasoning or removable leaf, source-listed; excluded only in flagged estimate, contribution not asserted zero.",
+        "labels": [
+          "amount_without_unit:defne yaprağı"
+        ],
+        "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html"
+      }
+    }
+  },
+  "oil_method_review": {},
+  "supplementary_profiles": {
+    "RES_V21:SUCUK": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "SUCUK",
+        "ad_en": "Beef sucuk label model",
+        "ad_de": "",
+        "ad_tr": "Sucuk",
+        "grup": "ET",
+        "grup_ad": "Et, tavuk, balık ve yumurta",
+        "alt_grup": "ET_KIRMIZI",
+        "alt_grup_ad": "Kırmızı et (sığır, dana, kuzu)",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "380",
+        "su_g": "46",
+        "protein_g": "14",
+        "yag_g": "35",
+        "doymus_yag_g": "15",
+        "tekli_doymamis_g": "",
+        "coklu_doymamis_g": "",
+        "kolesterol_mg": "",
+        "karbonhidrat_g": "2",
+        "seker_g": "",
+        "lif_g": "0",
+        "sodyum_mg": "800",
+        "potasyum_mg": "",
+        "kalsiyum_mg": "",
+        "magnezyum_mg": "",
+        "fosfor_mg": "",
+        "demir_mg": "",
+        "cinko_mg": "",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://www.konet.com.tr/TR/sucuk",
+      "note": "KONET label; water estimated by mass balance assuming 3g ash, fibre assumed absent based on meat product, other nutrients unknown."
+    },
+    "RES_V21:DRY_YUFKA": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "DRY_YUFKA",
+        "ad_en": "Dried wheat flatbread model",
+        "ad_de": "",
+        "ad_tr": "Kuru yufka",
+        "grup": "TAHIL",
+        "grup_ad": "Tahıllar, ekmek ve makarna",
+        "alt_grup": "TAH_UN",
+        "alt_grup_ad": "Un, irmik, bulgur",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "365.7188787300311",
+        "su_g": "10.0",
+        "protein_g": "10.378780267256104",
+        "yag_g": "0.9846277504270069",
+        "doymus_yag_g": "0.1557319401185572",
+        "tekli_doymamis_g": "0.08741083090525469",
+        "coklu_doymamis_g": "0.4149502662513815",
+        "kolesterol_mg": "0.0",
+        "karbonhidrat_g": "73.95760072339998",
+        "seker_g": "0.27127499246458353",
+        "lif_g": "2.7127499246458355",
+        "sodyum_mg": "586.1247864965337",
+        "potasyum_mg": "107.62584145483774",
+        "kalsiyum_mg": "15.432532904651863",
+        "magnezyum_mg": "22.118959107806692",
+        "fosfor_mg": "108.50999698583341",
+        "demir_mg": "1.1804983422083792",
+        "cinko_mg": "0.7048126193107604",
+        "vit_a_ug_rae": "0.0",
+        "vit_d_ug": "0.0",
+        "vit_e_mg": "0.06028333165879634",
+        "vit_k_ug": "0.30141665829398173",
+        "vit_c_mg": "0.0",
+        "tiamin_mg": "0.12056666331759268",
+        "riboflavin_mg": "0.04018888777253089",
+        "niasin_mg": "1.2559027428915905",
+        "vit_b6_mg": "0.04420777654978398",
+        "vit_b12_ug": "0.0",
+        "folat_ug_dfe": "26.122777052145082"
+      },
+      "source_url": "https://www.akhanun.com.tr/urunlerimiz/el-yufkalik-un",
+      "note": "Flour + 1.5g salt per 100g flour; modeled dry weight 10% residual moisture; vitamins not corrected for cooking; recipe estimate."
+    },
+    "RES_V21:CORNEL_TARHANA": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "CORNEL_TARHANA",
+        "ad_en": "Cornelian cherry tarhana recipe model (red currant proxy)",
+        "ad_de": "",
+        "ad_tr": "Kizilcik tarhanasi",
+        "grup": "TAHIL",
+        "grup_ad": "Tahıllar, ekmek ve makarna",
+        "alt_grup": "TAH_UN",
+        "alt_grup_ad": "Un, irmik, bulgur",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "336.159364439438",
+        "su_g": "10.0",
+        "protein_g": "9.388450821130016",
+        "yag_g": "0.9444477381869923",
+        "doymus_yag_g": "0.13766526353234126",
+        "tekli_doymamis_g": "0.09204363550127467",
+        "coklu_doymamis_g": "0.40099009900990096",
+        "kolesterol_mg": "0.0",
+        "karbonhidrat_g": "66.51953518705164",
+        "seker_g": "6.114898915041205",
+        "lif_g": "5.602656073990633",
+        "sodyum_mg": "2587.4933301713404",
+        "potasyum_mg": "306.27853204482125",
+        "kalsiyum_mg": "40.01897195707595",
+        "magnezyum_mg": "28.079978656548292",
+        "fosfor_mg": "121.6576747495109",
+        "demir_mg": "1.7588338175134877",
+        "cinko_mg": "0.7510227070611253",
+        "vit_a_ug_rae": "1.600758878283038",
+        "vit_d_ug": "0.0",
+        "vit_e_mg": "0.12806071026264304",
+        "vit_k_ug": "9.044287662299165",
+        "vit_c_mg": "32.81555700480228",
+        "tiamin_mg": "0.12806071026264304",
+        "riboflavin_mg": "0.0720341495227367",
+        "niasin_mg": "1.0805122428410505",
+        "vit_b6_mg": "0.09124325606213317",
+        "vit_b12_ug": "0.0",
+        "folat_ug_dfe": "27.212900930811646"
+      },
+      "source_url": "https://ci.turkpatent.gov.tr/Files/GeographicalSigns/39b60672-5c81-409d-9768-f9d5f8cfe8e6.pdf",
+      "note": "GI 48% fruit puree, 48% bread flour, 4% salt; red currant composition proxy for fruit pending Cornus mas profile; modeled 10% moisture; heat/fermentation not modeled."
+    },
+    "RES_V21:SAKARCA": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "SAKARCA",
+        "ad_en": "Ornithogalum umbellatum edible sample",
+        "ad_de": "",
+        "ad_tr": "Sakarca",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_YAPRAK",
+        "alt_grup_ad": "Yeşil yapraklı sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "45.1",
+        "su_g": "87.6",
+        "protein_g": "0.53",
+        "yag_g": "0.27",
+        "doymus_yag_g": "",
+        "tekli_doymamis_g": "",
+        "coklu_doymamis_g": "",
+        "kolesterol_mg": "",
+        "karbonhidrat_g": "8.93",
+        "seker_g": "",
+        "lif_g": "2.45",
+        "sodyum_mg": "5.5",
+        "potasyum_mg": "256",
+        "kalsiyum_mg": "128",
+        "magnezyum_mg": "19.5",
+        "fosfor_mg": "36.8",
+        "demir_mg": "3.6",
+        "cinko_mg": "0.26",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "83.1",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://dergipark.org.tr/tr/download/article-file/401817",
+      "note": "Guzelsoy et al. tables 1 and 2, same species per Ordu GI cultural portal; exact local accession unknown."
+    },
+    "RES_V21:DRY_OKRA": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "DRY_OKRA",
+        "ad_en": "Dried okra dry matter model",
+        "ad_de": "",
+        "ad_tr": "Kuru bamya",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_DIGER",
+        "alt_grup_ad": "Diğer sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir",
+        "enerji_kcal": "206.85714285714286",
+        "su_g": "9.5",
+        "protein_g": "13.575000000000001",
+        "yag_g": "1.292857142857143",
+        "doymus_yag_g": "0.0",
+        "tekli_doymamis_g": "0.0",
+        "coklu_doymamis_g": "0.0",
+        "kolesterol_mg": "0.0",
+        "karbonhidrat_g": "19.71607142857143",
+        "seker_g": "19.71607142857143",
+        "lif_g": "31.675000000000004",
+        "sodyum_mg": "25.857142857142858",
+        "potasyum_mg": "1286.392857142857",
+        "kalsiyum_mg": "413.7142857142857",
+        "magnezyum_mg": "242.41071428571428",
+        "fosfor_mg": "484.82142857142856",
+        "demir_mg": "4.221178571428572",
+        "cinko_mg": "8.403571428571428",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://www.mdpi.com/2304-8158/15/2/311",
+      "note": "Dry mass concentration of same species fresh core profile; assumed residual moisture; no vitamin retention inferred."
+    },
+    "RES_V21:DRY_EGGPLANT": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "DRY_EGGPLANT",
+        "ad_en": "Dried eggplant dry matter model",
+        "ad_de": "",
+        "ad_tr": "Kuru patlican",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_DIGER",
+        "alt_grup_ad": "Diğer sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "276.766328011611",
+        "su_g": "10",
+        "protein_g": "11.129172714078374",
+        "yag_g": "1.5674891146589258",
+        "doymus_yag_g": "",
+        "tekli_doymamis_g": "",
+        "coklu_doymamis_g": "",
+        "kolesterol_mg": "",
+        "karbonhidrat_g": "38.54716981132075",
+        "seker_g": "30.748911465892597",
+        "lif_g": "31.976777939042087",
+        "sodyum_mg": "5.7735849056603765",
+        "potasyum_mg": "2901.1611030478953",
+        "kalsiyum_mg": "144.47024673439768",
+        "magnezyum_mg": "176.86502177068212",
+        "fosfor_mg": "297.16981132075466",
+        "demir_mg": "0.0",
+        "cinko_mg": "1.5544267053701013",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://fdc.nal.usda.gov/food-details/2685577/nutrients",
+      "note": "Dry matter model with mass-consistent source profile; 10% residual moisture scenario; vitamins unknown."
+    },
+    "RES_V21:DRY_PUMPKIN": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "DRY_PUMPKIN",
+        "ad_en": "Dried pumpkin dry matter model",
+        "ad_de": "",
+        "ad_tr": "Kuru karakabak",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_DIGER",
+        "alt_grup_ad": "Diğer sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "319.3066406250001",
+        "su_g": "10",
+        "protein_g": "8.349609375000004",
+        "yag_g": "1.1425781250000004",
+        "doymus_yag_g": "0.23730468750000008",
+        "tekli_doymamis_g": "0.08789062500000004",
+        "coklu_doymamis_g": "0.4921875000000002",
+        "kolesterol_mg": "0.0",
+        "karbonhidrat_g": "62.31445312500002",
+        "seker_g": "19.33593750000001",
+        "lif_g": "13.183593750000005",
+        "sodyum_mg": "35.156250000000014",
+        "potasyum_mg": "3076.1718750000014",
+        "kalsiyum_mg": "246.0937500000001",
+        "magnezyum_mg": "123.04687500000006",
+        "fosfor_mg": "202.14843750000009",
+        "demir_mg": "5.097656250000002",
+        "cinko_mg": "1.8457031250000007",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://fdc.nal.usda.gov/food-details/170489/nutrients",
+      "note": "Dry matter model with mass-consistent source profile; 10% residual moisture scenario; vitamins unknown."
+    },
+    "RES_V21:SCOLYMUS": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "SCOLYMUS",
+        "ad_en": "Scolymus hispanicus fresh edible leaves",
+        "ad_de": "",
+        "ad_tr": "Sevketi bostan",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_YAPRAK",
+        "alt_grup_ad": "Yeşil yapraklı sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "35.61",
+        "su_g": "84.1",
+        "protein_g": "1.8",
+        "yag_g": "0.09",
+        "doymus_yag_g": "",
+        "tekli_doymamis_g": "",
+        "coklu_doymamis_g": "",
+        "kolesterol_mg": "",
+        "karbonhidrat_g": "3.4",
+        "seker_g": "",
+        "lif_g": "7",
+        "sodyum_mg": "",
+        "potasyum_mg": "",
+        "kalsiyum_mg": "",
+        "magnezyum_mg": "",
+        "fosfor_mg": "",
+        "demir_mg": "",
+        "cinko_mg": "",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://www.mdpi.com/2304-8158/12/5/1012",
+      "note": "Table 1 means; energy recalculated 4/4/9/2; leaf rather than root (proxy for edible parts); unknown minerals/vitamins kept blank."
+    },
+    "RES_V21:SMILAX": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "SMILAX",
+        "ad_en": "Smilax excelsa shoot mixed measured/model",
+        "ad_de": "",
+        "ad_tr": "Dikenucu / merevcen",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_YAPRAK",
+        "alt_grup_ad": "Yeşil yapraklı sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "66.57052466718866",
+        "su_g": "84.8",
+        "protein_g": "1.10656",
+        "yag_g": "0.3713703993735314",
+        "doymus_yag_g": "",
+        "tekli_doymamis_g": "",
+        "coklu_doymamis_g": "",
+        "kolesterol_mg": "",
+        "karbonhidrat_g": "13.034082129992155",
+        "seker_g": "",
+        "lif_g": "3.332811276429128",
+        "sodyum_mg": "",
+        "potasyum_mg": "",
+        "kalsiyum_mg": "",
+        "magnezyum_mg": "",
+        "fosfor_mg": "0.912",
+        "demir_mg": "",
+        "cinko_mg": "",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://ijnes.org/index.php/ijnes/article/download/340/311/949",
+      "note": "Table 2 Smilax dry matter 15.2%, protein 7.28% dry; fat, fibre, ash scaled from asparagus core by dry matter, carbs residual; model only, no inferred micronutrients except P."
+    },
+    "RES_V21:SEA_FENNEL": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "SEA_FENNEL",
+        "ad_en": "Crithmum maritimum fresh-like composition",
+        "ad_de": "",
+        "ad_tr": "Kaya korugu",
+        "grup": "SEBZE",
+        "grup_ad": "Sebzeler",
+        "alt_grup": "SEB_YAPRAK",
+        "alt_grup_ad": "Yeşil yapraklı sebzeler",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "39",
+        "su_g": "86.3",
+        "protein_g": "2.6",
+        "yag_g": "0.7",
+        "doymus_yag_g": "0.05",
+        "tekli_doymamis_g": "",
+        "coklu_doymamis_g": "",
+        "kolesterol_mg": "",
+        "karbonhidrat_g": "3.4",
+        "seker_g": "1.7",
+        "lif_g": "4.7",
+        "sodyum_mg": "248",
+        "potasyum_mg": "436",
+        "kalsiyum_mg": "264",
+        "magnezyum_mg": "33",
+        "fosfor_mg": "63",
+        "demir_mg": "0.7",
+        "cinko_mg": "",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "1.9",
+        "vit_k_ug": "207",
+        "vit_c_mg": "15.8",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://www.ceva-algues.com/wp-content/uploads/2021/04/EN-Crithmum-maritimum.pdf",
+      "note": "CEVA 2021 table. Header generic dry seaweed but moisture 86.3g and mass closure indicates fresh-like; provisional only; no B12 accepted."
+    },
+    "RES_V21:GOCE_TARHANA": {
+      "row": {
+        "kaynak": "RES_V21",
+        "kaynak_id": "GOCE_TARHANA",
+        "ad_en": "Mugla cracked wheat yogurt tarhana model",
+        "ad_de": "",
+        "ad_tr": "Goce tarhanasi",
+        "grup": "TAHIL",
+        "grup_ad": "Tahıllar, ekmek ve makarna",
+        "alt_grup": "TAH_UN",
+        "alt_grup_ad": "Un, irmik, bulgur",
+        "durum": "cig",
+        "gizli": "False",
+        "markali": "False",
+        "veri_kokeni": "research model, see provenance",
+        "karbonhidrat_yontemi": "kullanılabilir (farktan - lif)",
+        "enerji_kcal": "366.2128650235336",
+        "su_g": "10",
+        "protein_g": "20.695126271572448",
+        "yag_g": "7.741029404322082",
+        "doymus_yag_g": "3.431195910724227",
+        "tekli_doymamis_g": "3.0369704944582216",
+        "coklu_doymamis_g": "1.0105015436003846",
+        "kolesterol_mg": "17.764056885469913",
+        "karbonhidrat_g": "48.735006832329574",
+        "seker_g": "5.7459891694923835",
+        "lif_g": "8.540411964168227",
+        "sodyum_mg": "942.13269902323",
+        "potasyum_mg": "472.97940179158866",
+        "kalsiyum_mg": "161.10633129206946",
+        "magnezyum_mg": "127.10410445872768",
+        "fosfor_mg": "389.44278556607117",
+        "demir_mg": "1.6882686370767752",
+        "cinko_mg": "2.0314793258768153",
+        "vit_a_ug_rae": "",
+        "vit_d_ug": "",
+        "vit_e_mg": "",
+        "vit_k_ug": "",
+        "vit_c_mg": "",
+        "tiamin_mg": "",
+        "riboflavin_mg": "",
+        "niasin_mg": "",
+        "vit_b6_mg": "",
+        "vit_b12_ug": "",
+        "folat_ug_dfe": ""
+      },
+      "source_url": "https://oyun.turkpatent.gov.tr/files/legacy/GeographicalSigns/d5156580-0753-443a-a661-4de9cb7787d0.pdf",
+      "note": "Registered recipe wheat 6kg, strained yogurt 12kg, salt 200g; 10% final moisture; dry bulgur and Greek yogurt proxies; removed aromatic herb not counted; fermentation/cooking losses unknown."
+    }
+  },
+  "profile_overrides": {},
+  "scenario_rows": {
+    "MEB1-189": {
+      "6": {
+        "from_g": 300,
+        "g": 25,
+        "conf": "low",
+        "reason": "MEB method removes fried meat from butter; Bognar analogue 5g/100g edible meat",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+      }
+    },
+    "MEB1-019": {
+      "1": {
+        "from_g": 1000,
+        "g": 650,
+        "conf": "low",
+        "reason": "Whole fish edible yield scenario 65%, species not specified",
+        "source_url": "https://fdc.nal.usda.gov/food-details/171952/nutrients"
+      }
+    },
+    "MEB3-149": {
+      "13": {
+        "from_g": 210,
+        "g": 83,
+        "conf": "low",
+        "reason": "Source oil split saute and deep frying; 20g + 7% of estimated 900g coated mix",
+        "source_url": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf"
+      }
+    }
+  },
+  "existing_oil_review": {
+    "MEB1-189": {
+      "6": {
+        "kind": "estimated_absorption",
+        "estimated_g": 25,
+        "listed_g": 300,
+        "note": "MEB method removes meat from butter after frying; estimated 5g/100g meat analogue, not measured"
+      }
+    },
+    "MEB1-019": {
+      "7": {
+        "kind": "incorporated",
+        "note": "Oil used to saute flour in soup; retained"
+      }
+    },
+    "MEB1-141": {
+      "8": {
+        "kind": "incorporated",
+        "note": "Butter used in stuffing saute, not discarded"
+      }
+    },
+    "MEB2-117": {
+      "1": {
+        "kind": "incorporated",
+        "note": "Oil poured over bread and mixed"
+      }
+    },
+    "MEB2-163": {
+      "6": {
+        "kind": "incorporated",
+        "note": "Butter poured over yufka before baking"
+      }
+    },
+    "MEB2-193": {
+      "3": {
+        "kind": "incorporated",
+        "note": "Dough fats mixed; source 4 servings implausible, review portion separately"
+      },
+      "4": {
+        "kind": "incorporated",
+        "note": "Dough fats mixed; source 4 servings implausible, review portion separately"
+      }
+    },
+    "MEB2-277": {
+      "13": {
+        "kind": "incorporated",
+        "note": "Butter poured on pastry before baking"
+      }
+    },
+    "MEB3-153": {
+      "7": {
+        "kind": "incorporated",
+        "note": "Oil mixed into bulgur"
+      }
+    },
+    "MEB3-163": {
+      "4": {
+        "kind": "incorporated",
+        "note": "Oil used in saute and cooking liquid"
+      }
+    },
+    "MEB3-197": {
+      "6": {
+        "kind": "incorporated",
+        "note": "Olive oil incorporated into bread mixture"
+      }
+    },
+    "MEB3-149": {
+      "13": {
+        "kind": "estimated_absorption",
+        "estimated_g": 83,
+        "listed_g": 210,
+        "note": "MEB method saute stuffing, then deep-fry coated filled roots; 20g saute + 63g fry analogue from 900g coated mass, both estimates"
+      }
+    },
+    "MEB2-269": {
+      "2": {
+        "kind": "incorporated",
+        "note": "MEB method combines melted butter with semolina and flour, not frying medium"
+      }
+    }
+  },
+  "extra_components": {
+    "MEB2-239": [
+      {
+        "row": 5,
+        "normalized_label": "Hazelnut",
+        "food_id": "BLS_4_0:H130100",
+        "g": 50,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB3-153": [
+      {
+        "row": 3,
+        "normalized_label": "Parsley leaf raw",
+        "food_id": "BLS_4_0:G250100",
+        "g": 50,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      },
+      {
+        "row": 3,
+        "normalized_label": "Peppermint, fresh",
+        "food_id": "USDA_SR:173474",
+        "g": 30,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB3-163": [
+      {
+        "row": 1,
+        "normalized_label": "Peppers, hot chile, sun-dried",
+        "food_id": "USDA_SR:168570",
+        "g": 100,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB1-139": [
+      {
+        "row": 1,
+        "normalized_label": "Lamb heart, raw",
+        "food_id": "BLS_4_0:V515100",
+        "g": 150,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      },
+      {
+        "row": 1,
+        "normalized_label": "Lamb, variety meats and by-products, lungs, raw",
+        "food_id": "USDA_SR:174359",
+        "g": 250,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB1-141": [
+      {
+        "row": 1,
+        "normalized_label": "Lamb heart, raw",
+        "food_id": "BLS_4_0:V515100",
+        "g": 150,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      },
+      {
+        "row": 1,
+        "normalized_label": "Lamb, variety meats and by-products, lungs, raw",
+        "food_id": "USDA_SR:174359",
+        "g": 250,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB1-275": [
+      {
+        "row": 8,
+        "normalized_label": "Sunflower oil",
+        "food_id": "BLS_4_0:Q320000",
+        "g": 55,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB2-195": [
+      {
+        "row": 5,
+        "normalized_label": "Drinking water",
+        "food_id": "BLS_4_0:N110000",
+        "g": 400,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB2-209": [
+      {
+        "row": 2,
+        "normalized_label": "Egg, yolk, raw, fresh",
+        "food_id": "USDA_SR:172184",
+        "g": 85,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB3-193": [
+      {
+        "row": 3,
+        "normalized_label": "Spring onion raw",
+        "food_id": "BLS_4_0:G482100",
+        "g": 90,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB3-217": [
+      {
+        "row": 5,
+        "normalized_label": "Hazelnut oil",
+        "food_id": "BLS_4_0:Q140000",
+        "g": 5,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ],
+    "MEB1-019": [
+      {
+        "row": 2,
+        "normalized_label": "Parsley leaf raw",
+        "food_id": "BLS_4_0:G250100",
+        "g": 20,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      },
+      {
+        "row": 2,
+        "normalized_label": "Peppermint, fresh",
+        "food_id": "USDA_SR:173474",
+        "g": 20,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      },
+      {
+        "row": 2,
+        "normalized_label": "Celery, raw",
+        "food_id": "USDA_SR:169988",
+        "g": 10,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      },
+      {
+        "row": 2,
+        "normalized_label": "Carrots, raw",
+        "food_id": "USDA_SR:170393",
+        "g": 60,
+        "proxy": true,
+        "quantity_tier": "source_reference_scenario"
+      }
+    ]
+  },
+  "version": 21,
+  "release_approved": false
+}
