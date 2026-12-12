@@ -1,0 +1,2474 @@
+{
+  "version": 27,
+  "scope": "All still-unclassified calculable MEB source pages; heuristic signals, not verified ingredient mappings and not applied in calculations",
+  "signal_counts": {
+    "boil_simmer": 220,
+    "saute": 118,
+    "raw_assembly": 164,
+    "serve": 235,
+    "soak": 78,
+    "brine": 13,
+    "fry": 49,
+    "drain": 55,
+    "bake": 63,
+    "grill": 3
+  },
+  "recipes": {
+    "MEB1-003": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page13.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-005": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page15.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-077": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page87.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-111": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page121.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-113": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page123.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-115": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page125.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "fry",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-117": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page127.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-119": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page129.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-121": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page131.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-123": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page133.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-125": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page135.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-127": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page137.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-131": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page141.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-133": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page143.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-135": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page145.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-137": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page147.html",
+      "method_signals": [
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-139": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page149.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "drain",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-141": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page151.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-143": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page153.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-145": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page155.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-147": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page157.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-149": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page159.html",
+      "method_signals": [
+        "boil_simmer",
+        "grill",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-159": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page169.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-161": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page171.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-163": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page173.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-165": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page175.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-167": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page177.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-169": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page179.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-171": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page181.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-173": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page183.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-175": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page185.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-177": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page187.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-181": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page191.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-183": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page193.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-185": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page195.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-187": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page197.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-189": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page199.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-191": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page201.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-195": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page205.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-197": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page207.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-199": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page209.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-201": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page211.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-205": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page215.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-207": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page217.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-211": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page221.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-213": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page223.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-215": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page225.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-217": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page227.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-219": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page229.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-221": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page231.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-223": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page233.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-229": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page239.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-233": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page243.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-235": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page245.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-237": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page247.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-239": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page249.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-241": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page251.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-245": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page255.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-247": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page257.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-249": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page259.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-257": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page267.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-259": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page269.html",
+      "method_signals": [
+        "boil_simmer",
+        "grill",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-261": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page271.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-265": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page275.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-267": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page277.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-269": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page279.html",
+      "method_signals": [
+        "boil_simmer"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-271": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page281.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-275": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page285.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-279": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page289.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-281": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page291.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-287": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page297.html",
+      "method_signals": [
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-291": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page301.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-293": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page303.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-295": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page305.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-297": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page307.html",
+      "method_signals": [
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-301": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page311.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-305": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page315.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-307": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page317.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB1-309": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/1/files/assets/basic-html/page319.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-003": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page13.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-005": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page15.html",
+      "method_signals": [
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-009": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page19.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-011": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page21.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-013": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page23.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-015": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page25.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-017": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page27.html",
+      "method_signals": [
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-019": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page29.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-021": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page31.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-023": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page33.html",
+      "method_signals": [
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-027": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page37.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-029": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page39.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-031": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page41.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-033": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page43.html",
+      "method_signals": [
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-035": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page45.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-037": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page47.html",
+      "method_signals": [
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-041": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page51.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-043": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page53.html",
+      "method_signals": [
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-047": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page57.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-049": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page59.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-051": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page61.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-055": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page65.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-057": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page67.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-059": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page69.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-061": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page71.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-063": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page73.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-065": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page75.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-069": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page79.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-071": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page81.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-073": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page83.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-077": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page87.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-085": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page95.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-087": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page97.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-091": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page101.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-095": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page105.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-097": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page107.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-099": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page109.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-101": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page111.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-105": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page115.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "drain",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-107": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page117.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-111": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page121.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-113": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page123.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-119": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page129.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-121": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page131.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-123": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page133.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-125": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page135.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-129": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page139.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-131": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page141.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-133": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page143.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-137": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page147.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-139": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page149.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-141": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page151.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-143": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page153.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-145": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page155.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-149": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page159.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-151": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page161.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-153": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page163.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-157": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page167.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-163": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page173.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-165": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page175.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-169": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page179.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-171": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page181.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-173": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page183.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-175": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page185.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-177": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page187.html",
+      "method_signals": [
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-187": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page197.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-189": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page199.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-193": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page203.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-195": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page205.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-197": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page207.html",
+      "method_signals": [
+        "saute",
+        "raw_assembly"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-199": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page209.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-205": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page215.html",
+      "method_signals": [
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-209": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page219.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-215": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page225.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-225": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page235.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-229": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page239.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-231": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page241.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-235": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page245.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "grill",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-237": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page247.html",
+      "method_signals": [
+        "saute",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-239": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page249.html",
+      "method_signals": [
+        "bake",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-241": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page251.html",
+      "method_signals": [
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-245": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page255.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-247": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page257.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-249": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page259.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-253": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page263.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-255": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page265.html",
+      "method_signals": [
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-265": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page275.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-267": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page277.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-269": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page279.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-271": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page281.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-273": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page283.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-277": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page287.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-281": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page291.html",
+      "method_signals": [
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-283": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page293.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-285": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page295.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-287": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page297.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-289": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page299.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-291": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page301.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-293": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page303.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB2-295": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/2/files/assets/basic-html/page305.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-007": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page17.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-021": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page31.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-097": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page107.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-099": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page109.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-101": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page111.html",
+      "method_signals": [
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-109": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page119.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-113": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page123.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-115": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page125.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-117": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page127.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-123": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page133.html",
+      "method_signals": [
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-127": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page137.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-129": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page139.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-131": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page141.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-133": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page143.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-137": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page147.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-139": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page149.html",
+      "method_signals": [
+        "boil_simmer",
+        "bake",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-145": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page155.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-149": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page159.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-151": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page161.html",
+      "method_signals": [
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-153": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page163.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-157": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page167.html",
+      "method_signals": [
+        "fry",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-159": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page169.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-161": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page171.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-163": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page173.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-165": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page175.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-167": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page177.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-171": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page181.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-173": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page183.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-177": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page187.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-179": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page189.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-181": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page191.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-183": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page193.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-185": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page195.html",
+      "method_signals": [
+        "boil_simmer",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-187": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page197.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-191": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page201.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-193": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page203.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-195": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page205.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-199": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page209.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-205": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page215.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-207": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page217.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-209": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page219.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-211": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page221.html",
+      "method_signals": [
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-213": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page223.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "bake",
+        "drain",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-215": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page225.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-217": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page227.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-219": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page229.html",
+      "method_signals": [
+        "boil_simmer",
+        "serve",
+        "brine"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-221": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page231.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-223": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page233.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-225": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page235.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-227": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page237.html",
+      "method_signals": [
+        "boil_simmer",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-229": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page239.html",
+      "method_signals": [
+        "saute",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-231": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page241.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-239": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page249.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-241": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page251.html",
+      "method_signals": [
+        "boil_simmer",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-247": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page257.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-249": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page259.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-255": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page265.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-257": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page267.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-259": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page269.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-261": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page271.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-263": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page273.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-267": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page277.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "serve",
+        "soak"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-271": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page281.html",
+      "method_signals": [
+        "boil_simmer",
+        "saute",
+        "fry",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    },
+    "MEB3-273": {
+      "source_url": "https://mtegm.meb.gov.tr/tr/yemekkitabi/3/files/assets/basic-html/page283.html",
+      "method_signals": [
+        "boil_simmer",
+        "fry",
+        "drain",
+        "raw_assembly",
+        "serve"
+      ],
+      "status": "candidate_only_not_used_for_nutrition"
+    }
+  }
+}
