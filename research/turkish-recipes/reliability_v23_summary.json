@@ -1,0 +1,63 @@
+{
+  "version": 23,
+  "recipe_status": {
+    "ingredient_estimate_only": 378,
+    "review_required": 68,
+    "incomplete": 43,
+    "cooked_analogue_estimate": 34,
+    "assembled_base_estimate": 2
+  },
+  "sodium_status": {
+    "known_ingredient_subtotal_plus_unknown_added_salt": 145,
+    "base_excludes_pickle_garnish": 5,
+    "calculated_ingredient_sodium": 284,
+    "missing_ingredient_sodium": 36,
+    "brine_retention_unknown": 8,
+    "calculated_from_brined_product_proxy": 2,
+    "base_subtotal_excludes_served_yogurt": 2
+  },
+  "flag_counts": {
+    "no_verified_cooked_yield": 448,
+    "no_source_serving": 149,
+    "sodium_incomplete": 190,
+    "sodium_requires_scope_notice": 198,
+    "pickle_garnish_not_in_base": 5,
+    "excluded_ingredients": 171,
+    "estimated_or_proxy_inputs": 288,
+    "water_or_nutrient_loss_unquantified": 13,
+    "unknown_micronutrients": 157,
+    "manual_source_review": 24,
+    "oil_quantity_estimated_or_uncertain": 50,
+    "micronutrient_review": 4,
+    "source_portion_energy_review": 38,
+    "brine_sodium_retention_unknown": 10,
+    "optional_yogurt_variant_excluded": 6,
+    "oil_absorption_uncertain": 37,
+    "brined_product_sodium_variable": 2,
+    "served_yogurt_quantity_unknown": 3,
+    "source_checked_assembled_base": 4,
+    "syrup_retention_review": 13,
+    "qc_failed": 1,
+    "cooked_recompute_required": 1
+  },
+  "oil_rows_by_kind": {
+    "saute": 5,
+    "topping": 10,
+    "integrated": 6,
+    "estimated_absorption": 12,
+    "frying_medium": 2,
+    "brush": 4,
+    "applied": 7,
+    "allocation_uncertain": 6,
+    "small": 2,
+    "pan": 2
+  },
+  "source_method_screen": {
+    "brine": 18,
+    "drain": 20,
+    "sauce": 35,
+    "fry": 9,
+    "syrup": 13
+  },
+  "release_approved": 0
+}
