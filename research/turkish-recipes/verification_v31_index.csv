@@ -1,0 +1,483 @@
+id,name,status,nominal_kcal,transfer_review,portion_status,sodium_scope,yield_basis,source_correction,release_approved
+MEB1-003,ARABAŞI ÇORBASI,source_classified_scenario,4546.047,possible_duplicate_fat_listing,no_source_count,True,,False,False
+MEB1-005,ARABAŞI ÇORBASI,source_classified_scenario,4775.98,,nominal_source_count_not_measured,True,,False,False
+MEB1-007,ARABAŞI,source_classified_scenario,1892.7,,nominal_source_count_not_measured,False,,False,False
+MEB1-009,AYRAN AŞI,source_classified_scenario,2101.12,,nominal_source_count_not_measured,False,,False,False
+MEB1-011,AYRAN ÇORBASI,source_classified_scenario,1533.5,,nominal_source_count_not_measured,True,,False,False
+MEB1-013,BACAKLI ÇORBA,source_classified_scenario,1279.122,,nominal_source_count_not_measured,True,,False,False
+MEB1-015,BAĞ YAPRAĞI ÇORBASI,source_classified_scenario,1949.375,,nominal_source_count_not_measured,False,,False,False
+MEB1-017,BAKLA ÇORBASI,source_classified_scenario,681.396,,nominal_source_count_not_measured,True,,False,False
+MEB1-019,BALIK ÇORBASI,source_classified_scenario,3165.971,broth_allocation_uncertain,nominal_source_count_not_measured,False,,False,False
+MEB1-021,ÇALI ÇİLEĞİ ÇORBASI,source_classified_scenario,1317.287,strawberry_cooking_water_fate_not_stated,nominal_source_count_not_measured,False,,False,False
+MEB1-023,ÇATAL AŞI ÇORBASI,source_classified_scenario,2140.502,,nominal_source_count_not_measured,True,,False,False
+MEB1-025,DARI (MISIR) ÇORBASI,source_classified_scenario,1277.362,,nominal_source_count_not_measured,True,,False,False
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,source_classified_scenario,1532.495,,nominal_source_count_not_measured,True,,False,False
+MEB1-029,DÜĞÜN ÇORBASI,source_classified_scenario,777.7703,broth_reused,nominal_source_count_not_measured,True,,False,False
+MEB1-031,EKŞİ AŞI,source_classified_scenario,2417.173,,nominal_source_count_not_measured,False,,False,False
+MEB1-033,EKŞİLİ ÇORBA,source_classified_scenario,2903.7689,,nominal_source_count_not_measured,False,,False,False
+MEB1-035,ERİŞTE ÇORBASI,source_classified_scenario,550.031,,no_source_count,True,,False,False
+MEB1-037,ERİŞTE ÇORBASI,source_classified_scenario,2874.6339,,no_source_count,True,,False,False
+MEB1-039,ERZİNCAN UN ÇORBASI,source_classified_scenario,1205.873,,nominal_source_count_not_measured,True,,False,False
+MEB1-041,FASULYE ÇORBASI,source_classified_scenario,709.372,,nominal_source_count_not_measured,False,,False,False
+MEB1-043,FASULYELİ KARA KABAK ÇORBASI,source_classified_scenario,602.2845,,nominal_source_count_not_measured,False,,False,False
+MEB1-045,HARPUT ÇORBASI,source_classified_scenario,5849.315,separate_legume_broth_fate_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-047,ISIRGAN OTU ÇORBASI,source_classified_scenario,1427.346,,nominal_source_count_not_measured,True,,False,False
+MEB1-049,KARALAHANA (PANCAR) ÇORBASI,source_classified_scenario,1942.8065,separate_broth_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-051,KARA ÇORBA,source_classified_scenario,1838.222,,no_source_count,True,,False,False
+MEB1-053,KESME ÇORBASI,source_classified_scenario,2995.32,,nominal_source_count_not_measured,False,,False,False
+MEB1-055,KIZILCIK TARHANASI ÇORBASI,source_classified_scenario,906.3847,,nominal_source_count_not_measured,False,,False,False
+MEB1-057,KIZILCIK TARHANASI,source_classified_scenario,364.7966,,nominal_source_count_not_measured,True,,False,False
+MEB1-059,KARA LAHANA ÇORBASI,source_classified_scenario,919.412,,nominal_source_count_not_measured,True,,False,False
+MEB1-061,LEPE,source_classified_scenario,1649.25,,no_source_count,True,,False,False
+MEB1-063,MAŞ ÇORBASI,source_classified_scenario,2743.791,,nominal_source_count_not_measured,True,,False,False
+MEB1-067,MISIR ÇORBASI,source_classified_scenario,1410.84,separate_broth_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-069,MURADİYE ÇORBASI,source_classified_scenario,877.9835,,nominal_source_count_not_measured,False,,False,False
+MEB1-071,OVAMAÇ ÇORBASI,source_classified_scenario,940.16,,nominal_source_count_not_measured,True,,False,False
+MEB1-075,SAKALA ÇARPAN ÇORBA,source_classified_scenario,1126.971,,nominal_source_count_not_measured,False,,False,False
+MEB1-077,SIKICIK ÇORBASI,source_classified_scenario,2097.9541,,nominal_source_count_not_measured,True,,False,False
+MEB1-079,SOĞUK YOĞURT ÇORBASI,source_classified_scenario,1416.505,,nominal_source_count_not_measured,True,,False,False
+MEB1-081,SÜT ÇORBASI,source_classified_scenario,1309.7,,nominal_source_count_not_measured,True,,False,False
+MEB1-083,TARHANA AŞI,source_classified_scenario,1545.4492,,no_source_count,False,,False,False
+MEB1-085,TARHANA ÇORBASI,source_classified_scenario,1514.3825,,nominal_source_count_not_measured,True,,False,False
+MEB1-087,TAHRİNLİ ÇORBA,source_classified_scenario,1166.7856,,nominal_source_count_not_measured,True,,False,False
+MEB1-089,TAZE FASULYE ÇORBASI,source_classified_scenario,450.412,bean_cooking_water_fate_not_stated,nominal_source_count_not_measured,False,,False,False
+MEB1-091,TERMAL ÇORBASI,source_classified_scenario,731.514,,nominal_source_count_not_measured,True,,False,False
+MEB1-093,TİRİT,source_classified_scenario,685.6425,,nominal_source_count_not_measured,False,,False,False
+MEB1-095,TOPALAK ÇORBA,source_classified_scenario,4432.622,separate_broth_unknown,no_source_count,True,,False,False
+MEB1-097,TOYGA ÇORBA,source_classified_scenario,1763.9544,,no_source_count,False,,False,False
+MEB1-099,TOYGA ÇORBASI,source_classified_scenario,1498.0365,,nominal_source_count_not_measured,True,,False,False
+MEB1-101,TUTMAÇ ÇORBASI,source_classified_scenario,1267.7409,broth_reused,nominal_source_count_not_measured,True,,False,False
+MEB1-103,YALANCI TOPALAK,source_classified_scenario,1553.55,,nominal_source_count_not_measured,True,,False,False
+MEB1-105,YARMA ÇORBASI,source_classified_scenario,1311.722,separate_broth_discarded,nominal_source_count_not_measured,True,,False,False
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,source_classified_scenario,1196.932,,nominal_source_count_not_measured,True,,False,False
+MEB1-111,AKÇAABAT KÖFTESİ,source_classified_scenario,813.3725,fat_drip_unknown,nominal_source_count_not_measured,True,,False,False
+MEB1-113,ANALIKIZLI KÖFTE,source_classified_scenario,7545.491,drained_cooking_water,nominal_source_count_not_measured,False,,False,False
+MEB1-115,ANKARA TAVA,source_classified_scenario,1951.9576,,no_source_count,True,,False,False
+MEB1-117,AŞUR,source_classified_scenario,5520.225,,no_source_count,False,,False,False
+MEB1-119,AYVA BORANİSİ,source_classified_scenario,1442.693,,no_source_count,True,,False,False
+MEB1-121,AYVA DOLMASI,source_classified_scenario,1880.24,,nominal_source_count_not_measured,True,,False,False
+MEB1-123,AYVALI ET YEMEĞİ,source_classified_scenario,1730.11,,nominal_source_count_not_measured,True,,False,False
+MEB1-125,BAMYA,source_classified_scenario,1203.9594,okra_water_fate_uncertain,nominal_source_count_not_measured,True,,False,False
+MEB1-127,BASDA,source_classified_scenario,3335.511,,nominal_source_count_not_measured,False,,False,False
+MEB1-131,BEYPAZARI GÜVECİ,source_classified_scenario,4858.0825,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB1-133,BULAK SOĞAN DOLMASI,source_classified_scenario,1785.9625,drained_water,no_source_count,False,,False,False
+MEB1-135,BÜRYAN,source_classified_scenario,5427.806,,no_source_count,True,,False,False
+MEB1-137,BÜRYAN (PERİVE),source_classified_scenario,1210.0,fat_drip_unknown,nominal_source_count_not_measured,True,,False,False
+MEB1-139,CİĞER SARMA,source_classified_scenario,3861.025,,no_source_count,True,,False,False
+MEB1-141,CİĞER SARMA,source_classified_scenario,6715.5,,nominal_source_count_not_measured,True,,False,False
+MEB1-143,CİĞER SOTE,source_classified_scenario,1770.8975,,nominal_source_count_not_measured,True,,False,False
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,source_classified_scenario,2598.4825,marinade_retention_unknown,no_source_count,True,,False,False
+MEB1-147,ÇİRLEME,source_classified_scenario,7205.65,,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB1-149,ÇÖP ŞİŞ,source_classified_scenario,798.6,fat_drip_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-155,ELİ BÖĞRÜNDE,source_classified_scenario,1128.395,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+MEB1-157,ELMA AŞI,source_classified_scenario,2301.0,,no_source_count,True,,False,False
+MEB1-159,ETLİ ARMUT YAPRAK SARMASI,source_classified_scenario,2071.875,brine_alternative;drained_water,no_source_count,True,,False,False
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,source_classified_scenario,1973.6765,,no_source_count,True,,False,False
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,source_classified_scenario,1341.7739,,nominal_source_count_not_measured,True,,False,False
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,source_classified_scenario,1629.475,drained_water,no_source_count,True,,False,False
+MEB1-167,ETLİ LAHANA DOLMASI,source_classified_scenario,1992.7145,,no_source_count,True,,False,False
+MEB1-169,ETLİ PAZI BORANİ,source_classified_scenario,2848.87,frying_oil_absorption_unknown,nominal_source_count_not_measured,True,,False,False
+MEB1-171,ETLİ ÜZÜM YAPRAĞI SARMASI,source_classified_scenario,2288.7238,brine_alternative;drained_water,nominal_source_count_not_measured,True,,False,False
+MEB1-173,ERİK TAVASI,source_classified_scenario,2306.52,,nominal_source_count_not_measured,True,,False,False
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,source_classified_scenario,1933.55,,nominal_source_count_not_measured,True,,False,False
+MEB1-177,FIRIN KEBABI,source_classified_scenario,2729.0,fat_retention_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-179,FIRIN KEŞKEĞİ,source_classified_scenario,2987.531,,nominal_source_count_not_measured,False,,False,False
+MEB1-181,GILORİK,source_classified_scenario,1763.1831,,no_source_count,True,,False,False
+MEB1-183,GÜVEÇTE ET,source_classified_scenario,2367.425,,no_source_count,True,,False,False
+MEB1-185,HARPUT KÖFTE,source_classified_scenario,3543.676,optional_broth_discard,no_source_count,False,,False,False
+MEB1-187,HAŞUL,source_classified_scenario,3528.148,,no_source_count,False,,False,False
+MEB1-189,HOMAÇA,source_classified_scenario,824.75,frying_fat_retention_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-191,ITIR YAPRAKLI TAZE ASMA YAPRAĞI SARMASI,source_classified_scenario,6323.55,,no_source_count,False,,False,False
+MEB1-193,İÇLİ KÖFTE,source_classified_scenario,6419.385,frying_optional_not_counted;boiling_water_and_yield_unknown,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB1-195,İZMİR KÖFTE,source_classified_scenario,2475.33,frying_oil_absorption_unknown,nominal_source_count_not_measured,True,,False,False
+MEB1-197,İSKİLİP KEBABI,source_classified_scenario,12802.55,drained_water;brine_wash,no_source_count,True,,False,False
+MEB1-199,İŞKEMBE (PART) DOLMASI,source_classified_scenario,2106.0075,,no_source_count,False,,False,False
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),source_classified_scenario,5410.0,optional_broth_discard,no_source_count,True,,False,False
+MEB1-205,KABAK BASTI,source_classified_scenario,3235.1461,,nominal_source_count_not_measured,False,,False,False
+MEB1-207,KABAK BORANİYESİ,source_classified_scenario,1987.622,drained_water,no_source_count,False,,False,False
+MEB1-211,KABUNE,source_classified_scenario,6743.1199,,nominal_source_count_not_measured,True,,False,False
+MEB1-213,KABURGA DOLMASI,source_classified_scenario,5557.62,drained_water,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB1-215,KÂĞIT KEBABI,source_classified_scenario,564.8,,no_source_count,False,,False,False
+MEB1-217,KAPAMA (ÇÖMLEK KAPAMASI),source_classified_scenario,3084.877,drained_rice_soak,nominal_source_count_not_measured,False,,False,False
+MEB1-219,KARALAHANA SARMASI,source_classified_scenario,3432.064,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB1-221,KAYSERİ TAVA,source_classified_scenario,4073.515,,no_source_count,True,,False,False
+MEB1-223,KAZ TİRİDİ,source_classified_scenario,12782.5,removed_fat_unknown,no_source_count,False,,False,False
+MEB1-227,KESKİN TAVA,source_classified_scenario,2340.03,,nominal_source_count_not_measured,False,,False,False
+MEB1-229,KEŞKEK,source_classified_scenario,8201.286,,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB1-233,KİFTİK,source_classified_scenario,5378.139,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB1-235,KİLİS TAVA,source_classified_scenario,4226.88,,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB1-237,KİTEL (SİİRT KÖFTESİ),source_classified_scenario,4157.88,drained_water,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB1-239,KORKOTİLİ (LAHANA) SARMASI,source_classified_scenario,2492.84,drained_water;salt_in_drained_water_row_2,nominal_source_count_not_measured,True,,False,False
+MEB1-241,KURU KARAKABAK SARMASI,source_classified_scenario,1988.3244,,nominal_source_count_not_measured,False,,False,False
+MEB1-243,KUZU ETLİ ARAPSAÇI,source_classified_scenario,2067.26,,no_source_count,False,,False,False
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,source_classified_scenario,2840.635,drained_water,no_source_count,True,,False,False
+MEB1-247,KUZU GÜVEÇ,source_classified_scenario,1092.65,,nominal_source_count_not_measured,False,,False,False
+MEB1-249,MAKLUBE (ÇEVİRME),source_classified_scenario,3517.5,frying_oil_absorption_unknown;brine_wash,no_source_count,True,,False,False
+MEB1-251,MANİSA KEBABI,source_reviewed_blocked,,drained_liquid_unquantified,nominal_source_count_not_measured,False,,False,False
+MEB1-255,ODUN KÖFTE,source_classified_scenario,3156.13,,no_source_count,False,,False,False
+MEB1-257,ORMAN KEBABI,source_classified_scenario,1006.482,drained_water,no_source_count,True,,False,False
+MEB1-259,ÖDEMİŞ KEBABI (KÖFTESİ),source_classified_scenario,3207.7275,fat_drip_unknown,nominal_source_count_not_measured,False,,False,False
+MEB1-261,ORUK,source_classified_scenario,2403.525,,nominal_source_count_not_measured,True,,False,False
+MEB1-265,PATLICAN (BADILCAN) MUSAKKASI,source_classified_scenario,1399.275,frying_oil_absorption_unknown;drained_water;brine_wash,no_source_count,True,,False,False
+MEB1-267,PIRASA DOLMASI,source_classified_scenario,2576.543,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB1-269,PIRASA DOLMA,source_classified_scenario,1071.46,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB1-271,PIRASA MUSAKKA,source_classified_scenario,868.5,,nominal_source_count_not_measured,True,,False,False
+MEB1-275,SAZAN DOLMASI,source_classified_scenario,8681.825,,nominal_source_count_not_measured,True,,False,False
+MEB1-277,SİVAS KÖFTESİ,source_classified_scenario,1400.0,,nominal_source_count_not_measured,True,existing_bognar_analogue_yield,False,False
+MEB1-279,SULU KÖFTE,source_classified_scenario,2146.155,,nominal_source_count_not_measured,True,,False,False
+MEB1-281,ŞEYH EL MAHŞE,source_classified_scenario,1208.2,frying_oil_absorption_unknown,nominal_source_count_not_measured,True,,False,False
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),source_classified_scenario,1035.8075,,nominal_source_count_not_measured,True,existing_bognar_analogue_yield,False,False
+MEB1-287,TAVUKLU TİLKİŞEN KAVURMA,source_classified_scenario,859.864,,nominal_source_count_not_measured,False,,False,False
+MEB1-289,TESTİ KEBABI,source_classified_scenario,1015.497,,nominal_source_count_not_measured,True,existing_bognar_analogue_yield,False,False
+MEB1-291,TEPSİ KEBABI,source_classified_scenario,590.645,,nominal_source_count_not_measured,True,,False,False
+MEB1-293,TEPSİ KIYMA,source_classified_scenario,1769.74,,nominal_source_count_not_measured,False,,False,False
+MEB1-295,TONUS KÖFTESİ,source_classified_scenario,2623.938,optional_broth_discard,nominal_source_count_not_measured,False,,False,False
+MEB1-297,TOPALAK,source_classified_scenario,3792.845,,nominal_source_count_not_measured,True,,False,False
+MEB1-301,YUVALAMA,source_classified_scenario,6295.62,,nominal_source_count_not_measured,True,,False,False
+MEB1-303,YOĞURTLU KÖFTE,source_classified_scenario,2114.2139,,nominal_source_count_not_measured,False,,False,False
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,source_classified_scenario,3811.96,,no_source_count,True,,False,False
+MEB1-307,YÖRESEL KEŞKEK,source_classified_scenario,6534.325,fat_retention_unknown,no_source_count,True,,False,False
+MEB1-309,ZEYTİNYAĞLI TEPSİ ORUĞU,source_classified_scenario,6775.108,,no_source_count,False,,False,False
+MEB2-003,BASMA PİDE,source_classified_scenario,1979.0155,,no_source_count,True,,False,False
+MEB2-005,BATMA,source_classified_scenario,2018.7,,nominal_source_count_not_measured,False,,False,False
+MEB2-007,BAZLAMA,source_classified_scenario,10983.3225,,no_source_count,False,existing_bognar_analogue_yield,False,False
+MEB2-009,BİDELEME,source_classified_scenario,1399.17,drained_water,no_source_count,False,,False,False
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),source_classified_scenario,6645.95,,nominal_source_count_not_measured,True,,False,False
+MEB2-013,CEVİZLİ GÖMEÇ,source_classified_scenario,10785.355,,nominal_source_count_not_measured,False,,False,False
+MEB2-015,CİMCİK,source_classified_scenario,2641.66,drained_water;discard_water_row_5;salt_in_drained_water_row_6,nominal_source_count_not_measured,True,,False,False
+MEB2-017,CİMCİK,source_classified_scenario,2914.705,drained_water,no_source_count,False,,False,False
+MEB2-019,CİNCİNELİ SU BÖREĞİ,source_classified_scenario,5579.5,drained_water,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-021,ÇAKMAK,source_classified_scenario,5278.12,,no_source_count,False,,False,False
+MEB2-023,Çİ BÖREK,source_classified_scenario,2294.4375,frying_oil_absorption_unknown,nominal_source_count_not_measured,False,,False,False
+MEB2-027,ÇİLLİ,source_classified_scenario,6505.2835,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-029,ÇINGILLI PİLAV,source_classified_scenario,2054.4952,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB2-031,DOLMA İÇİ,source_classified_scenario,708.0,,no_source_count,True,,False,False
+MEB2-033,EL KÖFTESİ,source_classified_scenario,4377.255,frying_oil_absorption_unknown,nominal_source_count_not_measured,False,,False,False
+MEB2-035,ETLİ EKMEK,source_classified_scenario,3820.1375,,no_source_count,False,,False,False
+MEB2-037,ETLİ EKMEK,source_classified_scenario,5766.9,,not_reportable_source_count_needs_yield_review,True,,True,False
+MEB2-039,ERZURUM KETESİ,source_classified_scenario,8664.05,,no_source_count,False,,False,False
+MEB2-041,FELLAH KÖFTESİ,source_classified_scenario,1568.8246,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB2-043,GÖBETE BÖREĞİ,source_classified_scenario,3087.554,,nominal_source_count_not_measured,False,,False,False
+MEB2-045,GÖZLEME (YAĞLI EKMEK),source_classified_scenario,2557.3,griddle_oil_split_not_stated,no_source_count,True,existing_bognar_analogue_yield,False,False
+MEB2-047,HALUŞKA,source_classified_scenario,2289.9168,drained_water,no_source_count,False,,False,False
+MEB2-049,HAMSİLİ PİLAV,source_classified_scenario,3240.2746,,no_source_count,False,,False,False
+MEB2-051,HAMSİLİ EKMEK,source_classified_scenario,4633.67,brine_ingredient,no_source_count,True,,False,False
+MEB2-053,HANGEL,source_classified_scenario,2362.183,dough_cooking_water_fate_not_stated,no_source_count,False,,False,False
+MEB2-055,HAŞHAŞLI KÖMBE,source_classified_scenario,5885.64,,no_source_count,False,,False,False
+MEB2-057,HIDIRELLEZ PİLAVI,source_classified_scenario,3855.6,broth_fate_uncertain,no_source_count,True,,False,False
+MEB2-059,HINGAL,source_classified_scenario,2160.002,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB2-061,ISLAMA,source_classified_scenario,7885.9,,no_source_count,False,,False,False
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),source_classified_scenario,3251.053,squeezed_liquid_unknown,nominal_source_count_not_measured,True,,False,False
+MEB2-065,İÇ ETLİ HAMUR,source_classified_scenario,9682.04,drained_water,no_source_count,True,,False,False
+MEB2-067,KABAK BÖREĞİ,source_classified_scenario,11666.27,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-069,KABAKLI GÖZLEME,source_classified_scenario,2344.0965,,nominal_source_count_not_measured,True,,False,False
+MEB2-071,KAÇAMAK,source_classified_scenario,3947.793,,nominal_source_count_not_measured,False,,False,False
+MEB2-073,KAHA,source_classified_scenario,4663.0305,frying_oil_absorption_unknown;syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-077,KANDİLLİ MANTI,source_classified_scenario,8206.8,,nominal_source_count_not_measured,True,,False,False
+MEB2-081,KAŞIK HAMURU,source_classified_scenario,683.667,,nominal_source_count_not_measured,True,,False,False
+MEB2-083,KAYPANCAK,source_reviewed_blocked,,,no_source_count,False,,False,False
+MEB2-085,KAYTAZ BÖREĞİ,source_classified_scenario,5833.8912,,no_source_count,True,,False,False
+MEB2-087,KIYMALI NOKUL,source_classified_scenario,6604.095,,no_source_count,False,,False,False
+MEB2-091,KOZA KABUĞU,source_classified_scenario,2612.4911,drained_water;frying_oil_absorption_unknown,no_source_count,False,,False,False
+MEB2-093,KURU ÜZÜMLÜ PİLAV,source_classified_scenario,1967.523,,no_source_count,True,,False,False
+MEB2-095,KUYMAK (KAZI KALDIRAN),source_classified_scenario,1676.574,,no_source_count,True,,False,False
+MEB2-097,LEPE,source_classified_scenario,849.5997,,nominal_source_count_not_measured,False,,False,False
+MEB2-099,LOKUM PİLAVI,source_classified_scenario,4028.7,drained_water;discard_water_row_5;salt_in_drained_water_row_6,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-101,MANTI,source_classified_scenario,2096.745,,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,source_classified_scenario,2130.984,lentil_cooking_water_fate_not_stated,no_source_count,True,,False,False
+MEB2-105,MERCİMEKLİ BÜKME,source_classified_scenario,7607.95,,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-107,MERCİMEKLİ MANTI,source_classified_scenario,3529.9175,drained_water,no_source_count,True,,False,False
+MEB2-109,MOR HAVUÇ PİLAVI,source_classified_scenario,6314.4375,,no_source_count,True,,False,False
+MEB2-111,MUHAŞERLİ PİLAVI,source_classified_scenario,1583.2576,,no_source_count,False,,False,False
+MEB2-113,NOKUL,source_classified_scenario,6906.458,,no_source_count,True,,False,False
+MEB2-117,OVMAÇ,source_classified_scenario,2886.175,,nominal_source_count_not_measured,False,assembly_base_mass_assumption,False,False
+MEB2-119,PAT PAT,source_classified_scenario,1578.5,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB2-121,PAZILI BURMALI BÖREK,source_classified_scenario,3229.09,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB2-123,PEHLİLİ PİLAV,source_classified_scenario,3299.4479,marinade_retention_unknown,nominal_source_count_not_measured,False,,False,False
+MEB2-125,PERDE PİLAVI,source_classified_scenario,9858.7,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-127,PERİŞKA,source_classified_scenario,3235.0805,,no_source_count,True,,False,False
+MEB2-129,SAÇAKLI MANTI,source_classified_scenario,1407.5839,,nominal_source_count_not_measured,True,,False,False
+MEB2-131,SARIMSAKLI TAVUK BULGURU,source_classified_scenario,2489.8,frying_oil_absorption_unknown,nominal_source_count_not_measured,True,,False,False
+MEB2-133,SEMSEK,source_classified_scenario,7147.9,drained_water;frying_oil_absorption_unknown,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-135,SIRIN,source_classified_scenario,5152.955,,no_source_count,False,,False,False
+MEB2-137,SİRON,source_classified_scenario,3110.15,,no_source_count,True,,False,False
+MEB2-139,SU BÖREĞİ,source_classified_scenario,5645.175,drained_water,no_source_count,True,,False,False
+MEB2-141,ŞAM BÖREĞİ,source_classified_scenario,4288.615,drained_water,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-143,TAN PİLAVI,source_classified_scenario,5124.4,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-145,TAS PİLAVI,source_classified_scenario,2112.595,,nominal_source_count_not_measured,False,,False,False
+MEB2-147,TAŞ EKMEĞİ,source_classified_scenario,3821.331,syrup_uptake_and_yield_unknown,no_source_count,False,,False,False
+MEB2-149,TATAR GÖBETESİ,source_classified_scenario,13035.84,,no_source_count,True,,False,False
+MEB2-151,TAVŞAN İÇLİ PİLAV,source_classified_scenario,6528.9925,,no_source_count,True,,False,False
+MEB2-153,TIK TIK MANTI,source_classified_scenario,2395.567,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB2-155,VELİBAĞI,source_classified_scenario,2086.722,,no_source_count,False,existing_bognar_analogue_yield,False,False
+MEB2-157,YAĞLAMA,source_classified_scenario,3533.84,,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-161,YOĞURT BÖREĞİ,source_classified_scenario,4664.84,,nominal_source_count_not_measured,True,,False,False
+MEB2-163,YOĞURTLU KÂA,source_classified_scenario,4210.0544,,nominal_source_count_not_measured,True,,False,False
+MEB2-165,YUMRU MANTI,source_classified_scenario,2440.495,drained_water;frying_oil_absorption_unknown,no_source_count,False,,False,False
+MEB2-169,ANTALYA USULÜ TAHİNLİ KABAK TATLISI,source_classified_scenario,3148.8812,,nominal_source_count_not_measured,False,,False,False
+MEB2-171,BİCİ BİCİ,source_classified_scenario,751.75,,nominal_source_count_not_measured,False,,False,False
+MEB2-173,CENNET KÜNKÜ,source_classified_scenario,6162.6,frying_oil_absorption_unknown;syrup_retention_unknown,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-175,ÇAKAL HELVA,source_classified_scenario,3687.1,,no_source_count,False,,False,False
+MEB2-177,ÇITIRMAK,source_classified_scenario,1968.33,,no_source_count,False,,False,False
+MEB2-179,DUT UNU,source_classified_scenario,1021.2,,no_source_count,False,assembly_base_mass_assumption,False,False
+MEB2-181,DOLAZ,source_classified_scenario,3840.4,,nominal_source_count_not_measured,True,,False,False
+MEB2-183,EV BAKLAVASI,source_classified_scenario,10608.37,syrup_preparation_not_stated,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-187,FINDIKLI YUFKA TATLISI,source_classified_scenario,4771.0235,syrup_retention_unknown,nominal_source_count_not_measured,False,,False,False
+MEB2-189,FIRINDA PORTAKALLI VE ELMALI TAHİN HELVA,source_classified_scenario,1815.666,,nominal_source_count_not_measured,False,,False,False
+MEB2-191,GASEFE TATLISI,source_reviewed_blocked,,only_retained_syrup_eaten,nominal_source_count_not_measured,False,,False,False
+MEB2-193,GEREBİÇ,source_classified_scenario,25666.5,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-195,HAMURSUZ TATLISI,source_classified_scenario,6065.604,syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-197,HELVA,source_classified_scenario,612.912,,no_source_count,False,,False,False
+MEB2-199,HÖŞMERİM,source_classified_scenario,2781.251,,nominal_source_count_not_measured,True,,False,False
+MEB2-201,HÖŞMERİM,source_classified_scenario,4279.9,frying_fat_not_separate_in_list,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-203,HÖŞMERİM TATLISI,source_classified_scenario,4367.6,frying_vessel_not_stated,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-205,İZMİR LOKMA,source_classified_scenario,5944.57,frying_oil_absorption_unknown;syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-207,KADAYIF DOLMASI,source_reviewed_blocked,,oil_and_syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-209,KADI GÖBEĞİ,source_classified_scenario,7197.25,,no_source_count,False,,False,False
+MEB2-211,KARS HELVASI (UMAÇ),source_classified_scenario,3724.75,,no_source_count,False,,False,False
+MEB2-213,KAŞIK HAMURU (MAMALİKA),source_classified_scenario,815.412,,no_source_count,False,,False,False
+MEB2-215,KATMER,source_classified_scenario,20682.964,syrup_retention_unknown,no_source_count,True,,False,False
+MEB2-217,KATMER TATLISI,source_classified_scenario,10238.155,,no_source_count,False,,False,False
+MEB2-219,KAVŞAK TATLISI,source_classified_scenario,4398.5,,no_source_count,False,,False,False
+MEB2-221,"KAVUT (PIHTI, HELVA)",source_classified_scenario,9827.5,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-223,KAYGANA,source_classified_scenario,700.551,,no_source_count,True,existing_bognar_analogue_yield,False,False
+MEB2-225,KAYISI MUSAKKASI,source_classified_scenario,10772.915,drained_water,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-227,KAYISI TATLISI (ÇİR TATLISI),source_classified_scenario,2963.0,,no_source_count,False,,False,False
+MEB2-229,KAYSEFE,source_classified_scenario,1653.831,,nominal_source_count_not_measured,False,,False,False
+MEB2-231,KEDİ BATMAZ,source_classified_scenario,2907.5,,nominal_source_count_not_measured,True,,False,False
+MEB2-233,KEDİ BATMAZ,source_classified_scenario,3177.862,,no_source_count,True,,False,False
+MEB2-235,KÜNEFE,source_classified_scenario,13247.2367,syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-237,KURU TAVA TATLISI,source_classified_scenario,7313.814,frying_oil_absorption_unknown;syrup_retention_unknown,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-239,KÖY USULÜ TEL KADAYIF,source_classified_scenario,5493.2,,no_source_count,False,,False,False
+MEB2-241,MAFİŞ,source_classified_scenario,3237.7034,frying_oil_absorption_unknown;syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-243,MALAK,source_classified_scenario,1908.0,,no_source_count,True,,False,False
+MEB2-245,MAMALİNGA,source_classified_scenario,723.4692,,nominal_source_count_not_measured,False,,False,False
+MEB2-247,OKLAVA ÇEKMESİ,source_classified_scenario,10193.96,syrup_retention_unknown,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-249,ÖKSÜZ HELVASI,source_classified_scenario,4741.4,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-251,PEKMEZ BULAMACI (ÇAKAL ÇÖKTÜ),source_classified_scenario,1833.2,,nominal_source_count_not_measured,False,,False,False
+MEB2-253,PEKMEZ HELVASI,source_classified_scenario,4305.5,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-255,PESTİLLİ YUMURTA,source_classified_scenario,1932.531,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB2-257,PEPEÇURA,source_reviewed_blocked,,,no_source_count,False,,False,False
+MEB2-259,PEYNİR HELVASI,source_classified_scenario,6715.9761,,no_source_count,False,,False,False
+MEB2-261,PEYNİR SÜNDÜRMESİ,source_classified_scenario,6194.553,,nominal_source_count_not_measured,False,,False,False
+MEB2-263,PEYNİR TOPAĞI,source_classified_scenario,7108.8,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-265,SAMAKSA,source_classified_scenario,3815.0,,nominal_source_count_not_measured,False,,False,False
+MEB2-267,SÜTLÜ İNCİR TATLISI,source_classified_scenario,2149.89,,nominal_source_count_not_measured,False,,False,False
+MEB2-269,ŞEKER İŞİ,source_classified_scenario,6988.852,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-271,ŞEKERPARE,source_classified_scenario,8550.18,syrup_retention_unknown,no_source_count,False,,False,False
+MEB2-273,ŞILLIK,source_classified_scenario,2739.1,,nominal_source_count_not_measured,False,,False,False
+MEB2-277,TIRTIL TATLISI,source_classified_scenario,8763.1867,syrup_retention_unknown,not_reportable_source_count_needs_yield_review,True,,False,False
+MEB2-279,TOSMANKARA,source_classified_scenario,3729.2365,,nominal_source_count_not_measured,False,,False,False
+MEB2-281,UN HELVASI,source_classified_scenario,6049.25,,no_source_count,False,,False,False
+MEB2-283,YUFKA TATLISI,source_classified_scenario,2875.5,syrup_retention_unknown,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-285,YUMURTA HELVASI,source_classified_scenario,5403.1,,nominal_source_count_not_measured,False,,False,False
+MEB2-287,YUMURTA TATLISI,source_classified_scenario,9656.35,syrup_retention_unknown,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-289,ZERDE,source_classified_scenario,1033.65,infusion_transfer_unknown,nominal_source_count_not_measured,False,,False,False
+MEB2-291,ZERDE,source_classified_scenario,6845.0,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB2-293,ZERDE,source_classified_scenario,730.7061,,no_source_count,False,,False,False
+MEB2-295,ZERDE TATLISI,source_classified_scenario,1487.19,,nominal_source_count_not_measured,False,,False,False
+MEB3-005,AKKIZ,source_classified_scenario,1065.161,,nominal_source_count_not_measured,True,,False,False
+MEB3-007,ANTALYA PİYAZI,source_classified_scenario,3566.4995,drained_water;brine_wash,no_source_count,True,,True,False
+MEB3-009,ARAPSAÇI KAVURMASI,source_classified_scenario,680.551,,no_source_count,True,,False,False
+MEB3-011,BABAGANNUŞ,source_classified_scenario,727.1256,peel_loss_unknown,no_source_count,False,,False,False
+MEB3-013,BALCAN SOĞAN,source_classified_scenario,903.5644,peel_loss_unknown,no_source_count,True,,False,False
+MEB3-015,BAKLA,source_reviewed_blocked,,soaking_bath_fate_unknown,nominal_source_count_not_measured,True,,False,False
+MEB3-017,BAKLA DOLMASI,source_classified_scenario,3364.245,separate_soak_loss,no_source_count,True,,False,False
+MEB3-019,BAKLA EZMESİ,source_classified_scenario,3338.225,bean_cooking_water_fate_not_stated,no_source_count,False,existing_bognar_analogue_yield,False,False
+MEB3-021,BAKLA KIZARTMASI (YALANCI BALIK KIZARTMASI),source_classified_scenario,1220.76,frying_oil_absorption_unknown,nominal_source_count_not_measured,False,,False,False
+MEB3-023,BAT,source_classified_scenario,1773.855,,no_source_count,True,,False,False
+MEB3-025,BATIRIK,source_classified_scenario,9507.82,,nominal_source_count_not_measured,False,,False,False
+MEB3-027,BATIRIK,source_classified_scenario,4624.8787,,not_reportable_source_count_needs_yield_review,False,,False,False
+MEB3-029,BATIRMA (BATIRIK),source_classified_scenario,4870.9424,,nominal_source_count_not_measured,True,,False,False
+MEB3-031,BELLO (MERCİMEKLİ KÖFTE),source_classified_scenario,2094.37,,nominal_source_count_not_measured,False,,False,False
+MEB3-033,BEZELYE DİBLESİ,source_classified_scenario,2047.5,,nominal_source_count_not_measured,True,existing_bognar_analogue_yield,False,False
+MEB3-035,BEZELYE KIZARTMASI,source_classified_scenario,1771.9815,oil_absorption_uncertain,no_source_count,True,,False,False
+MEB3-037,BEZELYE TURŞUSU,source_classified_scenario,448.31,,nominal_source_count_not_measured,True,,False,False
+MEB3-039,BİBER TATARI,source_classified_scenario,1181.517,seed_loss_unknown,nominal_source_count_not_measured,True,,False,False
+MEB3-041,BİBER TURŞUSU KAVURMASI,source_classified_scenario,715.0,brined_product_sodium_variable,nominal_source_count_not_measured,True,,False,False
+MEB3-043,BORANA,source_classified_scenario,1309.1946,oil_absorption_uncertain,nominal_source_count_not_measured,False,,False,False
+MEB3-047,BÖRÜLCE GEVREĞİ,source_classified_scenario,1783.95,,nominal_source_count_not_measured,True,,False,False
+MEB3-049,BÖRÜLCE SALATASI,source_classified_scenario,2264.421,boiling_water_not_listed,nominal_source_count_not_measured,True,,False,False
+MEB3-051,CEVİZLİ YAPRAK SARMA,source_classified_scenario,2553.9,brine_retention_unknown,no_source_count,True,,False,False
+MEB3-053,CİBEZ SALATASI,source_classified_scenario,905.11,water_discarded,nominal_source_count_not_measured,False,,False,False
+MEB3-055,ÇINTAR KAVURMASI,source_classified_scenario,944.865,,nominal_source_count_not_measured,False,,False,False
+MEB3-057,ÇINTAR KIZARTMASI,source_classified_scenario,1136.9,oil_absorption_uncertain;soaking_liquid_unknown,nominal_source_count_not_measured,True,,False,False
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,source_classified_scenario,334.4,,nominal_source_count_not_measured,True,,False,False
+MEB3-063,ÇÖKELEKLİ BİBER DOLMASI,source_classified_scenario,4685.06,oil_absorption_uncertain,no_source_count,False,,False,False
+MEB3-065,ÇÜRÜTME,source_classified_scenario,1398.9783,,nominal_source_count_not_measured,False,,False,False
+MEB3-069,DIVIL,source_classified_scenario,1135.135,oil_absorption_uncertain,nominal_source_count_not_measured,True,,False,False
+MEB3-071,DİKENUCU KAVURMASI,source_classified_scenario,776.0002,,nominal_source_count_not_measured,True,,False,False
+MEB3-073,DİKENUCU SALATASI (KASİKE),source_classified_scenario,1081.2202,discard_water_row_2,nominal_source_count_not_measured,True,,False,False
+MEB3-075,DOMATESLİ BULGUR YEMEĞİ,source_classified_scenario,1166.015,,nominal_source_count_not_measured,False,,False,False
+MEB3-077,DÖNDERME (ISIRGAN OTU),source_classified_scenario,830.22,oil_absorption_uncertain,nominal_source_count_not_measured,True,,False,False
+MEB3-079,EBEGÜMECİ SARMASI,source_classified_scenario,1565.289,,no_source_count,False,,False,False
+MEB3-081,EBEGÜMECİ YEMEĞİ,source_classified_scenario,1344.7454,,nominal_source_count_not_measured,False,,False,False
+MEB3-085,EKŞİLİ PATLICAN,source_classified_scenario,354.1775,,nominal_source_count_not_measured,False,,False,False
+MEB3-087,ENGİNAR DOLMASI,source_classified_scenario,2480.227,edible_leaf_loss_unknown,nominal_source_count_not_measured,False,,False,False
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),source_classified_scenario,629.64,,nominal_source_count_not_measured,True,,False,False
+MEB3-093,FELLAH KÖFTESİ,source_classified_scenario,1859.56,,no_source_count,False,,False,False
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,source_classified_scenario,1430.8347,,no_source_count,True,,False,False
+MEB3-097,GALDİRİK DİBLESİ,source_classified_scenario,936.6686,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-099,GALDİRİK TURŞUSU,source_reviewed_blocked,,brine_unknown,no_source_count,True,,False,False
+MEB3-101,HAMSİ KUŞU,source_classified_scenario,2191.3262,frying_oil_absorption_unknown,nominal_source_count_not_measured,False,,False,False
+MEB3-103,HARŞO,source_classified_scenario,659.2675,,no_source_count,False,,False,False
+MEB3-105,HARDAL EKŞİLEMESİ,source_classified_scenario,666.735,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+MEB3-107,HİBEŞ,source_classified_scenario,1489.2705,,no_source_count,True,assembly_base_mass_assumption,False,False
+MEB3-109,ISIRGAN KUYMAĞI,source_classified_scenario,761.42,drained_water,no_source_count,True,,False,False
+MEB3-111,ISIRGAN SIZBALI,source_classified_scenario,787.74,discard_water_row_2,nominal_source_count_not_measured,True,,False,False
+MEB3-113,ISIRGAN YAĞLACI,source_classified_scenario,2729.985,drained_water,no_source_count,True,,False,False
+MEB3-115,ISPANAK BAŞI YEMEĞİ,source_classified_scenario,852.4239,,nominal_source_count_not_measured,False,,False,False
+MEB3-117,ISPANAK KÖKÜ TURŞUSU,source_classified_scenario,2284.2803,storage_retention_unknown,no_source_count,False,,False,False
+MEB3-119,ISPIT KAVURMASI,source_classified_scenario,1417.6266,,no_source_count,True,,False,False
+MEB3-123,KABAK MANTARI,source_classified_scenario,690.393,,nominal_source_count_not_measured,False,,False,False
+MEB3-127,KALAMAR DOLMASI,source_classified_scenario,2714.85,,nominal_source_count_not_measured,True,,False,False
+MEB3-129,KALDİREK (HODAN),source_classified_scenario,624.7818,discard_water_row_2;drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-131,KALDİRİK DOLMASI,source_classified_scenario,1998.9784,drained_water,no_source_count,True,,False,False
+MEB3-133,KALDİRİK KAVURMASI,source_classified_scenario,638.3892,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-137,KAYA KORUĞU YOĞURTLAMASI,source_classified_scenario,517.641,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB3-139,KAYIK,source_classified_scenario,1693.33,discard_water_row_10,nominal_source_count_not_measured,True,,False,False
+MEB3-145,KELEM (LAHANA) DOLMASI,source_classified_scenario,3030.0196,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-147,KELLE PEYNİRLİ PATLICAN,source_classified_scenario,1495.12,oil_scenario_bognar_breaded_veg_5g_per_100g,no_source_count,False,,False,False
+MEB3-149,KENGER DOLMASI,source_classified_scenario,2446.81,frying_oil_absorption_unknown,nominal_source_count_not_measured,True,,False,False
+MEB3-151,KISIR,source_classified_scenario,3284.8336,,nominal_source_count_not_measured,True,,False,False
+MEB3-153,KISIR,source_classified_scenario,3930.9067,,no_source_count,True,,False,False
+MEB3-157,KURU BİBER KIZARTMASI,source_classified_scenario,420.1275,drained_water;frying_oil_absorption_unknown,no_source_count,True,,False,False
+MEB3-159,KURUTULMUŞ PATLICAN YEMEĞİ,source_classified_scenario,1980.0966,drained_water,no_source_count,False,,False,False
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),source_reviewed_blocked,,,nominal_source_count_not_measured,True,,False,False
+MEB3-163,KOFİK DOLMA,source_classified_scenario,5690.0663,drained_water,no_source_count,True,,False,False
+MEB3-165,KÖLLE,source_classified_scenario,3019.0936,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),source_classified_scenario,3791.415,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-169,LOR DOLMASI,source_classified_scenario,3366.97,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+MEB3-171,MADIMAK,source_classified_scenario,2279.65,,nominal_source_count_not_measured,True,,False,False
+MEB3-173,MADIMAK,source_classified_scenario,888.4025,,no_source_count,False,,False,False
+MEB3-175,MIHLAMA (MIKLA),source_classified_scenario,2184.0,,no_source_count,True,,False,False
+MEB3-177,MERCİMEKLİ KÖFTE,source_classified_scenario,3716.62,,no_source_count,False,,False,False
+MEB3-179,MERCİMEKLİ YAPRAK SARMA,source_classified_scenario,3014.45,drained_water;brine_alternative,nominal_source_count_not_measured,True,,False,False
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,source_classified_scenario,1626.3922,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-183,MEREVCEN MÜCVERİ,source_classified_scenario,1365.9972,drained_water;frying_oil_absorption_unknown,no_source_count,True,,False,False
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,source_reviewed_blocked,,brine_unknown,no_source_count,True,,False,False
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,source_classified_scenario,625.3112,drained_water,no_source_count,True,,False,False
+MEB3-191,OT BULGURLAMASI,source_classified_scenario,894.7198,,nominal_source_count_not_measured,True,,False,False
+MEB3-193,OTLU ENGİNAR DOLMASI,source_classified_scenario,1717.995,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-195,OTLU KAYGANA,source_classified_scenario,684.6642,drained_water,no_source_count,True,,False,False
+MEB3-197,ÖVELEMEÇ,source_classified_scenario,4360.65,,nominal_source_count_not_measured,True,assembly_base_mass_assumption,False,False
+MEB3-199,ÖZEK KAVURMA,source_classified_scenario,714.5,,nominal_source_count_not_measured,True,,False,False
+MEB3-205,PANCAR YEMEĞİ,source_classified_scenario,1556.412,drained_water,nominal_source_count_not_measured,False,,False,False
+MEB3-207,PATATESLİ İÇLİ KÖFTE,source_classified_scenario,3075.493,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-209,PATLICAN BORANA,source_classified_scenario,533.455,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-211,PATLICANLI CİVE,source_classified_scenario,1270.135,,nominal_source_count_not_measured,False,,False,False
+MEB3-213,PIRASA DOLMASI,source_classified_scenario,2592.1164,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-215,PEZİK MIHLAMASI,source_classified_scenario,1082.31,,no_source_count,False,,False,False
+MEB3-217,PEZİK DÖŞEMESİ,source_classified_scenario,279.22,drained_water,no_source_count,True,,False,False
+MEB3-219,PEZİK KÖKÜ TURŞUSU,source_reviewed_blocked,,brine_unknown,nominal_source_count_not_measured,True,,False,False
+MEB3-221,PİRİNÇLİ SEMİZOTU,source_classified_scenario,724.561,,nominal_source_count_not_measured,False,,False,False
+MEB3-223,SAKARCA KIZARTMASI,source_classified_scenario,1974.025,drained_water,no_source_count,True,,False,False
+MEB3-225,SAKARCA TAVA,source_classified_scenario,396.7796,,no_source_count,False,,False,False
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),source_classified_scenario,1655.78,drained_water,no_source_count,True,,False,False
+MEB3-229,SETİK KÖFTE,source_classified_scenario,1198.8,,nominal_source_count_not_measured,True,,False,False
+MEB3-231,SOĞAN AŞI,source_classified_scenario,949.1,,no_source_count,True,,False,False
+MEB3-233,ŞAKŞUKA,source_reviewed_blocked,,fried_aubergine_oil_separate,nominal_source_count_not_measured,False,,False,False
+MEB3-239,TARATORLU PİYAZ,source_classified_scenario,2546.285,,no_source_count,False,source_read_preboiled_components_cold_assembly,False,False
+MEB3-241,TARHANA YOĞURDU (DORAK AŞI),source_classified_scenario,762.5339,,no_source_count,True,,False,False
+MEB3-243,TAZE FASULYE KAVURMASI,source_classified_scenario,1587.625,,nominal_source_count_not_measured,False,,False,False
+MEB3-247,TOLİK (EBEGÜMECİ),source_classified_scenario,1535.4045,,nominal_source_count_not_measured,True,,False,False
+MEB3-249,TOMARA TAVASI,source_classified_scenario,698.5365,drained_water,no_source_count,True,,False,False
+MEB3-255,YALANCI KURU PATLICAN DOLMASI,source_reviewed_blocked,,missing_major_ingredient,no_source_count,False,,False,False
+MEB3-257,YAPRAK SARMASI,source_classified_scenario,3408.49,drained_water,no_source_count,True,,False,False
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),source_classified_scenario,1162.2092,drained_water,nominal_source_count_not_measured,True,,False,False
+MEB3-261,YOĞURTLU TAZE FASULYE,source_classified_scenario,496.165,drained_water,no_source_count,True,bognar_green_bean_analogue_and_topping_mass_assumption,False,False
+MEB3-263,YUMURTA DOLMASI,source_classified_scenario,1594.08,frying_oil_absorption_unknown,nominal_source_count_not_measured,True,,False,False
+MEB3-267,ZEYTİNYAĞLI ENGİNAR,source_classified_scenario,2117.466,,nominal_source_count_not_measured,False,,False,False
+MEB3-269,ZEYTİNYAĞLI RADİKA (KARAHİNDİBA),source_classified_scenario,1696.0125,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+MEB3-271,ZEYTİNYAĞLI TOP KABAK,source_classified_scenario,1502.27,frying_oil_absorption_unknown,nominal_source_count_not_measured,False,,False,False
+MEB3-273,ZILBIT TAVA,source_classified_scenario,856.3827,drained_water,nominal_source_count_not_measured,True,,False,False
+TEZ656367-001,ALABALIK KIZARTMA,source_classified_scenario,791.0925,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-002,ALABALIK KIZARTMA,source_classified_scenario,482.1625,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-003,ALABALIK KIZARTMA,source_classified_scenario,481.1325,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-004,BAHÇIVAN KEBABI,source_classified_scenario,369.605,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-005,BAHÇIVAN KEBABI,source_classified_scenario,203.429,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-006,BAHÇIVAN KEBABI,source_classified_scenario,229.759,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-007,DALYAN KÖFTE (PÜRELİ),source_classified_scenario,431.713,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-008,DALYAN KÖFTE (PÜRELİ),source_classified_scenario,368.773,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-009,DALYAN KÖFTE (PÜRELİ),source_classified_scenario,255.053,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-010,DANA ROSTO,source_classified_scenario,230.4902,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-011,DANA ROSTO,source_classified_scenario,167.4902,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-012,DANA ROSTO,source_classified_scenario,202.0302,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-013,ELMA KOMPOSTOSU,source_classified_scenario,178.0,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-014,ELMA KOMPOSTOSU,source_classified_scenario,100.6,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-015,ELMA KOMPOSTOSU,source_classified_scenario,34.8,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-016,EZOGELİN ÇORBA,source_classified_scenario,183.906,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-017,EZOGELİN ÇORBA,source_classified_scenario,169.356,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-018,EZOGELİN ÇORBA,source_classified_scenario,151.406,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-019,HASANPAŞA KÖFTE (PÜRELİ),source_classified_scenario,482.692,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-020,HASANPAŞA KÖFTE (PÜRELİ),source_classified_scenario,407.328,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-021,HASANPAŞA KÖFTE (PÜRELİ),source_classified_scenario,289.918,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-022,HAŞLAMA ET,source_classified_scenario,267.261,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-023,HAŞLAMA ET,source_classified_scenario,224.791,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-024,HAŞLAMA ET,source_classified_scenario,252.501,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-025,İRMİK HELVA,source_classified_scenario,513.0,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-026,İRMİK HELVA,source_classified_scenario,382.35,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-027,İRMİK HELVA,source_classified_scenario,275.2,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-028,KADINBUDU KÖFTE (PÜRELİ),source_classified_scenario,639.269,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-029,KADINBUDU KÖFTE (PÜRELİ),source_classified_scenario,458.354,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-030,KADINBUDU KÖFTE (PÜRELİ),source_classified_scenario,354.269,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-031,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),source_classified_scenario,462.458,vegetables_boiled_before_frying_fry_retention_only;thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-032,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),source_classified_scenario,187.53,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-033,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),source_classified_scenario,178.94,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-034,KARIŞIK YAZ KIZARTMA (YOĞURTLU),source_classified_scenario,398.46,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-035,KARIŞIK YAZ KIZARTMA (YOĞURTLU),source_classified_scenario,159.865,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-036,KARIŞIK YAZ KIZARTMA (YOĞURTLU),source_classified_scenario,156.83,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-037,KARNIYARIK,source_classified_scenario,234.883,pan_oil_assumed_absorbed;thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-038,KARNIYARIK,source_classified_scenario,191.071,pan_oil_assumed_absorbed,nominal_source_count_not_measured,False,,False,False
+TEZ656367-039,KARNIYARIK,source_classified_scenario,152.017,pan_oil_assumed_absorbed,nominal_source_count_not_measured,False,,False,False
+TEZ656367-040,KIYMALI KABAK DOLMA,source_classified_scenario,261.666,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-041,KIYMALI KABAK DOLMA,source_classified_scenario,225.266,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-042,KIYMALI KABAK DOLMA,source_classified_scenario,188.15,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-043,KIYMALI LAHANA SARMA,source_classified_scenario,271.736,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-044,KIYMALI LAHANA SARMA,source_classified_scenario,229.274,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-045,KIYMALI LAHANA SARMA,source_classified_scenario,199.198,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-046,KIYMALI MAKARNA,source_classified_scenario,369.876,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-047,KIYMALI MAKARNA,source_classified_scenario,305.862,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-048,KIYMALI MAKARNA,source_classified_scenario,306.842,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-049,KIYMALI PIRASA,source_classified_scenario,200.8645,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-050,KIYMALI PIRASA,source_classified_scenario,165.3145,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-051,KIYMALI PIRASA,source_classified_scenario,127.9545,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-052,KIYMALI SEMİZOTU,source_classified_scenario,278.442,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-053,KIYMALI SEMİZOTU,source_classified_scenario,233.892,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-054,KIYMALI SEMİZOTU,source_classified_scenario,196.492,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-055,KIYMALI YAPRAK SARMA,source_classified_scenario,285.936,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-056,KIYMALI YAPRAK SARMA,source_classified_scenario,243.474,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-057,KIYMALI YAPRAK SARMA,source_classified_scenario,213.398,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-058,MANTAR ÇORBA,source_classified_scenario,195.627,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-059,MANTAR ÇORBA,source_classified_scenario,94.817,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-060,MANTAR ÇORBA,source_classified_scenario,87.967,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-061,PEYNİRLİ MAKARNA,source_classified_scenario,393.796,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-062,PEYNİRLİ MAKARNA,source_classified_scenario,305.606,discard_water_row_1;salt_in_drained_water_row_3,nominal_source_count_not_measured,True,,False,False
+TEZ656367-063,PEYNİRLİ MAKARNA,source_classified_scenario,279.962,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-064,SEBZELİ BULGUR PİLAVI,source_classified_scenario,375.967,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-065,SEBZELİ BULGUR PİLAVI,source_classified_scenario,313.117,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-066,SEBZELİ BULGUR PİLAVI,source_classified_scenario,277.217,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-067,SEBZELİ PİRİNÇ PİLAVI,source_classified_scenario,335.942,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-068,SEBZELİ PİRİNÇ PİLAVI,source_classified_scenario,303.942,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-069,SEBZELİ PİRİNÇ PİLAVI,source_classified_scenario,268.042,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-070,SİGARA BÖREĞİ,source_classified_scenario,515.746,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-071,SİGARA BÖREĞİ,source_classified_scenario,366.428,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-072,SİGARA BÖREĞİ,source_classified_scenario,350.53,baking_oil_counted_in_full,nominal_source_count_not_measured,False,,False,False
+TEZ656367-073,SOSLU MAKARNA,source_classified_scenario,296.036,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-074,SOSLU MAKARNA,source_classified_scenario,232.022,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-075,SOSLU MAKARNA,source_classified_scenario,233.002,pasta_water_assumed_drained,nominal_source_count_not_measured,False,,False,False
+TEZ656367-076,SUPANGLE,source_classified_scenario,288.928,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-077,SUPANGLE,source_classified_scenario,206.218,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-078,SUPANGLE,source_classified_scenario,146.008,,nominal_source_count_not_measured,False,existing_bognar_analogue_yield,False,False
+TEZ656367-079,ŞEHRİYELİ PİRİNÇ PİLAVI,source_classified_scenario,336.7,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-080,ŞEHRİYELİ PİRİNÇ PİLAVI,source_classified_scenario,315.4,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-081,ŞEHRİYELİ PİRİNÇ PİLAVI,source_classified_scenario,279.5,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-082,TAVUK HAŞLAMA,source_classified_scenario,458.472,thesis_specified_absorbed_oil,nominal_source_count_not_measured,False,,False,False
+TEZ656367-083,TAVUK HAŞLAMA,source_classified_scenario,382.527,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-084,TAVUK HAŞLAMA,source_classified_scenario,382.632,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-085,UN HELVA,source_classified_scenario,571.15,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-086,UN HELVA,source_classified_scenario,388.55,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-087,UN HELVA,source_classified_scenario,278.19,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-088,ÜZÜM HOŞAFI,source_classified_scenario,198.0,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-089,ÜZÜM HOŞAFI,source_classified_scenario,120.6,,nominal_source_count_not_measured,False,,False,False
+TEZ656367-090,ÜZÜM HOŞAFI,source_classified_scenario,57.6,,nominal_source_count_not_measured,False,,False,False
