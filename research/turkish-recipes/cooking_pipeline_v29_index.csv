@@ -1,0 +1,526 @@
+id,name,method_status,ingredient_rows,retention_code_rows,yield_basis,known_retained_nutrients,release_approved
+MEB1-003,ARABAŞI ÇORBASI,source_classified_scenario,11,5,,18,False
+MEB1-005,ARABAŞI ÇORBASI,source_classified_scenario,9,4,,17,False
+MEB1-007,ARABAŞI,source_classified_scenario,7,4,,18,False
+MEB1-009,AYRAN AŞI,source_classified_scenario,7,5,,18,False
+MEB1-011,AYRAN ÇORBASI,source_classified_scenario,2,1,,27,False
+MEB1-013,BACAKLI ÇORBA,source_classified_scenario,5,4,,18,False
+MEB1-015,BAĞ YAPRAĞI ÇORBASI,source_classified_scenario,10,6,,25,False
+MEB1-017,BAKLA ÇORBASI,source_classified_scenario,9,6,,18,False
+MEB1-019,BALIK ÇORBASI,source_classified_scenario,12,6,,9,False
+MEB1-021,ÇALI ÇİLEĞİ ÇORBASI,source_classified_scenario,6,5,,19,False
+MEB1-023,ÇATAL AŞI ÇORBASI,source_classified_scenario,6,4,,19,False
+MEB1-025,DARI (MISIR) ÇORBASI,source_classified_scenario,4,3,,19,False
+MEB1-027,DEREOTLU KEREVİZ ÇORBASI,source_classified_scenario,9,5,,25,False
+MEB1-029,DÜĞÜN ÇORBASI,source_classified_scenario,8,5,,17,False
+MEB1-031,EKŞİ AŞI,source_classified_scenario,19,10,,16,False
+MEB1-033,EKŞİLİ ÇORBA,source_classified_scenario,19,10,,19,False
+MEB1-035,ERİŞTE ÇORBASI,source_classified_scenario,5,3,,18,False
+MEB1-037,ERİŞTE ÇORBASI,source_classified_scenario,7,4,,19,False
+MEB1-039,ERZİNCAN UN ÇORBASI,source_classified_scenario,12,7,,10,False
+MEB1-041,FASULYE ÇORBASI,source_classified_scenario,8,6,,17,False
+MEB1-043,FASULYELİ KARA KABAK ÇORBASI,source_classified_scenario,10,6,,18,False
+MEB1-045,HARPUT ÇORBASI,source_classified_scenario,10,7,,19,False
+MEB1-047,ISIRGAN OTU ÇORBASI,source_classified_scenario,9,6,,19,False
+MEB1-049,KARALAHANA (PANCAR) ÇORBASI,source_classified_scenario,7,5,,19,False
+MEB1-051,KARA ÇORBA,source_classified_scenario,6,5,,26,False
+MEB1-053,KESME ÇORBASI,source_classified_scenario,12,5,,16,False
+MEB1-055,KIZILCIK TARHANASI ÇORBASI,source_classified_scenario,8,5,,25,False
+MEB1-057,KIZILCIK TARHANASI,source_classified_scenario,6,3,,18,False
+MEB1-059,KARA LAHANA ÇORBASI,source_classified_scenario,4,3,,11,False
+MEB1-061,LEPE,source_classified_scenario,7,5,,26,False
+MEB1-063,MAŞ ÇORBASI,source_classified_scenario,9,6,,18,False
+MEB1-067,MISIR ÇORBASI,source_classified_scenario,7,3,,25,False
+MEB1-069,MURADİYE ÇORBASI,source_classified_scenario,15,12,,18,False
+MEB1-071,OVAMAÇ ÇORBASI,source_classified_scenario,5,3,,25,False
+MEB1-075,SAKALA ÇARPAN ÇORBA,source_classified_scenario,6,4,,18,False
+MEB1-077,SIKICIK ÇORBASI,source_classified_scenario,15,6,,6,False
+MEB1-079,SOĞUK YOĞURT ÇORBASI,source_classified_scenario,5,3,,26,False
+MEB1-081,SÜT ÇORBASI,source_classified_scenario,3,2,,26,False
+MEB1-083,TARHANA AŞI,source_classified_scenario,7,5,,17,False
+MEB1-085,TARHANA ÇORBASI,source_classified_scenario,7,4,,6,False
+MEB1-087,TAHRİNLİ ÇORBA,source_classified_scenario,8,4,,17,False
+MEB1-089,TAZE FASULYE ÇORBASI,source_classified_scenario,7,2,,17,False
+MEB1-091,TERMAL ÇORBASI,source_classified_scenario,12,9,,17,False
+MEB1-093,TİRİT,source_classified_scenario,11,5,,14,False
+MEB1-095,TOPALAK ÇORBA,source_classified_scenario,9,8,,17,False
+MEB1-097,TOYGA ÇORBA,source_classified_scenario,8,6,,17,False
+MEB1-099,TOYGA ÇORBASI,source_classified_scenario,6,5,,18,False
+MEB1-101,TUTMAÇ ÇORBASI,source_classified_scenario,13,6,,17,False
+MEB1-103,YALANCI TOPALAK,source_classified_scenario,5,4,,25,False
+MEB1-105,YARMA ÇORBASI,source_classified_scenario,5,4,,12,False
+MEB1-107,YOĞURTLU BAKLA ÇORBASI,source_classified_scenario,7,5,,19,False
+MEB1-111,AKÇAABAT KÖFTESİ,source_classified_scenario,3,2,,13,False
+MEB1-113,ANALIKIZLI KÖFTE,source_classified_scenario,13,10,,10,False
+MEB1-115,ANKARA TAVA,source_classified_scenario,9,6,,17,False
+MEB1-117,AŞUR,source_classified_scenario,9,6,,16,False
+MEB1-119,AYVA BORANİSİ,source_classified_scenario,5,2,,18,False
+MEB1-121,AYVA DOLMASI,source_classified_scenario,8,5,,20,False
+MEB1-123,AYVALI ET YEMEĞİ,source_classified_scenario,5,3,,23,False
+MEB1-125,BAMYA,source_classified_scenario,7,5,,17,False
+MEB1-127,BASDA,source_classified_scenario,10,5,,17,False
+MEB1-131,BEYPAZARI GÜVECİ,source_classified_scenario,11,3,,17,False
+MEB1-133,BULAK SOĞAN DOLMASI,source_classified_scenario,8,6,,12,False
+MEB1-135,BÜRYAN,source_classified_scenario,9,6,,16,False
+MEB1-137,BÜRYAN (PERİVE),source_classified_scenario,1,0,,10,False
+MEB1-139,CİĞER SARMA,source_classified_scenario,13,9,,8,False
+MEB1-141,CİĞER SARMA,source_classified_scenario,11,8,,7,False
+MEB1-143,CİĞER SOTE,source_classified_scenario,8,5,,18,False
+MEB1-145,ÇALMA PEKMEZLİ TAVUK,source_classified_scenario,7,5,,20,False
+MEB1-147,ÇİRLEME,source_classified_scenario,7,5,,20,False
+MEB1-149,ÇÖP ŞİŞ,source_classified_scenario,5,2,,17,False
+MEB1-155,ELİ BÖĞRÜNDE,source_classified_scenario,7,4,existing_bognar_analogue_yield,17,False
+MEB1-157,ELMA AŞI,source_classified_scenario,7,5,,26,False
+MEB1-159,ETLİ ARMUT YAPRAK SARMASI,source_classified_scenario,8,6,,12,False
+MEB1-161,ETLİ EBEGÜMECİ KAVURMA,source_classified_scenario,8,6,,13,False
+MEB1-163,ETLİ GÖLEVİZ YEMEĞİ,source_classified_scenario,8,7,,24,False
+MEB1-165,ETLİ KARALAHANA (PANCAR) SARMA,source_classified_scenario,6,6,,25,False
+MEB1-167,ETLİ LAHANA DOLMASI,source_classified_scenario,7,6,,18,False
+MEB1-169,ETLİ PAZI BORANİ,source_classified_scenario,7,6,,25,False
+MEB1-171,ETLİ ÜZÜM YAPRAĞI SARMASI,source_classified_scenario,7,6,,24,False
+MEB1-173,ERİK TAVASI,source_classified_scenario,8,6,,26,False
+MEB1-175,FIRINDA ÇANKIRI GÜVECİ,source_classified_scenario,9,7,,25,False
+MEB1-177,FIRIN KEBABI,source_classified_scenario,3,1,,26,False
+MEB1-179,FIRIN KEŞKEĞİ,source_classified_scenario,5,2,,19,False
+MEB1-181,GILORİK,source_classified_scenario,6,6,,25,False
+MEB1-183,GÜVEÇTE ET,source_classified_scenario,5,4,,24,False
+MEB1-185,HARPUT KÖFTE,source_classified_scenario,18,9,,10,False
+MEB1-187,HAŞUL,source_classified_scenario,11,6,,7,False
+MEB1-189,HOMAÇA,source_classified_scenario,5,2,,19,False
+MEB1-191,ITIR YAPRAKLI TAZE ASMA YAPRAĞI SARMASI,source_classified_scenario,7,5,,15,False
+MEB1-193,İÇLİ KÖFTE,source_classified_scenario,8,4,,11,False
+MEB1-195,İZMİR KÖFTE,source_classified_scenario,14,9,,18,False
+MEB1-197,İSKİLİP KEBABI,source_classified_scenario,7,3,,11,False
+MEB1-199,İŞKEMBE (PART) DOLMASI,source_classified_scenario,7,5,,18,False
+MEB1-201,İŞKEMBE DOLMASI (KİBBE),source_classified_scenario,3,3,,24,False
+MEB1-205,KABAK BASTI,source_classified_scenario,7,3,,13,False
+MEB1-207,KABAK BORANİYESİ,source_classified_scenario,8,6,,11,False
+MEB1-211,KABUNE,source_classified_scenario,6,3,,18,False
+MEB1-213,KABURGA DOLMASI,source_classified_scenario,13,4,,8,False
+MEB1-215,KÂĞIT KEBABI,source_classified_scenario,11,7,,18,False
+MEB1-217,KAPAMA (ÇÖMLEK KAPAMASI),source_classified_scenario,7,1,,10,False
+MEB1-219,KARALAHANA SARMASI,source_classified_scenario,9,4,,10,False
+MEB1-221,KAYSERİ TAVA,source_classified_scenario,5,3,,25,False
+MEB1-223,KAZ TİRİDİ,source_classified_scenario,7,3,,17,False
+MEB1-227,KESKİN TAVA,source_classified_scenario,6,4,,19,False
+MEB1-229,KEŞKEK,source_classified_scenario,5,3,,15,False
+MEB1-233,KİFTİK,source_classified_scenario,15,11,,17,False
+MEB1-235,KİLİS TAVA,source_classified_scenario,9,8,,18,False
+MEB1-237,KİTEL (SİİRT KÖFTESİ),source_classified_scenario,10,6,,12,False
+MEB1-239,KORKOTİLİ (LAHANA) SARMASI,source_classified_scenario,11,6,,12,False
+MEB1-241,KURU KARAKABAK SARMASI,source_classified_scenario,15,7,,17,False
+MEB1-243,KUZU ETLİ ARAPSAÇI,source_classified_scenario,9,5,,19,False
+MEB1-245,KUZU ETLİ ŞEVKETİ BOSTAN,source_classified_scenario,8,4,,5,False
+MEB1-247,KUZU GÜVEÇ,source_classified_scenario,9,7,,18,False
+MEB1-249,MAKLUBE (ÇEVİRME),source_classified_scenario,9,4,,9,False
+MEB1-251,MANİSA KEBABI,source_classified_scenario,15,11,,18,False
+MEB1-255,ODUN KÖFTE,source_classified_scenario,8,4,,11,False
+MEB1-257,ORMAN KEBABI,source_classified_scenario,7,5,,11,False
+MEB1-259,ÖDEMİŞ KEBABI (KÖFTESİ),source_classified_scenario,12,4,,10,False
+MEB1-261,ORUK,source_classified_scenario,5,5,,26,False
+MEB1-265,PATLICAN (BADILCAN) MUSAKKASI,source_classified_scenario,6,4,,25,False
+MEB1-267,PIRASA DOLMASI,source_classified_scenario,7,5,,11,False
+MEB1-269,PIRASA DOLMA,source_classified_scenario,8,7,,18,False
+MEB1-271,PIRASA MUSAKKA,source_classified_scenario,5,4,,25,False
+MEB1-275,SAZAN DOLMASI,source_classified_scenario,8,5,,25,False
+MEB1-277,SİVAS KÖFTESİ,source_classified_scenario,1,1,existing_bognar_analogue_yield,25,False
+MEB1-279,SULU KÖFTE,source_classified_scenario,8,6,,25,False
+MEB1-281,ŞEYH EL MAHŞE,source_classified_scenario,4,4,,25,False
+MEB1-285,TAVA YEMEĞİ (GÜVEÇ),source_classified_scenario,8,8,existing_bognar_analogue_yield,25,False
+MEB1-287,TAVUKLU TİLKİŞEN KAVURMA,source_classified_scenario,6,4,,18,False
+MEB1-289,TESTİ KEBABI,source_classified_scenario,5,4,existing_bognar_analogue_yield,18,False
+MEB1-291,TEPSİ KEBABI,source_classified_scenario,10,8,,18,False
+MEB1-293,TEPSİ KIYMA,source_classified_scenario,9,5,,18,False
+MEB1-295,TONUS KÖFTESİ,source_classified_scenario,12,6,,10,False
+MEB1-297,TOPALAK,source_classified_scenario,13,9,,18,False
+MEB1-301,YUVALAMA,source_classified_scenario,12,5,,10,False
+MEB1-303,YOĞURTLU KÖFTE,source_classified_scenario,11,3,,11,False
+MEB1-305,YOĞURTLU SOĞAN YAHNİSİ,source_classified_scenario,8,5,,11,False
+MEB1-307,YÖRESEL KEŞKEK,source_classified_scenario,6,4,,13,False
+MEB1-309,ZEYTİNYAĞLI TEPSİ ORUĞU,source_classified_scenario,16,9,,16,False
+MEB2-003,BASMA PİDE,source_classified_scenario,9,6,,17,False
+MEB2-005,BATMA,source_classified_scenario,10,5,,19,False
+MEB2-007,BAZLAMA,source_classified_scenario,5,1,existing_bognar_analogue_yield,21,False
+MEB2-009,BİDELEME,source_classified_scenario,6,2,,25,False
+MEB2-011,BOŞNAK BÖREĞİ (PİTA),source_classified_scenario,6,4,,25,False
+MEB2-013,CEVİZLİ GÖMEÇ,source_classified_scenario,8,3,,20,False
+MEB2-015,CİMCİK,source_classified_scenario,9,2,,11,False
+MEB2-017,CİMCİK,source_review_needed,6,0,,0,False
+MEB2-019,CİNCİNELİ SU BÖREĞİ,source_classified_scenario,8,5,,18,False
+MEB2-021,ÇAKMAK,source_classified_scenario,8,4,,18,False
+MEB2-023,Çİ BÖREK,source_classified_scenario,7,3,,12,False
+MEB2-027,ÇİLLİ,source_classified_scenario,16,5,,17,False
+MEB2-029,ÇINGILLI PİLAV,source_classified_scenario,7,3,,5,False
+MEB2-031,DOLMA İÇİ,source_classified_scenario,7,6,,26,False
+MEB2-033,EL KÖFTESİ,source_classified_scenario,8,4,,12,False
+MEB2-035,ETLİ EKMEK,source_classified_scenario,7,2,,12,False
+MEB2-037,ETLİ EKMEK,source_classified_scenario,9,6,,25,False
+MEB2-039,ERZURUM KETESİ,source_classified_scenario,11,6,,18,False
+MEB2-041,FELLAH KÖFTESİ,source_classified_scenario,11,3,,12,False
+MEB2-043,GÖBETE BÖREĞİ,source_classified_scenario,14,7,,17,False
+MEB2-045,GÖZLEME (YAĞLI EKMEK),source_classified_scenario,4,1,existing_bognar_analogue_yield,21,False
+MEB2-047,HALUŞKA,source_classified_scenario,12,4,,11,False
+MEB2-049,HAMSİLİ PİLAV,source_classified_scenario,9,6,,24,False
+MEB2-051,HAMSİLİ EKMEK,source_classified_scenario,11,8,,11,False
+MEB2-053,HANGEL,source_classified_scenario,8,2,,10,False
+MEB2-055,HAŞHAŞLI KÖMBE,source_classified_scenario,8,3,,19,False
+MEB2-057,HIDIRELLEZ PİLAVI,source_classified_scenario,4,4,,24,False
+MEB2-059,HINGAL,source_classified_scenario,5,2,,12,False
+MEB2-061,ISLAMA,source_classified_scenario,7,3,,18,False
+MEB2-063,ISPANAK BÖREĞİ (KOL BÖREĞİ),source_classified_scenario,8,5,,18,False
+MEB2-065,İÇ ETLİ HAMUR,source_classified_scenario,14,5,,10,False
+MEB2-067,KABAK BÖREĞİ,source_classified_scenario,11,5,,19,False
+MEB2-069,KABAKLI GÖZLEME,source_classified_scenario,8,1,,12,False
+MEB2-071,KAÇAMAK,source_classified_scenario,6,1,,19,False
+MEB2-073,KAHA,source_classified_scenario,8,3,,23,False
+MEB2-077,KANDİLLİ MANTI,source_classified_scenario,14,8,,17,False
+MEB2-081,KAŞIK HAMURU,source_classified_scenario,5,3,,11,False
+MEB2-083,KAYPANCAK,source_classified_scenario,6,2,,18,False
+MEB2-085,KAYTAZ BÖREĞİ,source_classified_scenario,8,5,,17,False
+MEB2-087,KIYMALI NOKUL,source_classified_scenario,10,4,,19,False
+MEB2-091,KOZA KABUĞU,source_classified_scenario,12,2,,10,False
+MEB2-093,KURU ÜZÜMLÜ PİLAV,source_classified_scenario,5,2,,17,False
+MEB2-095,KUYMAK (KAZI KALDIRAN),source_classified_scenario,4,2,,18,False
+MEB2-097,LEPE,source_classified_scenario,5,4,,13,False
+MEB2-099,LOKUM PİLAVI,source_classified_scenario,10,3,,10,False
+MEB2-101,MANTI,source_classified_scenario,10,7,,25,False
+MEB2-103,MERCİMEKLİ BULGUR PİLAVI,source_classified_scenario,4,2,,19,False
+MEB2-105,MERCİMEKLİ BÜKME,source_classified_scenario,7,3,,18,False
+MEB2-107,MERCİMEKLİ MANTI,source_classified_scenario,6,3,,18,False
+MEB2-109,MOR HAVUÇ PİLAVI,source_classified_scenario,7,5,,18,False
+MEB2-111,MUHAŞERLİ PİLAVI,source_classified_scenario,5,1,,11,False
+MEB2-113,NOKUL,source_review_needed,9,0,,0,False
+MEB2-117,OVMAÇ,source_classified_scenario,4,0,assembly_base_mass_assumption,29,False
+MEB2-119,PAT PAT,source_review_needed,5,0,,0,False
+MEB2-121,PAZILI BURMALI BÖREK,source_review_needed,10,0,,0,False
+MEB2-123,PEHLİLİ PİLAV,source_review_needed,7,0,,0,False
+MEB2-125,PERDE PİLAVI,source_review_needed,10,0,,0,False
+MEB2-127,PERİŞKA,source_classified_scenario,6,2,,11,False
+MEB2-129,SAÇAKLI MANTI,source_review_needed,6,0,,0,False
+MEB2-131,SARIMSAKLI TAVUK BULGURU,source_review_needed,6,0,,0,False
+MEB2-133,SEMSEK,source_review_needed,10,0,,0,False
+MEB2-135,SIRIN,source_classified_scenario,6,1,,19,False
+MEB2-137,SİRON,source_review_needed,4,0,,0,False
+MEB2-139,SU BÖREĞİ,source_review_needed,9,0,,0,False
+MEB2-141,ŞAM BÖREĞİ,source_review_needed,10,0,,0,False
+MEB2-143,TAN PİLAVI,source_review_needed,7,0,,0,False
+MEB2-145,TAS PİLAVI,source_review_needed,10,0,,0,False
+MEB2-147,TAŞ EKMEĞİ,source_classified_scenario,9,3,,16,False
+MEB2-149,TATAR GÖBETESİ,source_review_needed,9,0,,0,False
+MEB2-151,TAVŞAN İÇLİ PİLAV,source_review_needed,6,0,,0,False
+MEB2-153,TIK TIK MANTI,source_review_needed,10,0,,0,False
+MEB2-155,VELİBAĞI,source_classified_scenario,9,3,existing_bognar_analogue_yield,18,False
+MEB2-157,YAĞLAMA,source_review_needed,16,0,,0,False
+MEB2-161,YOĞURT BÖREĞİ,source_classified_scenario,6,4,,25,False
+MEB2-163,YOĞURTLU KÂA,source_review_needed,7,0,,0,False
+MEB2-165,YUMRU MANTI,source_review_needed,7,0,,0,False
+MEB2-169,ANTALYA USULÜ TAHİNLİ KABAK TATLISI,source_review_needed,6,0,,0,False
+MEB2-171,BİCİ BİCİ,source_review_needed,3,0,,0,False
+MEB2-173,CENNET KÜNKÜ,source_review_needed,7,0,,0,False
+MEB2-175,ÇAKAL HELVA,source_review_needed,4,0,,0,False
+MEB2-177,ÇITIRMAK,source_review_needed,4,0,,0,False
+MEB2-179,DUT UNU,source_classified_scenario,2,0,assembly_base_mass_assumption,8,False
+MEB2-181,DOLAZ,source_classified_scenario,5,3,,25,False
+MEB2-183,EV BAKLAVASI,source_classified_scenario,11,6,,16,False
+MEB2-187,FINDIKLI YUFKA TATLISI,source_review_needed,9,0,,0,False
+MEB2-189,FIRINDA PORTAKALLI VE ELMALI TAHİN HELVA,source_review_needed,7,0,,0,False
+MEB2-191,GASEFE TATLISI,source_classified_scenario,5,1,,19,False
+MEB2-193,GEREBİÇ,source_review_needed,6,0,,0,False
+MEB2-195,HAMURSUZ TATLISI,source_review_needed,5,0,,0,False
+MEB2-197,HELVA,source_review_needed,4,0,,0,False
+MEB2-199,HÖŞMERİM,source_review_needed,6,0,,0,False
+MEB2-201,HÖŞMERİM,source_classified_scenario,6,3,,17,False
+MEB2-203,HÖŞMERİM TATLISI,source_classified_scenario,7,2,,11,False
+MEB2-205,İZMİR LOKMA,source_review_needed,6,0,,0,False
+MEB2-207,KADAYIF DOLMASI,source_classified_scenario,6,4,,19,False
+MEB2-209,KADI GÖBEĞİ,source_review_needed,9,0,,0,False
+MEB2-211,KARS HELVASI (UMAÇ),source_classified_scenario,5,1,,19,False
+MEB2-213,KAŞIK HAMURU (MAMALİKA),source_classified_scenario,5,1,,19,False
+MEB2-215,KATMER,source_review_needed,9,0,,0,False
+MEB2-217,KATMER TATLISI,source_classified_scenario,12,4,,17,False
+MEB2-219,KAVŞAK TATLISI,source_classified_scenario,2,1,,25,False
+MEB2-221,"KAVUT (PIHTI, HELVA)",source_classified_scenario,3,1,,21,False
+MEB2-223,KAYGANA,source_classified_scenario,5,2,existing_bognar_analogue_yield,11,False
+MEB2-225,KAYISI MUSAKKASI,source_review_needed,12,0,,0,False
+MEB2-227,KAYISI TATLISI (ÇİR TATLISI),source_classified_scenario,4,1,,19,False
+MEB2-229,KAYSEFE,source_review_needed,4,0,,0,False
+MEB2-231,KEDİ BATMAZ,source_review_needed,4,0,,0,False
+MEB2-233,KEDİ BATMAZ,source_classified_scenario,6,3,,19,False
+MEB2-235,KÜNEFE,source_review_needed,6,0,,0,False
+MEB2-237,KURU TAVA TATLISI,source_review_needed,9,0,,0,False
+MEB2-239,KÖY USULÜ TEL KADAYIF,source_review_needed,7,0,,0,False
+MEB2-241,MAFİŞ,source_review_needed,6,0,,0,False
+MEB2-243,MALAK,source_classified_scenario,4,1,,19,False
+MEB2-245,MAMALİNGA,source_review_needed,6,0,,0,False
+MEB2-247,OKLAVA ÇEKMESİ,source_review_needed,8,0,,0,False
+MEB2-249,ÖKSÜZ HELVASI,source_review_needed,4,0,,0,False
+MEB2-251,PEKMEZ BULAMACI (ÇAKAL ÇÖKTÜ),source_classified_scenario,4,1,,21,False
+MEB2-253,PEKMEZ HELVASI,source_review_needed,3,0,,0,False
+MEB2-255,PESTİLLİ YUMURTA,source_review_needed,3,0,,0,False
+MEB2-257,PEPEÇURA,source_classified_scenario,5,3,,25,False
+MEB2-259,PEYNİR HELVASI,source_classified_scenario,5,3,,18,False
+MEB2-261,PEYNİR SÜNDÜRMESİ,source_classified_scenario,4,2,,18,False
+MEB2-263,PEYNİR TOPAĞI,source_classified_scenario,8,4,,24,False
+MEB2-265,SAMAKSA,source_review_needed,4,0,,0,False
+MEB2-267,SÜTLÜ İNCİR TATLISI,source_review_needed,5,0,,0,False
+MEB2-269,ŞEKER İŞİ,source_review_needed,7,0,,0,False
+MEB2-271,ŞEKERPARE,source_review_needed,11,0,,0,False
+MEB2-273,ŞILLIK,source_review_needed,7,0,,0,False
+MEB2-277,TIRTIL TATLISI,source_review_needed,12,0,,0,False
+MEB2-279,TOSMANKARA,source_classified_scenario,4,2,,19,False
+MEB2-281,UN HELVASI,source_review_needed,5,0,,0,False
+MEB2-283,YUFKA TATLISI,source_review_needed,7,0,,0,False
+MEB2-285,YUMURTA HELVASI,source_review_needed,6,0,,0,False
+MEB2-287,YUMURTA TATLISI,source_review_needed,11,0,,0,False
+MEB2-289,ZERDE,source_review_needed,3,0,,0,False
+MEB2-291,ZERDE,source_review_needed,4,0,,0,False
+MEB2-293,ZERDE,source_review_needed,5,0,,0,False
+MEB2-295,ZERDE TATLISI,source_review_needed,5,0,,0,False
+MEB3-005,AKKIZ,source_classified_scenario,8,5,,5,False
+MEB3-007,ANTALYA PİYAZI,source_review_needed,17,0,,0,False
+MEB3-009,ARAPSAÇI KAVURMASI,source_classified_scenario,4,3,,24,False
+MEB3-011,BABAGANNUŞ,source_classified_scenario,7,3,,20,False
+MEB3-013,BALCAN SOĞAN,source_classified_scenario,7,3,,13,False
+MEB3-015,BAKLA,source_classified_scenario,9,3,,14,False
+MEB3-017,BAKLA DOLMASI,source_classified_scenario,12,9,,11,False
+MEB3-019,BAKLA EZMESİ,source_classified_scenario,8,1,existing_bognar_analogue_yield,27,False
+MEB3-021,BAKLA KIZARTMASI (YALANCI BALIK KIZARTMASI),source_review_needed,7,0,,0,False
+MEB3-023,BAT,source_classified_scenario,14,3,,26,False
+MEB3-025,BATIRIK,source_classified_scenario,17,7,,12,False
+MEB3-027,BATIRIK,source_classified_scenario,16,2,,20,False
+MEB3-029,BATIRMA (BATIRIK),source_classified_scenario,14,4,,26,False
+MEB3-031,BELLO (MERCİMEKLİ KÖFTE),source_classified_scenario,11,4,,26,False
+MEB3-033,BEZELYE DİBLESİ,source_classified_scenario,5,3,existing_bognar_analogue_yield,19,False
+MEB3-035,BEZELYE KIZARTMASI,source_classified_scenario,5,4,,25,False
+MEB3-037,BEZELYE TURŞUSU,source_classified_scenario,2,1,,26,False
+MEB3-039,BİBER TATARI,source_classified_scenario,5,1,,12,False
+MEB3-041,BİBER TURŞUSU KAVURMASI,source_classified_scenario,3,2,,19,False
+MEB3-043,BORANA,source_classified_scenario,8,4,,19,False
+MEB3-047,BÖRÜLCE GEVREĞİ,source_classified_scenario,4,3,,25,False
+MEB3-049,BÖRÜLCE SALATASI,source_classified_scenario,7,1,,26,False
+MEB3-051,CEVİZLİ YAPRAK SARMA,source_classified_scenario,7,3,,12,False
+MEB3-053,CİBEZ SALATASI,source_classified_scenario,5,1,,26,False
+MEB3-055,ÇINTAR KAVURMASI,source_classified_scenario,6,4,,23,False
+MEB3-057,ÇINTAR KIZARTMASI,source_classified_scenario,4,2,,10,False
+MEB3-059,ÇİRİŞ (KÖRMEN) KAVURMA,source_classified_scenario,4,3,,13,False
+MEB3-063,ÇÖKELEKLİ BİBER DOLMASI,source_classified_scenario,5,4,,26,False
+MEB3-065,ÇÜRÜTME,source_classified_scenario,9,5,,20,False
+MEB3-069,DIVIL,source_classified_scenario,5,3,,13,False
+MEB3-071,DİKENUCU KAVURMASI,source_classified_scenario,3,2,,7,False
+MEB3-073,DİKENUCU SALATASI (KASİKE),source_classified_scenario,6,2,,5,False
+MEB3-075,DOMATESLİ BULGUR YEMEĞİ,source_classified_scenario,8,5,,25,False
+MEB3-077,DÖNDERME (ISIRGAN OTU),source_classified_scenario,5,3,,20,False
+MEB3-079,EBEGÜMECİ SARMASI,source_classified_scenario,9,4,,12,False
+MEB3-081,EBEGÜMECİ YEMEĞİ,source_classified_scenario,9,4,,11,False
+MEB3-085,EKŞİLİ PATLICAN,source_classified_scenario,9,4,,24,False
+MEB3-087,ENGİNAR DOLMASI,source_classified_scenario,8,4,,17,False
+MEB3-089,ENGİNAR DOLMASI (ASMA YAPRAĞINDA),source_classified_scenario,8,6,,26,False
+MEB3-093,FELLAH KÖFTESİ,source_classified_scenario,11,6,,11,False
+MEB3-095,GABA (EBEGÜMECİ) KAVURMASI,source_classified_scenario,5,2,,13,False
+MEB3-097,GALDİRİK DİBLESİ,source_review_needed,4,0,,0,False
+MEB3-099,GALDİRİK TURŞUSU,source_review_needed,2,0,,0,False
+MEB3-101,HAMSİ KUŞU,source_review_needed,10,0,,0,False
+MEB3-103,HARŞO,source_classified_scenario,8,3,,19,False
+MEB3-105,HARDAL EKŞİLEMESİ,source_classified_scenario,5,1,existing_bognar_analogue_yield,26,False
+MEB3-107,HİBEŞ,source_classified_scenario,7,0,assembly_base_mass_assumption,29,False
+MEB3-109,ISIRGAN KUYMAĞI,source_review_needed,7,0,,0,False
+MEB3-111,ISIRGAN SIZBALI,source_classified_scenario,8,3,,12,False
+MEB3-113,ISIRGAN YAĞLACI,source_review_needed,7,0,,0,False
+MEB3-115,ISPANAK BAŞI YEMEĞİ,source_review_needed,9,0,,0,False
+MEB3-117,ISPANAK KÖKÜ TURŞUSU,source_review_needed,6,0,,0,False
+MEB3-119,ISPIT KAVURMASI,source_classified_scenario,5,3,,6,False
+MEB3-123,KABAK MANTARI,source_review_needed,9,0,,0,False
+MEB3-127,KALAMAR DOLMASI,source_review_needed,5,0,,0,False
+MEB3-129,KALDİREK (HODAN),source_review_needed,8,0,,0,False
+MEB3-131,KALDİRİK DOLMASI,source_review_needed,10,0,,0,False
+MEB3-133,KALDİRİK KAVURMASI,source_review_needed,9,0,,0,False
+MEB3-137,KAYA KORUĞU YOĞURTLAMASI,source_review_needed,6,0,,0,False
+MEB3-139,KAYIK,source_review_needed,8,0,,0,False
+MEB3-145,KELEM (LAHANA) DOLMASI,source_review_needed,7,0,,0,False
+MEB3-147,KELLE PEYNİRLİ PATLICAN,source_classified_scenario,4,3,,18,False
+MEB3-149,KENGER DOLMASI,source_review_needed,14,0,,0,False
+MEB3-151,KISIR,source_review_needed,10,0,,0,False
+MEB3-153,KISIR,source_review_needed,14,0,,0,False
+MEB3-157,KURU BİBER KIZARTMASI,source_review_needed,3,0,,0,False
+MEB3-159,KURUTULMUŞ PATLICAN YEMEĞİ,source_review_needed,9,0,,0,False
+MEB3-161,KUZUKULAK YEMEĞİ (MADIMAK),source_review_needed,8,0,,0,False
+MEB3-163,KOFİK DOLMA,source_review_needed,5,0,,0,False
+MEB3-165,KÖLLE,source_review_needed,13,0,,0,False
+MEB3-167,LABADA SARMASI (EFELEK SARMASI),source_review_needed,12,0,,0,False
+MEB3-169,LOR DOLMASI,source_classified_scenario,7,3,existing_bognar_analogue_yield,18,False
+MEB3-171,MADIMAK,source_review_needed,6,0,,0,False
+MEB3-173,MADIMAK,source_review_needed,8,0,,0,False
+MEB3-175,MIHLAMA (MIKLA),source_classified_scenario,3,2,,11,False
+MEB3-177,MERCİMEKLİ KÖFTE,source_review_needed,9,0,,0,False
+MEB3-179,MERCİMEKLİ YAPRAK SARMA,source_review_needed,6,0,,0,False
+MEB3-181,MEREVCEN (DİKEN UCU) DİBLESİ,source_review_needed,4,0,,0,False
+MEB3-183,MEREVCEN MÜCVERİ,source_review_needed,5,0,,0,False
+MEB3-185,MEREVCEN (DİKEN UCU) TURŞUSU,source_review_needed,2,0,,0,False
+MEB3-187,MEREVCEN (DİKEN UCU) KAVURMASI,source_review_needed,4,0,,0,False
+MEB3-191,OT BULGURLAMASI,source_review_needed,8,0,,0,False
+MEB3-193,OTLU ENGİNAR DOLMASI,source_review_needed,11,0,,0,False
+MEB3-195,OTLU KAYGANA,source_review_needed,7,0,,0,False
+MEB3-197,ÖVELEMEÇ,source_classified_scenario,6,0,assembly_base_mass_assumption,29,False
+MEB3-199,ÖZEK KAVURMA,source_review_needed,3,0,,0,False
+MEB3-205,PANCAR YEMEĞİ,source_review_needed,7,0,,0,False
+MEB3-207,PATATESLİ İÇLİ KÖFTE,source_review_needed,9,0,,0,False
+MEB3-209,PATLICAN BORANA,source_review_needed,4,0,,0,False
+MEB3-211,PATLICANLI CİVE,source_review_needed,11,0,,0,False
+MEB3-213,PIRASA DOLMASI,source_review_needed,9,0,,0,False
+MEB3-215,PEZİK MIHLAMASI,source_review_needed,5,0,,0,False
+MEB3-217,PEZİK DÖŞEMESİ,source_review_needed,6,0,,0,False
+MEB3-219,PEZİK KÖKÜ TURŞUSU,source_review_needed,3,0,,0,False
+MEB3-221,PİRİNÇLİ SEMİZOTU,source_review_needed,6,0,,0,False
+MEB3-223,SAKARCA KIZARTMASI,source_review_needed,6,0,,0,False
+MEB3-225,SAKARCA TAVA,source_review_needed,5,0,,0,False
+MEB3-227,SARIMSAKLI KÖFTE (KİTEL FUM),source_review_needed,4,0,,0,False
+MEB3-229,SETİK KÖFTE,source_review_needed,7,0,,0,False
+MEB3-231,SOĞAN AŞI,source_review_needed,5,0,,0,False
+MEB3-233,ŞAKŞUKA,source_classified_scenario,7,2,,17,False
+MEB3-239,TARATORLU PİYAZ,source_review_needed,10,0,,0,False
+MEB3-241,TARHANA YOĞURDU (DORAK AŞI),source_review_needed,5,0,,0,False
+MEB3-243,TAZE FASULYE KAVURMASI,source_classified_scenario,7,4,,25,False
+MEB3-247,TOLİK (EBEGÜMECİ),source_review_needed,4,0,,0,False
+MEB3-249,TOMARA TAVASI,source_review_needed,4,0,,0,False
+MEB3-255,YALANCI KURU PATLICAN DOLMASI,source_review_needed,9,0,,0,False
+MEB3-257,YAPRAK SARMASI,source_review_needed,8,0,,0,False
+MEB3-259,YOĞURTLU KÖFTE (KİFTEL LEBEN),source_review_needed,4,0,,0,False
+MEB3-261,YOĞURTLU TAZE FASULYE,source_review_needed,4,0,,0,False
+MEB3-263,YUMURTA DOLMASI,source_review_needed,4,0,,0,False
+MEB3-267,ZEYTİNYAĞLI ENGİNAR,source_review_needed,11,0,,0,False
+MEB3-269,ZEYTİNYAĞLI RADİKA (KARAHİNDİBA),source_classified_scenario,7,1,existing_bognar_analogue_yield,26,False
+MEB3-271,ZEYTİNYAĞLI TOP KABAK,source_review_needed,9,0,,0,False
+MEB3-273,ZILBIT TAVA,source_review_needed,8,0,,0,False
+TEZ656367-001,ALABALIK KIZARTMA,source_classified_scenario,8,2,existing_bognar_analogue_yield,18,False
+TEZ656367-002,ALABALIK KIZARTMA,source_classified_scenario,7,4,,25,False
+TEZ656367-003,ALABALIK KIZARTMA,source_classified_scenario,7,4,,24,False
+TEZ656367-004,BAHÇIVAN KEBABI,source_classified_scenario,11,7,existing_bognar_analogue_yield,25,False
+TEZ656367-005,BAHÇIVAN KEBABI,source_classified_scenario,10,7,existing_bognar_analogue_yield,25,False
+TEZ656367-006,BAHÇIVAN KEBABI,source_classified_scenario,10,7,existing_bognar_analogue_yield,24,False
+TEZ656367-007,DALYAN KÖFTE (PÜRELİ),source_classified_scenario,17,11,,17,False
+TEZ656367-008,DALYAN KÖFTE (PÜRELİ),source_classified_scenario,17,11,,17,False
+TEZ656367-009,DALYAN KÖFTE (PÜRELİ),source_classified_scenario,16,11,,18,False
+TEZ656367-010,DANA ROSTO,source_classified_scenario,10,5,existing_bognar_analogue_yield,18,False
+TEZ656367-011,DANA ROSTO,source_classified_scenario,9,5,existing_bognar_analogue_yield,18,False
+TEZ656367-012,DANA ROSTO,source_classified_scenario,10,6,existing_bognar_analogue_yield,18,False
+TEZ656367-013,ELMA KOMPOSTOSU,source_classified_scenario,3,1,,25,False
+TEZ656367-014,ELMA KOMPOSTOSU,source_classified_scenario,3,1,,25,False
+TEZ656367-015,ELMA KOMPOSTOSU,source_classified_scenario,2,1,,26,False
+TEZ656367-016,EZOGELİN ÇORBA,source_classified_scenario,12,6,,18,False
+TEZ656367-017,EZOGELİN ÇORBA,source_classified_scenario,13,6,,18,False
+TEZ656367-018,EZOGELİN ÇORBA,source_classified_scenario,12,6,,19,False
+TEZ656367-019,HASANPAŞA KÖFTE (PÜRELİ),source_classified_scenario,23,14,,17,False
+TEZ656367-020,HASANPAŞA KÖFTE (PÜRELİ),source_classified_scenario,24,15,,17,False
+TEZ656367-021,HASANPAŞA KÖFTE (PÜRELİ),source_classified_scenario,23,15,,18,False
+TEZ656367-022,HAŞLAMA ET,source_classified_scenario,11,7,,19,False
+TEZ656367-023,HAŞLAMA ET,source_classified_scenario,12,8,,19,False
+TEZ656367-024,HAŞLAMA ET,source_classified_scenario,12,8,,19,False
+TEZ656367-025,İRMİK HELVA,source_classified_scenario,6,4,,19,False
+TEZ656367-026,İRMİK HELVA,source_classified_scenario,7,4,,19,False
+TEZ656367-027,İRMİK HELVA,source_classified_scenario,5,3,,24,False
+TEZ656367-028,KADINBUDU KÖFTE (PÜRELİ),source_classified_scenario,14,9,,10,False
+TEZ656367-029,KADINBUDU KÖFTE (PÜRELİ),source_classified_scenario,14,9,,17,False
+TEZ656367-030,KADINBUDU KÖFTE (PÜRELİ),source_classified_scenario,13,9,,18,False
+TEZ656367-031,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),source_classified_scenario,10,6,,18,False
+TEZ656367-032,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),source_classified_scenario,11,7,,25,False
+TEZ656367-033,KARIŞIK KIŞ KIZARTMA (YOĞURTLU),source_classified_scenario,11,7,,24,False
+TEZ656367-034,KARIŞIK YAZ KIZARTMA (YOĞURTLU),source_classified_scenario,8,4,,19,False
+TEZ656367-035,KARIŞIK YAZ KIZARTMA (YOĞURTLU),source_classified_scenario,8,4,,26,False
+TEZ656367-036,KARIŞIK YAZ KIZARTMA (YOĞURTLU),source_classified_scenario,9,5,,25,False
+TEZ656367-037,KARNIYARIK,source_classified_scenario,11,7,,19,False
+TEZ656367-038,KARNIYARIK,source_classified_scenario,11,7,,19,False
+TEZ656367-039,KARNIYARIK,source_classified_scenario,11,7,,19,False
+TEZ656367-040,KIYMALI KABAK DOLMA,source_classified_scenario,15,7,existing_bognar_analogue_yield,19,False
+TEZ656367-041,KIYMALI KABAK DOLMA,source_classified_scenario,15,7,existing_bognar_analogue_yield,19,False
+TEZ656367-042,KIYMALI KABAK DOLMA,source_classified_scenario,15,7,existing_bognar_analogue_yield,19,False
+TEZ656367-043,KIYMALI LAHANA SARMA,source_classified_scenario,13,7,existing_bognar_analogue_yield,25,False
+TEZ656367-044,KIYMALI LAHANA SARMA,source_classified_scenario,13,7,existing_bognar_analogue_yield,25,False
+TEZ656367-045,KIYMALI LAHANA SARMA,source_classified_scenario,13,7,existing_bognar_analogue_yield,24,False
+TEZ656367-046,KIYMALI MAKARNA,source_classified_scenario,12,4,,11,False
+TEZ656367-047,KIYMALI MAKARNA,source_classified_scenario,11,4,,11,False
+TEZ656367-048,KIYMALI MAKARNA,source_classified_scenario,11,4,,11,False
+TEZ656367-049,KIYMALI PIRASA,source_classified_scenario,10,5,existing_bognar_analogue_yield,19,False
+TEZ656367-050,KIYMALI PIRASA,source_classified_scenario,10,5,existing_bognar_analogue_yield,19,False
+TEZ656367-051,KIYMALI PIRASA,source_classified_scenario,10,5,existing_bognar_analogue_yield,19,False
+TEZ656367-052,KIYMALI SEMİZOTU,source_classified_scenario,10,5,existing_bognar_analogue_yield,25,False
+TEZ656367-053,KIYMALI SEMİZOTU,source_classified_scenario,10,5,existing_bognar_analogue_yield,25,False
+TEZ656367-054,KIYMALI SEMİZOTU,source_classified_scenario,10,5,existing_bognar_analogue_yield,24,False
+TEZ656367-055,KIYMALI YAPRAK SARMA,source_classified_scenario,14,6,,17,False
+TEZ656367-056,KIYMALI YAPRAK SARMA,source_classified_scenario,14,6,,17,False
+TEZ656367-057,KIYMALI YAPRAK SARMA,source_classified_scenario,14,6,,17,False
+TEZ656367-058,MANTAR ÇORBA,source_classified_scenario,10,3,,17,False
+TEZ656367-059,MANTAR ÇORBA,source_classified_scenario,9,3,,18,False
+TEZ656367-060,MANTAR ÇORBA,source_classified_scenario,9,3,,18,False
+TEZ656367-061,PEYNİRLİ MAKARNA,source_classified_scenario,11,2,,11,False
+TEZ656367-062,PEYNİRLİ MAKARNA,source_classified_scenario,10,2,,6,False
+TEZ656367-063,PEYNİRLİ MAKARNA,source_classified_scenario,10,2,,11,False
+TEZ656367-064,SEBZELİ BULGUR PİLAVI,source_classified_scenario,13,6,,19,False
+TEZ656367-065,SEBZELİ BULGUR PİLAVI,source_classified_scenario,12,6,,19,False
+TEZ656367-066,SEBZELİ BULGUR PİLAVI,source_classified_scenario,11,6,,20,False
+TEZ656367-067,SEBZELİ PİRİNÇ PİLAVI,source_classified_scenario,7,4,,19,False
+TEZ656367-068,SEBZELİ PİRİNÇ PİLAVI,source_classified_scenario,8,4,,19,False
+TEZ656367-069,SEBZELİ PİRİNÇ PİLAVI,source_classified_scenario,7,4,,25,False
+TEZ656367-070,SİGARA BÖREĞİ,source_classified_scenario,5,2,,18,False
+TEZ656367-071,SİGARA BÖREĞİ,source_classified_scenario,5,3,,10,False
+TEZ656367-072,SİGARA BÖREĞİ,source_classified_scenario,5,2,,24,False
+TEZ656367-073,SOSLU MAKARNA,source_classified_scenario,12,4,,12,False
+TEZ656367-074,SOSLU MAKARNA,source_classified_scenario,11,4,,12,False
+TEZ656367-075,SOSLU MAKARNA,source_classified_scenario,11,4,,12,False
+TEZ656367-076,SUPANGLE,source_classified_scenario,8,2,,17,False
+TEZ656367-077,SUPANGLE,source_classified_scenario,8,2,existing_bognar_analogue_yield,18,False
+TEZ656367-078,SUPANGLE,source_classified_scenario,7,2,existing_bognar_analogue_yield,18,False
+TEZ656367-079,ŞEHRİYELİ PİRİNÇ PİLAVI,source_classified_scenario,5,2,,19,False
+TEZ656367-080,ŞEHRİYELİ PİRİNÇ PİLAVI,source_classified_scenario,6,2,,19,False
+TEZ656367-081,ŞEHRİYELİ PİRİNÇ PİLAVI,source_classified_scenario,5,2,,25,False
+TEZ656367-082,TAVUK HAŞLAMA,source_classified_scenario,13,7,,18,False
+TEZ656367-083,TAVUK HAŞLAMA,source_classified_scenario,15,9,,18,False
+TEZ656367-084,TAVUK HAŞLAMA,source_classified_scenario,16,10,,18,False
+TEZ656367-085,UN HELVA,source_classified_scenario,6,3,,18,False
+TEZ656367-086,UN HELVA,source_classified_scenario,7,3,,19,False
+TEZ656367-087,UN HELVA,source_classified_scenario,6,3,,24,False
+TEZ656367-088,ÜZÜM HOŞAFI,source_classified_scenario,3,1,,25,False
+TEZ656367-089,ÜZÜM HOŞAFI,source_classified_scenario,3,1,,25,False
+TEZ656367-090,ÜZÜM HOŞAFI,source_classified_scenario,2,1,,26,False
+MEB1-065,MENDEK ÇORBASI,incomplete,,,,,False
+MEB1-073,PESKÜTAN ÇORBASI,incomplete,,,,,False
+MEB1-129,BAYRAMORUĞU,incomplete,,,,,False
+MEB1-151,DİLİM DOLMA,incomplete,,,,,False
+MEB1-153,EKMEK DOLMASI,incomplete,,,,,False
+MEB1-203,İŞKEMBE VE MUMBAR DOLMASI,incomplete,,,,,False
+MEB1-209,KABAK MEFTÜNESİ,incomplete,,,,,False
+MEB1-225,KENGER MEFTÜNESİ,incomplete,,,,,False
+MEB1-231,KIYMALI KEME,incomplete,,,,,False
+MEB1-253,MUMBAR DOLMASI,incomplete,,,,,False
+MEB1-263,PASTIRMALI VE SUCUKLU ZILBIT,incomplete,,,,,False
+MEB1-273,PİÇIK (HILORİK AŞI),incomplete,,,,,False
+MEB1-283,ŞIRDAN DOLMASI,incomplete,,,,,False
+MEB1-299,USLU KENKER,incomplete,,,,,False
+MEB2-025,ÇİĞDEM PİLAVI,incomplete,,,,,False
+MEB2-075,KALIN KIYI,incomplete,,,,,False
+MEB2-079,KANGIRLI POĞACASI,incomplete,,,,,False
+MEB2-089,KİRAZ YAPRAĞI,incomplete,,,,,False
+MEB2-115,OTLU GÖZLEME (OTLU BÖREK),incomplete,,,,,False
+MEB2-159,YAĞLI PİDE,incomplete,,,,,False
+MEB2-185,EKMEK KADAYIFI,incomplete,,,,,False
+MEB2-275,TATLI ÇORBA,incomplete,,,,,False
+MEB3-003,ADIK SALATASI (KAZAYAĞI),incomplete,,,,,False
+MEB3-045,BORANİ,incomplete,,,,,False
+MEB3-061,ÇORTUTU PANCARI,incomplete,,,,,False
+MEB3-067,DEVE PANCARI KAVURMASI,incomplete,,,,,False
+MEB3-083,EKŞİLİ BAKLA YAPRAĞI SALATASI,incomplete,,,,,False
+MEB3-091,FASULYE TURŞUSU,incomplete,,,,,False
+MEB3-121,IŞTIR YEMEĞİ,incomplete,,,,,False
+MEB3-125,KABALAK TURŞUSU KAVURMASI,incomplete,,,,,False
+MEB3-135,KAPAMA (YAPRAK BUĞULAMASI),incomplete,,,,,False
+MEB3-141,KAZAYAĞI KAVURMASI,incomplete,,,,,False
+MEB3-143,KAZ AYAĞI SALATASI,incomplete,,,,,False
+MEB3-155,KİRAZ TUZLUSU KAVURMASI,incomplete,,,,,False
+MEB3-189,NİVİK,incomplete,,,,,False
+MEB3-201,PANCAR ÇIRPMASI,incomplete,,,,,False
+MEB3-203,PANCAR ÇİÇEĞİ KAVURMASI,incomplete,,,,,False
+MEB3-235,TAFLAN (KİRAZ) TUZLUSU,incomplete,,,,,False
+MEB3-237,TAFLAN TUZLUSU DİBLESİ,incomplete,,,,,False
+MEB3-245,TİLKİŞEN KAVURMASI (SARMAŞIK),incomplete,,,,,False
+MEB3-251,TUMBİ,incomplete,,,,,False
+MEB3-253,TURP OTU SALATASI,incomplete,,,,,False
+MEB3-265,YUVALAK,incomplete,,,,,False
