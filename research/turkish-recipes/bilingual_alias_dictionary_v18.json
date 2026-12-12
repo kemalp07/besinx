@@ -1,0 +1,989 @@
+{
+  "haspir otu": {
+    "en": "safflower flower",
+    "taxon_candidate": "Carthamus tinctorius",
+    "core_candidates": [],
+    "note": "Safflower seeds and oil are different edible parts",
+    "identity_source_url": "https://arastirma.tarimorman.gov.tr/ttae/Sayfalar/Detay.aspx?SayfaId=58",
+    "identity_verified_external": true,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "haspir �i�e�i": {
+    "en": "safflower flower",
+    "taxon_candidate": "Carthamus tinctorius",
+    "core_candidates": [],
+    "note": "MEB calls it saffron but Ministry identifies haspir as safflower",
+    "identity_source_url": "https://arastirma.tarimorman.gov.tr/ttae/Sayfalar/Detay.aspx?SayfaId=58",
+    "identity_verified_external": true,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tarhun otu": {
+    "en": "tarragon",
+    "taxon_candidate": "Artemisia dracunculus",
+    "core_candidates": [
+      "USDA_SR:170937"
+    ],
+    "note": "Dried profile available; fresh state uncertain",
+    "identity_source_url": "https://www.dokap.gov.tr/Upload/Genel/dokap-tab-lab-analizleri-pdf-242105-rd_39.pdf",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "k�z�lc�k": {
+    "en": "cornelian cherry tarhana",
+    "taxon_candidate": "Cornus mas",
+    "core_candidates": [],
+    "note": "Ingredient is fermented composite, not fresh cherry",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "k�z�lc�k tarhanas�": {
+    "en": "cornelian cherry tarhana",
+    "taxon_candidate": "Cornus mas",
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "mendek": {
+    "en": "mendek regional wild herb",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Ambiguous botanical identity; source calls it bald�ran, no substitution",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "pesk�tan": {
+    "en": "peskutan fermented dairy",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composition needs source",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "ev tarhanas�": {
+    "en": "homemade tarhana",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "g�ce tarhanas�": {
+    "en": "cracked wheat tarhana",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kurutulmu� yaprak tarhana": {
+    "en": "dried sheet tarhana",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kuru bamya": {
+    "en": "dried okra",
+    "taxon_candidate": "Abelmoschus esculentus",
+    "core_candidates": [
+      "BLS_4_0:G530100"
+    ],
+    "note": "Fresh only; drying model needed",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "erik ek�isi": {
+    "en": "sour plum concentrate",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite/concentrated",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "sumak": {
+    "en": "sumac spice",
+    "taxon_candidate": "Rhus coriaria",
+    "core_candidates": [],
+    "note": "Not in core",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "sumak tanesi": {
+    "en": "sumac berries",
+    "taxon_candidate": "Rhus coriaria",
+    "core_candidates": [],
+    "note": "Not in core",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "sumak suyu": {
+    "en": "sumac infusion",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Concentration unknown",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "ebeg�meci": {
+    "en": "mallow leaves",
+    "taxon_candidate": "Malva spp.",
+    "core_candidates": [],
+    "note": "Species candidates; no matching core",
+    "identity_source_url": "https://www.turkiyeherboloji.org.tr/otlar.asp",
+    "identity_verified_external": true,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "ebe g�meci": {
+    "en": "mallow leaves",
+    "taxon_candidate": "Malva spp.",
+    "core_candidates": [],
+    "note": "Same regional group",
+    "identity_source_url": "https://www.turkiyeherboloji.org.tr/otlar.asp",
+    "identity_verified_external": true,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "yumru g�leviz": {
+    "en": "taro corm",
+    "taxon_candidate": "Colocasia esculenta",
+    "core_candidates": [
+      "USDA_SR:169308"
+    ],
+    "note": "Exact identity; count to edible mass unresolved",
+    "identity_source_url": "https://fdc.nal.usda.gov/food-details/169308/nutrients",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "maka�er": {
+    "en": "split chickpeas or boiled chickpeas",
+    "taxon_candidate": "Cicer arietinum",
+    "core_candidates": [
+      "USDA_SR:173757"
+    ],
+    "note": "Source explicitly permits boiled alternative",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "kangal sucuk": {
+    "en": "Turkish dry fermented sausage",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Not generic sausage",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "sucuk": {
+    "en": "Turkish dry fermented sausage",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Not generic sausage",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "�t�r �i�e�i yapra��": {
+    "en": "scented geranium leaf",
+    "taxon_candidate": "Pelargonium spp.",
+    "core_candidates": [],
+    "note": "Species uncertain",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "koyun i�kembesi": {
+    "en": "sheep tripe",
+    "taxon_candidate": "Ovis aries",
+    "core_candidates": [
+      "BLS_4_0:V551100"
+    ],
+    "note": "Beef proxy only, organ weight unknown",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "kuzu i�kembe": {
+    "en": "lamb tripe",
+    "taxon_candidate": "Ovis aries",
+    "core_candidates": [
+      "BLS_4_0:V551100"
+    ],
+    "note": "Beef proxy only",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "karareyhan": {
+    "en": "purple basil",
+    "taxon_candidate": "Ocimum basilicum",
+    "core_candidates": [
+      "USDA_SR:171317"
+    ],
+    "note": "Dried basil proxy, form unknown",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "g�vey otu": {
+    "en": "oregano or marjoram",
+    "taxon_candidate": "Origanum spp.",
+    "core_candidates": [
+      "USDA_SR:171328",
+      "USDA_SR:170928"
+    ],
+    "note": "Regional name spans taxa",
+    "identity_source_url": "https://www.turkiyeherboloji.org.tr/otlar.asp?id=84",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "kenger": {
+    "en": "gundelia",
+    "taxon_candidate": "Gundelia tournefortii",
+    "core_candidates": [],
+    "note": "No exact profile",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kenker bitkisi": {
+    "en": "gundelia or golden thistle",
+    "taxon_candidate": "Gundelia spp.; Scolymus hispanicus",
+    "core_candidates": [],
+    "note": "Regional taxon ambiguous",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kenger bitkisi": {
+    "en": "gundelia or golden thistle",
+    "taxon_candidate": "Gundelia spp.; Scolymus hispanicus",
+    "core_candidates": [],
+    "note": "Recipe identifies golden thistle in parentheses",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "keme": {
+    "en": "desert truffle",
+    "taxon_candidate": "Terfezia spp.",
+    "core_candidates": [
+      "BLS_4_0:K702100"
+    ],
+    "note": "Black truffle is different genus; proxy only",
+    "identity_source_url": "https://search.trdizin.gov.tr/tr/yayin/detay/1154874",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "korkoti": {
+    "en": "cracked maize / corn grits",
+    "taxon_candidate": "Zea mays",
+    "core_candidates": [
+      "BLS_4_0:C347000"
+    ],
+    "note": "MEB definition; grain size proxy",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "kuru kara kabak": {
+    "en": "dried winter squash",
+    "taxon_candidate": "Cucurbita spp.",
+    "core_candidates": [],
+    "note": "Species and drying unclear",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "�evketi bostan": {
+    "en": "golden thistle",
+    "taxon_candidate": "Scolymus hispanicus",
+    "core_candidates": [],
+    "note": "Not in core",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tak�m koyun ba��rsa��": {
+    "en": "sheep intestines",
+    "taxon_candidate": "Ovis aries",
+    "core_candidates": [],
+    "note": "No matching species and weight",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "z�lb�t k�k�": {
+    "en": "zilbit root",
+    "taxon_candidate": "Trachystemon orientalis or other regional herb",
+    "core_candidates": [],
+    "note": "Identity/plant part uncertain",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "z�lb�t": {
+    "en": "zilbit greens",
+    "taxon_candidate": "Trachystemon orientalis or other regional herb",
+    "core_candidates": [],
+    "note": "Identity uncertain",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "��rdan": {
+    "en": "sheep abomasum",
+    "taxon_candidate": "Ovis aries",
+    "core_candidates": [],
+    "note": "Not same as rumen tripe",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tilki�en otu": {
+    "en": "wild asparagus shoots",
+    "taxon_candidate": "Asparagus spp.",
+    "core_candidates": [
+      "BLS_4_0:G450100"
+    ],
+    "note": "Cultivated asparagus proxy only",
+    "identity_source_url": "https://dergipark.org.tr/tr/pub/bahce/article/1483260",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "tilki�en": {
+    "en": "wild asparagus shoots",
+    "taxon_candidate": "Asparagus spp.",
+    "core_candidates": [
+      "BLS_4_0:G450100"
+    ],
+    "note": "Cultivated asparagus proxy only",
+    "identity_source_url": "https://dergipark.org.tr/tr/pub/bahce/article/1483260",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "�i�dem": {
+    "en": "cigdem plant",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Species and plant part uncertain; no substitution",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tarhana": {
+    "en": "tarhana fermented cereal-yogurt mixture",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "nar ek�isi": {
+    "en": "pomegranate molasses",
+    "taxon_candidate": "Punica granatum",
+    "core_candidates": [
+      "USDA_SR:167787"
+    ],
+    "note": "Juice only; concentration model required",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "kiraz yapra��": {
+    "en": "cherry leaf",
+    "taxon_candidate": "Prunus spp.",
+    "core_candidates": [],
+    "note": "Not fruit; no substitution",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "trabzon ovma peynir": {
+    "en": "Trabzon ovma cheese",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Regional cheese",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "muha�er": {
+    "en": "black chickpeas",
+    "taxon_candidate": "Cicer arietinum",
+    "core_candidates": [
+      "USDA_SR:173756"
+    ],
+    "note": "MEB defines black chickpeas; generic dry chickpea proxy",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "toklu ba�� otu": {
+    "en": "toklu basi regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "su dikeni otu": {
+    "en": "su dikeni regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kuzu dili otu": {
+    "en": "kuzu dili regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "ka�n� g�be�i otu": {
+    "en": "kagni gobegi regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kadar ka�n� g�be�i otu": {
+    "en": "kagni gobegi regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "gelin al� otu": {
+    "en": "gelin ali regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kuru dut": {
+    "en": "dried mulberries",
+    "taxon_candidate": "Morus spp.",
+    "core_candidates": [
+      "BLS_4_0:F331100"
+    ],
+    "note": "Fresh only; drying model required",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "ekmek kaday�f�": {
+    "en": "bread kadayif base",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "l�le kaymak": {
+    "en": "rolled clotted cream",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Fat content differs from whipping cream",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kaymak": {
+    "en": "clotted cream",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Fat content differs from whipping cream",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "s�t kayma��": {
+    "en": "milk skin / clotted cream",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Fat content unclear",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kaynam�� s�t kayma��": {
+    "en": "boiled milk skin",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Fat content unclear",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "gerebi� kokusu": {
+    "en": "gerebic cookie spice blend",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Blend unknown",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tamas kurusu": {
+    "en": "dried tamas fruit",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Regional identity unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "pestil": {
+    "en": "fruit leather",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Fruit composition varies",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kuru ku�burnu": {
+    "en": "dried rose hips",
+    "taxon_candidate": "Rosa spp.",
+    "core_candidates": [
+      "BLS_4_0:F402100"
+    ],
+    "note": "Fresh only; drying model required",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "ad�k": {
+    "en": "kazayagi regional greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Recipe defines as kazayagi; taxon ambiguous",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "akk�z otu": {
+    "en": "akkiz wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "ye�ilbiber tur�usu": {
+    "en": "pickled green peppers",
+    "taxon_candidate": "Capsicum spp.",
+    "core_candidates": [
+      "BLS_4_0:G550802"
+    ],
+    "note": "Pickled chili proxy; sodium varies",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "ek�imik": {
+    "en": "cooked yogurt curds",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Not identical cottage cheese",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "cibez otu": {
+    "en": "cibez brassica shoots",
+    "taxon_candidate": "Brassica spp.",
+    "core_candidates": [],
+    "note": "Species and tissue ambiguous",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "�iri�": {
+    "en": "ciris or wild allium",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Source alternative; taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "�algam tur�usu": {
+    "en": "pickled turnip",
+    "taxon_candidate": "Brassica rapa",
+    "core_candidates": [
+      "BLS_4_0:G614100"
+    ],
+    "note": "Raw turnip not pickled",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "deve pancar�": {
+    "en": "deve pancari wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "dikenucu otu": {
+    "en": "greenbrier shoots",
+    "taxon_candidate": "Smilax spp.",
+    "core_candidates": [],
+    "note": "Species uncertain",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "merevcen otu": {
+    "en": "greenbrier shoots",
+    "taxon_candidate": "Smilax spp.",
+    "core_candidates": [],
+    "note": "MEB titles synonym diken ucu",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "bakla yapra��": {
+    "en": "broad bean leaves",
+    "taxon_candidate": "Vicia faba",
+    "core_candidates": [],
+    "note": "Seed profile not leaf",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "galdirik": {
+    "en": "oriental borage",
+    "taxon_candidate": "Trachystemon orientalis",
+    "core_candidates": [
+      "USDA_SR:170481"
+    ],
+    "note": "Borago officinalis is a different genus, not exact",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-kaldirik-705",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "�sp�t": {
+    "en": "oriental borage",
+    "taxon_candidate": "Trachystemon orientalis",
+    "core_candidates": [
+      "USDA_SR:170481"
+    ],
+    "note": "Different genus proxy only",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-kaldirik-705",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "kaldirek otu": {
+    "en": "oriental borage",
+    "taxon_candidate": "Trachystemon orientalis",
+    "core_candidates": [
+      "USDA_SR:170481"
+    ],
+    "note": "Different genus proxy only",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-kaldirik-705",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "kaldirik yapra��": {
+    "en": "oriental borage leaves",
+    "taxon_candidate": "Trachystemon orientalis",
+    "core_candidates": [
+      "USDA_SR:170481"
+    ],
+    "note": "Different genus proxy only",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-kaldirik-705",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "kaldirik otu": {
+    "en": "oriental borage",
+    "taxon_candidate": "Trachystemon orientalis",
+    "core_candidates": [
+      "USDA_SR:170481"
+    ],
+    "note": "Different genus proxy only",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-kaldirik-705",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "kaldirik": {
+    "en": "oriental borage",
+    "taxon_candidate": "Trachystemon orientalis",
+    "core_candidates": [
+      "USDA_SR:170481"
+    ],
+    "note": "Different genus proxy only",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-kaldirik-705",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "��t�r otu": {
+    "en": "wild spinach (istir)",
+    "taxon_candidate": null,
+    "core_candidates": [
+      "BLS_4_0:G211100"
+    ],
+    "note": "Botanical identity uncertain",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "��t�r": {
+    "en": "wild spinach (istir)",
+    "taxon_candidate": null,
+    "core_candidates": [
+      "BLS_4_0:G211100"
+    ],
+    "note": "MEB identifies wild spinach; cultivated spinach proxy only",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "kabalak tur�usu": {
+    "en": "pickled kabalak greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon and brine unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "��rd�k otu": {
+    "en": "hyssop or regional herb",
+    "taxon_candidate": "Hyssopus spp.",
+    "core_candidates": [],
+    "note": "Regional taxon uncertain",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kaya koru�u": {
+    "en": "rock samphire",
+    "taxon_candidate": "Crithmum maritimum",
+    "core_candidates": [],
+    "note": "No exact profile",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kazaya�� otu": {
+    "en": "kazayagi wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Multiple possible genera; no substitution",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tuzlu kiraz": {
+    "en": "salted cherries",
+    "taxon_candidate": "Prunus spp.",
+    "core_candidates": [],
+    "note": "Brine unknown",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "kurutulmu� patl�can": {
+    "en": "dried eggplant",
+    "taxon_candidate": "Solanum melongena",
+    "core_candidates": [],
+    "note": "Fresh profile not dried",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "'er adet kofik": {
+    "en": "dried stuffing peppers and eggplant",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Mixed row; split quantities needed",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "labada yapra��": {
+    "en": "dock leaves",
+    "taxon_candidate": "Rumex spp.",
+    "core_candidates": [
+      "USDA_SR:170076"
+    ],
+    "note": "Same genus; species and edible mass uncertain",
+    "identity_source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/44678.pdf",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "mad�mak": {
+    "en": "knotweed greens",
+    "taxon_candidate": "Polygonum cognatum",
+    "core_candidates": [],
+    "note": "No exact core profile",
+    "identity_source_url": "https://dergipark.org.tr/en/download/article-file/2302048",
+    "identity_verified_external": true,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "nivik otu": {
+    "en": "nivik regional wild greens",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved, no substitution",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "vi�ne kurusu": {
+    "en": "dried sour cherries",
+    "taxon_candidate": "Prunus cerasus",
+    "core_candidates": [
+      "USDA_SR:171708"
+    ],
+    "note": "Sweetened dried sour cherries differ; no direct mapping",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "ek�i ot": {
+    "en": "sorrel",
+    "taxon_candidate": "Rumex spp.",
+    "core_candidates": [
+      "BLS_4_0:G263100"
+    ],
+    "note": "Species and measure uncertain",
+    "identity_source_url": "https://nek.istanbul.edu.tr/ekos/TEZ/44678.pdf",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "�zek": {
+    "en": "onion flower stalk",
+    "taxon_candidate": "Allium cepa",
+    "core_candidates": [
+      "BLS_4_0:G482100"
+    ],
+    "note": "Spring onion proxy only",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "pancar �i�e�i": {
+    "en": "beet flower stalk or greens",
+    "taxon_candidate": "Beta vulgaris",
+    "core_candidates": [
+      "USDA_SR:170375"
+    ],
+    "note": "Plant part unclear",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "candidate_only"
+  },
+  "pezik": {
+    "en": "chard / beet stalks",
+    "taxon_candidate": "Beta vulgaris",
+    "core_candidates": [
+      "BLS_4_0:G230100"
+    ],
+    "note": "Chard whole edible portion vs stalks; bunch mass needed",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-pazi-271",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "pezik k�k�": {
+    "en": "beet root",
+    "taxon_candidate": "Beta vulgaris",
+    "core_candidates": [
+      "BLS_4_0:G613100"
+    ],
+    "note": "Root cultivar and source preparation review",
+    "identity_source_url": "https://turkomp.tarimorman.gov.tr/food-pazi-271",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "sakarca": {
+    "en": "sakarca regional wild bulb",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved; no substitution",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "taflan": {
+    "en": "salted cherry laurel",
+    "taxon_candidate": "Prunus laurocerasus",
+    "core_candidates": [],
+    "note": "Not cherry fruit; processed",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tarhana otu": {
+    "en": "tarhana herb",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "tomara": {
+    "en": "tomara regional wild stalk",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Taxon unresolved",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  },
+  "turp otu": {
+    "en": "wild radish greens",
+    "taxon_candidate": "Raphanus raphanistrum",
+    "core_candidates": [
+      "BLS_4_0:G420100"
+    ],
+    "note": "Turnip greens different species, proxy only",
+    "identity_source_url": "https://dergipark.org.tr/tr/download/article-file/214490",
+    "identity_verified_external": true,
+    "status": "candidate_only"
+  },
+  "s�tl� g�ce": {
+    "en": "milk-fermented cracked grain",
+    "taxon_candidate": null,
+    "core_candidates": [],
+    "note": "Composite",
+    "identity_source_url": null,
+    "identity_verified_external": false,
+    "status": "no_core_candidate_or_identity_unresolved"
+  }
+}
