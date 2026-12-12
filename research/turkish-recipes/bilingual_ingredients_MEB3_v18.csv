@@ -1,0 +1,1058 @@
+recipe_id,row,component,name_tr,name_en,name_de,taxon_candidate,food_id,candidate_ids,status
+MEB3-003,1,,adık,kazayagi regional greens,,,,,absent_in_core
+MEB3-003,2,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-003,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-003,4,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-003,5,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-005,1,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-005,2,,akkız otu,akkiz wild greens,,,,,absent_in_core
+MEB3-005,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-005,4,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-005,5,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-005,6,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-005,7,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-005,8,,tam tavuk göğsü,whole chicken breast,,,,,amount_without_unit
+MEB3-007,1,,çandır fasulyesi,"Beans, white, mature seeds, raw",,,USDA_SR:175202,USDA_SR:175202,matched_core_or_research_profile
+MEB3-007,2,,haşlanmış kuru fasulye,"Beans, white, mature seeds, cooked, boiled, without salt",,,USDA_SR:175203,USDA_SR:175203,matched_core_or_research_profile
+MEB3-007,3,,tahin,Tahini made from sesame seeds,Tahin (Sesammus),,BLS_4_0:Q901000,BLS_4_0:Q901000,matched_core_or_research_profile
+MEB3-007,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-007,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-007,6,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-007,7,,sirke,Distilled vinegar,Branntweinessig,,BLS_4_0:R122000,BLS_4_0:R122000,matched_core_or_research_profile
+MEB3-007,8,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-007,9,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-007,10,,haşlanmış yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-007,11,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-007,12,,sivri biber,"Chilli pepper green, raw","Pfefferschote grün, roh",,BLS_4_0:G553100,BLS_4_0:G553100,matched_core_or_research_profile
+MEB3-007,13,,taze soğan,Spring onion raw,"Frühlingszwiebel/Lauchzwiebel, roh",,BLS_4_0:G482100,BLS_4_0:G482100,matched_core_or_research_profile
+MEB3-007,14,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-007,15,,kırmızı pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-007,16,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-007,17,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-009,1,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-009,2,,arapsaçı otu,wild fennel greens,,,,,no_weight_for_unit
+MEB3-009,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-009,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-009,5,,karabiber,black pepper,,,,,seasoning_unquantified
+MEB3-009,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-011,1,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-011,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-011,3,,yeşil sivri biber,"Chilli pepper green, raw","Pfefferschote grün, roh",,BLS_4_0:G553100,BLS_4_0:G553100,matched_core_or_research_profile
+MEB3-011,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-011,5,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-011,6,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-011,7,,zeytinyağı + tuz,olive oil + salt,,,,,no_amount_in_source
+MEB3-013,1,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-013,2,,biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-013,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-013,4,,yufka,Phyllo dough,,,USDA_SR:172791,USDA_SR:172791,matched_core_or_research_profile
+MEB3-013,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-013,6,,koruk suyu,unripe grape juice,,,,,no_amount_in_source
+MEB3-013,7,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-013,8,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-015,1,,taze datça baklası,"Broad bean immature, raw","Dicke Bohne unreif, roh",,BLS_4_0:G730100,BLS_4_0:G730100,matched_core_or_research_profile
+MEB3-015,2,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-015,3,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-015,4,,büyük boy soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-015,5,,kuru nane,"Spearmint, dried",,,USDA_SR:172239,USDA_SR:172239,matched_core_or_research_profile
+MEB3-015,6,,kesme şeker,Sugar white (refined sugar),Zucker weiß (Raffinadezucker/Weißzucker),,BLS_4_0:S111000,BLS_4_0:S111000,matched_core_or_research_profile
+MEB3-015,7,,limon suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-015,8,,limon tuzu + tuz,citric acid + salt,,,,,shared_measure
+MEB3-015,9,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-015,10,,dereotu + pul biber,dill + red pepper flakes,,,,,no_amount_in_source
+MEB3-017,1,,kuru iç bakla,Broad bean mature,Dicke Bohne reif,,BLS_4_0:H750100,BLS_4_0:H750100,matched_core_or_research_profile
+MEB3-017,2,,taze asma yaprağı,"Grape leaves, raw",,,USDA_SR:168575,USDA_SR:168575,matched_core_or_research_profile
+MEB3-017,3,,dolma içi,dolma filling,,,,,identity_ambiguous
+MEB3-017,4,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-017,5,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-017,6,,dereotu,"Dill weed, fresh",,,USDA_SR:172233,USDA_SR:172233,matched_core_or_research_profile
+MEB3-017,7,,reyhan,"Basil, fresh",,,USDA_SR:172232,USDA_SR:172232,matched_core_or_research_profile
+MEB3-017,8,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-017,9,,kırmızıbiber + karabiber + tuz,red pepper + black pepper + salt,,,,,seasoning_unquantified
+MEB3-017,10,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-017,11,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-017,12,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-017,13,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-019,1,,kuru bakla,Broad bean mature,Dicke Bohne reif,,BLS_4_0:H750100,BLS_4_0:H750100,matched_core_or_research_profile
+MEB3-019,2,,limon suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-019,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-019,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-019,5,,tahin,Tahini made from sesame seeds,Tahin (Sesammus),,BLS_4_0:Q901000,BLS_4_0:Q901000,matched_core_or_research_profile
+MEB3-019,6,,kimyon,"Spices, cumin seed",,,USDA_SR:170923,USDA_SR:170923,matched_core_or_research_profile
+MEB3-019,7,,toz biber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-019,8,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-021,1,,taze bakla,"Broad bean immature, raw","Dicke Bohne unreif, roh",,BLS_4_0:G730100,BLS_4_0:G730100,matched_core_or_research_profile
+MEB3-021,2,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-021,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-021,4,,kadar su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-021,5,,karbonat,"Sodium bicarbonate (baking soda), pure compound",,,RES_V10:SODIUM_BICARBONATE,RES_V10:SODIUM_BICARBONATE,matched_core_or_research_profile
+MEB3-021,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-021,7,,sıvı yağ,vegetable oil,,,,,frying_oil
+MEB3-021,8,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-023,1,,haşlanmış yeşil mercimek,"Lentils, mature seeds, cooked, boiled, without salt",,,USDA_SR:172421,USDA_SR:172421,matched_core_or_research_profile
+MEB3-023,2,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-023,3,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-023,4,,yeşilbiber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-023,5,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-023,6,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-023,7,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-023,8,,dereotu,"Dill weed, fresh",,,USDA_SR:172233,USDA_SR:172233,matched_core_or_research_profile
+MEB3-023,9,,dövülmüş ceviz,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-023,10,,kuru reyhan,Basil dried,Basilikum getrocknet,,BLS_4_0:R231000,BLS_4_0:R231000,matched_core_or_research_profile
+MEB3-023,11,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-023,12,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-023,13,,tuz,salt,,,,,optional_salt_excluded
+MEB3-023,14,,üzüm yaprağı,"Grape leaves, raw",,,USDA_SR:168575,USDA_SR:168575,matched_core_or_research_profile
+MEB3-023,15,,ev ekmeği,White bread/wheat bread,Weizenbrot/Weißbrot,,BLS_4_0:B311000,BLS_4_0:B311000,matched_core_or_research_profile
+MEB3-025,1,,köftelik bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-025,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-025,3,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-025,4,,kuru domates,"Tomatoes, sun-dried",,,USDA_SR:168567,USDA_SR:168567,matched_core_or_research_profile
+MEB3-025,5,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-025,6,,susam,"Seeds, sesame seeds, whole, dried",,,USDA_SR:170150,USDA_SR:170150,matched_core_or_research_profile
+MEB3-025,7,,maydonoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-025,8,,tussuz yerfıstık içi,"Peanuts, raw",,,USDA_FOUNDATION:2515376,USDA_FOUNDATION:2515376,matched_core_or_research_profile
+MEB3-025,9,,ceviz içi,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-025,10,,küçük beyaz lahana,small white cabbage,,,,,amount_without_unit
+MEB3-025,11,,salatalık,Cucumber raw,Gurke roh,,BLS_4_0:G520100,BLS_4_0:G520100,matched_core_or_research_profile
+MEB3-025,12,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-025,13,,kendir tohumu,hemp seed,,,,,no_density_for_volume
+MEB3-025,14,,doğranmış reyhan,"Basil, fresh",,,USDA_SR:172232,USDA_SR:172232,matched_core_or_research_profile
+MEB3-025,15,,kuru biber,dried pepper,,,,,no_amount_in_source
+MEB3-025,16,,yeşil biber,green pepper,,,,,no_amount_in_source
+MEB3-025,17,,asma yaprağı,grape leaf,,,,,no_amount_in_source
+MEB3-027,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-027,2,,dövülmüş fıstık,crushed nuts (species uncertain),,,,,identity_ambiguous
+MEB3-027,3,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-027,4,,küçük boy kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-027,5,,marul,lettuce,,,,,no_weight_for_unit
+MEB3-027,6,,maydonoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-027,7,,haşlanmış beyaz lahana,boiled white cabbage,,,,,amount_without_unit
+MEB3-027,8,,salatalık,Cucumber raw,Gurke roh,,BLS_4_0:G520100,BLS_4_0:G520100,matched_core_or_research_profile
+MEB3-027,9,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-027,10,,domates kurusu,"Tomatoes, sun-dried",,,USDA_SR:168567,USDA_SR:168567,matched_core_or_research_profile
+MEB3-027,11,,küncü,"Seeds, sesame seeds, whole, dried",,,USDA_SR:170150,USDA_SR:170150,matched_core_or_research_profile
+MEB3-027,12,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-027,13,,nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-027,14,,kırmızı pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-027,15,,haşlanmış + doğranmış beyaz lahana,boiled item unidentified + chopped white cabbage,,,,,no_amount_in_source
+MEB3-027,16,,doğranmış marul,chopped lettuce,,,,,no_amount_in_source
+MEB3-029,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-029,2,,ılık su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-029,3,,tahin,Tahini made from sesame seeds,Tahin (Sesammus),,BLS_4_0:Q901000,BLS_4_0:Q901000,matched_core_or_research_profile
+MEB3-029,4,,susam,"Seeds, sesame seeds, whole, dried",,,USDA_SR:170150,USDA_SR:170150,matched_core_or_research_profile
+MEB3-029,5,,fıstık,pistachio or peanut,,,,,identity_ambiguous
+MEB3-029,6,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-029,7,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-029,8,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-029,9,,yeşil soğan,spring onion,,,,,no_weight_for_unit
+MEB3-029,10,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-029,11,,limon suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-029,12,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-029,13,,kırmızı biber,"Sweet pepper red, raw","Gemüsepaprika rot, roh",,BLS_4_0:G543100,BLS_4_0:G543100,matched_core_or_research_profile
+MEB3-029,14,,kimyon,"Spices, cumin seed",,,USDA_SR:170923,USDA_SR:170923,matched_core_or_research_profile
+MEB3-031,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-031,2,,kırmızı mercimek,Lentil red mature,Linse rot reif,,BLS_4_0:H730000,BLS_4_0:H730000,matched_core_or_research_profile
+MEB3-031,3,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-031,4,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-031,5,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-031,6,,kimyon,"Spices, cumin seed",,,USDA_SR:170923,USDA_SR:170923,matched_core_or_research_profile
+MEB3-031,7,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-031,8,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-031,9,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-031,10,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-031,11,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-033,1,,taze kabuklu bezelye,"Peas, edible-podded, raw",,,USDA_SR:170010,USDA_SR:170010,matched_core_or_research_profile
+MEB3-033,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-033,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-033,4,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-033,5,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-033,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-035,1,,bezelye,"Peas, green, raw",,,USDA_SR:170419,USDA_SR:170419,matched_core_or_research_profile
+MEB3-035,2,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-035,3,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-035,4,,buğday unu,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-035,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-035,6,,fındık yağı,hazelnut oil,,,,,no_amount_in_source
+MEB3-037,1,,taze kabuklu bezelye,"Peas, edible-podded, raw",,,USDA_SR:170010,USDA_SR:170010,matched_core_or_research_profile
+MEB3-037,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-037,3,,acı biber,hot pepper,,,,,no_amount_in_source
+MEB3-037,4,,kaya tuzu,rock salt,,,,,seasoning_unquantified
+MEB3-039,1,,kurutulmuş etli biber,"Peppers, hot chile, sun-dried",,,USDA_SR:168570,USDA_SR:168570,matched_core_or_research_profile
+MEB3-039,2,,süzme yoğurt,"Yogurt, Greek, plain, whole milk",,,USDA_SR:171304,USDA_SR:171304,matched_core_or_research_profile
+MEB3-039,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-039,4,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-039,5,,tuz + pul biber,salt + red pepper flakes,,,,,seasoning_unquantified
+MEB3-039,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-041,1,,yeşilbiber turşusu,"Chilli pepper pickled, drained","Pfefferschote gesäuert, abgetropft",Capsicum spp.,BLS_4_0:G550802,BLS_4_0:G550802,matched_core_or_research_profile
+MEB3-041,2,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-041,3,,ekşimik,cooked yogurt curds,,,,,absent_in_core
+MEB3-041,4,,kırmızı pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-043,1,,taze patates,"Potatoe peeled, raw","Kartoffel geschält, roh",,BLS_4_0:K110100,BLS_4_0:K110100,matched_core_or_research_profile
+MEB3-043,2,,taze yeşilbiber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-043,3,,kabak,Courgette raw,Zucchini roh,,BLS_4_0:G582100,BLS_4_0:G582100,matched_core_or_research_profile
+MEB3-043,4,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-043,5,,sıvı yağ,vegetable oil,,,,,no_amount_in_source
+MEB3-043,6,,susuz yoğurt,Skyr Icelandic style strained yogurt < 10 % fat in dry matter,"Skyr, Frischkäse < 10 % Fett i. Tr.",,BLS_4_0:M710100,BLS_4_0:M710100,matched_core_or_research_profile
+MEB3-043,7,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-043,8,,kırmızı pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-043,9,,tereyağı,butter,,,,,no_amount_in_source
+MEB3-045,1,,kadar kağnı göbeği otu,kagni gobegi regional wild greens,,,,,absent_in_core
+MEB3-045,2,,kadar ıspanak,"Spinach, raw",,,USDA_SR:168462,USDA_SR:168462,matched_core_or_research_profile
+MEB3-045,3,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-045,4,,karabiber + kırmızıbiber,black pepper + red pepper,,,,,seasoning_unquantified
+MEB3-045,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-045,6,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-045,7,,süzme yoğurt,"Yogurt, Greek, plain, whole milk",,,USDA_SR:171304,USDA_SR:171304,matched_core_or_research_profile
+MEB3-045,8,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-045,9,,tuz,salt,,,,,optional_salt_excluded
+MEB3-047,1,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-047,2,,börülce içi,"Cowpeas (blackeyes), immature seeds, raw",,,USDA_SR:169220,USDA_SR:169220,matched_core_or_research_profile
+MEB3-047,3,,kuru parçalanmış yufka,Phyllo dough,,,USDA_SR:172791,USDA_SR:172791,matched_core_or_research_profile
+MEB3-047,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-047,5,,tuz + pul biber,salt + red pepper flakes,,,,,seasoning_unquantified
+MEB3-049,1,,kuru börülce,"Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw",,,USDA_SR:173758,USDA_SR:173758,matched_core_or_research_profile
+MEB3-049,2,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-049,3,,dereotu,"Dill weed, fresh",,,USDA_SR:172233,USDA_SR:172233,matched_core_or_research_profile
+MEB3-049,4,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-049,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-049,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-049,7,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-049,8,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-051,1,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-051,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-051,3,,iri dövülmüş ceviz içi,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-051,4,,asma yaprağı,"Grape leaves, raw",,,USDA_SR:168575,USDA_SR:168575,matched_core_or_research_profile
+MEB3-051,5,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-051,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-051,7,,kuru nane,"Spearmint, dried",,,USDA_SR:172239,USDA_SR:172239,matched_core_or_research_profile
+MEB3-051,8,,sıcak su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-053,1,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-053,2,,cibez otu,cibez brassica shoots,,Brassica spp.,,,absent_in_core
+MEB3-053,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-053,4,,limonun suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-053,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-055,1,,çıntar,Saffron milk cap (red pine mushroom) raw,Edel-Reizker roh,,BLS_4_0:K707100,BLS_4_0:K707100,matched_core_or_research_profile
+MEB3-055,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-055,3,,çarliston biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-055,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-055,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-055,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-057,1,,çıntar,Saffron milk cap (red pine mushroom) raw,Edel-Reizker roh,,BLS_4_0:K707100,BLS_4_0:K707100,matched_core_or_research_profile
+MEB3-057,2,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-057,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-057,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-057,5,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-057,6,,sirkeli su,vinegar water,,,,,discarded_liquid
+MEB3-059,1,,çiriş + körmen otu,ciris or wild allium + wild allium,,,,,absent_in_core
+MEB3-059,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-059,3,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-059,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-059,5,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-061,1,,şalgam turşusu,pickled turnip,,Brassica rapa,,BLS_4_0:G614100,absent_in_core
+MEB3-061,2,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-061,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-061,4,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-061,5,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-061,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-061,7,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-063,1,,çökelek,Quark < 10 % fat in dry matter,"Speisequark Magerstufe, Magerquark < 10 % Fett i. Tr.",,BLS_4_0:M713100,BLS_4_0:M713100,matched_core_or_research_profile
+MEB3-063,2,,yeşil biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-063,3,,maydanoz,parsley,,,,,no_amount_in_source
+MEB3-063,4,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-063,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-063,6,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-065,1,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-065,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-065,3,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-065,4,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-065,5,,yeşil sivri biber,"Chilli pepper green, raw","Pfefferschote grün, roh",,BLS_4_0:G553100,BLS_4_0:G553100,matched_core_or_research_profile
+MEB3-065,6,,yarı pişmiş kuru yufka,part-cooked dried yufka,,,,,no_amount_in_source
+MEB3-065,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-065,8,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-065,9,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-067,1,,deve pancarı,deve pancari wild greens,,,,,absent_in_core
+MEB3-067,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-067,3,,kıyma,"Veal mince, raw","Kalb Hackfleisch, roh",,BLS_4_0:U030100,BLS_4_0:U030100,matched_core_or_research_profile
+MEB3-067,4,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-067,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-069,1,,patates,"Potatoe peeled, raw","Kartoffel geschält, roh",,BLS_4_0:K110100,BLS_4_0:K110100,matched_core_or_research_profile
+MEB3-069,2,,haşlanmış bulgur,"Bulgur, cooked",,,USDA_SR:170287,USDA_SR:170287,matched_core_or_research_profile
+MEB3-069,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-069,4,,sıvı yağ,vegetable oil,,,,,no_amount_in_source
+MEB3-069,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-069,6,,karabiber,black pepper,,,,,seasoning_unquantified
+MEB3-069,7,,pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-069,8,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-071,1,,dikenucu otu,greenbrier shoots,,Smilax spp.,,,absent_in_core
+MEB3-071,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-071,3,,sıvı yağ,vegetable oil,,,,,no_amount_in_source
+MEB3-071,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-071,5,,pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-073,1,,dikenucu otu,greenbrier shoots,,Smilax spp.,,,absent_in_core
+MEB3-073,2,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-073,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-073,4,,ceviz içi,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-073,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-073,6,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-075,1,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-075,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-075,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-075,4,,çarliston biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-075,5,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-075,6,,taze fesleğen,fresh basil,,,,,no_weight_for_unit
+MEB3-075,7,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-075,8,,sıcak su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-075,9,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-077,1,,ısırgan otu,Stinging nettle raw,Brennnessel roh,,BLS_4_0:G261100,BLS_4_0:G261100,matched_core_or_research_profile
+MEB3-077,2,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-077,3,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-077,4,,zeytinyağı,olive oil,,,,,amount_without_unit
+MEB3-077,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-079,1,,ebegümeci,mallow leaves,,Malva spp.,,,absent_in_core
+MEB3-079,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-079,3,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-079,4,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-079,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-079,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-079,7,,karabiber + kırmızıbiber,black pepper + red pepper,,,,,seasoning_unquantified
+MEB3-079,8,,sıcak su,hot water,,,,,water_unquantified
+MEB3-079,9,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-079,10,,kırmızıbiber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-079,11,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-081,1,,ebegümeci,mallow leaves,,Malva spp.,,,absent_in_core
+MEB3-081,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-081,3,,kırmızı çarliston biber,red long pepper,,,,,no_amount_in_source
+MEB3-081,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-081,5,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-081,6,,kırmızı toz biber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-081,7,,kesme şeker,Sugar white (refined sugar),Zucker weiß (Raffinadezucker/Weißzucker),,BLS_4_0:S111000,BLS_4_0:S111000,matched_core_or_research_profile
+MEB3-081,8,,sıcak su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-081,9,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-083,1,,roka,Rocket raw,Rucola roh,,BLS_4_0:G130100,BLS_4_0:G130100,matched_core_or_research_profile
+MEB3-083,2,,dereotu,"Dill weed, fresh",,,USDA_SR:172233,USDA_SR:172233,matched_core_or_research_profile
+MEB3-083,3,,bakla yaprağı,broad bean leaves,,Vicia faba,,,absent_in_core
+MEB3-083,4,,nar,pomegranate,,,,,no_weight_for_unit
+MEB3-083,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-083,6,,limonun suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-083,7,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-085,1,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-085,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-085,3,,çarliston biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-085,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-085,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-085,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-085,7,,şeker,"Sugars, granulated",,,USDA_SR:169655,USDA_SR:169655,matched_core_or_research_profile
+MEB3-085,8,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-085,9,,sirke,Distilled vinegar,Branntweinessig,,BLS_4_0:R122000,BLS_4_0:R122000,matched_core_or_research_profile
+MEB3-087,1,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-087,2,,enginar,artichoke,,,,,no_weight_for_unit
+MEB3-087,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-087,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-087,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-087,6,,şeker,"Sugars, granulated",,,USDA_SR:169655,USDA_SR:169655,matched_core_or_research_profile
+MEB3-087,7,,dereotu + maydanoz,dill + parsley,,,,,no_amount_in_source
+MEB3-087,8,,karabiber + kimyon,black pepper + cumin,,,,,seasoning_unquantified
+MEB3-087,9,,limonun suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-087,10,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-089,1,,asma yaprağı,grape leaf,,,,,no_weight_for_unit
+MEB3-089,2,,enginar,artichoke,,,,,no_weight_for_unit
+MEB3-089,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-089,4,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-089,5,,tuz + nane + karabiber,salt + mint + black pepper,,,,,seasoning_unquantified
+MEB3-089,6,,patates,"Potatoe peeled, raw","Kartoffel geschält, roh",,BLS_4_0:K110100,BLS_4_0:K110100,matched_core_or_research_profile
+MEB3-089,7,,havuç,Carrot raw,"Karotte/Möhre, roh",,BLS_4_0:G620100,BLS_4_0:G620100,matched_core_or_research_profile
+MEB3-089,8,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-089,9,,dereotu,dill,,,,,no_weight_for_unit
+MEB3-089,10,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-091,1,,fasulye,"Beans, snap, green, raw",,,USDA_SR:169961,USDA_SR:169961,matched_core_or_research_profile
+MEB3-091,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-091,3,,kalın tuz,coarse salt,,,,,salt_volume_large_possibly_brine_or_crust
+MEB3-091,4,,acı biber,"Peppers, hot chili, green, raw",,,USDA_SR:170497,USDA_SR:170497,matched_core_or_research_profile
+MEB3-091,5,,su,water,,,,,water_unquantified
+MEB3-093,1,,sıcak su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-093,2,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-093,3,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-093,4,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-093,5,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-093,6,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-093,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-093,8,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-093,9,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-093,10,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-093,11,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-095,1,,ebegümeci,mallow leaves,,Malva spp.,,,absent_in_core
+MEB3-095,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-095,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-095,4,,tuz + toz kımızı biber,salt + ground red pepper,,,,,seasoning_unquantified
+MEB3-095,5,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-095,6,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-095,7,,tuz,salt,,,,,optional_salt_excluded
+MEB3-097,1,,galdirik,oriental borage,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-097,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-097,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-097,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-097,5,,pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-097,6,,tereyağı,butter,,,,,no_amount_in_source
+MEB3-099,1,,galdirik,oriental borage,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-099,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-099,3,,kaya tuzu,rock salt,,,,,seasoning_unquantified
+MEB3-099,4,,su,water,,,,,water_unquantified
+MEB3-101,1,,hamsi,Anchovy raw,Sardelle roh,,BLS_4_0:T104100,BLS_4_0:T104100,matched_core_or_research_profile
+MEB3-101,2,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-101,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-101,4,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-101,5,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-101,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-101,7,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-101,8,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-101,9,,\ yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-101,10,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-103,1,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-103,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-103,3,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-103,4,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-103,5,,nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-103,6,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-103,7,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-103,8,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-105,1,,hardal otu,"Mustard greens, raw",,,USDA_SR:169256,USDA_SR:169256,matched_core_or_research_profile
+MEB3-105,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-105,3,,limon suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-105,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-105,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-107,1,,tahin,Tahini made from sesame seeds,Tahin (Sesammus),,BLS_4_0:Q901000,BLS_4_0:Q901000,matched_core_or_research_profile
+MEB3-107,2,,limon suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-107,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-107,4,,kahve kaşığı kimyon,"Spices, cumin seed",,,USDA_SR:170923,USDA_SR:170923,matched_core_or_research_profile
+MEB3-107,5,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-107,6,,kahve kaşığı tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-107,7,,kahve kaşığı acı kırmızıbiber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-109,1,,ısırgan,stinging nettle,,,,,no_weight_for_unit
+MEB3-109,2,,pazı,chard,,,,,no_weight_for_unit
+MEB3-109,3,,taze nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-109,4,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-109,5,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-109,6,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-109,7,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-109,8,,tuz + toz kırmızı biber,salt + ground red pepper,,,,,seasoning_unquantified
+MEB3-109,9,,tereyağı,butter,,,,,no_amount_in_source
+MEB3-111,1,,ısırgan otu,Stinging nettle raw,Brennnessel roh,,BLS_4_0:G261100,BLS_4_0:G261100,matched_core_or_research_profile
+MEB3-111,2,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-111,3,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-111,4,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-111,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-111,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-111,7,,kırmızıbiber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-111,8,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-113,1,,ısırgan otu,Stinging nettle raw,Brennnessel roh,,BLS_4_0:G261100,BLS_4_0:G261100,matched_core_or_research_profile
+MEB3-113,2,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-113,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-113,4,,kuru nane,"Spearmint, dried",,,USDA_SR:172239,USDA_SR:172239,matched_core_or_research_profile
+MEB3-113,5,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-113,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-113,7,,süt kaymağı,milk skin / clotted cream,,,,,absent_in_core
+MEB3-115,1,,ıspanak,"Spinach, raw",,,USDA_SR:168462,USDA_SR:168462,matched_core_or_research_profile
+MEB3-115,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-115,3,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-115,4,,haşlanmış yeşil mercimek,"Lentils, mature seeds, cooked, boiled, without salt",,,USDA_SR:172421,USDA_SR:172421,matched_core_or_research_profile
+MEB3-115,5,,haşlanmış nohut,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",,,USDA_SR:173757,USDA_SR:173757,matched_core_or_research_profile
+MEB3-115,6,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-115,7,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-115,8,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-115,9,,su,water,,,,,water_unquantified
+MEB3-115,10,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-117,1,,ıspanak kökü,"Spinach, raw",,,USDA_SR:168462,USDA_SR:168462,matched_core_or_research_profile
+MEB3-117,2,,ceviz,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-117,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-117,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-117,5,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-117,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-119,1,,ıspıt,oriental borage,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-119,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-119,3,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-119,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-119,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-119,6,,pul biber + karabiber,red pepper flakes + black pepper,,,,,seasoning_unquantified
+MEB3-119,7,,sarımsaklı yoğurt,garlic yogurt,,,,,no_amount_in_source
+MEB3-121,1,,ıştır otu,wild spinach (istir),,,,BLS_4_0:G211100,absent_in_core
+MEB3-121,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-121,3,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-121,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-121,5,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-121,6,,sıcak su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-121,7,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-121,8,,kırmızı pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-123,1,,orta boy yeşil kabak,Courgette raw,Zucchini roh,,BLS_4_0:G582100,BLS_4_0:G582100,matched_core_or_research_profile
+MEB3-123,2,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-123,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-123,4,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-123,5,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-123,6,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-123,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-123,8,,taze nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-123,9,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-125,1,,kabalak turşusu,pickled kabalak greens,,,,,absent_in_core
+MEB3-125,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-125,3,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-125,4,,fındık yağı,Hazelnut oil,Haselnussöl,,BLS_4_0:Q140000,BLS_4_0:Q140000,matched_core_or_research_profile
+MEB3-125,5,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-127,1,,büyük boy kalamar,large squid,,,,,amount_without_unit
+MEB3-127,2,,kuş üzümü,"Currants, zante, dried",,,USDA_SR:171724,USDA_SR:171724,matched_core_or_research_profile
+MEB3-127,3,,fıstık,pistachio or peanut,,,,,identity_ambiguous
+MEB3-127,4,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-127,5,,baharat çeşitleri,mixed spices,,,,,no_amount_in_source
+MEB3-127,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-127,7,,tuz,salt,,,,,optional_salt_excluded
+MEB3-129,1,,kaldirek otu,oriental borage,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-129,2,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-129,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-129,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-129,5,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-129,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-129,7,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-129,8,,kırmızı pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-131,1,,beyaz un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-131,2,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-131,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-131,4,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-131,5,,süt,"Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",,,USDA_SR:172217,USDA_SR:172217,matched_core_or_research_profile
+MEB3-131,6,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-131,7,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-131,8,,kaldirik yaprağı,oriental borage leaves,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-131,9,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-131,10,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-133,1,,kaldirik otu,oriental borage,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-133,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-133,3,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-133,4,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-133,5,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-133,6,,kekik,"Spices, oregano, dried",,,USDA_SR:171328,USDA_SR:171328,matched_core_or_research_profile
+MEB3-133,7,,nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-133,8,,\ sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-133,9,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-135,1,,taze asma yaprağı,"Grape leaves, raw",,,USDA_SR:168575,USDA_SR:168575,matched_core_or_research_profile
+MEB3-135,2,,taze sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-135,3,,miktar çördük otu,hyssop or regional herb,,Hyssopus spp.,,,absent_in_core
+MEB3-135,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-135,5,,pilavlık bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-135,6,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-135,7,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-135,8,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-135,9,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-135,10,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-137,1,,kaya koruğu,rock samphire,,Crithmum maritimum,,,absent_in_core
+MEB3-137,2,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-137,3,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-137,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-137,5,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-137,6,,kırmızı toz biber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-139,1,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-139,2,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-139,3,,çarliston biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-139,4,,bayat ekmek içi,stale bread crumb,,,,,no_density_for_volume
+MEB3-139,5,,kalıp beyaz peynir,block white cheese,,,,,amount_without_unit
+MEB3-139,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-139,7,,karabiber,black pepper,,,,,seasoning_unquantified
+MEB3-139,8,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-139,9,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-139,10,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-141,1,,kazayağı otu,kazayagi wild greens,,,,,absent_in_core
+MEB3-141,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-141,3,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-141,4,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-141,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-141,6,,kişi sayısı kadar yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-143,1,,kazayağı otu,kazayagi wild greens,,,,,absent_in_core
+MEB3-143,2,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-143,3,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-143,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-143,5,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-143,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-145,1,,orta yağlı kıyma,"Veal mince, raw","Kalb Hackfleisch, roh",,BLS_4_0:U030100,BLS_4_0:U030100,matched_core_or_research_profile
+MEB3-145,2,,orta boy kelem,medium cabbage,,,,,amount_without_unit
+MEB3-145,3,,dolma içi,dolma filling,,,,,identity_ambiguous
+MEB3-145,4,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-145,5,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-145,6,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-145,7,,tuz + baharat,salt + spice,,,,,seasoning_unquantified
+MEB3-145,8,,tereyağı + sıvı yağ,butter + vegetable oil,,,,,no_amount_in_source
+MEB3-147,1,,iri patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-147,2,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-147,3,,kelle peyniri,"Semi-hard cheese made from sheep's milk, min. 50 % fat in dry matter","Schnittkäse aus Schafmilch, mind. 50 % Fett i. Tr.",,BLS_4_0:M410700,BLS_4_0:M410700,matched_core_or_research_profile
+MEB3-147,4,,ayçiçek yağı,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-149,1,,kenger bitkisi,gundelia or golden thistle,,Gundelia spp.; Scolymus hispanicus,,,absent_in_core
+MEB3-149,2,,mutfak ipi,"kitchen twine, not food",,,,,not_an_ingredient
+MEB3-149,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-149,4,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-149,5,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-149,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-149,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-149,8,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-149,9,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-149,10,,nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-149,11,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-149,12,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-149,13,,ayçiçek yağı,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-149,14,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-149,15,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-151,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-151,2,,ılık su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-151,3,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-151,4,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-151,5,,nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-151,6,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-151,7,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-151,8,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-151,9,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-151,10,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-153,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-153,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-153,3,,birer bağ taze soğan + maydanoz + nane,spring onion bunches + parsley + mint,,,,,no_amount_in_source
+MEB3-153,4,,yeşil biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-153,5,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-153,6,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-153,7,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-153,8,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-153,9,,kimyon,"Spices, cumin seed",,,USDA_SR:170923,USDA_SR:170923,matched_core_or_research_profile
+MEB3-153,10,,çay karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-153,11,,kırmızıbiber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-153,12,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-155,1,,tuzlu kiraz,salted cherries,,Prunus spp.,,,absent_in_core
+MEB3-155,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-155,3,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-155,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-157,1,,kurutulmuş kırmızı biber,dried red pepper,,,,,no_weight_for_unit
+MEB3-157,2,,ıslatmak için sıcak su,hot soaking water,,,,,discarded_liquid
+MEB3-157,3,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-157,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-157,5,,tuz + kırmızı pul biber + kuru nane,salt + red pepper flakes + dried mint,,,,,seasoning_unquantified
+MEB3-157,6,,zeytinyağı,olive oil,,,,,frying_oil
+MEB3-159,1,,kurutulmuş patlıcan,dried eggplant,,Solanum melongena,,,absent_in_core
+MEB3-159,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-159,3,,kurutulmuş kırmızı çarliston biber,dried red long pepper,,,,,no_weight_for_unit
+MEB3-159,4,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-159,5,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-159,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-159,7,,sıcak su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-159,8,,kırmızı toz biber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-159,9,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-161,1,,kuzukulak,Sorrel raw,Sauerampfer roh,,BLS_4_0:G263100,BLS_4_0:G263100,matched_core_or_research_profile
+MEB3-161,2,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-161,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-161,4,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-161,5,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-161,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-161,7,,domates,tomato,,,,,no_amount_in_source
+MEB3-161,8,,limon,lemon,,,,,no_amount_in_source
+MEB3-161,9,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-163,1,,’er adet kofik,dried stuffing peppers and eggplant,,,,,absent_in_core
+MEB3-163,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-163,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-163,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-163,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-163,6,,karabiber + kırmızıbiber,black pepper + red pepper,,,,,seasoning_unquantified
+MEB3-165,1,,buğday,"Wheat whole grain, raw","Weizen ganzes Korn, roh",,BLS_4_0:C111000,BLS_4_0:C111000,matched_core_or_research_profile
+MEB3-165,2,,nohut,"Chickpeas (garbanzo beans, bengal gram), mature seeds, raw",,,USDA_SR:173756,USDA_SR:173756,matched_core_or_research_profile
+MEB3-165,3,,kuru fasulye,"Beans, white, mature seeds, raw",,,USDA_SR:175202,USDA_SR:175202,matched_core_or_research_profile
+MEB3-165,4,,siyah fasulye,"Beans, black, mature seeds, raw",,,USDA_SR:173734,USDA_SR:173734,matched_core_or_research_profile
+MEB3-165,5,,mısır,Sweetcorn raw,Zuckermais roh,,BLS_4_0:G570100,BLS_4_0:G570100,matched_core_or_research_profile
+MEB3-165,6,,bakla,Broad bean mature,Dicke Bohne reif,,BLS_4_0:H750100,BLS_4_0:H750100,matched_core_or_research_profile
+MEB3-165,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-165,8,,dövülmüş ceviz içi,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-165,9,,dövülmüş susam,"Seeds, sesame seeds, whole, dried",,,USDA_SR:170150,USDA_SR:170150,matched_core_or_research_profile
+MEB3-165,10,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-165,11,,limon,lemon,,,,,no_weight_for_unit
+MEB3-165,12,,kırmızı pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-165,13,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-167,1,,labada yaprağı,dock leaves,,Rumex spp.,,USDA_SR:170076,absent_in_core
+MEB3-167,2,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-167,3,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-167,4,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-167,5,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-167,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-167,7,,kimyon,"Spices, cumin seed",,,USDA_SR:170923,USDA_SR:170923,matched_core_or_research_profile
+MEB3-167,8,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-167,9,,dereotu,"Dill weed, fresh",,,USDA_SR:172233,USDA_SR:172233,matched_core_or_research_profile
+MEB3-167,10,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-167,11,,yoğurt,yogurt,,,,,no_amount_in_source
+MEB3-167,12,,sarımsak,garlic,,,,,no_amount_in_source
+MEB3-169,1,,pazı,"Chard, swiss, raw",,,USDA_SR:169991,USDA_SR:169991,matched_core_or_research_profile
+MEB3-169,2,,pilavlık bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-169,3,,lor,"Cheese, ricotta, part skim milk",,,USDA_SR:171248,USDA_SR:171248,matched_core_or_research_profile
+MEB3-169,4,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-169,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-169,6,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-169,7,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-171,1,,madımak,knotweed greens,,Polygonum cognatum,,,absent_in_core
+MEB3-171,2,,kalın bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-171,3,,pastırma,"Beef brisket/centre cut, raw cured","Rind Brustkern/Mittelbrust, Rohpökelware",,BLS_4_0:U255800,BLS_4_0:U255800,matched_core_or_research_profile
+MEB3-171,4,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-171,5,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-171,6,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-171,7,,tuz + karabiber + kimyon + pul biber,salt + black pepper + cumin + red pepper flakes,,,,,seasoning_unquantified
+MEB3-173,1,,madımak,knotweed greens,,Polygonum cognatum,,,absent_in_core
+MEB3-173,2,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-173,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-173,4,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-173,5,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-173,6,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-173,7,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-173,8,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-175,1,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-175,2,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-175,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-175,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-177,1,,mercimek,Lentil red mature,Linse rot reif,,BLS_4_0:H730000,BLS_4_0:H730000,matched_core_or_research_profile
+MEB3-177,2,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-177,3,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-177,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-177,5,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-177,6,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-177,7,,karabiber + pul biber + kimyon,black pepper + red pepper flakes + cumin,,,,,shared_measure
+MEB3-179,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-179,2,,kırmızı mercimek,Lentil red mature,Linse rot reif,,BLS_4_0:H730000,BLS_4_0:H730000,matched_core_or_research_profile
+MEB3-179,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-179,4,,asma yaprağı,"Grape leaves, raw",,,USDA_SR:168575,USDA_SR:168575,matched_core_or_research_profile
+MEB3-179,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-179,6,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-179,7,,limon,lemon,,,,,no_amount_in_source
+MEB3-179,8,,tuz + karabiber + kırmızı toz biber + kimyon,salt + black pepper + ground red pepper + cumin,,,,,seasoning_unquantified
+MEB3-179,9,,su,water,,,,,water_unquantified
+MEB3-181,1,,merevcen otu,greenbrier shoots,,Smilax spp.,,,absent_in_core
+MEB3-181,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-181,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-181,4,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-181,5,,tuz,salt,,,,,optional_salt_excluded
+MEB3-183,1,,merevcen otu,greenbrier shoots,,Smilax spp.,,,absent_in_core
+MEB3-183,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-183,3,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-183,4,,tuz + karabiber + nane,salt + black pepper + mint,,,,,seasoning_unquantified
+MEB3-183,5,,fındık yağı,Hazelnut oil,Haselnussöl,,BLS_4_0:Q140000,BLS_4_0:Q140000,matched_core_or_research_profile
+MEB3-183,6,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-185,1,,merevcen otu,greenbrier shoots,,Smilax spp.,,,absent_in_core
+MEB3-185,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-185,3,,kaya tuzu + kırmızı acı biber,rock salt + red hot pepper,,,,,no_amount_in_source
+MEB3-187,1,,merevcen otu,greenbrier shoots,,Smilax spp.,,,absent_in_core
+MEB3-187,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-187,3,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-187,4,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-187,5,,maydanoz + tuz,parsley + salt,,,,,no_amount_in_source
+MEB3-189,1,,nivik otu,nivik regional wild greens,,,,,absent_in_core
+MEB3-189,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-189,3,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-189,4,,ev salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-189,5,,hoşaflık elma kurusu,dried apple for compote,,,,,no_density_for_volume
+MEB3-189,6,,toz şeker,"Sugars, granulated",,,USDA_SR:169655,USDA_SR:169655,matched_core_or_research_profile
+MEB3-189,7,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-189,8,,erik kurusu,dried plum,,,,,no_density_for_volume
+MEB3-189,9,,vişne kurusu,dried sour cherries,,Prunus cerasus,,USDA_SR:171708,absent_in_core
+MEB3-189,10,,tuz,salt,,,,,optional_salt_excluded
+MEB3-191,1,,ıştır,Spinach raw,Spinat roh,,BLS_4_0:G211100,BLS_4_0:G211100,matched_core_or_research_profile
+MEB3-191,2,,ebegümeci,mallow leaves,,Malva spp.,,,absent_in_core
+MEB3-191,3,,ısırgan otu,Stinging nettle raw,Brennnessel roh,,BLS_4_0:G261100,BLS_4_0:G261100,matched_core_or_research_profile
+MEB3-191,4,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-191,5,,sıvı yağ + zeytinyağı,vegetable oil + olive oil,,,,,no_amount_in_source
+MEB3-191,6,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-191,7,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-191,8,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-191,9,,tuz,salt,,,,,optional_salt_excluded
+MEB3-193,1,,çanak enginar,artichoke bottom,,,,,no_weight_for_unit
+MEB3-193,2,,sızma zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-193,3,,orta boy kuru soğan + taze soğan,medium onion + spring onion,,,,,no_weight_for_unit
+MEB3-193,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-193,5,,taze soğan yaprağı,spring onion leaf,,,,,no_weight_for_unit
+MEB3-193,6,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-193,7,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-193,8,,toz şeker,"Sugars, granulated",,,USDA_SR:169655,USDA_SR:169655,matched_core_or_research_profile
+MEB3-193,9,,ekşi ot,sorrel,,Rumex spp.,,BLS_4_0:G263100,absent_in_core
+MEB3-193,10,,tuz,salt,,,,,optional_salt_excluded
+MEB3-193,11,,taze nane,fresh mint,,,,,no_amount_in_source
+MEB3-193,12,,taze dereotu,fresh dill,,,,,no_amount_in_source
+MEB3-193,13,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-195,1,,ısırgan otu,Stinging nettle raw,Brennnessel roh,,BLS_4_0:G261100,BLS_4_0:G261100,matched_core_or_research_profile
+MEB3-195,2,,kaldirik,oriental borage,,Trachystemon orientalis,,USDA_SR:170481,absent_in_core
+MEB3-195,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-195,4,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-195,5,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-195,6,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-195,7,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-197,1,,sac ekmeği,sac flatbread,,,,,no_weight_for_unit
+MEB3-197,2,,tulum peyniri,"Semi-hard cheese made from sheep's milk, min. 50 % fat in dry matter","Schnittkäse aus Schafmilch, mind. 50 % Fett i. Tr.",,BLS_4_0:M410700,BLS_4_0:M410700,matched_core_or_research_profile
+MEB3-197,3,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-197,4,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-197,5,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-197,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-197,7,,tuz,salt,,,,,optional_salt_excluded
+MEB3-199,1,,özek,onion flower stalk,,Allium cepa,,BLS_4_0:G482100,absent_in_core
+MEB3-199,2,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-199,3,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-199,4,,tuz + kırmızı pul biber,salt + red pepper flakes,,,,,seasoning_unquantified
+MEB3-201,1,,şeker pancarı,sugar beet,,,,,no_weight_for_unit
+MEB3-201,2,,yeşil mercimek,"Lentils, raw",,,USDA_SR:172420,USDA_SR:172420,matched_core_or_research_profile
+MEB3-201,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-201,4,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-201,5,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-201,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-201,7,,karabiber,black pepper,,,,,seasoning_unquantified
+MEB3-201,8,,pul biber,red pepper flakes,,,,,seasoning_unquantified
+MEB3-203,1,,pancar çiçeği,beet flower stalk or greens,,Beta vulgaris,,USDA_SR:170375,absent_in_core
+MEB3-203,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-203,3,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-203,4,,sıvıyağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-203,5,,kırmızı köy biberi,red village pepper,,,,,no_weight_for_unit
+MEB3-203,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-205,1,,pancar,"Chard/leaf beet, raw",Mangold roh,,BLS_4_0:G230100,BLS_4_0:G230100,matched_core_or_research_profile
+MEB3-205,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-205,3,,kalın bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-205,4,,kıyma,"Veal mince, raw","Kalb Hackfleisch, roh",,BLS_4_0:U030100,BLS_4_0:U030100,matched_core_or_research_profile
+MEB3-205,5,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-205,6,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-205,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-207,1,,ince bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-207,2,,irmik,"Semolina, unenriched",,,USDA_SR:168933,USDA_SR:168933,matched_core_or_research_profile
+MEB3-207,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-207,4,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-207,5,,patates,"Potatoe peeled, raw","Kartoffel geschält, roh",,BLS_4_0:K110100,BLS_4_0:K110100,matched_core_or_research_profile
+MEB3-207,6,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-207,7,,kıyma,"Veal mince, raw","Kalb Hackfleisch, roh",,BLS_4_0:U030100,BLS_4_0:U030100,matched_core_or_research_profile
+MEB3-207,8,,tuz + karabiber + kırmızıbiber,salt + black pepper + red pepper,,,,,seasoning_unquantified
+MEB3-207,9,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-207,10,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-209,1,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-209,2,,süzme yoğurt,"Yogurt, Greek, plain, whole milk",,,USDA_SR:171304,USDA_SR:171304,matched_core_or_research_profile
+MEB3-209,3,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-209,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-209,5,,tuz + pul biber,salt + red pepper flakes,,,,,seasoning_unquantified
+MEB3-211,1,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-211,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-211,3,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-211,4,,biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-211,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-211,6,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-211,7,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-211,8,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-211,9,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-211,10,,nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-211,11,,fesleğen,"Basil, fresh",,,USDA_SR:172232,USDA_SR:172232,matched_core_or_research_profile
+MEB3-213,1,,pırasa,Leek raw,"Porree/Lauch, roh",,BLS_4_0:G470100,BLS_4_0:G470100,matched_core_or_research_profile
+MEB3-213,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-213,3,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-213,4,,çam fıstığı,pine nuts,,,,,no_density_for_volume
+MEB3-213,5,,kuş üzümü,dried currants,,,,,no_density_for_volume
+MEB3-213,6,,kesme şeker,Sugar white (refined sugar),Zucker weiß (Raffinadezucker/Weißzucker),,BLS_4_0:S111000,BLS_4_0:S111000,matched_core_or_research_profile
+MEB3-213,7,,limon suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-213,8,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-213,9,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-213,10,,tuz / karabiber,salt and black pepper,,,,,seasoning_unquantified
+MEB3-215,1,,pezik,chard / beet stalks,,Beta vulgaris,,BLS_4_0:G230100,absent_in_core
+MEB3-215,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-215,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-215,4,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-215,5,,fındık yağı,Hazelnut oil,Haselnussöl,,BLS_4_0:Q140000,BLS_4_0:Q140000,matched_core_or_research_profile
+MEB3-217,1,,pezik,chard / beet stalks,,Beta vulgaris,,BLS_4_0:G230100,absent_in_core
+MEB3-217,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-217,3,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-217,4,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-217,5,,tereyağı + fındık yağı,butter + hazelnut oil,,,,,shared_measure
+MEB3-217,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-219,1,,pezik kökü,Beetroot raw,"Rote Rübe/Rote Bete, roh",Beta vulgaris,BLS_4_0:G613100,BLS_4_0:G613100,matched_core_or_research_profile
+MEB3-219,2,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-219,3,,sirke,Distilled vinegar,Branntweinessig,,BLS_4_0:R122000,BLS_4_0:R122000,matched_core_or_research_profile
+MEB3-219,4,,kırmızı biber + kaya tuzu,red pepper + rock salt,,,,,no_amount_in_source
+MEB3-221,1,,semizotu,purslane,,,,,no_weight_for_unit
+MEB3-221,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-221,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-221,4,,kahve fincan zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-221,5,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-221,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-223,1,,sakarca,sakarca regional wild bulb,,,,,absent_in_core
+MEB3-223,2,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-223,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-223,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-223,5,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-223,6,,ayçiçek yağı,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-223,7,,tuz,salt,,,,,optional_salt_excluded
+MEB3-225,1,,sakarca,sakarca regional wild bulb,,,,,absent_in_core
+MEB3-225,2,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-225,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-225,4,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-225,5,,fındık yağı + tuz,hazelnut oil + salt,,,,,no_amount_in_source
+MEB3-227,1,,köftelik bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-227,2,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-227,3,,tuz,salt,,,,,optional_salt_excluded
+MEB3-227,4,,sarımsak,garlic,,,,,no_amount_in_source
+MEB3-227,5,,kışlık dondurulmuş kavurma,frozen preserved cooked meat,,,,,no_amount_in_source
+MEB3-227,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-229,1,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-229,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-229,3,,yeşil biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-229,4,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-229,5,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-229,6,,tuz + karabiber + kimyon,salt + black pepper + cumin,,,,,seasoning_unquantified
+MEB3-229,7,,köftelik bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-229,8,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-231,1,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-231,2,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-231,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-231,4,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-231,5,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-231,6,,tuz,salt,,,,,optional_salt_excluded
+MEB3-231,7,,karabiber,black pepper,,,,,seasoning_unquantified
+MEB3-233,1,,kemer patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-233,2,,olgun domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-233,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-233,4,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-233,5,,şeker,"Sugars, granulated",,,USDA_SR:169655,USDA_SR:169655,matched_core_or_research_profile
+MEB3-233,6,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-233,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-235,1,,kiraz,Sweet cherry raw,Süßkirsche roh,,BLS_4_0:F211100,BLS_4_0:F211100,matched_core_or_research_profile
+MEB3-235,2,,kaya tuzu,rock salt,,,,,salt_volume_large_possibly_brine_or_crust
+MEB3-235,3,,su,water,,,,,water_unquantified
+MEB3-237,1,,taflan,salted cherry laurel,,Prunus laurocerasus,,,absent_in_core
+MEB3-237,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-237,3,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-237,4,,havuç,Carrot raw,"Karotte/Möhre, roh",,BLS_4_0:G620100,BLS_4_0:G620100,matched_core_or_research_profile
+MEB3-237,5,,fındık yağı,hazelnut oil,,,,,no_amount_in_source
+MEB3-239,1,,haşlanmış fasulye,boiled beans,,,,,no_amount_in_source
+MEB3-239,2,,sirke,vinegar,,,,,no_amount_in_source
+MEB3-239,3,,domates,tomato,,,,,no_amount_in_source
+MEB3-239,4,,yumurta,egg,,,,,no_amount_in_source
+MEB3-239,5,,maydanoz,parsley,,,,,no_amount_in_source
+MEB3-239,6,,soğan,onion,,,,,no_amount_in_source
+MEB3-239,7,,sarımsak,garlic,,,,,no_amount_in_source
+MEB3-239,8,,limon suyu,lemon juice,,,,,no_amount_in_source
+MEB3-239,9,,tahin,tahini,,,,,no_amount_in_source
+MEB3-239,10,,dövülmüş ceviz,crushed walnuts,,,,,no_amount_in_source
+MEB3-241,1,,kırmızıbiber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-241,2,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-241,3,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-241,4,,tarhana otu,tarhana herb,,,,,absent_in_core
+MEB3-241,5,,haşlanmış nohut,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",,,USDA_SR:173757,USDA_SR:173757,matched_core_or_research_profile
+MEB3-241,6,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-243,1,,taze fasulye,"Beans, snap, green, raw",,,USDA_SR:169961,USDA_SR:169961,matched_core_or_research_profile
+MEB3-243,2,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-243,3,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-243,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-243,5,,kırılmış ceviz,"Nuts, walnuts, english",,,USDA_SR:170187,USDA_SR:170187,matched_core_or_research_profile
+MEB3-243,6,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-243,7,,biber salçası,"Red pepper paste, derived (BLS G543100 x protein factor + TR labels)",,,RES_V10:PEPPER_PASTE,RES_V10:PEPPER_PASTE,matched_core_or_research_profile
+MEB3-245,1,,tilkişen,wild asparagus shoots,,Asparagus spp.,,BLS_4_0:G450100,absent_in_core
+MEB3-245,2,,taze soğan,Spring onion raw,"Frühlingszwiebel/Lauchzwiebel, roh",,BLS_4_0:G482100,BLS_4_0:G482100,matched_core_or_research_profile
+MEB3-245,3,,taze sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-245,4,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-245,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-245,6,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-245,7,,domates salçası,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-245,8,,pul biber,"Spices, pepper, red or cayenne",,,USDA_SR:170932,USDA_SR:170932,matched_core_or_research_profile
+MEB3-247,1,,ebegümeci,mallow leaves,,Malva spp.,,,absent_in_core
+MEB3-247,2,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-247,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-247,4,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-247,5,,tuz + kırmızıbiber,salt + red pepper,,,,,seasoning_unquantified
+MEB3-249,1,,tomara,tomara regional wild stalk,,,,,absent_in_core
+MEB3-249,2,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-249,3,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-249,4,,tuz + baharatlar,salt + spices,,,,,seasoning_unquantified
+MEB3-249,5,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-251,1,,sütlü göce,milk-fermented cracked grain,,,,,absent_in_core
+MEB3-251,2,,patlıcan,Aubergine raw,Aubergine roh,,BLS_4_0:G510100,BLS_4_0:G510100,matched_core_or_research_profile
+MEB3-251,3,,biber,"Peppers, sweet, green, raw",,,USDA_SR:170427,USDA_SR:170427,matched_core_or_research_profile
+MEB3-251,4,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-251,5,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-251,6,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-251,7,,karabiber,black pepper,,,,,seasoning_unquantified
+MEB3-251,8,,tuz + kekik,salt + oregano or thyme,,,,,seasoning_unquantified
+MEB3-251,9,,pul biber + kuru nane,red pepper flakes + dried mint,,,,,seasoning_unquantified
+MEB3-251,10,,yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-253,1,,turp otu,wild radish greens,,Raphanus raphanistrum,,BLS_4_0:G420100,absent_in_core
+MEB3-253,2,,su,water,,,,,water_unquantified
+MEB3-253,3,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-253,4,,limonun suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-253,5,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-255,1,,bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-255,2,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-255,3,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-255,4,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-255,5,,yaş nane,fresh mint,,,,,no_weight_for_unit
+MEB3-255,6,,maydanoz,Parsley leaf raw,Petersilienblatt roh,,BLS_4_0:G250100,BLS_4_0:G250100,matched_core_or_research_profile
+MEB3-255,7,,karabiber + renk biberi,black pepper + colouring pepper,,,,,shared_measure
+MEB3-255,8,,nar ekşisi,pomegranate molasses,,Punica granatum,,USDA_SR:167787,absent_in_core
+MEB3-255,9,,soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-255,10,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-255,11,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-257,1,,asma yaprağı,"Grape leaves, raw",,,USDA_SR:168575,USDA_SR:168575,matched_core_or_research_profile
+MEB3-257,2,,pirinç,White rice raw,"Reis poliert, roh",,BLS_4_0:C352000,BLS_4_0:C352000,matched_core_or_research_profile
+MEB3-257,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-257,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-257,5,,kuru nane,"Spearmint, dried",,,USDA_SR:172239,USDA_SR:172239,matched_core_or_research_profile
+MEB3-257,6,,karabiber,"Spices, pepper, black",,,USDA_SR:170931,USDA_SR:170931,matched_core_or_research_profile
+MEB3-257,7,,kırmızıbiber,"Spices, paprika",,,USDA_SR:171329,USDA_SR:171329,matched_core_or_research_profile
+MEB3-257,8,,domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-257,9,,tuz,salt,,,,,optional_salt_excluded
+MEB3-259,1,,köftelik bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-259,2,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-259,3,,isteğe göre sarımsak,optional garlic,,,,,optional_without_amount
+MEB3-259,4,,tuz,salt,,,,,optional_salt_excluded
+MEB3-259,5,,kuru nane,dried mint,,,,,seasoning_unquantified
+MEB3-259,6,,zeytinyağı,olive oil,,,,,no_amount_in_source
+MEB3-259,7,,toz kırmızıbiber,ground red pepper,,,,,seasoning_unquantified
+MEB3-259,8,,sarımsaklı yoğurt,garlic yogurt,,,,,no_amount_in_source
+MEB3-259,9,,tereyağı + zeytinyağı,butter + olive oil,,,,,no_amount_in_source
+MEB3-259,10,,toz kırmızıbiber,ground red pepper,,,,,seasoning_unquantified
+MEB3-261,1,,fasulye,"Beans, snap, green, raw",,,USDA_SR:169961,USDA_SR:169961,matched_core_or_research_profile
+MEB3-261,2,,yoğurt,"Yogurt, plain, whole milk",,,USDA_SR:171284,USDA_SR:171284,matched_core_or_research_profile
+MEB3-261,3,,tereyağı,"Butter, without salt",,,USDA_SR:173430,USDA_SR:173430,matched_core_or_research_profile
+MEB3-261,4,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-261,5,,tuz + pul biber,salt + red pepper flakes,,,,,seasoning_unquantified
+MEB3-263,1,,haşlanmış yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-263,2,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-263,3,,bayat ekmek,White bread/wheat bread,Weizenbrot/Weißbrot,,BLS_4_0:B311000,BLS_4_0:B311000,matched_core_or_research_profile
+MEB3-263,4,,sıvı yağ,vegetable oil,,,,,no_amount_in_source
+MEB3-263,5,,maydanoz,parsley,,,,,no_amount_in_source
+MEB3-263,6,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-263,7,,sıvı yağ,vegetable oil,,,,,frying_oil
+MEB3-265,1,,sütlü göce,milk-fermented cracked grain,,,,,absent_in_core
+MEB3-265,2,,taze soğanın yaprakları,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-265,3,,tuz + karabiber,salt + black pepper,,,,,seasoning_unquantified
+MEB3-265,4,,salça,Tomato paste,Tomatenmark,,BLS_4_0:R160000,BLS_4_0:R160000,matched_core_or_research_profile
+MEB3-265,5,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-265,6,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-265,7,,taze nane,"Spearmint, fresh",,,USDA_SR:173475,USDA_SR:173475,matched_core_or_research_profile
+MEB3-267,1,,enginar,artichoke,,,,,no_weight_for_unit
+MEB3-267,2,,orta boy soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-267,3,,bezelye,"Peas, green, raw",,,USDA_SR:170419,USDA_SR:170419,matched_core_or_research_profile
+MEB3-267,4,,havuç,Carrot raw,"Karotte/Möhre, roh",,BLS_4_0:G620100,BLS_4_0:G620100,matched_core_or_research_profile
+MEB3-267,5,,patates,"Potatoe peeled, raw","Kartoffel geschält, roh",,BLS_4_0:K110100,BLS_4_0:K110100,matched_core_or_research_profile
+MEB3-267,6,,limon,"Lemons, raw, without peel",,,USDA_SR:167746,USDA_SR:167746,matched_core_or_research_profile
+MEB3-267,7,,küçük kâse zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-267,8,,kesme şeker,sugar cube,,,,,amount_without_unit
+MEB3-267,9,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-267,10,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-267,11,,su,Drinking water,Trinkwasser,,BLS_4_0:N110000,BLS_4_0:N110000,matched_core_or_research_profile
+MEB3-269,1,,radika,"Dandelion greens, raw",,,USDA_SR:169226,USDA_SR:169226,matched_core_or_research_profile
+MEB3-269,2,,süzme yoğurt,"Yogurt, Greek, plain, whole milk",,,USDA_SR:171304,USDA_SR:171304,matched_core_or_research_profile
+MEB3-269,3,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-269,4,,zeytinyağı,Olive oil,Olivenöl,,BLS_4_0:Q120000,BLS_4_0:Q120000,matched_core_or_research_profile
+MEB3-269,5,,limonun suyu,"Lemon juice, raw",,,USDA_SR:167747,USDA_SR:167747,matched_core_or_research_profile
+MEB3-269,6,,sarımsak,"Garlic, raw",,,USDA_SR:169230,USDA_SR:169230,matched_core_or_research_profile
+MEB3-269,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-271,1,,top kabak,round zucchini,,,,,no_weight_for_unit
+MEB3-271,2,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-271,3,,kuru soğan,Onion raw,Speisezwiebel roh,,BLS_4_0:G480100,BLS_4_0:G480100,matched_core_or_research_profile
+MEB3-271,4,,domates rendesi,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-271,5,,patates,"Potatoe peeled, raw","Kartoffel geschält, roh",,BLS_4_0:K110100,BLS_4_0:K110100,matched_core_or_research_profile
+MEB3-271,6,,kalın bulgur,Bulgur (durum wheat) raw,Bulgur (Hartweizen) roh,,BLS_4_0:C119100,BLS_4_0:C119100,matched_core_or_research_profile
+MEB3-271,7,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
+MEB3-271,8,,haşlanmış yeşil mercimek,"Lentils, mature seeds, cooked, boiled, without salt",,,USDA_SR:172421,USDA_SR:172421,matched_core_or_research_profile
+MEB3-271,9,,dereotu,dill,,,,,no_weight_for_unit
+MEB3-271,10,,kürdan,"toothpick, not food",,,,,not_an_ingredient
+MEB3-271,11,,çeri domates,Tomato raw,Tomate roh,,BLS_4_0:G561100,BLS_4_0:G561100,matched_core_or_research_profile
+MEB3-273,1,,zılbıt,zilbit greens,,Trachystemon orientalis or other regional herb,,,absent_in_core
+MEB3-273,2,,yeşil soğan,"Onions, spring or scallions (includes tops and bulb), raw",,,USDA_SR:170005,USDA_SR:170005,matched_core_or_research_profile
+MEB3-273,3,,kuru nane,"Spearmint, dried",,,USDA_SR:172239,USDA_SR:172239,matched_core_or_research_profile
+MEB3-273,4,,yumurta,"Egg, whole, raw, fresh",,,USDA_SR:171287,USDA_SR:171287,matched_core_or_research_profile
+MEB3-273,5,,mısır unu,Maize flour,Mais Mehl,,BLS_4_0:C443000,BLS_4_0:C443000,matched_core_or_research_profile
+MEB3-273,6,,un,"Wheat flour, white, all-purpose, unenriched",,,USDA_SR:169761,USDA_SR:169761,matched_core_or_research_profile
+MEB3-273,7,,tuz,"Salt, table",,,USDA_SR:173468,USDA_SR:173468,matched_core_or_research_profile
+MEB3-273,8,,sıvı yağ,Sunflower oil,Sonnenblumenöl,,BLS_4_0:Q320000,BLS_4_0:Q320000,matched_core_or_research_profile
