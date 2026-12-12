@@ -27,8 +27,8 @@
     },
     "MEB1-181": {
       "5": {
-        "ingredient": "ha�lanm�� nohut",
-        "normalized_label": "ha�lanm�� nohut",
+        "ingredient": "haşlanmış nohut",
+        "normalized_label": "haşlanmış nohut",
         "food_id": "USDA_SR:173757",
         "g": 138.64,
         "proxy": false,
@@ -48,8 +48,8 @@
     },
     "MEB1-239": {
       "4": {
-        "ingredient": "k�r�lm�� m�s�r",
-        "normalized_label": "k�r�lm�� m�s�r",
+        "ingredient": "kırılmış mısır",
+        "normalized_label": "kırılmış mısır",
         "food_id": "BLS_4_0:C347000",
         "g": 197.55,
         "proxy": true,
@@ -117,8 +117,8 @@
     },
     "MEB1-217": {
       "3": {
-        "ingredient": "g�vey otu",
-        "normalized_label": "g�vey otu",
+        "ingredient": "güvey otu",
+        "normalized_label": "güvey otu",
         "food_id": "USDA_SR:170928",
         "g": 1.7,
         "proxy": true,
@@ -140,8 +140,8 @@
     },
     "MEB3-219": {
       "1": {
-        "ingredient": "pezik k�k�",
-        "normalized_label": "pezik k�k�",
+        "ingredient": "pezik kökü",
+        "normalized_label": "pezik kökü",
         "food_id": "BLS_4_0:G613100",
         "g": 1000,
         "proxy": true,
@@ -163,8 +163,8 @@
     },
     "MEB3-041": {
       "1": {
-        "ingredient": "ye�ilbiber tur�usu",
-        "normalized_label": "ye�ilbiber tur�usu",
+        "ingredient": "yeşilbiber turşusu",
+        "normalized_label": "yeşilbiber turşusu",
         "food_id": "BLS_4_0:G550802",
         "g": 500,
         "proxy": true,
@@ -186,8 +186,8 @@
     },
     "MEB3-191": {
       "1": {
-        "ingredient": "��t�r",
-        "normalized_label": "��t�r",
+        "ingredient": "ıştır",
+        "normalized_label": "ıştır",
         "food_id": "BLS_4_0:G211100",
         "g": 500,
         "proxy": true,

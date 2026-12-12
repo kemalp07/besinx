@@ -8,7 +8,7 @@
     "identity_verified_external": true,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "haspir �i�e�i": {
+  "haspir çiçeği": {
     "en": "safflower flower",
     "taxon_candidate": "Carthamus tinctorius",
     "core_candidates": [],
@@ -28,7 +28,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "k�z�lc�k": {
+  "kızılcık": {
     "en": "cornelian cherry tarhana",
     "taxon_candidate": "Cornus mas",
     "core_candidates": [],
@@ -37,7 +37,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "k�z�lc�k tarhanas�": {
+  "kızılcık tarhanası": {
     "en": "cornelian cherry tarhana",
     "taxon_candidate": "Cornus mas",
     "core_candidates": [],
@@ -50,12 +50,12 @@
     "en": "mendek regional wild herb",
     "taxon_candidate": null,
     "core_candidates": [],
-    "note": "Ambiguous botanical identity; source calls it bald�ran, no substitution",
+    "note": "Ambiguous botanical identity; source calls it baldıran, no substitution",
     "identity_source_url": null,
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "pesk�tan": {
+  "peskütan": {
     "en": "peskutan fermented dairy",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -64,7 +64,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "ev tarhanas�": {
+  "ev tarhanası": {
     "en": "homemade tarhana",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -73,7 +73,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "g�ce tarhanas�": {
+  "göce tarhanası": {
     "en": "cracked wheat tarhana",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -82,7 +82,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kurutulmu� yaprak tarhana": {
+  "kurutulmuş yaprak tarhana": {
     "en": "dried sheet tarhana",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -102,7 +102,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "erik ek�isi": {
+  "erik ekşisi": {
     "en": "sour plum concentrate",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -138,7 +138,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "ebeg�meci": {
+  "ebegümeci": {
     "en": "mallow leaves",
     "taxon_candidate": "Malva spp.",
     "core_candidates": [],
@@ -147,7 +147,7 @@
     "identity_verified_external": true,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "ebe g�meci": {
+  "ebe gümeci": {
     "en": "mallow leaves",
     "taxon_candidate": "Malva spp.",
     "core_candidates": [],
@@ -156,7 +156,7 @@
     "identity_verified_external": true,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "yumru g�leviz": {
+  "yumru göleviz": {
     "en": "taro corm",
     "taxon_candidate": "Colocasia esculenta",
     "core_candidates": [
@@ -167,7 +167,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "maka�er": {
+  "makaşer": {
     "en": "split chickpeas or boiled chickpeas",
     "taxon_candidate": "Cicer arietinum",
     "core_candidates": [
@@ -196,7 +196,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "�t�r �i�e�i yapra��": {
+  "ıtır çiçeği yaprağı": {
     "en": "scented geranium leaf",
     "taxon_candidate": "Pelargonium spp.",
     "core_candidates": [],
@@ -205,7 +205,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "koyun i�kembesi": {
+  "koyun işkembesi": {
     "en": "sheep tripe",
     "taxon_candidate": "Ovis aries",
     "core_candidates": [
@@ -216,7 +216,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "kuzu i�kembe": {
+  "kuzu işkembe": {
     "en": "lamb tripe",
     "taxon_candidate": "Ovis aries",
     "core_candidates": [
@@ -238,7 +238,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "g�vey otu": {
+  "güvey otu": {
     "en": "oregano or marjoram",
     "taxon_candidate": "Origanum spp.",
     "core_candidates": [
@@ -308,7 +308,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "�evketi bostan": {
+  "şevketi bostan": {
     "en": "golden thistle",
     "taxon_candidate": "Scolymus hispanicus",
     "core_candidates": [],
@@ -317,7 +317,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "tak�m koyun ba��rsa��": {
+  "takım koyun bağırsağı": {
     "en": "sheep intestines",
     "taxon_candidate": "Ovis aries",
     "core_candidates": [],
@@ -326,7 +326,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "z�lb�t k�k�": {
+  "zılbıt kökü": {
     "en": "zilbit root",
     "taxon_candidate": "Trachystemon orientalis or other regional herb",
     "core_candidates": [],
@@ -335,7 +335,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "z�lb�t": {
+  "zılbıt": {
     "en": "zilbit greens",
     "taxon_candidate": "Trachystemon orientalis or other regional herb",
     "core_candidates": [],
@@ -344,7 +344,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "��rdan": {
+  "şırdan": {
     "en": "sheep abomasum",
     "taxon_candidate": "Ovis aries",
     "core_candidates": [],
@@ -353,7 +353,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "tilki�en otu": {
+  "tilkişen otu": {
     "en": "wild asparagus shoots",
     "taxon_candidate": "Asparagus spp.",
     "core_candidates": [
@@ -364,7 +364,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "tilki�en": {
+  "tilkişen": {
     "en": "wild asparagus shoots",
     "taxon_candidate": "Asparagus spp.",
     "core_candidates": [
@@ -375,7 +375,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "�i�dem": {
+  "çiğdem": {
     "en": "cigdem plant",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -393,7 +393,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "nar ek�isi": {
+  "nar ekşisi": {
     "en": "pomegranate molasses",
     "taxon_candidate": "Punica granatum",
     "core_candidates": [
@@ -404,7 +404,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "kiraz yapra��": {
+  "kiraz yaprağı": {
     "en": "cherry leaf",
     "taxon_candidate": "Prunus spp.",
     "core_candidates": [],
@@ -422,7 +422,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "muha�er": {
+  "muhaşer": {
     "en": "black chickpeas",
     "taxon_candidate": "Cicer arietinum",
     "core_candidates": [
@@ -433,7 +433,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "toklu ba�� otu": {
+  "toklu başı otu": {
     "en": "toklu basi regional wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -460,7 +460,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "ka�n� g�be�i otu": {
+  "kağnı göbeği otu": {
     "en": "kagni gobegi regional wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -469,7 +469,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kadar ka�n� g�be�i otu": {
+  "kadar kağnı göbeği otu": {
     "en": "kagni gobegi regional wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -478,7 +478,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "gelin al� otu": {
+  "gelin alı otu": {
     "en": "gelin ali regional wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -498,7 +498,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "ekmek kaday�f�": {
+  "ekmek kadayıfı": {
     "en": "bread kadayif base",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -507,7 +507,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "l�le kaymak": {
+  "lüle kaymak": {
     "en": "rolled clotted cream",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -525,7 +525,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "s�t kayma��": {
+  "süt kaymağı": {
     "en": "milk skin / clotted cream",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -534,7 +534,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kaynam�� s�t kayma��": {
+  "kaynamış süt kaymağı": {
     "en": "boiled milk skin",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -543,7 +543,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "gerebi� kokusu": {
+  "gerebiç kokusu": {
     "en": "gerebic cookie spice blend",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -570,7 +570,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kuru ku�burnu": {
+  "kuru kuşburnu": {
     "en": "dried rose hips",
     "taxon_candidate": "Rosa spp.",
     "core_candidates": [
@@ -581,7 +581,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "ad�k": {
+  "adık": {
     "en": "kazayagi regional greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -590,7 +590,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "akk�z otu": {
+  "akkız otu": {
     "en": "akkiz wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -599,7 +599,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "ye�ilbiber tur�usu": {
+  "yeşilbiber turşusu": {
     "en": "pickled green peppers",
     "taxon_candidate": "Capsicum spp.",
     "core_candidates": [
@@ -610,7 +610,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "ek�imik": {
+  "ekşimik": {
     "en": "cooked yogurt curds",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -628,7 +628,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "�iri�": {
+  "çiriş": {
     "en": "ciris or wild allium",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -637,7 +637,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "�algam tur�usu": {
+  "şalgam turşusu": {
     "en": "pickled turnip",
     "taxon_candidate": "Brassica rapa",
     "core_candidates": [
@@ -648,7 +648,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "deve pancar�": {
+  "deve pancarı": {
     "en": "deve pancari wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -675,7 +675,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "bakla yapra��": {
+  "bakla yaprağı": {
     "en": "broad bean leaves",
     "taxon_candidate": "Vicia faba",
     "core_candidates": [],
@@ -695,7 +695,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "�sp�t": {
+  "ıspıt": {
     "en": "oriental borage",
     "taxon_candidate": "Trachystemon orientalis",
     "core_candidates": [
@@ -717,7 +717,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "kaldirik yapra��": {
+  "kaldirik yaprağı": {
     "en": "oriental borage leaves",
     "taxon_candidate": "Trachystemon orientalis",
     "core_candidates": [
@@ -750,7 +750,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "��t�r otu": {
+  "ıştır otu": {
     "en": "wild spinach (istir)",
     "taxon_candidate": null,
     "core_candidates": [
@@ -761,7 +761,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "��t�r": {
+  "ıştır": {
     "en": "wild spinach (istir)",
     "taxon_candidate": null,
     "core_candidates": [
@@ -772,7 +772,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "kabalak tur�usu": {
+  "kabalak turşusu": {
     "en": "pickled kabalak greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -781,7 +781,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "��rd�k otu": {
+  "çördük otu": {
     "en": "hyssop or regional herb",
     "taxon_candidate": "Hyssopus spp.",
     "core_candidates": [],
@@ -790,7 +790,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kaya koru�u": {
+  "kaya koruğu": {
     "en": "rock samphire",
     "taxon_candidate": "Crithmum maritimum",
     "core_candidates": [],
@@ -799,7 +799,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kazaya�� otu": {
+  "kazayağı otu": {
     "en": "kazayagi wild greens",
     "taxon_candidate": null,
     "core_candidates": [],
@@ -817,7 +817,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "kurutulmu� patl�can": {
+  "kurutulmuş patlıcan": {
     "en": "dried eggplant",
     "taxon_candidate": "Solanum melongena",
     "core_candidates": [],
@@ -835,7 +835,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "labada yapra��": {
+  "labada yaprağı": {
     "en": "dock leaves",
     "taxon_candidate": "Rumex spp.",
     "core_candidates": [
@@ -846,7 +846,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "mad�mak": {
+  "madımak": {
     "en": "knotweed greens",
     "taxon_candidate": "Polygonum cognatum",
     "core_candidates": [],
@@ -864,7 +864,7 @@
     "identity_verified_external": false,
     "status": "no_core_candidate_or_identity_unresolved"
   },
-  "vi�ne kurusu": {
+  "vişne kurusu": {
     "en": "dried sour cherries",
     "taxon_candidate": "Prunus cerasus",
     "core_candidates": [
@@ -875,7 +875,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "ek�i ot": {
+  "ekşi ot": {
     "en": "sorrel",
     "taxon_candidate": "Rumex spp.",
     "core_candidates": [
@@ -886,7 +886,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "�zek": {
+  "özek": {
     "en": "onion flower stalk",
     "taxon_candidate": "Allium cepa",
     "core_candidates": [
@@ -897,7 +897,7 @@
     "identity_verified_external": false,
     "status": "candidate_only"
   },
-  "pancar �i�e�i": {
+  "pancar çiçeği": {
     "en": "beet flower stalk or greens",
     "taxon_candidate": "Beta vulgaris",
     "core_candidates": [
@@ -919,7 +919,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "pezik k�k�": {
+  "pezik kökü": {
     "en": "beet root",
     "taxon_candidate": "Beta vulgaris",
     "core_candidates": [
@@ -977,7 +977,7 @@
     "identity_verified_external": true,
     "status": "candidate_only"
   },
-  "s�tl� g�ce": {
+  "sütlü göce": {
     "en": "milk-fermented cracked grain",
     "taxon_candidate": null,
     "core_candidates": [],

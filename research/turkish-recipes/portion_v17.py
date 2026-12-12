@@ -15,8 +15,8 @@ HERE = Path(__file__).resolve().parent
 ALLOWED = {"seasoning_unquantified", "water_unquantified", "garnish_or_negligible", "spice_count_unweighed",
            "optional_without_amount", "discarded_liquid", "not_an_ingredient", "frying_oil"}
 # matched recipe rows that are a frying medium, not part of the dish
-FRY_ROWS = {("MEB2-207", 2): "V13 source check: kaday�f rolls are fried in this oil",
-            ("MEB2-023", 9): "1 litre of oil for 4-6 servings of �i b�rek, a deep-fried pastry; frying assumed, not source-checked"}
+FRY_ROWS = {("MEB2-207", 2): "V13 source check: kadayıf rolls are fried in this oil",
+            ("MEB2-023", 9): "1 litre of oil for 4-6 servings of çi börek, a deep-fried pastry; frying assumed, not source-checked"}
 
 def run(sm):
     L = v12.layers() + [("v15_standard_measure", sm["rows"])]

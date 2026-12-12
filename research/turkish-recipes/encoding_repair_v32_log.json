@@ -1,0 +1,2002 @@
+{
+ "version": 32,
+ "release_approved": false,
+ "replacements": [
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "haspir �i�e�i",
+   "new": "haspir çiçeği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "k�z�lc�k",
+   "new": "kızılcık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "k�z�lc�k tarhanas�",
+   "new": "kızılcık tarhanası",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/mendek/note",
+   "old": "Ambiguous botanical identity; source calls it bald�ran, no substitution",
+   "new": "Ambiguous botanical identity; source calls it baldıran, no substitution",
+   "method": "manual: note text; only baldıran fits"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "pesk�tan",
+   "new": "peskütan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ev tarhanas�",
+   "new": "ev tarhanası",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "g�ce tarhanas�",
+   "new": "göce tarhanası",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� yaprak tarhana",
+   "new": "kurutulmuş yaprak tarhana",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "erik ek�isi",
+   "new": "erik ekşisi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ebeg�meci",
+   "new": "ebegümeci",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ebe g�meci",
+   "new": "ebe gümeci",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "yumru g�leviz",
+   "new": "yumru göleviz",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "maka�er",
+   "new": "makaşer",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�t�r �i�e�i yapra��",
+   "new": "ıtır çiçeği yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "koyun i�kembesi",
+   "new": "koyun işkembesi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kuzu i�kembe",
+   "new": "kuzu işkembe",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "g�vey otu",
+   "new": "güvey otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�evketi bostan",
+   "new": "şevketi bostan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "tak�m koyun ba��rsa��",
+   "new": "takım koyun bağırsağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "z�lb�t k�k�",
+   "new": "zılbıt kökü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "z�lb�t",
+   "new": "zılbıt",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "��rdan",
+   "new": "şırdan",
+   "method": "manual: alias entry 'sheep abomasum'"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "tilki�en otu",
+   "new": "tilkişen otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "tilki�en",
+   "new": "tilkişen",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�i�dem",
+   "new": "çiğdem",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "nar ek�isi",
+   "new": "nar ekşisi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kiraz yapra��",
+   "new": "kiraz yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "muha�er",
+   "new": "muhaşer",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "toklu ba�� otu",
+   "new": "toklu başı otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ka�n� g�be�i otu",
+   "new": "kağnı göbeği otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kadar ka�n� g�be�i otu",
+   "new": "kadar kağnı göbeği otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "gelin al� otu",
+   "new": "gelin alı otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ekmek kaday�f�",
+   "new": "ekmek kadayıfı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "l�le kaymak",
+   "new": "lüle kaymak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "s�t kayma��",
+   "new": "süt kaymağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kaynam�� s�t kayma��",
+   "new": "kaynamış süt kaymağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "gerebi� kokusu",
+   "new": "gerebiç kokusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kuru ku�burnu",
+   "new": "kuru kuşburnu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ad�k",
+   "new": "adık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "akk�z otu",
+   "new": "akkız otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ye�ilbiber tur�usu",
+   "new": "yeşilbiber turşusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ek�imik",
+   "new": "ekşimik",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�iri�",
+   "new": "çiriş",
+   "method": "manual: alias entry 'ciris or wild allium'"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�algam tur�usu",
+   "new": "şalgam turşusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "deve pancar�",
+   "new": "deve pancarı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "bakla yapra��",
+   "new": "bakla yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�sp�t",
+   "new": "ıspıt",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kaldirik yapra��",
+   "new": "kaldirik yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "��t�r otu",
+   "new": "ıştır otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "��t�r",
+   "new": "ıştır",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kabalak tur�usu",
+   "new": "kabalak turşusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "��rd�k otu",
+   "new": "çördük otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kaya koru�u",
+   "new": "kaya koruğu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kazaya�� otu",
+   "new": "kazayağı otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� patl�can",
+   "new": "kurutulmuş patlıcan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "labada yapra��",
+   "new": "labada yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "mad�mak",
+   "new": "madımak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "vi�ne kurusu",
+   "new": "vişne kurusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "ek�i ot",
+   "new": "ekşi ot",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "�zek",
+   "new": "özek",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "pancar �i�e�i",
+   "new": "pancar çiçeği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "pezik k�k�",
+   "new": "pezik kökü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_alias_dictionary_v18.json",
+   "path": "/<key>",
+   "old": "s�tl� g�ce",
+   "new": "sütlü göce",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ay�i�ek ya��",
+   "new": "ayçiçek yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tereya��",
+   "new": "tereyağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "sar�msakl� yo�urt",
+   "new": "sarımsaklı yoğurt",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "f�nd�k ya��",
+   "new": "fındık yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "sar�msak",
+   "new": "sarımsak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "sal�a",
+   "new": "salça",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tavuk g��s�",
+   "new": "tavuk göğsü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tavuk g���s eti",
+   "new": "tavuk göğüs eti",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z� biber",
+   "new": "kırmızı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "dolma i�i",
+   "new": "dolma içi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "zeytinya��",
+   "new": "zeytinyağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ac� biber",
+   "new": "acı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuyruk ya��",
+   "new": "kuyruk yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "bayat ekmek i�i",
+   "new": "bayat ekmek içi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ku� �z�m�",
+   "new": "kuş üzümü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "toz �eker",
+   "new": "toz şeker",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuru so�an",
+   "new": "kuru soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "yo�urt",
+   "new": "yoğurt",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "f�st�k",
+   "new": "fıstık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "az ya�l� beyaz peynir",
+   "new": "az yağlı beyaz peynir",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "m�s�r unu",
+   "new": "mısır unu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ya�",
+   "new": "yağ",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "bal�k",
+   "new": "balık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ye�il p�rasa yapra��",
+   "new": "yeşil pırasa yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "yaprak taze ye�il sar�msak",
+   "new": "yaprak taze yeşil sarımsak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�r�k m�s�r",
+   "new": "kırık mısır",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kavrulmu�",
+   "new": "kavrulmuş",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rmen otu",
+   "new": "körmen otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ceviz b�y�kl���nde k�yma",
+   "new": "ceviz büyüklüğünde kıyma",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�amf�st���",
+   "new": "çamfıstığı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�am f�st���",
+   "new": "çam fıstığı",
+   "method": "manual: generic entry translated as 'pine nuts' (şam fıstığı would be pistachio)"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tak�m kuzu ci�eri",
+   "new": "takım kuzu ciğeri",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rpe kuzu g�mle�i",
+   "new": "körpe kuzu gömleği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze so�an�n ye�il yaprak k�s�mlar�",
+   "new": "taze soğanın yeşil yaprak kısımları",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "dolmal�k f�st�k",
+   "new": "dolmalık fıstık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuzu g�mlek ya��",
+   "new": "kuzu gömlek yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuzu karaci�eri",
+   "new": "kuzu karaciğeri",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�y tavu�u",
+   "new": "köy tavuğu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "lava� ekme�i",
+   "new": "lavaş ekmeği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�y ekme�i",
+   "new": "köy ekmeği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ka���� karabiber",
+   "new": "kaşığı karabiber",
+   "method": "unique word-by-word match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuzu kaburgas� kemi�i",
+   "new": "kuzu kaburgası kemiği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "par�alara ayr�lm�� kaburga",
+   "new": "parçalara ayrılmış kaburga",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ku�ba�� et",
+   "new": "kuşbaşı et",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z biber",
+   "new": "kırmız biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze sar�msak",
+   "new": "taze sarımsak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tand�r ekme�i",
+   "new": "tandır ekmeği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "p�rasa",
+   "new": "pırasa",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tirit yufkas�",
+   "new": "tirit yufkası",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "da� eri�i",
+   "new": "dağ eriği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuzunun �n kol eti",
+   "new": "kuzunun ön kol eti",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "arpac�k so�an�",
+   "new": "arpacık soğanı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "arpac�k so�an",
+   "new": "arpacık soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "dilimlenmi� ekmek",
+   "new": "dilimlenmiş ekmek",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "sazan�n i�inden ��kar�lan havyar",
+   "new": "sazanın içinden çıkarılan havyar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ye�illikler",
+   "new": "yeşillikler",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ye�il so�an",
+   "new": "yeşil soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "yumurta ak�",
+   "new": "yumurta akı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�spanak",
+   "new": "ıspanak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ya� maya",
+   "new": "yaş maya",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ye�il so�an yapraklar�",
+   "new": "yeşil soğan yaprakları",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k���kba� sar�msak",
+   "new": "küçükbaş sarımsak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "b�reklerin alt�n�",
+   "new": "böreklerin altını",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "t�rl� baharat",
+   "new": "türlü baharat",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ya�l� ��kelek",
+   "new": "yağlı çökelek",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "pi�mi� yumu�ak yufka",
+   "new": "pişmiş yumuşak yufka",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ev yufkas�",
+   "new": "ev yufkası",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "defne yapra��",
+   "new": "defne yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kar���k y�resel otlar",
+   "new": "karışık yöresel otlar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�zd�r�lm�� tereya��",
+   "new": "kızdırılmış tereyağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�ekilmi� f�nd�k",
+   "new": "çekilmiş fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "portakal kabu�u rendesi",
+   "new": "portakal kabuğu rendesi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�ekilmi� antepf�st���",
+   "new": "çekilmiş antepfıstığı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "alabildi�ince un",
+   "new": "alabildiğince un",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "f�nd�k",
+   "new": "fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "s�t",
+   "new": "süt",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "d�v�lm�� f�nd�k",
+   "new": "dövülmüş fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tatl� so�uk",
+   "new": "tatlı soğuk",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "i� f�nd�k",
+   "new": "iç fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "pudra �ekeri",
+   "new": "pudra şekeri",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kavrulmu� f�nd�k",
+   "new": "kavrulmuş fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "antep f�st���",
+   "new": "antep fıstığı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "g�l suyu",
+   "new": "gül suyu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tam tavuk g��s�",
+   "new": "tam tavuk göğsü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "arapsa�� otu",
+   "new": "arapsaçı otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ye�il biber",
+   "new": "yeşil biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "asma yapra��",
+   "new": "asma yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "d�v�lm�� f�st�k",
+   "new": "dövülmüş fıstık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ha�lanm�� beyaz lahana",
+   "new": "haşlanmış beyaz lahana",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ha�lanm��",
+   "new": "haşlanmış",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "yar� pi�mi� kuru yufka",
+   "new": "yarı pişmiş kuru yufka",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze fesle�en",
+   "new": "taze fesleğen",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z� �arliston biber",
+   "new": "kırmızı çarliston biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�s�rgan",
+   "new": "ısırgan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "paz�",
+   "new": "pazı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "baharat �e�itleri",
+   "new": "baharat çeşitleri",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kal�p beyaz peynir",
+   "new": "kalıp beyaz peynir",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "birer ba� taze so�an",
+   "new": "birer bağ taze soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� k�rm�z� biber",
+   "new": "kurutulmuş kırmızı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� k�rm�z� �arliston biber",
+   "new": "kurutulmuş kırmızı çarliston biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z� ac� biber",
+   "new": "kırmızı acı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ho�afl�k elma kurusu",
+   "new": "hoşaflık elma kurusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�anak enginar",
+   "new": "çanak enginar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze so�an",
+   "new": "taze soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze so�an yapra��",
+   "new": "taze soğan yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "sac ekme�i",
+   "new": "sac ekmeği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�eker pancar�",
+   "new": "şeker pancarı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z� k�y biberi",
+   "new": "kırmızı köy biberi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k��l�k dondurulmu� kavurma",
+   "new": "kışlık dondurulmuş kavurma",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ha�lanm�� fasulye",
+   "new": "haşlanmış fasulye",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ya� nane",
+   "new": "yaş nane",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kesme �eker",
+   "new": "kesme şeker",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kereviz yapra��",
+   "new": "kereviz yaprağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "havu�",
+   "new": "havuç",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z� toz biber",
+   "new": "kırmızı toz biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuzu tak�m ci�er",
+   "new": "kuzu takım ciğer",
+   "method": "unique word-by-word match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "karaci�er",
+   "new": "karaciğer",
+   "method": "unique word-by-word match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "akci�er",
+   "new": "akciğer",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "y�rek",
+   "new": "yürek",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ba��rsa��",
+   "new": "bağırsağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kabuklar� soyulmu�",
+   "new": "kabukları soyulmuş",
+   "method": "unique word-by-word match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "��rek otu",
+   "new": "çörek otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�mes hayvanlar�n�n eti",
+   "new": "kümes hayvanlarının eti",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "birka� damla limon suyu",
+   "new": "birkaç damla limon suyu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�st�n� ya�lamak i�in eritilmi� tereya��",
+   "new": "üstünü yağlamak için eritilmiş tereyağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "s�v� ya�",
+   "new": "sıvı yağ",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "b�y�k boy kalamar",
+   "new": "büyük boy kalamar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "b�y�k kaz",
+   "new": "büyük kaz",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ceviz s�slemek i�in",
+   "new": "ceviz süslemek için",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "damla g�l ya��",
+   "new": "damla gül yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "yonis eri�i olarak bilinen eri�in kurusu",
+   "new": "yonis eriği olarak bilinen eriğin kurusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "do�ranm�� kuru so�an",
+   "new": "doğranmış kuru soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "do�ranm�� kuyruk ya��",
+   "new": "doğranmış kuyruk yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "do�ranm�� marul",
+   "new": "doğranmış marul",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "do�ranm�� beyaz lahana",
+   "new": "doğranmış beyaz lahana",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "d�v�lm�� ceviz",
+   "new": "dövülmüş ceviz",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ceviz i�i",
+   "new": "ceviz içi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "eritilmi� tereya��",
+   "new": "eritilmiş tereyağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "etlerin �zerini �rtecek kadar kaynam�� su",
+   "new": "etlerin üzerini örtecek kadar kaynamış su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "garnit�r olarak zeytin",
+   "new": "garnitür olarak zeytin",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "g�da boyas�",
+   "new": "gıda boyası",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "hamurun kurumamas� i�in nemli bez",
+   "new": "hamurun kurumaması için nemli bez",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ince k�y�lm�� f�nd�k",
+   "new": "ince kıyılmış fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "iri �ekilmi� f�nd�k",
+   "new": "iri çekilmiş fındık",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "iste�e g�re reyhan",
+   "new": "isteğe göre reyhan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "iste�e g�re sar�msak",
+   "new": "isteğe göre sarımsak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kahve fincan� dut pekmezi",
+   "new": "kahve fincanı dut pekmezi",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kal�n tuz",
+   "new": "kalın tuz",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z�biber",
+   "new": "kırmızıbiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rm�z� pul biber",
+   "new": "kırmızı pul biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "s�ra baharat�",
+   "new": "sıra baharatı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "toz k�rm�z�biber",
+   "new": "toz kırmızıbiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "karal�hana",
+   "new": "karalâhana",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� etli kemik",
+   "new": "kurutulmuş etli kemik",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kaynam�� su",
+   "new": "kaynamış su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuru k�rm�z�biber",
+   "new": "kuru kırmızıbiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� k�rm�z� ac� biber",
+   "new": "kurutulmuş kırmızı acı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kurutulmu� k�rm�z�biber",
+   "new": "kurutulmuş kırmızıbiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ke�i eti",
+   "new": "keçi eti",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "kuzu tak�m ci�er: ; karaci�er",
+   "new": "kuzu takım ciğer: ; karaciğer",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "nar taneleri s�sleme i�in kullan�labilir",
+   "new": "nar taneleri süsleme için kullanılabilir",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�ll� su",
+   "new": "küllü su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�rdan",
+   "new": "kürdan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k���k beyaz lahana",
+   "new": "küçük beyaz lahana",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k���k boy tavuk",
+   "new": "küçük boy tavuk",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k���k boy ya� maya",
+   "new": "küçük boy yaş maya",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k���k tavuk g��s�",
+   "new": "küçük tavuk göğsü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k���k ya� maya",
+   "new": "küçük yaş maya",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�r�lm�� buz",
+   "new": "kırılmış buz",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�zartma i�in zeytinya��",
+   "new": "kızartma için zeytinyağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "k�zartma ya��",
+   "new": "kızartma yağı",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "makara ipli�i",
+   "new": "makara ipliği",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ki�ni�",
+   "new": "kişniş",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "m�s�r ununun hamurla�mas�na yetecek kadar su",
+   "new": "mısır ununun hamurlaşmasına yetecek kadar su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "olarak k�zart�lm�� patates",
+   "new": "olarak kızartılmış patates",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "orta boy kabuklar� soyulmu�",
+   "new": "orta boy kabukları soyulmuş",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "ince do�ranm�� domates",
+   "new": "ince doğranmış domates",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "orta boy kuru so�an",
+   "new": "orta boy kuru soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "rendelenmi� badem",
+   "new": "rendelenmiş badem",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "rendelenmi� kereviz",
+   "new": "rendelenmiş kereviz",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "sar�msak ilave edilebilir",
+   "new": "sarımsak ilave edilebilir",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "so�an",
+   "new": "soğan",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "s�cak su",
+   "new": "sıcak su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tar��n",
+   "new": "tarçın",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�erbeti �l�k olacak",
+   "new": "şerbeti ılık olacak",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "tavukg��s�",
+   "new": "tavukgöğsü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze k�rm�z� biber",
+   "new": "taze kırmızı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze k�rm�z�biber",
+   "new": "taze kırmızıbiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "taze �ekilmi� karabiber",
+   "new": "taze çekilmiş karabiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "toz tatl� k�rm�z�biber",
+   "new": "toz tatlı kırmızıbiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "toz k�m�z� biber",
+   "new": "toz kımızı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "toz k�rm�z� biber",
+   "new": "toz kırmızı biber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "yumurta kabu�unu dolduracak miktarda k�ll� su",
+   "new": "yumurta kabuğunu dolduracak miktarda küllü su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�ubuk tar��n",
+   "new": "çubuk tarçın",
+   "method": "manual: generic entry translated as 'cinnamon stick'"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�ay ka���� karabiber",
+   "new": "çay kaşığı karabiber",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "��rekotu",
+   "new": "çörekotu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "f�r�n tepsileri",
+   "new": "fırın tepsileri",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�l�k su",
+   "new": "ılık su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "bilingual_generic_v18.json",
+   "path": "/<key>",
+   "old": "�slatmak i�in s�cak su",
+   "new": "ıslatmak için sıcak su",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_alias_v17.json",
+   "path": "/rows/MEB1-063/4/ingredient",
+   "old": "kuru b�r�lce",
+   "new": "kuru börülce",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_alias_v17.json",
+   "path": "/rows/MEB1-063/4/normalized_label",
+   "old": "kuru b�r�lce",
+   "new": "kuru börülce",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_alias_v17.json",
+   "path": "/rows/MEB3-055/1/ingredient",
+   "old": "��ntar",
+   "new": "çıntar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_alias_v17.json",
+   "path": "/rows/MEB3-055/1/normalized_label",
+   "old": "��ntar",
+   "new": "çıntar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_alias_v17.json",
+   "path": "/rows/MEB3-057/1/ingredient",
+   "old": "��ntar",
+   "new": "çıntar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_alias_v17.json",
+   "path": "/rows/MEB3-057/1/normalized_label",
+   "old": "��ntar",
+   "new": "çıntar",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB1-181/5/ingredient",
+   "old": "ha�lanm�� nohut",
+   "new": "haşlanmış nohut",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB1-181/5/normalized_label",
+   "old": "ha�lanm�� nohut",
+   "new": "haşlanmış nohut",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB1-239/4/ingredient",
+   "old": "k�r�lm�� m�s�r",
+   "new": "kırılmış mısır",
+   "method": "unique word-by-word match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB1-239/4/normalized_label",
+   "old": "k�r�lm�� m�s�r",
+   "new": "kırılmış mısır",
+   "method": "unique word-by-word match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB1-217/3/ingredient",
+   "old": "g�vey otu",
+   "new": "güvey otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB1-217/3/normalized_label",
+   "old": "g�vey otu",
+   "new": "güvey otu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB3-219/1/ingredient",
+   "old": "pezik k�k�",
+   "new": "pezik kökü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB3-219/1/normalized_label",
+   "old": "pezik k�k�",
+   "new": "pezik kökü",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB3-041/1/ingredient",
+   "old": "ye�ilbiber tur�usu",
+   "new": "yeşilbiber turşusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB3-041/1/normalized_label",
+   "old": "ye�ilbiber tur�usu",
+   "new": "yeşilbiber turşusu",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB3-191/1/ingredient",
+   "old": "��t�r",
+   "new": "ıştır",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "source_bilingual_v18.json",
+   "path": "/rows/MEB3-191/1/normalized_label",
+   "old": "��t�r",
+   "new": "ıştır",
+   "method": "unique whole-string match in folder"
+  },
+  {
+   "file": "build_bilingual_index_v18.py",
+   "path": "source",
+   "old": "label=label.replace(\"�\",\"i\").replace(\"I\",\"�\").lower().strip()",
+   "new": "label=label.replace(\"İ\",\"i\").replace(\"I\",\"ı\").lower().strip()",
+   "method": "manual: Turkish lower-casing: İ->i and I->ı (the damaged line turned every capital I into U+FFFD)"
+  },
+  {
+   "file": "build_bilingual_index_v18.py",
+   "path": "source",
+   "old": "{\"k���k boy ekmek kaday�f�\":\"ekmek kaday�f�\", \"miktar ��rd�k otu\":\"��rd�k otu\"}",
+   "new": "{\"küçük boy ekmek kadayıfı\":\"ekmek kadayıfı\", \"miktar çördük otu\":\"çördük otu\"}",
+   "method": "manual: label normalisation table; words restored from undamaged recipe labels"
+  },
+  {
+   "file": "portion_v17.py",
+   "path": "source",
+   "old": "kaday�f rolls",
+   "new": "kadayıf rolls",
+   "method": "manual: note text"
+  },
+  {
+   "file": "portion_v17.py",
+   "path": "source",
+   "old": "�i b�rek",
+   "new": "çi börek",
+   "method": "manual: note text"
+  },
+  {
+   "file": "build_bilingual_index_v18.py",
+   "path": "source",
+   "old": "def normalize(label):\n    return {",
+   "new": "def normalize(label):\n    label=label.replace(\"’\",\"'\")\n    return {",
+   "method": "manual: typographic apostrophe in recipe label (’er adet kofik) vs ASCII apostrophe in the alias key; without it the V18 builder stops on its own unresolved-alias check"
+  }
+ ],
+ "count": 285
+}

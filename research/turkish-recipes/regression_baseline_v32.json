@@ -1,0 +1,6156 @@
+{
+ "version": 32,
+ "note": "Written only with --write-baseline. Values are V32 outputs reviewed on 2026-12-13; filled cells are row values that come from earlier fill layers (v4/v5) where the core CSV is empty.",
+ "filled_cells_from_fill_layers": [
+  "MEB1-015|2|seker_g",
+  "MEB1-015|2|vit_e_mg",
+  "MEB1-015|2|vit_k_ug",
+  "MEB1-015|6|seker_g",
+  "MEB1-015|6|vit_e_mg",
+  "MEB1-015|6|vit_k_ug",
+  "MEB1-017|1|vit_e_mg",
+  "MEB1-017|9|seker_g",
+  "MEB1-017|9|vit_e_mg",
+  "MEB1-017|9|vit_k_ug",
+  "MEB1-019|2|seker_g",
+  "MEB1-019|2|vit_e_mg",
+  "MEB1-019|2|vit_k_ug",
+  "MEB1-023|5|seker_g",
+  "MEB1-023|5|vit_e_mg",
+  "MEB1-023|5|vit_k_ug",
+  "MEB1-027|4|seker_g",
+  "MEB1-027|4|vit_e_mg",
+  "MEB1-027|4|vit_k_ug",
+  "MEB1-029|1|folat_ug_dfe",
+  "MEB1-029|1|vit_k_ug",
+  "MEB1-031|8|seker_g",
+  "MEB1-031|8|vit_e_mg",
+  "MEB1-031|8|vit_k_ug",
+  "MEB1-033|15|seker_g",
+  "MEB1-033|15|vit_e_mg",
+  "MEB1-033|15|vit_k_ug",
+  "MEB1-033|7|seker_g",
+  "MEB1-033|7|vit_e_mg",
+  "MEB1-033|7|vit_k_ug",
+  "MEB1-037|8|seker_g",
+  "MEB1-037|8|vit_e_mg",
+  "MEB1-037|8|vit_k_ug",
+  "MEB1-039|12|seker_g",
+  "MEB1-039|12|vit_e_mg",
+  "MEB1-039|12|vit_k_ug",
+  "MEB1-045|9|seker_g",
+  "MEB1-045|9|vit_e_mg",
+  "MEB1-045|9|vit_k_ug",
+  "MEB1-047|8|sodyum_mg",
+  "MEB1-067|3|seker_g",
+  "MEB1-067|3|vit_e_mg",
+  "MEB1-067|3|vit_k_ug",
+  "MEB1-071|4|seker_g",
+  "MEB1-071|4|vit_e_mg",
+  "MEB1-071|4|vit_k_ug",
+  "MEB1-077|4|seker_g",
+  "MEB1-077|4|vit_e_mg",
+  "MEB1-077|4|vit_k_ug",
+  "MEB1-083|3|vit_k_ug",
+  "MEB1-085|6|seker_g",
+  "MEB1-085|6|vit_e_mg",
+  "MEB1-085|6|vit_k_ug",
+  "MEB1-087|10|vit_k_ug",
+  "MEB1-089|7|seker_g",
+  "MEB1-089|7|vit_e_mg",
+  "MEB1-089|7|vit_k_ug",
+  "MEB1-091|6|seker_g",
+  "MEB1-091|6|vit_e_mg",
+  "MEB1-091|6|vit_k_ug",
+  "MEB1-101|14|seker_g",
+  "MEB1-101|14|vit_e_mg",
+  "MEB1-101|14|vit_k_ug",
+  "MEB1-101|8|seker_g",
+  "MEB1-101|8|vit_e_mg",
+  "MEB1-101|8|vit_k_ug",
+  "MEB1-107|1|vit_e_mg",
+  "MEB1-107|7|seker_g",
+  "MEB1-107|7|vit_e_mg",
+  "MEB1-107|7|vit_k_ug",
+  "MEB1-111|1|vit_k_ug",
+  "MEB1-113|12|seker_g",
+  "MEB1-113|12|vit_e_mg",
+  "MEB1-113|12|vit_k_ug",
+  "MEB1-119|2|seker_g",
+  "MEB1-119|2|vit_d_ug",
+  "MEB1-119|2|vit_k_ug",
+  "MEB1-125|2|vit_k_ug",
+  "MEB1-135|5|seker_g",
+  "MEB1-135|5|vit_e_mg",
+  "MEB1-135|5|vit_k_ug",
+  "MEB1-139|6|seker_g",
+  "MEB1-139|6|vit_e_mg",
+  "MEB1-139|6|vit_k_ug",
+  "MEB1-139|9|seker_g",
+  "MEB1-139|9|vit_e_mg",
+  "MEB1-139|9|vit_k_ug",
+  "MEB1-141|9|seker_g",
+  "MEB1-141|9|vit_e_mg",
+  "MEB1-141|9|vit_k_ug",
+  "MEB1-147|3|vit_k_ug",
+  "MEB1-155|1|seker_g",
+  "MEB1-155|1|vit_d_ug",
+  "MEB1-155|1|vit_k_ug",
+  "MEB1-157|2|vit_c_mg",
+  "MEB1-157|2|vit_k_ug",
+  "MEB1-161|7|vit_k_ug",
+  "MEB1-169|1|vit_k_ug",
+  "MEB1-173|2|vit_c_mg",
+  "MEB1-173|2|vit_k_ug",
+  "MEB1-175|1|vit_k_ug",
+  "MEB1-177|1|vit_c_mg",
+  "MEB1-177|1|vit_k_ug",
+  "MEB1-179|2|folat_ug_dfe",
+  "MEB1-179|2|vit_k_ug",
+  "MEB1-183|1|vit_k_ug",
+  "MEB1-185|1|vit_k_ug",
+  "MEB1-197|2|vit_k_ug",
+  "MEB1-201|3|vit_k_ug",
+  "MEB1-207|1|vit_k_ug",
+  "MEB1-207|8|seker_g",
+  "MEB1-207|8|vit_e_mg",
+  "MEB1-207|8|vit_k_ug",
+  "MEB1-217|1|vit_k_ug",
+  "MEB1-227|1|vit_c_mg",
+  "MEB1-227|1|vit_k_ug",
+  "MEB1-229|1|vit_c_mg",
+  "MEB1-229|1|vit_k_ug",
+  "MEB1-233|1|vit_k_ug",
+  "MEB1-233|2|vit_k_ug",
+  "MEB1-239|7|seker_g",
+  "MEB1-239|7|vit_e_mg",
+  "MEB1-239|7|vit_k_ug",
+  "MEB1-241|5|seker_g",
+  "MEB1-241|5|vit_e_mg",
+  "MEB1-241|5|vit_k_ug",
+  "MEB1-243|2|seker_g",
+  "MEB1-243|2|vit_d_ug",
+  "MEB1-243|2|vit_k_ug",
+  "MEB1-249|2|vit_k_ug",
+  "MEB1-251|13|seker_g",
+  "MEB1-251|13|vit_e_mg",
+  "MEB1-251|13|vit_k_ug",
+  "MEB1-251|1|vit_c_mg",
+  "MEB1-251|1|vit_k_ug",
+  "MEB1-257|1|seker_g",
+  "MEB1-257|1|vit_d_ug",
+  "MEB1-257|1|vit_k_ug",
+  "MEB1-259|2|seker_g",
+  "MEB1-259|2|vit_e_mg",
+  "MEB1-259|2|vit_k_ug",
+  "MEB1-261|1|vit_c_mg",
+  "MEB1-261|1|vit_k_ug",
+  "MEB1-267|1|vit_k_ug",
+  "MEB1-277|1|vit_k_ug",
+  "MEB1-285|8|seker_g",
+  "MEB1-285|8|vit_d_ug",
+  "MEB1-285|8|vit_k_ug",
+  "MEB1-289|1|seker_g",
+  "MEB1-289|1|vit_d_ug",
+  "MEB1-289|1|vit_k_ug",
+  "MEB1-301|13|seker_g",
+  "MEB1-301|13|vit_e_mg",
+  "MEB1-301|13|vit_k_ug",
+  "MEB1-301|3|seker_g",
+  "MEB1-301|3|vit_e_mg",
+  "MEB1-301|3|vit_k_ug",
+  "MEB1-301|6|vit_k_ug",
+  "MEB1-303|10|seker_g",
+  "MEB1-303|10|vit_e_mg",
+  "MEB1-303|10|vit_k_ug",
+  "MEB1-305|1|vit_c_mg",
+  "MEB1-305|1|vit_k_ug",
+  "MEB1-305|7|seker_g",
+  "MEB1-305|7|vit_e_mg",
+  "MEB1-305|7|vit_k_ug",
+  "MEB1-307|2|vit_c_mg",
+  "MEB1-307|2|vit_k_ug",
+  "MEB2-027|3|vit_k_ug",
+  "MEB2-049|9|seker_g",
+  "MEB2-049|9|vit_e_mg",
+  "MEB2-049|9|vit_k_ug",
+  "MEB2-059|4|seker_g",
+  "MEB2-059|4|vit_e_mg",
+  "MEB2-059|4|vit_k_ug",
+  "MEB2-109|7|seker_g",
+  "MEB2-109|7|vit_e_mg",
+  "MEB2-109|7|vit_k_ug",
+  "MEB2-123|6|vit_k_ug",
+  "MEB2-145|1|seker_g",
+  "MEB2-145|1|vit_d_ug",
+  "MEB2-145|1|vit_k_ug",
+  "MEB2-155|8|seker_g",
+  "MEB2-155|8|vit_e_mg",
+  "MEB2-155|8|vit_k_ug",
+  "MEB2-165|7|seker_g",
+  "MEB2-165|7|vit_e_mg",
+  "MEB2-165|7|vit_k_ug",
+  "MEB2-169|6|vit_k_ug",
+  "MEB2-193|1|seker_g",
+  "MEB2-193|1|vit_e_mg",
+  "MEB2-193|1|vit_k_ug",
+  "MEB2-209|4|seker_g",
+  "MEB2-209|4|vit_e_mg",
+  "MEB2-209|4|vit_k_ug",
+  "MEB2-259|4|seker_g",
+  "MEB2-259|4|vit_e_mg",
+  "MEB2-259|4|vit_k_ug",
+  "MEB2-263|4|seker_g",
+  "MEB2-263|4|vit_e_mg",
+  "MEB2-263|4|vit_k_ug",
+  "MEB2-269|1|seker_g",
+  "MEB2-269|1|vit_e_mg",
+  "MEB2-269|1|vit_k_ug",
+  "MEB2-271|5|seker_g",
+  "MEB2-271|5|vit_e_mg",
+  "MEB2-271|5|vit_k_ug",
+  "MEB2-285|6|seker_g",
+  "MEB2-285|6|vit_e_mg",
+  "MEB2-285|6|vit_k_ug",
+  "MEB2-287|2|seker_g",
+  "MEB2-287|2|vit_e_mg",
+  "MEB2-287|2|vit_k_ug",
+  "MEB3-007|3|vit_k_ug",
+  "MEB3-015|1|vit_e_mg",
+  "MEB3-015|5|seker_g",
+  "MEB3-015|5|vit_e_mg",
+  "MEB3-015|5|vit_k_ug",
+  "MEB3-015|8|sodyum_mg",
+  "MEB3-017|1|tekli_doymamis_g",
+  "MEB3-017|1|vit_k_ug",
+  "MEB3-017|6|seker_g",
+  "MEB3-017|6|vit_e_mg",
+  "MEB3-017|6|vit_k_ug",
+  "MEB3-019|1|tekli_doymamis_g",
+  "MEB3-019|1|vit_k_ug",
+  "MEB3-019|5|vit_k_ug",
+  "MEB3-021|1|vit_e_mg",
+  "MEB3-023|8|seker_g",
+  "MEB3-023|8|vit_e_mg",
+  "MEB3-023|8|vit_k_ug",
+  "MEB3-027|13|seker_g",
+  "MEB3-027|13|vit_e_mg",
+  "MEB3-027|13|vit_k_ug",
+  "MEB3-029|3|vit_k_ug",
+  "MEB3-049|3|seker_g",
+  "MEB3-049|3|vit_e_mg",
+  "MEB3-049|3|vit_k_ug",
+  "MEB3-051|7|seker_g",
+  "MEB3-051|7|vit_e_mg",
+  "MEB3-051|7|vit_k_ug",
+  "MEB3-077|1|sodyum_mg",
+  "MEB3-103|5|seker_g",
+  "MEB3-103|5|vit_e_mg",
+  "MEB3-103|5|vit_k_ug",
+  "MEB3-107|1|vit_k_ug",
+  "MEB3-109|1|sodyum_mg",
+  "MEB3-109|3|seker_g",
+  "MEB3-109|3|vit_e_mg",
+  "MEB3-109|3|vit_k_ug",
+  "MEB3-111|1|sodyum_mg",
+  "MEB3-113|1|sodyum_mg",
+  "MEB3-113|4|seker_g",
+  "MEB3-113|4|vit_e_mg",
+  "MEB3-113|4|vit_k_ug",
+  "MEB3-123|8|seker_g",
+  "MEB3-123|8|vit_e_mg",
+  "MEB3-123|8|vit_k_ug",
+  "MEB3-133|7|seker_g",
+  "MEB3-133|7|vit_e_mg",
+  "MEB3-133|7|vit_k_ug",
+  "MEB3-149|10|seker_g",
+  "MEB3-149|10|vit_e_mg",
+  "MEB3-149|10|vit_k_ug",
+  "MEB3-151|5|seker_g",
+  "MEB3-151|5|vit_e_mg",
+  "MEB3-151|5|vit_k_ug",
+  "MEB3-161|1|sodyum_mg",
+  "MEB3-165|6|tekli_doymamis_g",
+  "MEB3-165|6|vit_k_ug",
+  "MEB3-167|1|sodyum_mg",
+  "MEB3-167|9|seker_g",
+  "MEB3-167|9|vit_e_mg",
+  "MEB3-167|9|vit_k_ug",
+  "MEB3-191|3|sodyum_mg",
+  "MEB3-193|9|sodyum_mg",
+  "MEB3-195|1|sodyum_mg",
+  "MEB3-207|2|seker_g",
+  "MEB3-207|2|vit_e_mg",
+  "MEB3-207|2|vit_k_ug",
+  "MEB3-211|10|seker_g",
+  "MEB3-211|10|vit_e_mg",
+  "MEB3-211|10|vit_k_ug",
+  "MEB3-257|5|seker_g",
+  "MEB3-257|5|vit_e_mg",
+  "MEB3-257|5|vit_k_ug",
+  "MEB3-273|3|seker_g",
+  "MEB3-273|3|vit_e_mg",
+  "MEB3-273|3|vit_k_ug",
+  "TEZ656367-004|1|vit_k_ug",
+  "TEZ656367-005|1|vit_k_ug",
+  "TEZ656367-010|1|vit_k_ug",
+  "TEZ656367-011|1|vit_k_ug",
+  "TEZ656367-016|11|seker_g",
+  "TEZ656367-016|11|vit_e_mg",
+  "TEZ656367-016|11|vit_k_ug",
+  "TEZ656367-017|12|seker_g",
+  "TEZ656367-017|12|vit_e_mg",
+  "TEZ656367-017|12|vit_k_ug",
+  "TEZ656367-018|11|seker_g",
+  "TEZ656367-018|11|vit_e_mg",
+  "TEZ656367-018|11|vit_k_ug",
+  "TEZ656367-022|4|vit_k_ug",
+  "TEZ656367-023|5|vit_k_ug",
+  "TEZ656367-025|2|seker_g",
+  "TEZ656367-025|2|vit_e_mg",
+  "TEZ656367-025|2|vit_k_ug",
+  "TEZ656367-026|3|seker_g",
+  "TEZ656367-026|3|vit_e_mg",
+  "TEZ656367-026|3|vit_k_ug",
+  "TEZ656367-027|2|seker_g",
+  "TEZ656367-027|2|vit_e_mg",
+  "TEZ656367-027|2|vit_k_ug",
+  "TEZ656367-046|11|seker_g",
+  "TEZ656367-046|11|vit_e_mg",
+  "TEZ656367-046|11|vit_k_ug",
+  "TEZ656367-047|10|seker_g",
+  "TEZ656367-047|10|vit_e_mg",
+  "TEZ656367-047|10|vit_k_ug",
+  "TEZ656367-047|2|vit_a_ug_rae",
+  "TEZ656367-047|2|vit_c_mg",
+  "TEZ656367-048|10|seker_g",
+  "TEZ656367-048|10|vit_e_mg",
+  "TEZ656367-048|10|vit_k_ug",
+  "TEZ656367-048|2|vit_a_ug_rae",
+  "TEZ656367-048|2|vit_c_mg",
+  "TEZ656367-061|10|seker_g",
+  "TEZ656367-061|10|vit_e_mg",
+  "TEZ656367-061|10|vit_k_ug",
+  "TEZ656367-062|2|vit_a_ug_rae",
+  "TEZ656367-062|2|vit_c_mg",
+  "TEZ656367-062|9|seker_g",
+  "TEZ656367-062|9|vit_e_mg",
+  "TEZ656367-062|9|vit_k_ug",
+  "TEZ656367-063|2|vit_a_ug_rae",
+  "TEZ656367-063|2|vit_c_mg",
+  "TEZ656367-063|9|seker_g",
+  "TEZ656367-063|9|vit_e_mg",
+  "TEZ656367-063|9|vit_k_ug",
+  "TEZ656367-064|12|seker_g",
+  "TEZ656367-064|12|vit_e_mg",
+  "TEZ656367-064|12|vit_k_ug",
+  "TEZ656367-065|11|seker_g",
+  "TEZ656367-065|11|vit_e_mg",
+  "TEZ656367-065|11|vit_k_ug",
+  "TEZ656367-066|10|seker_g",
+  "TEZ656367-066|10|vit_e_mg",
+  "TEZ656367-066|10|vit_k_ug",
+  "TEZ656367-073|12|seker_g",
+  "TEZ656367-073|12|vit_e_mg",
+  "TEZ656367-073|12|vit_k_ug",
+  "TEZ656367-074|11|seker_g",
+  "TEZ656367-074|11|vit_e_mg",
+  "TEZ656367-074|11|vit_k_ug",
+  "TEZ656367-074|2|vit_a_ug_rae",
+  "TEZ656367-074|2|vit_c_mg",
+  "TEZ656367-075|11|seker_g",
+  "TEZ656367-075|11|vit_e_mg",
+  "TEZ656367-075|11|vit_k_ug",
+  "TEZ656367-075|2|vit_a_ug_rae",
+  "TEZ656367-075|2|vit_c_mg"
+ ],
+ "recipes": {
+  "MEB1-003": {
+   "raw_kcal": 4546.047,
+   "cooked_kcal_research": 4546.047,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-005": {
+   "raw_kcal": 4775.98,
+   "cooked_kcal_research": 4775.98,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4775.98,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 397.9983,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-007": {
+   "raw_kcal": 1892.7,
+   "cooked_kcal_research": 1892.7,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1892.7,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 473.175,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-009": {
+   "raw_kcal": 2101.12,
+   "cooked_kcal_research": 2101.12,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-011": {
+   "raw_kcal": 1533.5,
+   "cooked_kcal_research": 1533.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1533.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 255.5833,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-013": {
+   "raw_kcal": 1279.122,
+   "cooked_kcal_research": 1279.122,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1279.122,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 106.5935,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-015": {
+   "raw_kcal": 1949.375,
+   "cooked_kcal_research": 1949.375,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1949.375,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 324.8958,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-017": {
+   "raw_kcal": 681.396,
+   "cooked_kcal_research": 681.396,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 681.396,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 170.349,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-019": {
+   "raw_kcal": 3165.971,
+   "cooked_kcal_research": 3165.971,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-021": {
+   "raw_kcal": 1317.287,
+   "cooked_kcal_research": 1317.287,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-023": {
+   "raw_kcal": 2140.502,
+   "cooked_kcal_research": 2140.502,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2140.502,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 356.7503,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-025": {
+   "raw_kcal": 1277.362,
+   "cooked_kcal_research": 1277.362,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1277.362,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 212.8937,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-027": {
+   "raw_kcal": 1532.495,
+   "cooked_kcal_research": 1532.495,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1532.495,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 383.1237,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-029": {
+   "raw_kcal": 777.7703,
+   "cooked_kcal_research": 777.7703,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-031": {
+   "raw_kcal": 2417.173,
+   "cooked_kcal_research": 2417.173,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2417.173,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 604.2932,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-033": {
+   "raw_kcal": 2903.7689,
+   "cooked_kcal_research": 2903.7689,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2903.7689,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 725.9422,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-035": {
+   "raw_kcal": 550.031,
+   "cooked_kcal_research": 550.031,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 550.031,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-037": {
+   "raw_kcal": 2874.6339,
+   "cooked_kcal_research": 2874.6339,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2874.6339,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-039": {
+   "raw_kcal": 1205.873,
+   "cooked_kcal_research": 1205.873,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1205.873,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 301.4683,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-041": {
+   "raw_kcal": 709.372,
+   "cooked_kcal_research": 709.372,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 709.372,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 177.343,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-043": {
+   "raw_kcal": 602.2845,
+   "cooked_kcal_research": 602.2845,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 602.2845,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 150.5711,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-045": {
+   "raw_kcal": 5849.315,
+   "cooked_kcal_research": 5849.315,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-047": {
+   "raw_kcal": 1427.346,
+   "cooked_kcal_research": 1427.346,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1427.346,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 356.8365,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-049": {
+   "raw_kcal": 1942.8065,
+   "cooked_kcal_research": 1942.8065,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-051": {
+   "raw_kcal": 1838.222,
+   "cooked_kcal_research": 1838.222,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1838.222,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-053": {
+   "raw_kcal": 2995.32,
+   "cooked_kcal_research": 2995.32,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-055": {
+   "raw_kcal": 906.3847,
+   "cooked_kcal_research": 906.3847,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 906.3847,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 226.5962,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-057": {
+   "raw_kcal": 364.7966,
+   "cooked_kcal_research": 364.7966,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 364.7966,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 91.1992,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-059": {
+   "raw_kcal": 919.412,
+   "cooked_kcal_research": 919.412,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 919.412,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 229.853,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-061": {
+   "raw_kcal": 1649.25,
+   "cooked_kcal_research": 1649.25,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1649.25,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-063": {
+   "raw_kcal": 2743.791,
+   "cooked_kcal_research": 2743.791,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-067": {
+   "raw_kcal": 1410.84,
+   "cooked_kcal_research": 1410.84,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-069": {
+   "raw_kcal": 877.9835,
+   "cooked_kcal_research": 877.9835,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 877.9835,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 219.4959,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-071": {
+   "raw_kcal": 940.16,
+   "cooked_kcal_research": 940.16,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 940.16,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 235.04,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-075": {
+   "raw_kcal": 1126.971,
+   "cooked_kcal_research": 1126.971,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1126.971,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 225.3942,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-077": {
+   "raw_kcal": 2097.9541,
+   "cooked_kcal_research": 2097.9541,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2097.9541,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 524.4885,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-079": {
+   "raw_kcal": 1416.505,
+   "cooked_kcal_research": 1416.505,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-081": {
+   "raw_kcal": 1309.7,
+   "cooked_kcal_research": 1309.7,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1309.7,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 327.425,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-083": {
+   "raw_kcal": 1545.4492,
+   "cooked_kcal_research": 1545.4492,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1545.4492,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-085": {
+   "raw_kcal": 1514.3825,
+   "cooked_kcal_research": 1514.3825,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1514.3825,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 378.5956,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-087": {
+   "raw_kcal": 1166.7856,
+   "cooked_kcal_research": 1166.7856,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1166.7856,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 194.4643,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-089": {
+   "raw_kcal": 450.412,
+   "cooked_kcal_research": 450.412,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-091": {
+   "raw_kcal": 731.514,
+   "cooked_kcal_research": 731.514,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 731.514,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 121.919,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-093": {
+   "raw_kcal": 685.6425,
+   "cooked_kcal_research": 685.6425,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 685.6425,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 114.2738,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-095": {
+   "raw_kcal": 4432.622,
+   "cooked_kcal_research": 4432.622,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-097": {
+   "raw_kcal": 1763.9544,
+   "cooked_kcal_research": 1763.9544,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1763.9544,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-099": {
+   "raw_kcal": 1498.0365,
+   "cooked_kcal_research": 1498.0365,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1498.0365,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 374.5091,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-101": {
+   "raw_kcal": 1267.7409,
+   "cooked_kcal_research": 1267.7409,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-103": {
+   "raw_kcal": 1553.55,
+   "cooked_kcal_research": 1553.55,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-105": {
+   "raw_kcal": 1311.722,
+   "cooked_kcal_research": 1311.722,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-107": {
+   "raw_kcal": 1196.932,
+   "cooked_kcal_research": 1196.932,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1196.932,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 299.233,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-111": {
+   "raw_kcal": 813.3725,
+   "cooked_kcal_research": 813.3725,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-113": {
+   "raw_kcal": 7545.491,
+   "cooked_kcal_research": 7545.491,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-115": {
+   "raw_kcal": 1951.9576,
+   "cooked_kcal_research": 1951.9576,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1951.9576,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-117": {
+   "raw_kcal": 5520.225,
+   "cooked_kcal_research": 5520.225,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5520.225,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-119": {
+   "raw_kcal": 1442.693,
+   "cooked_kcal_research": 1442.693,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1442.693,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-121": {
+   "raw_kcal": 1880.24,
+   "cooked_kcal_research": 1880.24,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1880.24,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 313.3733,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-123": {
+   "raw_kcal": 1730.11,
+   "cooked_kcal_research": 1730.11,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1730.11,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 288.3517,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-125": {
+   "raw_kcal": 1203.9594,
+   "cooked_kcal_research": 1203.9594,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-127": {
+   "raw_kcal": 3335.511,
+   "cooked_kcal_research": 3335.511,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3335.511,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 416.9389,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-131": {
+   "raw_kcal": 4858.0825,
+   "cooked_kcal_research": 4858.0825,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4858.0825,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB1-133": {
+   "raw_kcal": 1785.9625,
+   "cooked_kcal_research": 1785.9625,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-135": {
+   "raw_kcal": 5427.806,
+   "cooked_kcal_research": 5427.806,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5427.806,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-137": {
+   "raw_kcal": 1210.0,
+   "cooked_kcal_research": 1210.0,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-139": {
+   "raw_kcal": 3861.025,
+   "cooked_kcal_research": 3861.025,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3861.025,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-141": {
+   "raw_kcal": 6715.5,
+   "cooked_kcal_research": 6715.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6715.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 671.55,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-143": {
+   "raw_kcal": 1770.8975,
+   "cooked_kcal_research": 1770.8975,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1770.8975,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 147.5748,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-145": {
+   "raw_kcal": 2598.4825,
+   "cooked_kcal_research": 2598.4825,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-147": {
+   "raw_kcal": 7205.65,
+   "cooked_kcal_research": 7205.65,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 7205.65,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-149": {
+   "raw_kcal": 798.6,
+   "cooked_kcal_research": 798.6,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-155": {
+   "raw_kcal": 1128.395,
+   "cooked_kcal_research": 1128.395,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1128.395,
+   "display_per100_kcal": 141.5093,
+   "display_portion_kcal": 282.0987,
+   "actions": []
+  },
+  "MEB1-157": {
+   "raw_kcal": 2301.0,
+   "cooked_kcal_research": 2301.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2301.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-159": {
+   "raw_kcal": 2071.875,
+   "cooked_kcal_research": 2071.875,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-161": {
+   "raw_kcal": 1973.6765,
+   "cooked_kcal_research": 1973.6765,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1973.6765,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-163": {
+   "raw_kcal": 1341.7739,
+   "cooked_kcal_research": 1341.7739,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1341.7739,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 335.4435,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-165": {
+   "raw_kcal": 1629.475,
+   "cooked_kcal_research": 1629.475,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-167": {
+   "raw_kcal": 1992.7145,
+   "cooked_kcal_research": 1992.7145,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1992.7145,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-169": {
+   "raw_kcal": 2848.87,
+   "cooked_kcal_research": 2848.87,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-171": {
+   "raw_kcal": 2288.7238,
+   "cooked_kcal_research": 2288.7238,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-173": {
+   "raw_kcal": 2306.52,
+   "cooked_kcal_research": 2306.52,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2306.52,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 384.42,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-175": {
+   "raw_kcal": 1933.55,
+   "cooked_kcal_research": 1933.55,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1933.55,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 322.2583,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-177": {
+   "raw_kcal": 2729.0,
+   "cooked_kcal_research": 2729.0,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-179": {
+   "raw_kcal": 2987.531,
+   "cooked_kcal_research": 2987.531,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2987.531,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 746.8827,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-181": {
+   "raw_kcal": 1763.1831,
+   "cooked_kcal_research": 1763.1831,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1763.1831,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-183": {
+   "raw_kcal": 2367.425,
+   "cooked_kcal_research": 2367.425,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2367.425,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-185": {
+   "raw_kcal": 3543.676,
+   "cooked_kcal_research": 3543.676,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-187": {
+   "raw_kcal": 3528.148,
+   "cooked_kcal_research": 3528.148,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3528.148,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-189": {
+   "raw_kcal": 824.75,
+   "cooked_kcal_research": 824.75,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-191": {
+   "raw_kcal": 6323.55,
+   "cooked_kcal_research": 6323.55,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6323.55,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-193": {
+   "raw_kcal": 6419.385,
+   "cooked_kcal_research": 6419.385,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-195": {
+   "raw_kcal": 2475.33,
+   "cooked_kcal_research": 2475.33,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-197": {
+   "raw_kcal": 12802.55,
+   "cooked_kcal_research": 12802.55,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium"
+   ]
+  },
+  "MEB1-199": {
+   "raw_kcal": 2106.0075,
+   "cooked_kcal_research": 2106.0075,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2106.0075,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-201": {
+   "raw_kcal": 5410.0,
+   "cooked_kcal_research": 5410.0,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-205": {
+   "raw_kcal": 3235.1461,
+   "cooked_kcal_research": 3235.1461,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3235.1461,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 808.7865,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-207": {
+   "raw_kcal": 1987.622,
+   "cooked_kcal_research": 1987.622,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-211": {
+   "raw_kcal": 6743.1199,
+   "cooked_kcal_research": 6743.1199,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6743.1199,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 337.156,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-213": {
+   "raw_kcal": 5557.62,
+   "cooked_kcal_research": 5557.62,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB1-215": {
+   "raw_kcal": 564.8,
+   "cooked_kcal_research": 564.8,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 564.8,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-217": {
+   "raw_kcal": 3084.877,
+   "cooked_kcal_research": 3084.877,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-219": {
+   "raw_kcal": 3432.064,
+   "cooked_kcal_research": 3432.064,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-221": {
+   "raw_kcal": 4073.515,
+   "cooked_kcal_research": 4073.515,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4073.515,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-223": {
+   "raw_kcal": 12782.5,
+   "cooked_kcal_research": 12782.5,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-227": {
+   "raw_kcal": 2340.03,
+   "cooked_kcal_research": 2340.03,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2340.03,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 585.0075,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-229": {
+   "raw_kcal": 8201.286,
+   "cooked_kcal_research": 8201.286,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 8201.286,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-233": {
+   "raw_kcal": 5378.139,
+   "cooked_kcal_research": 5378.139,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5378.139,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB1-235": {
+   "raw_kcal": 4226.88,
+   "cooked_kcal_research": 4226.88,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4226.88,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-237": {
+   "raw_kcal": 4157.88,
+   "cooked_kcal_research": 4157.88,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-239": {
+   "raw_kcal": 2492.84,
+   "cooked_kcal_research": 2492.84,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-241": {
+   "raw_kcal": 1988.3244,
+   "cooked_kcal_research": 1988.3244,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1988.3244,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 497.0811,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-243": {
+   "raw_kcal": 2067.26,
+   "cooked_kcal_research": 2067.26,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2067.26,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-245": {
+   "raw_kcal": 2840.635,
+   "cooked_kcal_research": 2840.635,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-247": {
+   "raw_kcal": 1092.65,
+   "cooked_kcal_research": 1092.65,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1092.65,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 273.1625,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-249": {
+   "raw_kcal": 3517.5,
+   "cooked_kcal_research": 3517.5,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium"
+   ]
+  },
+  "MEB1-251": {
+   "raw_kcal": 2079.536,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-255": {
+   "raw_kcal": 3156.13,
+   "cooked_kcal_research": 3156.13,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3156.13,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-257": {
+   "raw_kcal": 1006.482,
+   "cooked_kcal_research": 1006.482,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-259": {
+   "raw_kcal": 3207.7275,
+   "cooked_kcal_research": 3207.7275,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-261": {
+   "raw_kcal": 2403.525,
+   "cooked_kcal_research": 2403.525,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2403.525,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 600.8813,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-265": {
+   "raw_kcal": 1399.275,
+   "cooked_kcal_research": 1399.275,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium"
+   ]
+  },
+  "MEB1-267": {
+   "raw_kcal": 2576.543,
+   "cooked_kcal_research": 2576.543,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-269": {
+   "raw_kcal": 1071.46,
+   "cooked_kcal_research": 1071.46,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-271": {
+   "raw_kcal": 868.5,
+   "cooked_kcal_research": 868.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 868.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 217.125,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-275": {
+   "raw_kcal": 8681.825,
+   "cooked_kcal_research": 8681.825,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 8681.825,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 868.1825,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-277": {
+   "raw_kcal": 1400.0,
+   "cooked_kcal_research": 1400.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1400.0,
+   "display_per100_kcal": 172.8395,
+   "display_portion_kcal": 350.0,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-279": {
+   "raw_kcal": 2146.155,
+   "cooked_kcal_research": 2146.155,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2146.155,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 357.6925,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-281": {
+   "raw_kcal": 1208.2,
+   "cooked_kcal_research": 1208.2,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-285": {
+   "raw_kcal": 1035.8075,
+   "cooked_kcal_research": 1035.8075,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1035.8075,
+   "display_per100_kcal": 72.9647,
+   "display_portion_kcal": 258.9519,
+   "actions": [
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-287": {
+   "raw_kcal": 859.864,
+   "cooked_kcal_research": 859.864,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 859.864,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 214.966,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-289": {
+   "raw_kcal": 1015.497,
+   "cooked_kcal_research": 1015.497,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1015.497,
+   "display_per100_kcal": 121.5727,
+   "display_portion_kcal": 169.2495,
+   "actions": [
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-291": {
+   "raw_kcal": 590.645,
+   "cooked_kcal_research": 590.645,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 590.645,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 147.6612,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-293": {
+   "raw_kcal": 1769.74,
+   "cooked_kcal_research": 1769.74,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1769.74,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 221.2175,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB1-295": {
+   "raw_kcal": 2623.938,
+   "cooked_kcal_research": 2623.938,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-297": {
+   "raw_kcal": 3792.845,
+   "cooked_kcal_research": 3792.845,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3792.845,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 474.1056,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-301": {
+   "raw_kcal": 6295.62,
+   "cooked_kcal_research": 6295.62,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6295.62,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 786.9525,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB1-303": {
+   "raw_kcal": 2114.2139,
+   "cooked_kcal_research": 2114.2139,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB1-305": {
+   "raw_kcal": 3811.96,
+   "cooked_kcal_research": 3811.96,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3811.96,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-307": {
+   "raw_kcal": 6534.325,
+   "cooked_kcal_research": 6534.325,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB1-309": {
+   "raw_kcal": 6775.108,
+   "cooked_kcal_research": 6775.108,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6775.108,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-003": {
+   "raw_kcal": 1979.0155,
+   "cooked_kcal_research": 1979.0155,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1979.0155,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-005": {
+   "raw_kcal": 2018.7,
+   "cooked_kcal_research": 2018.7,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2018.7,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 504.675,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-007": {
+   "raw_kcal": 10983.3225,
+   "cooked_kcal_research": 10983.3225,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 10983.3225,
+   "display_per100_kcal": 241.5722,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-009": {
+   "raw_kcal": 1399.17,
+   "cooked_kcal_research": 1399.17,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-011": {
+   "raw_kcal": 6645.95,
+   "cooked_kcal_research": 6645.95,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-013": {
+   "raw_kcal": 10785.355,
+   "cooked_kcal_research": 10785.355,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-015": {
+   "raw_kcal": 2641.66,
+   "cooked_kcal_research": 2641.66,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-017": {
+   "raw_kcal": 2914.705,
+   "cooked_kcal_research": 2914.705,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-019": {
+   "raw_kcal": 5579.5,
+   "cooked_kcal_research": 5579.5,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-021": {
+   "raw_kcal": 5278.12,
+   "cooked_kcal_research": 5278.12,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5278.12,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-023": {
+   "raw_kcal": 2294.4375,
+   "cooked_kcal_research": 2294.4375,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-027": {
+   "raw_kcal": 6505.2835,
+   "cooked_kcal_research": 6505.2835,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6505.2835,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-029": {
+   "raw_kcal": 2054.4952,
+   "cooked_kcal_research": 2054.4952,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-031": {
+   "raw_kcal": 708.0,
+   "cooked_kcal_research": 708.0,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-033": {
+   "raw_kcal": 4377.255,
+   "cooked_kcal_research": 4377.255,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-035": {
+   "raw_kcal": 3820.1375,
+   "cooked_kcal_research": 3820.1375,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3820.1375,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-037": {
+   "raw_kcal": 5766.9,
+   "cooked_kcal_research": 5766.9,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5766.9,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-039": {
+   "raw_kcal": 8664.05,
+   "cooked_kcal_research": 8664.05,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-041": {
+   "raw_kcal": 1568.8246,
+   "cooked_kcal_research": 1568.8246,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-043": {
+   "raw_kcal": 3087.554,
+   "cooked_kcal_research": 3087.554,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3087.554,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 771.8885,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-045": {
+   "raw_kcal": 2557.3,
+   "cooked_kcal_research": 2557.3,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-047": {
+   "raw_kcal": 2289.9168,
+   "cooked_kcal_research": 2289.9168,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-049": {
+   "raw_kcal": 3240.2746,
+   "cooked_kcal_research": 3240.2746,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3240.2746,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-051": {
+   "raw_kcal": 4633.67,
+   "cooked_kcal_research": 4633.67,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-053": {
+   "raw_kcal": 2362.183,
+   "cooked_kcal_research": 2362.183,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-055": {
+   "raw_kcal": 5885.64,
+   "cooked_kcal_research": 5885.64,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5885.64,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-057": {
+   "raw_kcal": 3855.6,
+   "cooked_kcal_research": 3855.6,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-059": {
+   "raw_kcal": 2160.002,
+   "cooked_kcal_research": 2160.002,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-061": {
+   "raw_kcal": 7885.9,
+   "cooked_kcal_research": 7885.9,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 7885.9,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-063": {
+   "raw_kcal": 3251.053,
+   "cooked_kcal_research": 3251.053,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-065": {
+   "raw_kcal": 9682.04,
+   "cooked_kcal_research": 9682.04,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-067": {
+   "raw_kcal": 11666.27,
+   "cooked_kcal_research": 11666.27,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-069": {
+   "raw_kcal": 2344.0965,
+   "cooked_kcal_research": 2344.0965,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2344.0965,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 586.0241,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-071": {
+   "raw_kcal": 3947.793,
+   "cooked_kcal_research": 3947.793,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3947.793,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 789.5586,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-073": {
+   "raw_kcal": 4663.0305,
+   "cooked_kcal_research": 4663.0305,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-077": {
+   "raw_kcal": 8206.8,
+   "cooked_kcal_research": 8206.8,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 8206.8,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 820.68,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-081": {
+   "raw_kcal": 683.667,
+   "cooked_kcal_research": 683.667,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-083": {
+   "raw_kcal": 2027.131,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note"
+   ]
+  },
+  "MEB2-085": {
+   "raw_kcal": 5833.8912,
+   "cooked_kcal_research": 5833.8912,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5833.8912,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-087": {
+   "raw_kcal": 6604.095,
+   "cooked_kcal_research": 6604.095,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6604.095,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-091": {
+   "raw_kcal": 2612.4911,
+   "cooked_kcal_research": 2612.4911,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-093": {
+   "raw_kcal": 1967.523,
+   "cooked_kcal_research": 1967.523,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1967.523,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-095": {
+   "raw_kcal": 1676.574,
+   "cooked_kcal_research": 1676.574,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1676.574,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-097": {
+   "raw_kcal": 849.5997,
+   "cooked_kcal_research": 849.5997,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 849.5997,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 141.6,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-099": {
+   "raw_kcal": 4028.7,
+   "cooked_kcal_research": 4028.7,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-101": {
+   "raw_kcal": 2096.745,
+   "cooked_kcal_research": 2096.745,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2096.745,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-103": {
+   "raw_kcal": 2130.984,
+   "cooked_kcal_research": 2130.984,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-105": {
+   "raw_kcal": 7607.95,
+   "cooked_kcal_research": 7607.95,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 7607.95,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-107": {
+   "raw_kcal": 3529.9175,
+   "cooked_kcal_research": 3529.9175,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-109": {
+   "raw_kcal": 6314.4375,
+   "cooked_kcal_research": 6314.4375,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6314.4375,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB2-111": {
+   "raw_kcal": 1583.2576,
+   "cooked_kcal_research": 1583.2576,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1583.2576,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-113": {
+   "raw_kcal": 6906.458,
+   "cooked_kcal_research": 6906.458,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6906.458,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-117": {
+   "raw_kcal": 2886.175,
+   "cooked_kcal_research": 2886.175,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2886.175,
+   "display_per100_kcal": 467.3968,
+   "display_portion_kcal": 721.5438,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-119": {
+   "raw_kcal": 1578.5,
+   "cooked_kcal_research": 1578.5,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-121": {
+   "raw_kcal": 3229.09,
+   "cooked_kcal_research": 3229.09,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-123": {
+   "raw_kcal": 3299.4479,
+   "cooked_kcal_research": 3299.4479,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-125": {
+   "raw_kcal": 9858.7,
+   "cooked_kcal_research": 9858.7,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-127": {
+   "raw_kcal": 3235.0805,
+   "cooked_kcal_research": 3235.0805,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-129": {
+   "raw_kcal": 1407.5839,
+   "cooked_kcal_research": 1407.5839,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1407.5839,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 140.7584,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-131": {
+   "raw_kcal": 2489.8,
+   "cooked_kcal_research": 2489.8,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-133": {
+   "raw_kcal": 7147.9,
+   "cooked_kcal_research": 7147.9,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-135": {
+   "raw_kcal": 5152.955,
+   "cooked_kcal_research": 5152.955,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5152.955,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-137": {
+   "raw_kcal": 3110.15,
+   "cooked_kcal_research": 3110.15,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3110.15,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-139": {
+   "raw_kcal": 5645.175,
+   "cooked_kcal_research": 5645.175,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-141": {
+   "raw_kcal": 4288.615,
+   "cooked_kcal_research": 4288.615,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-143": {
+   "raw_kcal": 5124.4,
+   "cooked_kcal_research": 5124.4,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5124.4,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-145": {
+   "raw_kcal": 2112.595,
+   "cooked_kcal_research": 2112.595,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2112.595,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 528.1487,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB2-147": {
+   "raw_kcal": 3821.331,
+   "cooked_kcal_research": 3821.331,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-149": {
+   "raw_kcal": 13035.84,
+   "cooked_kcal_research": 13035.84,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 13035.84,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-151": {
+   "raw_kcal": 6528.9925,
+   "cooked_kcal_research": 6528.9925,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6528.9925,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-153": {
+   "raw_kcal": 2395.567,
+   "cooked_kcal_research": 2395.567,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-155": {
+   "raw_kcal": 2086.722,
+   "cooked_kcal_research": 2086.722,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2086.722,
+   "display_per100_kcal": 196.6936,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-157": {
+   "raw_kcal": 3533.84,
+   "cooked_kcal_research": 3533.84,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3533.84,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-161": {
+   "raw_kcal": 4664.84,
+   "cooked_kcal_research": 4664.84,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-163": {
+   "raw_kcal": 4210.0544,
+   "cooked_kcal_research": 4210.0544,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4210.0544,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 701.6757,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-165": {
+   "raw_kcal": 2440.495,
+   "cooked_kcal_research": 2440.495,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-169": {
+   "raw_kcal": 3148.8812,
+   "cooked_kcal_research": 3148.8812,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3148.8812,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 787.2203,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-171": {
+   "raw_kcal": 751.75,
+   "cooked_kcal_research": 751.75,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 751.75,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 187.9375,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB2-173": {
+   "raw_kcal": 6162.6,
+   "cooked_kcal_research": 6162.6,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-175": {
+   "raw_kcal": 3687.1,
+   "cooked_kcal_research": 3687.1,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3687.1,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-177": {
+   "raw_kcal": 1968.33,
+   "cooked_kcal_research": 1968.33,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1968.33,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-179": {
+   "raw_kcal": 1021.2,
+   "cooked_kcal_research": 1021.2,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1021.2,
+   "display_per100_kcal": 464.1818,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-181": {
+   "raw_kcal": 3840.4,
+   "cooked_kcal_research": 3840.4,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3840.4,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 640.0667,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-183": {
+   "raw_kcal": 10608.37,
+   "cooked_kcal_research": 10608.37,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-187": {
+   "raw_kcal": 4771.0235,
+   "cooked_kcal_research": 4771.0235,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-189": {
+   "raw_kcal": 1815.666,
+   "cooked_kcal_research": 1815.666,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1815.666,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 453.9165,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-191": {
+   "raw_kcal": 2883.8,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-193": {
+   "raw_kcal": 25666.5,
+   "cooked_kcal_research": 25666.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 25666.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-195": {
+   "raw_kcal": 6065.604,
+   "cooked_kcal_research": 6065.604,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-197": {
+   "raw_kcal": 612.912,
+   "cooked_kcal_research": 612.912,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 612.912,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-199": {
+   "raw_kcal": 2781.251,
+   "cooked_kcal_research": 2781.251,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2781.251,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 695.3128,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-201": {
+   "raw_kcal": 4279.9,
+   "cooked_kcal_research": 4279.9,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-203": {
+   "raw_kcal": 4367.6,
+   "cooked_kcal_research": 4367.6,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-205": {
+   "raw_kcal": 5944.57,
+   "cooked_kcal_research": 5944.57,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-207": {
+   "raw_kcal": 10576.4,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-209": {
+   "raw_kcal": 7197.25,
+   "cooked_kcal_research": 7197.25,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-211": {
+   "raw_kcal": 3724.75,
+   "cooked_kcal_research": 3724.75,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3724.75,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-213": {
+   "raw_kcal": 815.412,
+   "cooked_kcal_research": 815.412,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 815.412,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-215": {
+   "raw_kcal": 20682.964,
+   "cooked_kcal_research": 20682.964,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-217": {
+   "raw_kcal": 10238.155,
+   "cooked_kcal_research": 10238.155,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-219": {
+   "raw_kcal": 4398.5,
+   "cooked_kcal_research": 4398.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4398.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-221": {
+   "raw_kcal": 9827.5,
+   "cooked_kcal_research": 9827.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 9827.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-223": {
+   "raw_kcal": 700.551,
+   "cooked_kcal_research": 700.551,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-225": {
+   "raw_kcal": 10772.915,
+   "cooked_kcal_research": 10772.915,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-227": {
+   "raw_kcal": 2963.0,
+   "cooked_kcal_research": 2963.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2963.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-229": {
+   "raw_kcal": 1653.831,
+   "cooked_kcal_research": 1653.831,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1653.831,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 413.4577,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-231": {
+   "raw_kcal": 2907.5,
+   "cooked_kcal_research": 2907.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2907.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 726.875,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-233": {
+   "raw_kcal": 3177.862,
+   "cooked_kcal_research": 3177.862,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3177.862,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-235": {
+   "raw_kcal": 13247.2367,
+   "cooked_kcal_research": 13247.2367,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-237": {
+   "raw_kcal": 7313.814,
+   "cooked_kcal_research": 7313.814,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-239": {
+   "raw_kcal": 5493.2,
+   "cooked_kcal_research": 5493.2,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-241": {
+   "raw_kcal": 3237.7034,
+   "cooked_kcal_research": 3237.7034,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-243": {
+   "raw_kcal": 1908.0,
+   "cooked_kcal_research": 1908.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1908.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-245": {
+   "raw_kcal": 723.4692,
+   "cooked_kcal_research": 723.4692,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 723.4692,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 180.8673,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-247": {
+   "raw_kcal": 10193.96,
+   "cooked_kcal_research": 10193.96,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-249": {
+   "raw_kcal": 4741.4,
+   "cooked_kcal_research": 4741.4,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-251": {
+   "raw_kcal": 1833.2,
+   "cooked_kcal_research": 1833.2,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1833.2,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 458.3,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-253": {
+   "raw_kcal": 4305.5,
+   "cooked_kcal_research": 4305.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4305.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-255": {
+   "raw_kcal": 1932.531,
+   "cooked_kcal_research": 1932.531,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-257": {
+   "raw_kcal": 3921.56,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-259": {
+   "raw_kcal": 6715.9761,
+   "cooked_kcal_research": 6715.9761,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-261": {
+   "raw_kcal": 6194.553,
+   "cooked_kcal_research": 6194.553,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6194.553,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 516.2128,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-263": {
+   "raw_kcal": 7108.8,
+   "cooked_kcal_research": 7108.8,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 7108.8,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-265": {
+   "raw_kcal": 3815.0,
+   "cooked_kcal_research": 3815.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3815.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 953.75,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-267": {
+   "raw_kcal": 2149.89,
+   "cooked_kcal_research": 2149.89,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2149.89,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 537.4725,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-269": {
+   "raw_kcal": 6988.852,
+   "cooked_kcal_research": 6988.852,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6988.852,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-271": {
+   "raw_kcal": 8550.18,
+   "cooked_kcal_research": 8550.18,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-273": {
+   "raw_kcal": 2739.1,
+   "cooked_kcal_research": 2739.1,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-277": {
+   "raw_kcal": 8763.1867,
+   "cooked_kcal_research": 8763.1867,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion",
+    "suppress_sodium"
+   ]
+  },
+  "MEB2-279": {
+   "raw_kcal": 3729.2365,
+   "cooked_kcal_research": 3729.2365,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3729.2365,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 932.3091,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-281": {
+   "raw_kcal": 6049.25,
+   "cooked_kcal_research": 6049.25,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6049.25,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-283": {
+   "raw_kcal": 2875.5,
+   "cooked_kcal_research": 2875.5,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-285": {
+   "raw_kcal": 5403.1,
+   "cooked_kcal_research": 5403.1,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 5403.1,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 900.5167,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-287": {
+   "raw_kcal": 9656.35,
+   "cooked_kcal_research": 9656.35,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-289": {
+   "raw_kcal": 1033.65,
+   "cooked_kcal_research": 1033.65,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB2-291": {
+   "raw_kcal": 6845.0,
+   "cooked_kcal_research": 6845.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 6845.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion"
+   ]
+  },
+  "MEB2-293": {
+   "raw_kcal": 730.7061,
+   "cooked_kcal_research": 730.7061,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 730.7061,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB2-295": {
+   "raw_kcal": 1487.19,
+   "cooked_kcal_research": 1487.19,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1487.19,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 247.865,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-005": {
+   "raw_kcal": 1065.161,
+   "cooked_kcal_research": 1065.161,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1065.161,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 266.2903,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-007": {
+   "raw_kcal": 3566.4995,
+   "cooked_kcal_research": 3566.4995,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium"
+   ]
+  },
+  "MEB3-009": {
+   "raw_kcal": 680.551,
+   "cooked_kcal_research": 680.551,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 680.551,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-011": {
+   "raw_kcal": 727.1256,
+   "cooked_kcal_research": 727.1256,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-013": {
+   "raw_kcal": 903.5644,
+   "cooked_kcal_research": 903.5644,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-015": {
+   "raw_kcal": 1748.1632,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-017": {
+   "raw_kcal": 3364.245,
+   "cooked_kcal_research": 3364.245,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-019": {
+   "raw_kcal": 3338.225,
+   "cooked_kcal_research": 3338.225,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-021": {
+   "raw_kcal": 1220.76,
+   "cooked_kcal_research": 1220.76,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-023": {
+   "raw_kcal": 1773.855,
+   "cooked_kcal_research": 1773.855,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-025": {
+   "raw_kcal": 9507.82,
+   "cooked_kcal_research": 9507.82,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-027": {
+   "raw_kcal": 4624.8787,
+   "cooked_kcal_research": 4624.8787,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4624.8787,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_portion",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-029": {
+   "raw_kcal": 4870.9424,
+   "cooked_kcal_research": 4870.9424,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4870.9424,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 811.8237,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-031": {
+   "raw_kcal": 2094.37,
+   "cooked_kcal_research": 2094.37,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2094.37,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 261.7962,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-033": {
+   "raw_kcal": 2047.5,
+   "cooked_kcal_research": 2047.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2047.5,
+   "display_per100_kcal": 161.8577,
+   "display_portion_kcal": 511.875,
+   "actions": [
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-035": {
+   "raw_kcal": 1771.9815,
+   "cooked_kcal_research": 1771.9815,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-037": {
+   "raw_kcal": 448.31,
+   "cooked_kcal_research": 448.31,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-039": {
+   "raw_kcal": 1181.517,
+   "cooked_kcal_research": 1181.517,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-041": {
+   "raw_kcal": 715.0,
+   "cooked_kcal_research": 715.0,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-043": {
+   "raw_kcal": 1309.1946,
+   "cooked_kcal_research": 1309.1946,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-047": {
+   "raw_kcal": 1783.95,
+   "cooked_kcal_research": 1783.95,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-049": {
+   "raw_kcal": 2264.421,
+   "cooked_kcal_research": 2264.421,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-051": {
+   "raw_kcal": 2553.9,
+   "cooked_kcal_research": 2553.9,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-053": {
+   "raw_kcal": 905.11,
+   "cooked_kcal_research": 905.11,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-055": {
+   "raw_kcal": 944.865,
+   "cooked_kcal_research": 944.865,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 944.865,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 236.2163,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-057": {
+   "raw_kcal": 1136.9,
+   "cooked_kcal_research": 1136.9,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-059": {
+   "raw_kcal": 334.4,
+   "cooked_kcal_research": 334.4,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 334.4,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 83.6,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-063": {
+   "raw_kcal": 4685.06,
+   "cooked_kcal_research": 4685.06,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-065": {
+   "raw_kcal": 1398.9783,
+   "cooked_kcal_research": 1398.9783,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1398.9783,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 349.7446,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-069": {
+   "raw_kcal": 1135.135,
+   "cooked_kcal_research": 1135.135,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-071": {
+   "raw_kcal": 776.0002,
+   "cooked_kcal_research": 776.0002,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-073": {
+   "raw_kcal": 1081.2202,
+   "cooked_kcal_research": 1081.2202,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-075": {
+   "raw_kcal": 1166.015,
+   "cooked_kcal_research": 1166.015,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1166.015,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 291.5038,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-077": {
+   "raw_kcal": 830.22,
+   "cooked_kcal_research": 830.22,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-079": {
+   "raw_kcal": 1565.289,
+   "cooked_kcal_research": 1565.289,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1565.289,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-081": {
+   "raw_kcal": 1344.7454,
+   "cooked_kcal_research": 1344.7454,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1344.7454,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 224.1242,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-085": {
+   "raw_kcal": 354.1775,
+   "cooked_kcal_research": 354.1775,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-087": {
+   "raw_kcal": 2480.227,
+   "cooked_kcal_research": 2480.227,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-089": {
+   "raw_kcal": 629.64,
+   "cooked_kcal_research": 629.64,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 629.64,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 157.41,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-093": {
+   "raw_kcal": 1859.56,
+   "cooked_kcal_research": 1859.56,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-095": {
+   "raw_kcal": 1430.8347,
+   "cooked_kcal_research": 1430.8347,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1430.8347,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-097": {
+   "raw_kcal": 936.6686,
+   "cooked_kcal_research": 936.6686,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-099": {
+   "raw_kcal": 69.9517,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-101": {
+   "raw_kcal": 2191.3262,
+   "cooked_kcal_research": 2191.3262,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-103": {
+   "raw_kcal": 659.2675,
+   "cooked_kcal_research": 659.2675,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 659.2675,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-105": {
+   "raw_kcal": 666.735,
+   "cooked_kcal_research": 666.735,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-107": {
+   "raw_kcal": 1489.2705,
+   "cooked_kcal_research": 1489.2705,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1489.2705,
+   "display_per100_kcal": 440.6778,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-109": {
+   "raw_kcal": 761.42,
+   "cooked_kcal_research": 761.42,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-111": {
+   "raw_kcal": 787.74,
+   "cooked_kcal_research": 787.74,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-113": {
+   "raw_kcal": 2729.985,
+   "cooked_kcal_research": 2729.985,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-115": {
+   "raw_kcal": 852.4239,
+   "cooked_kcal_research": 852.4239,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 852.4239,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 213.106,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-117": {
+   "raw_kcal": 2284.2803,
+   "cooked_kcal_research": 2284.2803,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note"
+   ]
+  },
+  "MEB3-119": {
+   "raw_kcal": 1417.6266,
+   "cooked_kcal_research": 1417.6266,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-123": {
+   "raw_kcal": 690.393,
+   "cooked_kcal_research": 690.393,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 690.393,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 172.5983,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-127": {
+   "raw_kcal": 2714.85,
+   "cooked_kcal_research": 2714.85,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2714.85,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 678.7125,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-129": {
+   "raw_kcal": 624.7818,
+   "cooked_kcal_research": 624.7818,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-131": {
+   "raw_kcal": 1998.9784,
+   "cooked_kcal_research": 1998.9784,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-133": {
+   "raw_kcal": 638.3892,
+   "cooked_kcal_research": 638.3892,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-137": {
+   "raw_kcal": 517.641,
+   "cooked_kcal_research": 517.641,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-139": {
+   "raw_kcal": 1693.33,
+   "cooked_kcal_research": 1693.33,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-145": {
+   "raw_kcal": 3030.0196,
+   "cooked_kcal_research": 3030.0196,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-147": {
+   "raw_kcal": 1495.12,
+   "cooked_kcal_research": 1495.12,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-149": {
+   "raw_kcal": 2446.81,
+   "cooked_kcal_research": 2446.81,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-151": {
+   "raw_kcal": 3284.8336,
+   "cooked_kcal_research": 3284.8336,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3284.8336,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 410.6042,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-153": {
+   "raw_kcal": 3930.9067,
+   "cooked_kcal_research": 3930.9067,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3930.9067,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-157": {
+   "raw_kcal": 420.1275,
+   "cooked_kcal_research": 420.1275,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-159": {
+   "raw_kcal": 1980.0966,
+   "cooked_kcal_research": 1980.0966,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-161": {
+   "raw_kcal": 796.11,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-163": {
+   "raw_kcal": 5690.0663,
+   "cooked_kcal_research": 5690.0663,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-165": {
+   "raw_kcal": 3019.0936,
+   "cooked_kcal_research": 3019.0936,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-167": {
+   "raw_kcal": 3791.415,
+   "cooked_kcal_research": 3791.415,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-169": {
+   "raw_kcal": 3366.97,
+   "cooked_kcal_research": 3366.97,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3366.97,
+   "display_per100_kcal": 173.7522,
+   "display_portion_kcal": 841.7425,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-171": {
+   "raw_kcal": 2279.65,
+   "cooked_kcal_research": 2279.65,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2279.65,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 284.9563,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-173": {
+   "raw_kcal": 888.4025,
+   "cooked_kcal_research": 888.4025,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 888.4025,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-175": {
+   "raw_kcal": 2184.0,
+   "cooked_kcal_research": 2184.0,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-177": {
+   "raw_kcal": 3716.62,
+   "cooked_kcal_research": 3716.62,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 3716.62,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-179": {
+   "raw_kcal": 3014.45,
+   "cooked_kcal_research": 3014.45,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-181": {
+   "raw_kcal": 1626.3922,
+   "cooked_kcal_research": 1626.3922,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-183": {
+   "raw_kcal": 1365.9972,
+   "cooked_kcal_research": 1365.9972,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-185": {
+   "raw_kcal": 503.5902,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-187": {
+   "raw_kcal": 625.3112,
+   "cooked_kcal_research": 625.3112,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-191": {
+   "raw_kcal": 894.7198,
+   "cooked_kcal_research": 894.7198,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 894.7198,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 223.6799,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-193": {
+   "raw_kcal": 1717.995,
+   "cooked_kcal_research": 1717.995,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-195": {
+   "raw_kcal": 684.6642,
+   "cooked_kcal_research": 684.6642,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-197": {
+   "raw_kcal": 4360.65,
+   "cooked_kcal_research": 4360.65,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 4360.65,
+   "display_per100_kcal": 275.1199,
+   "display_portion_kcal": 726.775,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-199": {
+   "raw_kcal": 714.5,
+   "cooked_kcal_research": 714.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 714.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 178.625,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-205": {
+   "raw_kcal": 1556.412,
+   "cooked_kcal_research": 1556.412,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-207": {
+   "raw_kcal": 3075.493,
+   "cooked_kcal_research": 3075.493,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-209": {
+   "raw_kcal": 533.455,
+   "cooked_kcal_research": 533.455,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-211": {
+   "raw_kcal": 1270.135,
+   "cooked_kcal_research": 1270.135,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1270.135,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 211.6892,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-213": {
+   "raw_kcal": 2592.1164,
+   "cooked_kcal_research": 2592.1164,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-215": {
+   "raw_kcal": 1082.31,
+   "cooked_kcal_research": 1082.31,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1082.31,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-217": {
+   "raw_kcal": 279.22,
+   "cooked_kcal_research": 279.22,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-219": {
+   "raw_kcal": 483.31,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros",
+    "suppress_cooked_macros_and_sodium",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-221": {
+   "raw_kcal": 724.561,
+   "cooked_kcal_research": 724.561,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 724.561,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 181.1403,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-223": {
+   "raw_kcal": 1974.025,
+   "cooked_kcal_research": 1974.025,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-225": {
+   "raw_kcal": 396.7796,
+   "cooked_kcal_research": 396.7796,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-227": {
+   "raw_kcal": 1655.78,
+   "cooked_kcal_research": 1655.78,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-229": {
+   "raw_kcal": 1198.8,
+   "cooked_kcal_research": 1198.8,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 1198.8,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 299.7,
+   "actions": [
+    "note",
+    "suppress_sodium",
+    "suppress_yield"
+   ]
+  },
+  "MEB3-231": {
+   "raw_kcal": 949.1,
+   "cooked_kcal_research": 949.1,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 949.1,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-233": {
+   "raw_kcal": 1230.736,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-239": {
+   "raw_kcal": 2546.285,
+   "cooked_kcal_research": 2546.285,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2546.285,
+   "display_per100_kcal": 127.5374,
+   "display_portion_kcal": null,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-241": {
+   "raw_kcal": 762.5339,
+   "cooked_kcal_research": 762.5339,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 762.5339,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-243": {
+   "raw_kcal": 1587.625,
+   "cooked_kcal_research": 1587.625,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-247": {
+   "raw_kcal": 1535.4045,
+   "cooked_kcal_research": 1535.4045,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-249": {
+   "raw_kcal": 698.5365,
+   "cooked_kcal_research": 698.5365,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-255": {
+   "raw_kcal": 2307.6393,
+   "cooked_kcal_research": null,
+   "durum": "gosterilmiyor",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "block",
+    "note"
+   ]
+  },
+  "MEB3-257": {
+   "raw_kcal": 3408.49,
+   "cooked_kcal_research": 3408.49,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-259": {
+   "raw_kcal": 1162.2092,
+   "cooked_kcal_research": 1162.2092,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-261": {
+   "raw_kcal": 503.705,
+   "cooked_kcal_research": 496.165,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 496.165,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-263": {
+   "raw_kcal": 1594.08,
+   "cooked_kcal_research": 1594.08,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "MEB3-267": {
+   "raw_kcal": 2117.466,
+   "cooked_kcal_research": 2117.466,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 2117.466,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 352.911,
+   "actions": [
+    "note"
+   ]
+  },
+  "MEB3-269": {
+   "raw_kcal": 1696.0125,
+   "cooked_kcal_research": 1696.0125,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-271": {
+   "raw_kcal": 1502.27,
+   "cooked_kcal_research": 1502.27,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "MEB3-273": {
+   "raw_kcal": 856.3827,
+   "cooked_kcal_research": 856.3827,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros",
+    "suppress_sodium"
+   ]
+  },
+  "TEZ656367-001": {
+   "raw_kcal": 791.0925,
+   "cooked_kcal_research": 791.0925,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-002": {
+   "raw_kcal": 482.1625,
+   "cooked_kcal_research": 482.1625,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-003": {
+   "raw_kcal": 481.1325,
+   "cooked_kcal_research": 481.1325,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-004": {
+   "raw_kcal": 369.605,
+   "cooked_kcal_research": 369.605,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-005": {
+   "raw_kcal": 203.429,
+   "cooked_kcal_research": 203.429,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 203.429,
+   "display_per100_kcal": 94.4424,
+   "display_portion_kcal": 203.429,
+   "actions": []
+  },
+  "TEZ656367-006": {
+   "raw_kcal": 229.759,
+   "cooked_kcal_research": 229.759,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 229.759,
+   "display_per100_kcal": 106.2224,
+   "display_portion_kcal": 229.759,
+   "actions": []
+  },
+  "TEZ656367-007": {
+   "raw_kcal": 431.713,
+   "cooked_kcal_research": 431.713,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-008": {
+   "raw_kcal": 368.773,
+   "cooked_kcal_research": 368.773,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-009": {
+   "raw_kcal": 255.053,
+   "cooked_kcal_research": 255.053,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-010": {
+   "raw_kcal": 230.4902,
+   "cooked_kcal_research": 230.4902,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 230.4902,
+   "display_per100_kcal": 172.2647,
+   "display_portion_kcal": 230.4902,
+   "actions": []
+  },
+  "TEZ656367-011": {
+   "raw_kcal": 167.4902,
+   "cooked_kcal_research": 167.4902,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 167.4902,
+   "display_per100_kcal": 129.9381,
+   "display_portion_kcal": 167.4902,
+   "actions": []
+  },
+  "TEZ656367-012": {
+   "raw_kcal": 202.0302,
+   "cooked_kcal_research": 202.0302,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 202.0302,
+   "display_per100_kcal": 156.7341,
+   "display_portion_kcal": 202.0302,
+   "actions": []
+  },
+  "TEZ656367-013": {
+   "raw_kcal": 178.0,
+   "cooked_kcal_research": 178.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 178.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 178.0,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-014": {
+   "raw_kcal": 100.6,
+   "cooked_kcal_research": 100.6,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 100.6,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 100.6,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-015": {
+   "raw_kcal": 34.8,
+   "cooked_kcal_research": 34.8,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 34.8,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 34.8,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-016": {
+   "raw_kcal": 183.906,
+   "cooked_kcal_research": 183.906,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 183.906,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 183.906,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-017": {
+   "raw_kcal": 169.356,
+   "cooked_kcal_research": 169.356,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 169.356,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 169.356,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-018": {
+   "raw_kcal": 151.406,
+   "cooked_kcal_research": 151.406,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 151.406,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 151.406,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-019": {
+   "raw_kcal": 482.692,
+   "cooked_kcal_research": 482.692,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-020": {
+   "raw_kcal": 407.328,
+   "cooked_kcal_research": 407.328,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-021": {
+   "raw_kcal": 289.918,
+   "cooked_kcal_research": 289.918,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-022": {
+   "raw_kcal": 267.261,
+   "cooked_kcal_research": 267.261,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 267.261,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 267.261,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-023": {
+   "raw_kcal": 224.791,
+   "cooked_kcal_research": 224.791,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 224.791,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 224.791,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-024": {
+   "raw_kcal": 252.501,
+   "cooked_kcal_research": 252.501,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 252.501,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 252.501,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-025": {
+   "raw_kcal": 513.0,
+   "cooked_kcal_research": 513.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 513.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 513.0,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-026": {
+   "raw_kcal": 382.35,
+   "cooked_kcal_research": 382.35,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 382.35,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 382.35,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-027": {
+   "raw_kcal": 275.2,
+   "cooked_kcal_research": 275.2,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 275.2,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 275.2,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-028": {
+   "raw_kcal": 639.269,
+   "cooked_kcal_research": 639.269,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-029": {
+   "raw_kcal": 458.354,
+   "cooked_kcal_research": 458.354,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-030": {
+   "raw_kcal": 354.269,
+   "cooked_kcal_research": 354.269,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-031": {
+   "raw_kcal": 462.458,
+   "cooked_kcal_research": 462.458,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-032": {
+   "raw_kcal": 187.53,
+   "cooked_kcal_research": 187.53,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-033": {
+   "raw_kcal": 178.94,
+   "cooked_kcal_research": 178.94,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-034": {
+   "raw_kcal": 398.46,
+   "cooked_kcal_research": 398.46,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-035": {
+   "raw_kcal": 159.865,
+   "cooked_kcal_research": 159.865,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-036": {
+   "raw_kcal": 156.83,
+   "cooked_kcal_research": 156.83,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-037": {
+   "raw_kcal": 234.883,
+   "cooked_kcal_research": 234.883,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-038": {
+   "raw_kcal": 191.071,
+   "cooked_kcal_research": 191.071,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-039": {
+   "raw_kcal": 152.017,
+   "cooked_kcal_research": 152.017,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-040": {
+   "raw_kcal": 261.666,
+   "cooked_kcal_research": 261.666,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 261.666,
+   "display_per100_kcal": 122.2167,
+   "display_portion_kcal": 261.666,
+   "actions": []
+  },
+  "TEZ656367-041": {
+   "raw_kcal": 225.266,
+   "cooked_kcal_research": 225.266,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 225.266,
+   "display_per100_kcal": 104.5803,
+   "display_portion_kcal": 225.266,
+   "actions": []
+  },
+  "TEZ656367-042": {
+   "raw_kcal": 188.15,
+   "cooked_kcal_research": 188.15,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 188.15,
+   "display_per100_kcal": 86.7851,
+   "display_portion_kcal": 188.15,
+   "actions": []
+  },
+  "TEZ656367-043": {
+   "raw_kcal": 271.736,
+   "cooked_kcal_research": 271.736,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 271.736,
+   "display_per100_kcal": 131.0203,
+   "display_portion_kcal": 271.736,
+   "actions": []
+  },
+  "TEZ656367-044": {
+   "raw_kcal": 229.274,
+   "cooked_kcal_research": 229.274,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 229.274,
+   "display_per100_kcal": 110.6001,
+   "display_portion_kcal": 229.274,
+   "actions": []
+  },
+  "TEZ656367-045": {
+   "raw_kcal": 199.198,
+   "cooked_kcal_research": 199.198,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 199.198,
+   "display_per100_kcal": 95.2645,
+   "display_portion_kcal": 199.198,
+   "actions": []
+  },
+  "TEZ656367-046": {
+   "raw_kcal": 369.876,
+   "cooked_kcal_research": 369.876,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-047": {
+   "raw_kcal": 305.862,
+   "cooked_kcal_research": 305.862,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-048": {
+   "raw_kcal": 306.842,
+   "cooked_kcal_research": 306.842,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-049": {
+   "raw_kcal": 200.8645,
+   "cooked_kcal_research": 200.8645,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 200.8645,
+   "display_per100_kcal": 128.3479,
+   "display_portion_kcal": 200.8645,
+   "actions": []
+  },
+  "TEZ656367-050": {
+   "raw_kcal": 165.3145,
+   "cooked_kcal_research": 165.3145,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 165.3145,
+   "display_per100_kcal": 108.0487,
+   "display_portion_kcal": 165.3145,
+   "actions": []
+  },
+  "TEZ656367-051": {
+   "raw_kcal": 127.9545,
+   "cooked_kcal_research": 127.9545,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 127.9545,
+   "display_per100_kcal": 83.6304,
+   "display_portion_kcal": 127.9545,
+   "actions": []
+  },
+  "TEZ656367-052": {
+   "raw_kcal": 278.442,
+   "cooked_kcal_research": 278.442,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 278.442,
+   "display_per100_kcal": 121.8031,
+   "display_portion_kcal": 278.442,
+   "actions": []
+  },
+  "TEZ656367-053": {
+   "raw_kcal": 233.892,
+   "cooked_kcal_research": 233.892,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 233.892,
+   "display_per100_kcal": 104.2764,
+   "display_portion_kcal": 233.892,
+   "actions": []
+  },
+  "TEZ656367-054": {
+   "raw_kcal": 196.492,
+   "cooked_kcal_research": 196.492,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 196.492,
+   "display_per100_kcal": 87.6023,
+   "display_portion_kcal": 196.492,
+   "actions": []
+  },
+  "TEZ656367-055": {
+   "raw_kcal": 285.936,
+   "cooked_kcal_research": 285.936,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 285.936,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 285.936,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-056": {
+   "raw_kcal": 243.474,
+   "cooked_kcal_research": 243.474,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 243.474,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 243.474,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-057": {
+   "raw_kcal": 213.398,
+   "cooked_kcal_research": 213.398,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 213.398,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 213.398,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-058": {
+   "raw_kcal": 195.627,
+   "cooked_kcal_research": 195.627,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 195.627,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 195.627,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-059": {
+   "raw_kcal": 94.817,
+   "cooked_kcal_research": 94.817,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 94.817,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 94.817,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-060": {
+   "raw_kcal": 87.967,
+   "cooked_kcal_research": 87.967,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 87.967,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 87.967,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-061": {
+   "raw_kcal": 393.796,
+   "cooked_kcal_research": 393.796,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-062": {
+   "raw_kcal": 305.606,
+   "cooked_kcal_research": 305.606,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-063": {
+   "raw_kcal": 279.962,
+   "cooked_kcal_research": 279.962,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-064": {
+   "raw_kcal": 375.967,
+   "cooked_kcal_research": 375.967,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-065": {
+   "raw_kcal": 313.117,
+   "cooked_kcal_research": 313.117,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 313.117,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 313.117,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-066": {
+   "raw_kcal": 277.217,
+   "cooked_kcal_research": 277.217,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 277.217,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 277.217,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-067": {
+   "raw_kcal": 335.942,
+   "cooked_kcal_research": 335.942,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 335.942,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 335.942,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-068": {
+   "raw_kcal": 303.942,
+   "cooked_kcal_research": 303.942,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 303.942,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 303.942,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-069": {
+   "raw_kcal": 268.042,
+   "cooked_kcal_research": 268.042,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 268.042,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 268.042,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-070": {
+   "raw_kcal": 515.746,
+   "cooked_kcal_research": 515.746,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-071": {
+   "raw_kcal": 366.428,
+   "cooked_kcal_research": 366.428,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 366.428,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 366.428,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-072": {
+   "raw_kcal": 350.53,
+   "cooked_kcal_research": 350.53,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-073": {
+   "raw_kcal": 296.036,
+   "cooked_kcal_research": 296.036,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-074": {
+   "raw_kcal": 232.022,
+   "cooked_kcal_research": 232.022,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-075": {
+   "raw_kcal": 233.002,
+   "cooked_kcal_research": 233.002,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-076": {
+   "raw_kcal": 288.928,
+   "cooked_kcal_research": 288.928,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 288.928,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 288.928,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-077": {
+   "raw_kcal": 206.218,
+   "cooked_kcal_research": 206.218,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 206.218,
+   "display_per100_kcal": 98.1056,
+   "display_portion_kcal": 206.218,
+   "actions": []
+  },
+  "TEZ656367-078": {
+   "raw_kcal": 146.008,
+   "cooked_kcal_research": 146.008,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 146.008,
+   "display_per100_kcal": 73.7787,
+   "display_portion_kcal": 146.008,
+   "actions": []
+  },
+  "TEZ656367-079": {
+   "raw_kcal": 336.7,
+   "cooked_kcal_research": 336.7,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 336.7,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 336.7,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-080": {
+   "raw_kcal": 315.4,
+   "cooked_kcal_research": 315.4,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 315.4,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 315.4,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-081": {
+   "raw_kcal": 279.5,
+   "cooked_kcal_research": 279.5,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 279.5,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 279.5,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-082": {
+   "raw_kcal": 458.472,
+   "cooked_kcal_research": 458.472,
+   "durum": "cig_malzeme_ve_kismi_pisirme",
+   "display_cooked_kcal": null,
+   "display_per100_kcal": null,
+   "display_portion_kcal": null,
+   "actions": [
+    "note",
+    "suppress_cooked_macros"
+   ]
+  },
+  "TEZ656367-083": {
+   "raw_kcal": 382.527,
+   "cooked_kcal_research": 382.527,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 382.527,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 382.527,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-084": {
+   "raw_kcal": 382.632,
+   "cooked_kcal_research": 382.632,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 382.632,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 382.632,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-085": {
+   "raw_kcal": 571.15,
+   "cooked_kcal_research": 571.15,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 571.15,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 571.15,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-086": {
+   "raw_kcal": 388.55,
+   "cooked_kcal_research": 388.55,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 388.55,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 388.55,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-087": {
+   "raw_kcal": 278.19,
+   "cooked_kcal_research": 278.19,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 278.19,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 278.19,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-088": {
+   "raw_kcal": 198.0,
+   "cooked_kcal_research": 198.0,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 198.0,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 198.0,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-089": {
+   "raw_kcal": 120.6,
+   "cooked_kcal_research": 120.6,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 120.6,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 120.6,
+   "actions": [
+    "note"
+   ]
+  },
+  "TEZ656367-090": {
+   "raw_kcal": 57.6,
+   "cooked_kcal_research": 57.6,
+   "durum": "cig_malzeme_ve_pisirme_senaryosu",
+   "display_cooked_kcal": 57.6,
+   "display_per100_kcal": null,
+   "display_portion_kcal": 57.6,
+   "actions": [
+    "note"
+   ]
+  }
+ }
+}

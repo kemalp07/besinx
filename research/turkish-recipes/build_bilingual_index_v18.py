@@ -21,7 +21,7 @@ result={r["id"]:r for r in read("portion_v18_results.json")}
 assert set(titles)==set(meta)==set(result)
 rows=[]; recipes=[]; unresolved_aliases=[]; missing_labels=set()
 def translate(label):
-    label=label.replace("�","i").replace("I","�").lower().strip()
+    label=label.replace("İ","i").replace("I","ı").lower().strip()
     spec=alias.get(normalize(label))
     if spec: return spec["en"]
     if label in generic: return generic[label]
@@ -30,7 +30,8 @@ def translate(label):
         return " + ".join(parts) if all(parts) else None
     return None
 def normalize(label):
-    return {"k���k boy ekmek kaday�f�":"ekmek kaday�f�", "miktar ��rd�k otu":"��rd�k otu"}.get(label,label)
+    label=label.replace("’","'")
+    return {"küçük boy ekmek kadayıfı":"ekmek kadayıfı", "miktar çördük otu":"çördük otu"}.get(label,label)
 for r in R:
     rid=r["id"]; orig=meta[rid]; rr=result[rid]
     recipes.append({"id":rid,"name_tr":orig["name"],"name_en":titles[rid],"source_url":orig["source"].get("url")})
