@@ -1,0 +1,666 @@
+{
+  "metrics": {
+    "recipe_count": 525,
+    "v21_reproduced_nutrient_values": 12590,
+    "corrected_recipes": 43,
+    "corrected_rows": 43,
+    "input_complete": 482,
+    "full_qc": 325,
+    "partial_qc": 156,
+    "research_hold": 60,
+    "research_estimate": 422,
+    "cooked_remaining": 34,
+    "release_approved": 0
+  },
+  "flag_counts": {
+    "no_source_serving": 149,
+    "sodium_incomplete": 190,
+    "no_verified_cooked_yield": 448,
+    "excluded_ingredients": 171,
+    "estimated_or_proxy_inputs": 288,
+    "unknown_micronutrients": 157,
+    "manual_source_review": 24,
+    "source_portion_energy_review": 38,
+    "micronutrient_review": 4,
+    "oil_absorption_uncertain": 32,
+    "qc_failed": 1,
+    "cooked_recompute_required": 1
+  },
+  "corrections": [
+    {
+      "id": "MEB1-043",
+      "changes": [
+        {
+          "row": 4,
+          "old_food_id": "BLS_4_0:G570100",
+          "new_food_id": "BLS_4_0:G570132",
+          "old_g": 100.0,
+          "new_g": 100.0,
+          "reason": "source boiled corn, not raw"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-081",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 1150.0,
+          "new_g": 1150.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-087",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "BLS_4_0:C111000",
+          "new_food_id": "BLS_4_0:C219232",
+          "old_g": 185.0,
+          "new_g": 185.0,
+          "reason": "source boiled cracked wheat, cooked durum proxy"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-091",
+      "changes": [
+        {
+          "row": 9,
+          "old_food_id": "USDA_SR:172479",
+          "new_food_id": "BLS_4_0:U867132",
+          "old_g": 50.0,
+          "new_g": 50.0,
+          "reason": "source lean boiled lamb; cooked shoulder proxy (cut unspecified)"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-131",
+      "changes": [
+        {
+          "row": 2,
+          "old_food_id": "BLS_4_0:U291100",
+          "new_food_id": "BLS_4_0:U291132",
+          "old_g": 100.0,
+          "new_g": 400,
+          "reason": "MEB p131 explicitly 100g cooked meat PER PERSON x four; cooked leg profile"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-205",
+      "changes": [
+        {
+          "row": 2,
+          "old_food_id": "BLS_4_0:U121100",
+          "new_food_id": "USDA_SR:171739",
+          "old_g": 200,
+          "new_g": 200,
+          "reason": "lean beef sirloin raw alternative; previous mass 103.3g/100g"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-211",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "BLS_4_0:U371100",
+          "new_food_id": "BLS_4_0:U291132",
+          "old_g": 1000.0,
+          "new_g": 1000.0,
+          "reason": "source boiled shredded beef shank; cooked profile not raw veal shoulder"
+        }
+      ]
+    },
+    {
+      "id": "MEB1-251",
+      "changes": [
+        {
+          "row": 11,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-003",
+      "changes": [
+        {
+          "row": 3,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-051",
+      "changes": [
+        {
+          "row": 7,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 920.0,
+          "new_g": 920.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-067",
+      "changes": [
+        {
+          "row": 4,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-139",
+      "changes": [
+        {
+          "row": 8,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 515.0,
+          "new_g": 515.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-147",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 920.0,
+          "new_g": 920.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-157",
+      "changes": [
+        {
+          "row": 3,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-181",
+      "changes": [
+        {
+          "row": 2,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-183",
+      "changes": [
+        {
+          "row": 2,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-187",
+      "changes": [
+        {
+          "row": 7,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 125.0,
+          "new_g": 125.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-199",
+      "changes": [
+        {
+          "row": 3,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 460.0,
+          "new_g": 460.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-203",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 1030.0,
+          "new_g": 1030.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-217",
+      "changes": [
+        {
+          "row": 2,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 515.0,
+          "new_g": 515.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-231",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 1000.0,
+          "new_g": 1000.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-265",
+      "changes": [
+        {
+          "row": 4,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 250,
+          "new_g": 250,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-267",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 1030.0,
+          "new_g": 1030.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-273",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-277",
+      "changes": [
+        {
+          "row": 2,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 125.0,
+          "new_g": 125.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-283",
+      "changes": [
+        {
+          "row": 4,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 230.0,
+          "new_g": 230.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB2-285",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 345.0,
+          "new_g": 345.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-007",
+      "changes": [
+        {
+          "row": 10,
+          "old_food_id": "USDA_SR:171287",
+          "new_food_id": "USDA_SR:173424",
+          "old_g": 200,
+          "new_g": 200,
+          "reason": "source boiled eggs"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-025",
+      "changes": [
+        {
+          "row": 16,
+          "old_food_id": "USDA_SR:170108",
+          "new_food_id": "USDA_SR:170427",
+          "old_g": 60,
+          "new_g": 60,
+          "reason": "source green pepper, not red"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-027",
+      "changes": [
+        {
+          "row": 15,
+          "old_food_id": "USDA_SR:169980",
+          "new_food_id": "USDA_SR:169976",
+          "old_g": 150,
+          "new_g": 150,
+          "reason": "source white cabbage, not Chinese cabbage"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-081",
+      "changes": [
+        {
+          "row": 3,
+          "old_food_id": "USDA_SR:170108",
+          "new_food_id": "BLS_4_0:G543100",
+          "old_g": 60,
+          "new_g": 60,
+          "reason": "red sweet pepper alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-131",
+      "changes": [
+        {
+          "row": 5,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 150.0,
+          "new_g": 150.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-263",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:171287",
+          "new_food_id": "USDA_SR:173424",
+          "old_g": 500,
+          "new_g": 500,
+          "reason": "source boiled eggs before frying"
+        }
+      ]
+    },
+    {
+      "id": "MEB3-271",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:169291",
+          "new_food_id": "BLS_4_0:G582100",
+          "old_g": 750,
+          "new_g": 750,
+          "reason": "courgette alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-007",
+      "changes": [
+        {
+          "row": 16,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 20,
+          "new_g": 20,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-019",
+      "changes": [
+        {
+          "row": 22,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 20.0,
+          "new_g": 20.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-025",
+      "changes": [
+        {
+          "row": 4,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 40.0,
+          "new_g": 40.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-028",
+      "changes": [
+        {
+          "row": 14,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 20.0,
+          "new_g": 20.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-031",
+      "changes": [
+        {
+          "row": 5,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 20.0,
+          "new_g": 20.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-033",
+      "changes": [
+        {
+          "row": 6,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 7.0,
+          "new_g": 7.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-058",
+      "changes": [
+        {
+          "row": 5,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 10.0,
+          "new_g": 10.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-076",
+      "changes": [
+        {
+          "row": 1,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 125.0,
+          "new_g": 125.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    },
+    {
+      "id": "TEZ656367-085",
+      "changes": [
+        {
+          "row": 4,
+          "old_food_id": "USDA_SR:172217",
+          "new_food_id": "BLS_4_0:M111300",
+          "old_g": 40.0,
+          "new_g": 40.0,
+          "reason": "whole milk 3.5% pasteurised alternative; prior sugar > available carbohydrate"
+        }
+      ]
+    }
+  ],
+  "manual_hold": {
+    "MEB1-047": [
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ],
+    "MEB1-055": [
+      "cornelian cherry tarhana uses red currant proxy; different species and salt concentration estimated"
+    ],
+    "MEB1-057": [
+      "cornelian cherry tarhana uses red currant proxy; different species and salt concentration estimated"
+    ],
+    "MEB1-147": [
+      "dried apricot is explicitly stone-in and boiled; edible fraction and weight state unresolved"
+    ],
+    "MEB1-245": [
+      "Scolymus edible part not confirmed; leaf data proxy"
+    ],
+    "MEB2-037": [
+      "two flour rows 1000g and 1100g; MEB method makes only one dough; alternative totals calculated, not chosen"
+    ],
+    "MEB2-087": [
+      "nigella seed excluded; package weight and mixture not known"
+    ],
+    "MEB2-143": [
+      "cooked soft yufka matched to uncooked phyllo; cooked sheet weight/profile unresolved"
+    ],
+    "MEB2-215": [
+      "2kg kaymak explicitly listed; preparation and batch yield must be verified, no servings"
+    ],
+    "MEB2-269": [
+      "ash water mineral/alkali not included"
+    ],
+    "MEB3-005": [
+      "Scolymus leaf/root distinction not confirmed"
+    ],
+    "MEB3-027": [
+      "lettuce/cabbage listed twice; unclear if additional garnishes or reserved from main ingredients"
+    ],
+    "MEB3-041": [
+      "ekşimik curd product from cooked yogurt; cottage cheese proxy uncertain"
+    ],
+    "MEB3-077": [
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ],
+    "MEB3-109": [
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ],
+    "MEB3-111": [
+      "1.2L boiling water discarded and nettles squeezed; raw vitamin C cannot be exposed as final portion",
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ],
+    "MEB3-113": [
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ],
+    "MEB3-137": [
+      "sea fennel source header/basis inconsistent; provisional profile"
+    ],
+    "MEB3-149": [
+      "Scolymus root represented by leaf data, distinct edible part; oil split model"
+    ],
+    "MEB3-171": [
+      "literature madimak iron 37.4mg/100g high; independent replicate needed; source serving includes garlic yogurt absent from ingredient list",
+      "Madimak 37.4mg iron/100g in one source; independent validation needed, not assumed zero or representative"
+    ],
+    "MEB3-173": [
+      "Madimak 37.4mg iron/100g in one source; independent validation needed, not assumed zero or representative"
+    ],
+    "MEB3-185": [
+      "pickled Smilax model does not measure retained brine sodium"
+    ],
+    "MEB3-191": [
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ],
+    "MEB3-195": [
+      "Nettle raw vitamin C 333mg/100g in BLS, independent fresh measurements 0.58-25.66 and other study 6.6-11; do not present as finished dish; see PMC8065540 and PMC4745470"
+    ]
+  }
+}
