@@ -1,0 +1,1564 @@
+{
+ "version": 18,
+ "release_approved": false,
+ "policy": "V18 research only: bilingual core search and reference scenarios; run V16 and V17 first. V16 base: documented household measure scenarios and source-checked oil roles.\nNo release approval, no core edits; unknown nutrient values remain null.\nRun from this directory with the existing V15 files and source_review_v16.json.",
+ "metrics": {
+  "recipes": 525,
+  "complete_input_v14": 210,
+  "complete_input_strict": 200,
+  "complete_input_with_allowed_flags": 56,
+  "complete_input_total": 256,
+  "newly_complete_vs_v14": 55,
+  "no_longer_complete_vs_v14": 9,
+  "complete_29": 221,
+  "qc_pass": 220,
+  "per_portion_available": 162,
+  "per_portion_ready_no_review_flag": 148,
+  "per_portion_available_no_unsourced_assumption": 161,
+  "cooked_per100_sourced_and_unchanged": 35,
+  "frying_oil_separated": 12,
+  "still_partial": 269,
+  "single_gap_v14_recipes": 118,
+  "single_gap_now_complete": 32,
+  "single_gap_now_per_portion": 12,
+  "release_approved": 0,
+  "complete_input_v15": 243,
+  "newly_complete_vs_v15": 13,
+  "lost_vs_v15": 0,
+  "source_reference_rows_applied": 32,
+  "source_oil_recipes_reviewed": 23,
+  "macro_only_candidates": 35,
+  "macro_only_partial_qc_pass": 35,
+  "macro_only_with_servings_and_partial_qc": 24,
+  "unaffected_recipes_regression_checked": 470,
+  "retained_oil_recipes_regression_checked": 20,
+  "complete_input_v16": 250,
+  "newly_complete_vs_v16": 6,
+  "alias_rows_applied": 13,
+  "complete_input_v17": 253,
+  "newly_complete_vs_v17": 3,
+  "bilingual_rows_applied": 9
+ },
+ "v14_metrics": {
+  "recipes": 525,
+  "complete_input_before_v14": 154,
+  "complete_input_strict_after_v14": 173,
+  "complete_input_with_flags_after_v14": 37,
+  "complete_input_total_after_v14": 210,
+  "newly_complete_from_partial": 56,
+  "complete_29": 192,
+  "qc_pass": 192,
+  "per_portion_available": 147,
+  "per_portion_ready_no_review_flag": 137,
+  "per_portion_available_no_v14_assumption": 146,
+  "cooked_per100_sourced": 35,
+  "still_partial": 315,
+  "release_approved": 0
+ },
+ "not_available_first_reason": {
+  "no_servings": 58,
+  "open_rows": 269,
+  "29_nutrients_missing": 35,
+  "qc_fail:mass_balance_ok": 1
+ },
+ "diagnostics": {
+  "portion_energy": 14,
+  "large_oil_method_not_checked": 2
+ },
+ "unity_values_checked": 5388,
+ "hard_open_row_kinds": {
+  "no_amount_in_source": 155,
+  "shared_measure": 15,
+  "identity_ambiguous": 15,
+  "no_weight_for_unit": 68,
+  "amount_without_unit": 19,
+  "absent_in_core": 121,
+  "no_density_for_volume": 26,
+  "no_label": 11,
+  "core_food_blocked": 1,
+  "salt_volume_large_possibly_brine_or_crust": 2
+ },
+ "standard_measure_layer": {
+  "rows_filled": 306,
+  "extra_components": 2,
+  "recipes_touched": 189,
+  "quantity_tiers": {
+   "catalog": 48,
+   "metric": 25,
+   "density": 44,
+   "category": 47,
+   "from_recipe": 88,
+   "category_assumption": 26,
+   "analog": 30
+  },
+  "rows_left_open": 673,
+  "open_reasons": {
+   "absent_in_core:absent_in_core": 134,
+   "amount_without_unit:amount_without_unit": 19,
+   "core_food_blocked:core_food_blocked": 1,
+   "discarded_liquid:discarded_liquid": 4,
+   "frying_oil:frying_oil_not_in_dish_totals": 10,
+   "garnish_or_negligible:drops_negligible": 3,
+   "garnish_or_negligible:drops_without_count": 1,
+   "garnish_or_negligible:garnish_without_amount": 4,
+   "identity_ambiguous:identity_ambiguous": 15,
+   "no_amount_in_source:no_amount_in_source": 155,
+   "no_density_for_volume:no_density_for_volume": 26,
+   "no_label:no_label_in_source_row": 11,
+   "no_weight_for_unit:no_weight_for_unit": 87,
+   "not_an_ingredient:not_an_ingredient": 4,
+   "optional_without_amount:optional_without_amount": 7,
+   "salt_volume_large_possibly_brine_or_crust:salt_volume_large_possibly_brine_or_crust": 2,
+   "seasoning_unquantified:pinch_shared_by_salt_and_spice_negligible": 5,
+   "seasoning_unquantified:salt_without_amount": 61,
+   "seasoning_unquantified:spice_without_amount": 68,
+   "shared_measure:shared_measure_not_assignable": 15,
+   "spice_count_unweighed:spice_count_without_sourced_weight": 4,
+   "water_unquantified:water_without_amount": 37
+  },
+  "v14_no_match_rows": 385,
+  "v14_no_match_status": {
+   "no_amount_in_source": 27,
+   "identity_ambiguous": 15,
+   "matched_v15": 122,
+   "amount_without_unit": 12,
+   "no_weight_for_unit": 40,
+   "absent_in_core": 131,
+   "optional_without_amount": 2,
+   "no_density_for_volume": 14,
+   "water_unquantified": 2,
+   "frying_oil": 2,
+   "not_an_ingredient": 4,
+   "garnish_or_negligible": 8,
+   "discarded_liquid": 4,
+   "seasoning_unquantified": 2
+  },
+  "rows_changed_vs_v14": 146
+ },
+ "recipes_no_longer_complete_vs_v14": [
+  {
+   "id": "MEB1-015",
+   "name": "BA� YAPRA�I �ORBASI",
+   "open_rows": {
+    "8": "shared_measure_not_assignable:pul biber+tuz"
+   }
+  },
+  {
+   "id": "MEB1-151",
+   "name": "D�L�M DOLMA",
+   "open_rows": {
+    "7": "absent_in_core:sumak"
+   }
+  },
+  {
+   "id": "MEB1-237",
+   "name": "K�TEL (S��RT K�FTES�)",
+   "open_rows": {
+    "4": "no_amount_in_source:un"
+   }
+  },
+  {
+   "id": "MEB2-021",
+   "name": "�AKMAK",
+   "open_rows": {
+    "8": "no_amount_in_source:un"
+   }
+  },
+  {
+   "id": "MEB2-069",
+   "name": "KABAKLI G�ZLEME",
+   "open_rows": {
+    "1": "no_label_in_source_row"
+   }
+  },
+  {
+   "id": "MEB2-079",
+   "name": "KANGIRLI PO�ACASI",
+   "open_rows": {
+    "2": "no_amount_in_source:un"
+   }
+  },
+  {
+   "id": "MEB2-235",
+   "name": "K�NEFE",
+   "open_rows": {
+    "7": "no_label_in_source_row",
+    "8": "no_label_in_source_row"
+   }
+  },
+  {
+   "id": "MEB2-247",
+   "name": "OKLAVA �EKMES�",
+   "open_rows": {
+    "4": "no_amount_in_source:un"
+   }
+  },
+  {
+   "id": "MEB3-235",
+   "name": "TAFLAN (K�RAZ) TUZLUSU",
+   "open_rows": {
+    "2": "salt_volume_large_possibly_brine_or_crust"
+   }
+  }
+ ],
+ "single_gap_priority": [
+  {
+   "id": "MEB1-025",
+   "name": "DARI (MISIR) �ORBASI",
+   "row": 1,
+   "v14_label": "m�s�r yarmas�",
+   "v15_row": "matched:BLS_4_0:C347000 133.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-053",
+   "name": "KESME �ORBASI",
+   "row": 9,
+   "v14_label": "tarhun otu",
+   "v15_row": "matched:USDA_SR:170937 3.6 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-063",
+   "name": "MA� �ORBASI",
+   "row": 4,
+   "v14_label": "�l�b�",
+   "v15_row": "matched:BLS_4_0:H702100 150 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-075",
+   "name": "SAKALA �ARPAN �ORBA",
+   "row": 1,
+   "v14_label": "mercimek",
+   "v15_row": "matched:USDA_SR:172420 160.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-095",
+   "name": "TOPALAK �ORBA",
+   "row": 2,
+   "v14_label": "kemikli kuzu eti",
+   "v15_row": "matched:USDA_SR:172479 1000.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-107",
+   "name": "YO�URTLU BAKLA �ORBASI",
+   "row": 9,
+   "v14_label": "sar�msak ilave edilebilir",
+   "v15_row": "optional_without_amount:sar�msak",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-131",
+   "name": "BEYPAZARI G�VEC�",
+   "row": 2,
+   "v14_label": "ha�lanm�� et",
+   "v15_row": "matched:BLS_4_0:U291100 100.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-135",
+   "name": "B�RYAN",
+   "row": 3,
+   "v14_label": "kemikli",
+   "v15_row": "matched:USDA_SR:172479 625.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-147",
+   "name": "��RLEME",
+   "row": 6,
+   "v14_label": "�ekirdekli kuru kay�s�",
+   "v15_row": "matched:USDA_SR:173941 1000.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-169",
+   "name": "ETL� PAZI BORAN�",
+   "row": 1,
+   "v14_label": "par�a et",
+   "v15_row": "matched:BLS_4_0:U291100 300.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-229",
+   "name": "KE�KEK",
+   "row": 2,
+   "v14_label": "yarma",
+   "v15_row": "matched:BLS_4_0:C111000 555.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-249",
+   "name": "MAKLUBE (�EV�RME)",
+   "row": 9,
+   "v14_label": "k�zartma ya��",
+   "v15_row": "frying_oil_not_in_dish_totals",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-267",
+   "name": "PIRASA DOLMASI",
+   "row": 2,
+   "v14_label": "kal�n p�rasa sap�",
+   "v15_row": "matched:BLS_4_0:G470100 1000.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-271",
+   "name": "PIRASA MUSAKKA",
+   "row": 6,
+   "v14_label": "�slat�lm�� nohut",
+   "v15_row": "matched:USDA_SR:173756 80.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-305",
+   "name": "YO�URTLU SO�AN YAHN�S�",
+   "row": 3,
+   "v14_label": "ak�amdan �slat�lm�� nohut",
+   "v15_row": "matched:USDA_SR:173756 160.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-009",
+   "name": "B�DELEME",
+   "row": 6,
+   "v14_label": "kase yo�urt",
+   "v15_row": "matched:USDA_SR:171284 200.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-059",
+   "name": "HINGAL",
+   "row": 3,
+   "v14_label": "�orba kasesi yo�urt",
+   "v15_row": "matched:USDA_SR:171284 200.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-061",
+   "name": "ISLAMA",
+   "row": 1,
+   "v14_label": "�slamal�k yufka",
+   "v15_row": "matched:USDA_SR:172791 1000.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-111",
+   "name": "MUHA�ERL� P�LAVI",
+   "row": 3,
+   "v14_label": "muha�er",
+   "v15_row": "matched:USDA_SR:173756 84.42 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-131",
+   "name": "SARIMSAKLI TAVUK BULGURU",
+   "row": 2,
+   "v14_label": "tavuk budu",
+   "v15_row": "matched:USDA_SR:172385 386.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-175",
+   "name": "�AKAL HELVA",
+   "row": 4,
+   "v14_label": "ha�ha� tohumu",
+   "v15_row": "matched:USDA_SR:171330 150.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-177",
+   "name": "�ITIRMAK",
+   "row": 4,
+   "v14_label": "damla limon suyu",
+   "v15_row": "drops_negligible:limon suyu",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-249",
+   "name": "�KS�Z HELVASI",
+   "row": 1,
+   "v14_label": "�z�m",
+   "v15_row": "matched:BLS_4_0:S157000 280.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB2-287",
+   "name": "YUMURTA TATLISI",
+   "row": 2,
+   "v14_label": "+ irmik",
+   "v15_row": "matched:USDA_SR:168933 465.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-039",
+   "name": "B�BER TATARI",
+   "row": 1,
+   "v14_label": "kurutulmu� etli biber",
+   "v15_row": "matched:USDA_SR:168570 200.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-055",
+   "name": "�INTAR KAVURMASI",
+   "row": 1,
+   "v14_label": "��ntar",
+   "v15_row": "matched:BLS_4_0:K707100 1000 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-101",
+   "name": "HAMS� KU�U",
+   "row": 9,
+   "v14_label": "\\ ye�il so�an",
+   "v15_row": "matched:USDA_SR:170005 37.5 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-107",
+   "name": "H�BE�",
+   "row": 7,
+   "v14_label": "ac� k�rm�z�biber",
+   "v15_row": "matched:USDA_SR:170932 2.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-123",
+   "name": "KABAK MANTARI",
+   "row": 1,
+   "v14_label": "ye�il kabak",
+   "v15_row": "matched:BLS_4_0:G582100 600.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-205",
+   "name": "PANCAR YEME��",
+   "row": 1,
+   "v14_label": "pancar",
+   "v15_row": "matched:BLS_4_0:G230100 1000.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-211",
+   "name": "PATLICANLI C�VE",
+   "row": 11,
+   "v14_label": "fesle�en",
+   "v15_row": "matched:USDA_SR:172232 37.5 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": true,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB3-261",
+   "name": "YO�URTLU TAZE FASULYE",
+   "row": 1,
+   "v14_label": "fasulye",
+   "v15_row": "matched:USDA_SR:169961 250.0 g",
+   "v15_complete_input": true,
+   "v15_per_portion_available": false,
+   "v15_open_rows": []
+  },
+  {
+   "id": "MEB1-011",
+   "name": "AYRAN �ORBASI",
+   "row": 3,
+   "v14_label": "yarpuz",
+   "v15_row": "no_amount_in_source:yarpuz",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:no_amount_in_source:yarpuz"
+   ]
+  },
+  {
+   "id": "MEB1-033",
+   "name": "EK��L� �ORBA",
+   "row": 4,
+   "v14_label": "yaprak pancar",
+   "v15_row": "amount_without_unit:yaprak pancar",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r4:amount_without_unit:yaprak pancar"
+   ]
+  },
+  {
+   "id": "MEB1-047",
+   "name": "ISIRGAN OTU �ORBASI",
+   "row": 7,
+   "v14_label": "yaprak taze ye�il sar�msak",
+   "v15_row": "identity_ambiguous:yaprak taze ye�il sar�msak",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r7:identity_ambiguous:yaprak taze ye�il sar�msak"
+   ]
+  },
+  {
+   "id": "MEB1-055",
+   "name": "KIZILCIK TARHANASI �ORBASI",
+   "row": 1,
+   "v14_label": "k�z�lc�k",
+   "v15_row": "absent_in_core:k�z�lc�k",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:k�z�lc�k"
+   ]
+  },
+  {
+   "id": "MEB1-057",
+   "name": "KIZILCIK TARHANASI",
+   "row": 1,
+   "v14_label": "k�z�lc�k tarhanas�",
+   "v15_row": "absent_in_core:k�z�lc�k tarhanas�",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:k�z�lc�k tarhanas�"
+   ]
+  },
+  {
+   "id": "MEB1-065",
+   "name": "MENDEK �ORBASI",
+   "row": 1,
+   "v14_label": "mendek",
+   "v15_row": "absent_in_core:mendek",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:mendek",
+    "r8:no_amount_in_source:biber"
+   ]
+  },
+  {
+   "id": "MEB1-077",
+   "name": "SIKICIK �ORBASI",
+   "row": 2,
+   "v14_label": "ev tarhanas�",
+   "v15_row": "absent_in_core:ev tarhanas�",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:absent_in_core:ev tarhanas�"
+   ]
+  },
+  {
+   "id": "MEB1-085",
+   "name": "TARHANA �ORBASI",
+   "row": 1,
+   "v14_label": "kurutulmu� yaprak tarhana",
+   "v15_row": "absent_in_core:kurutulmu� yaprak tarhana",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kurutulmu� yaprak tarhana"
+   ]
+  },
+  {
+   "id": "MEB1-113",
+   "name": "ANALIKIZLI K�FTE",
+   "row": 3,
+   "v14_label": "kemikli kuzu eti",
+   "v15_row": "matched:USDA_SR:172479 1000.0 g",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r13:shared_measure_not_assignable:tuz+karabiber"
+   ]
+  },
+  {
+   "id": "MEB1-117",
+   "name": "A�UR",
+   "row": 2,
+   "v14_label": "incik",
+   "v15_row": "identity_ambiguous:incik",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:identity_ambiguous:incik"
+   ]
+  },
+  {
+   "id": "MEB1-127",
+   "name": "BASDA",
+   "row": 2,
+   "v14_label": "tavuk",
+   "v15_row": "amount_without_unit:tavuk",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:amount_without_unit:tavuk"
+   ]
+  },
+  {
+   "id": "MEB1-137",
+   "name": "B�RYAN (PER�VE)",
+   "row": 1,
+   "v14_label": "kuzu",
+   "v15_row": "no_amount_in_source:kuzu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:no_amount_in_source:kuzu"
+   ]
+  },
+  {
+   "id": "MEB1-143",
+   "name": "C��ER SOTE",
+   "row": 1,
+   "v14_label": "koyun",
+   "v15_row": "no_weight_for_unit:adet:kuzu karaci�eri",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:no_weight_for_unit:adet:kuzu karaci�eri"
+   ]
+  },
+  {
+   "id": "MEB1-159",
+   "name": "ETL� ARMUT YAPRAK SARMASI",
+   "row": 10,
+   "v14_label": "par�alara ayr�lm�� kaburga",
+   "v15_row": "no_weight_for_unit:adet:par�alara ayr�lm�� kaburga",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r10:no_weight_for_unit:adet:par�alara ayr�lm�� kaburga"
+   ]
+  },
+  {
+   "id": "MEB1-177",
+   "name": "FIRIN KEBABI",
+   "row": 3,
+   "v14_label": "tand�r ekme�i",
+   "v15_row": "no_weight_for_unit:adet:tand�r ekme�i",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:no_weight_for_unit:adet:tand�r ekme�i"
+   ]
+  },
+  {
+   "id": "MEB1-189",
+   "name": "HOMA�A",
+   "row": 1,
+   "v14_label": "but eti",
+   "v15_row": "identity_ambiguous:but eti",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:identity_ambiguous:but eti"
+   ]
+  },
+  {
+   "id": "MEB1-199",
+   "name": "��KEMBE (PART) DOLMASI",
+   "row": 1,
+   "v14_label": "koyun i�kembesi",
+   "v15_row": "absent_in_core:koyun i�kembesi",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:koyun i�kembesi"
+   ]
+  },
+  {
+   "id": "MEB1-201",
+   "name": "��KEMBE DOLMASI (K�BBE)",
+   "row": 1,
+   "v14_label": "kuzu i�kembe",
+   "v15_row": "absent_in_core:kuzu i�kembe",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kuzu i�kembe"
+   ]
+  },
+  {
+   "id": "MEB1-211",
+   "name": "KABUNE",
+   "row": 1,
+   "v14_label": "ha�lanm��, didilmi� incik dana eti",
+   "v15_row": "matched:BLS_4_0:U371100 1000.0 g",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r9:no_label_in_source_row"
+   ]
+  },
+  {
+   "id": "MEB1-225",
+   "name": "KENGER MEFT�NES�",
+   "row": 1,
+   "v14_label": "kenger",
+   "v15_row": "absent_in_core:kenger",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kenger",
+    "r4:absent_in_core:sumak tanesi"
+   ]
+  },
+  {
+   "id": "MEB1-231",
+   "name": "KIYMALI KEME",
+   "row": 1,
+   "v14_label": "keme",
+   "v15_row": "absent_in_core:keme",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:keme"
+   ]
+  },
+  {
+   "id": "MEB1-245",
+   "name": "KUZU ETL� �EVKET� BOSTAN",
+   "row": 1,
+   "v14_label": "�evketi bostan",
+   "v15_row": "absent_in_core:�evketi bostan",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:�evketi bostan"
+   ]
+  },
+  {
+   "id": "MEB1-273",
+   "name": "P��IK (HILOR�K A�I)",
+   "row": 3,
+   "v14_label": "sumak suyu",
+   "v15_row": "absent_in_core:sumak suyu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:absent_in_core:sumak suyu"
+   ]
+  },
+  {
+   "id": "MEB1-283",
+   "name": "�IRDAN DOLMASI",
+   "row": 1,
+   "v14_label": "��rdan",
+   "v15_row": "absent_in_core:��rdan",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:��rdan",
+    "r6:shared_measure_not_assignable:tuz+karabiber+kimyon"
+   ]
+  },
+  {
+   "id": "MEB2-025",
+   "name": "���DEM P�LAVI",
+   "row": 5,
+   "v14_label": "�i�dem",
+   "v15_row": "absent_in_core:�i�dem",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r5:absent_in_core:�i�dem"
+   ]
+  },
+  {
+   "id": "MEB2-031",
+   "name": "DOLMA ���",
+   "row": 1,
+   "v14_label": "dolma i�i",
+   "v15_row": "identity_ambiguous:dolma i�i",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:identity_ambiguous:dolma i�i",
+    "r7:no_amount_in_source:reyhan"
+   ]
+  },
+  {
+   "id": "MEB2-043",
+   "name": "G�BETE B�RE��",
+   "row": 3,
+   "v14_label": "kuru maya",
+   "v15_row": "no_density_for_volume:yk:kuru maya",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:no_density_for_volume:yk:kuru maya"
+   ]
+  },
+  {
+   "id": "MEB2-065",
+   "name": "�� ETL� HAMUR",
+   "row": 13,
+   "v14_label": "k���kba� sar�msak",
+   "v15_row": "amount_without_unit:k���kba� sar�msak",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r13:amount_without_unit:k���kba� sar�msak"
+   ]
+  },
+  {
+   "id": "MEB2-085",
+   "name": "KAYTAZ B�RE��",
+   "row": 8,
+   "v14_label": "nar ek�isi",
+   "v15_row": "absent_in_core:nar ek�isi",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r8:absent_in_core:nar ek�isi"
+   ]
+  },
+  {
+   "id": "MEB2-095",
+   "name": "KUYMAK (KAZI KALDIRAN)",
+   "row": 2,
+   "v14_label": "trabzon ovma peynir",
+   "v15_row": "absent_in_core:trabzon ovma peynir",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:absent_in_core:trabzon ovma peynir"
+   ]
+  },
+  {
+   "id": "MEB2-113",
+   "name": "NOKUL",
+   "row": 4,
+   "v14_label": "kuru maya",
+   "v15_row": "no_density_for_volume:tk:kuru maya",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r4:no_density_for_volume:tk:kuru maya"
+   ]
+  },
+  {
+   "id": "MEB2-137",
+   "name": "S�RON",
+   "row": 4,
+   "v14_label": "ya�l� ��kelek",
+   "v15_row": "no_density_for_volume:yk:ya�l� ��kelek",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r4:no_density_for_volume:yk:ya�l� ��kelek"
+   ]
+  },
+  {
+   "id": "MEB2-143",
+   "name": "TAN P�LAVI",
+   "row": 6,
+   "v14_label": "pi�mi� yumu�ak yufka",
+   "v15_row": "no_weight_for_unit:adet:pi�mi� yumu�ak yufka",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r6:no_weight_for_unit:adet:pi�mi� yumu�ak yufka"
+   ]
+  },
+  {
+   "id": "MEB2-151",
+   "name": "TAV�AN ��L� P�LAV",
+   "row": 1,
+   "v14_label": "ev yufkas�",
+   "v15_row": "no_weight_for_unit:adet:ev yufkas�",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:no_weight_for_unit:adet:ev yufkas�",
+    "r5:amount_without_unit:defne yapra��"
+   ]
+  },
+  {
+   "id": "MEB2-159",
+   "name": "YA�LI P�DE",
+   "row": 7,
+   "v14_label": "kar���k y�resel otlar",
+   "v15_row": "identity_ambiguous:kar���k y�resel otlar",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r7:identity_ambiguous:kar���k y�resel otlar"
+   ]
+  },
+  {
+   "id": "MEB2-179",
+   "name": "DUT UNU",
+   "row": 1,
+   "v14_label": "kuru dut",
+   "v15_row": "absent_in_core:kuru dut",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kuru dut"
+   ]
+  },
+  {
+   "id": "MEB2-193",
+   "name": "GEREB��",
+   "row": 7,
+   "v14_label": "gerebi� kokusu",
+   "v15_row": "absent_in_core:gerebi� kokusu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r7:absent_in_core:gerebi� kokusu"
+   ]
+  },
+  {
+   "id": "MEB2-197",
+   "name": "HELVA",
+   "row": 3,
+   "v14_label": "kahve fincan� dut pekmezi",
+   "v15_row": "no_amount_in_source:dut pekmezi",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:no_amount_in_source:dut pekmezi"
+   ]
+  },
+  {
+   "id": "MEB2-199",
+   "name": "H��MER�M",
+   "row": 1,
+   "v14_label": "kaymak",
+   "v15_row": "absent_in_core:kaymak",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kaymak"
+   ]
+  },
+  {
+   "id": "MEB2-209",
+   "name": "KADI G�BE��",
+   "row": 1,
+   "v14_label": "tuzsuz beyaz peynir",
+   "v15_row": "matched:USDA_SR:167735 750.0 g",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:no_label_in_source_row",
+    "r6:no_amount_in_source:un"
+   ]
+  },
+  {
+   "id": "MEB2-225",
+   "name": "KAYISI MUSAKKASI",
+   "row": 7,
+   "v14_label": "kaymak",
+   "v15_row": "absent_in_core:kaymak",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r7:absent_in_core:kaymak"
+   ]
+  },
+  {
+   "id": "MEB2-255",
+   "name": "PEST�LL� YUMURTA",
+   "row": 1,
+   "v14_label": "pestil",
+   "v15_row": "absent_in_core:pestil",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:pestil"
+   ]
+  },
+  {
+   "id": "MEB2-267",
+   "name": "S�TL� �NC�R TATLISI",
+   "row": 5,
+   "v14_label": "d�v�lm�� f�nd�k",
+   "v15_row": "no_amount_in_source:d�v�lm�� f�nd�k",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r5:no_amount_in_source:d�v�lm�� f�nd�k"
+   ]
+  },
+  {
+   "id": "MEB2-291",
+   "name": "ZERDE",
+   "row": 5,
+   "v14_label": "g�l suyu",
+   "v15_row": "no_amount_in_source:g�l suyu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r5:no_amount_in_source:g�l suyu"
+   ]
+  },
+  {
+   "id": "MEB3-003",
+   "name": "ADIK SALATASI (KAZAYA�I)",
+   "row": 1,
+   "v14_label": "ad�k",
+   "v15_row": "absent_in_core:ad�k",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:ad�k"
+   ]
+  },
+  {
+   "id": "MEB3-009",
+   "name": "ARAPSA�I KAVURMASI",
+   "row": 2,
+   "v14_label": "arapsa�� otu",
+   "v15_row": "no_weight_for_unit:demet:arapsa�� otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:no_weight_for_unit:demet:arapsa�� otu"
+   ]
+  },
+  {
+   "id": "MEB3-053",
+   "name": "C�BEZ SALATASI",
+   "row": 2,
+   "v14_label": "cibez otu",
+   "v15_row": "absent_in_core:cibez otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:absent_in_core:cibez otu"
+   ]
+  },
+  {
+   "id": "MEB3-059",
+   "name": "��R�� (K�RMEN) KAVURMA",
+   "row": 1,
+   "v14_label": "�iri�",
+   "v15_row": "absent_in_core:�iri�",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:�iri�"
+   ]
+  },
+  {
+   "id": "MEB3-061",
+   "name": "�ORTUTU PANCARI",
+   "row": 1,
+   "v14_label": "�algam tur�usu",
+   "v15_row": "absent_in_core:�algam tur�usu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:�algam tur�usu"
+   ]
+  },
+  {
+   "id": "MEB3-065",
+   "name": "��R�TME",
+   "row": 6,
+   "v14_label": "yar� pi�mi� kuru yufka",
+   "v15_row": "no_amount_in_source:yar� pi�mi� kuru yufka",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r6:no_amount_in_source:yar� pi�mi� kuru yufka"
+   ]
+  },
+  {
+   "id": "MEB3-067",
+   "name": "DEVE PANCARI KAVURMASI",
+   "row": 1,
+   "v14_label": "deve pancar�",
+   "v15_row": "absent_in_core:deve pancar�",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:deve pancar�"
+   ]
+  },
+  {
+   "id": "MEB3-073",
+   "name": "D�KENUCU SALATASI (KAS�KE)",
+   "row": 1,
+   "v14_label": "dikenucu otu",
+   "v15_row": "absent_in_core:dikenucu otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:dikenucu otu"
+   ]
+  },
+  {
+   "id": "MEB3-075",
+   "name": "DOMATESL� BULGUR YEME��",
+   "row": 6,
+   "v14_label": "taze fesle�en",
+   "v15_row": "no_weight_for_unit:dal:taze fesle�en",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r6:no_weight_for_unit:dal:taze fesle�en"
+   ]
+  },
+  {
+   "id": "MEB3-079",
+   "name": "EBEG�MEC� SARMASI",
+   "row": 1,
+   "v14_label": "ebeg�meci",
+   "v15_row": "absent_in_core:ebeg�meci",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:ebeg�meci"
+   ]
+  },
+  {
+   "id": "MEB3-091",
+   "name": "FASULYE TUR�USU",
+   "row": 1,
+   "v14_label": "fasulye",
+   "v15_row": "matched:USDA_SR:169961 1000.0 g",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:salt_volume_large_possibly_brine_or_crust"
+   ]
+  },
+  {
+   "id": "MEB3-099",
+   "name": "GALD�R�K TUR�USU",
+   "row": 1,
+   "v14_label": "galdirik",
+   "v15_row": "absent_in_core:galdirik",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:galdirik"
+   ]
+  },
+  {
+   "id": "MEB3-113",
+   "name": "ISIRGAN YA�LACI",
+   "row": 7,
+   "v14_label": "s�t kayma��",
+   "v15_row": "absent_in_core:s�t kayma��",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r7:absent_in_core:s�t kayma��"
+   ]
+  },
+  {
+   "id": "MEB3-121",
+   "name": "I�TIR YEME��",
+   "row": 1,
+   "v14_label": "��t�r otu",
+   "v15_row": "absent_in_core:��t�r otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:��t�r otu"
+   ]
+  },
+  {
+   "id": "MEB3-125",
+   "name": "KABALAK TUR�USU KAVURMASI",
+   "row": 1,
+   "v14_label": "kabalak tur�usu",
+   "v15_row": "absent_in_core:kabalak tur�usu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kabalak tur�usu"
+   ]
+  },
+  {
+   "id": "MEB3-129",
+   "name": "KALD�REK (HODAN)",
+   "row": 1,
+   "v14_label": "kaldirek otu",
+   "v15_row": "absent_in_core:kaldirek otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kaldirek otu"
+   ]
+  },
+  {
+   "id": "MEB3-131",
+   "name": "KALD�R�K DOLMASI",
+   "row": 8,
+   "v14_label": "kaldirik yapra��",
+   "v15_row": "absent_in_core:kaldirik yapra��",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r8:absent_in_core:kaldirik yapra��"
+   ]
+  },
+  {
+   "id": "MEB3-135",
+   "name": "KAPAMA (YAPRAK BU�ULAMASI)",
+   "row": 3,
+   "v14_label": "��rd�k otu",
+   "v15_row": "absent_in_core:��rd�k otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r3:absent_in_core:��rd�k otu"
+   ]
+  },
+  {
+   "id": "MEB3-137",
+   "name": "KAYA KORU�U YO�URTLAMASI",
+   "row": 1,
+   "v14_label": "kaya koru�u",
+   "v15_row": "absent_in_core:kaya koru�u",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:kaya koru�u"
+   ]
+  },
+  {
+   "id": "MEB3-151",
+   "name": "KISIR",
+   "row": 8,
+   "v14_label": "nar ek�isi",
+   "v15_row": "absent_in_core:nar ek�isi",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r8:absent_in_core:nar ek�isi"
+   ]
+  },
+  {
+   "id": "MEB3-155",
+   "name": "K�RAZ TUZLUSU KAVURMASI",
+   "row": 1,
+   "v14_label": "tuzlu kiraz",
+   "v15_row": "absent_in_core:tuzlu kiraz",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:tuzlu kiraz"
+   ]
+  },
+  {
+   "id": "MEB3-163",
+   "name": "KOF�K DOLMA",
+   "row": 1,
+   "v14_label": "'er adet kofik",
+   "v15_row": "absent_in_core:'er adet kofik",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:'er adet kofik"
+   ]
+  },
+  {
+   "id": "MEB3-173",
+   "name": "MADIMAK",
+   "row": 1,
+   "v14_label": "mad�mak",
+   "v15_row": "absent_in_core:mad�mak",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:mad�mak"
+   ]
+  },
+  {
+   "id": "MEB3-177",
+   "name": "MERC�MEKL� K�FTE",
+   "row": 1,
+   "v14_label": "mercimek",
+   "v15_row": "matched:BLS_4_0:H730000 185.0 g",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r7:shared_measure_not_assignable:karabiber+pul biber+kimyon"
+   ]
+  },
+  {
+   "id": "MEB3-181",
+   "name": "MEREVCEN (D�KEN UCU) D�BLES�",
+   "row": 1,
+   "v14_label": "merevcen otu",
+   "v15_row": "absent_in_core:merevcen otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:merevcen otu"
+   ]
+  },
+  {
+   "id": "MEB3-183",
+   "name": "MEREVCEN M�CVER�",
+   "row": 1,
+   "v14_label": "merevcen otu",
+   "v15_row": "absent_in_core:merevcen otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:merevcen otu"
+   ]
+  },
+  {
+   "id": "MEB3-195",
+   "name": "OTLU KAYGANA",
+   "row": 2,
+   "v14_label": "kaldirik",
+   "v15_row": "absent_in_core:kaldirik",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:absent_in_core:kaldirik"
+   ]
+  },
+  {
+   "id": "MEB3-197",
+   "name": "�VELEME�",
+   "row": 1,
+   "v14_label": "sac ekme�i",
+   "v15_row": "no_weight_for_unit:adet:sac ekme�i",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:no_weight_for_unit:adet:sac ekme�i"
+   ]
+  },
+  {
+   "id": "MEB3-199",
+   "name": "�ZEK KAVURMA",
+   "row": 1,
+   "v14_label": "�zek",
+   "v15_row": "absent_in_core:�zek",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:�zek"
+   ]
+  },
+  {
+   "id": "MEB3-201",
+   "name": "PANCAR �IRPMASI",
+   "row": 1,
+   "v14_label": "�eker pancar�",
+   "v15_row": "no_weight_for_unit:adet:�eker pancar�",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:no_weight_for_unit:adet:�eker pancar�"
+   ]
+  },
+  {
+   "id": "MEB3-215",
+   "name": "PEZ�K MIHLAMASI",
+   "row": 1,
+   "v14_label": "pezik",
+   "v15_row": "absent_in_core:pezik",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:pezik"
+   ]
+  },
+  {
+   "id": "MEB3-219",
+   "name": "PEZ�K K�K� TUR�USU",
+   "row": 1,
+   "v14_label": "pezik k�k�",
+   "v15_row": "matched:BLS_4_0:G613100 1000 g",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r4:no_amount_in_source:k�rm�z� biber"
+   ]
+  },
+  {
+   "id": "MEB3-223",
+   "name": "SAKARCA KIZARTMASI",
+   "row": 1,
+   "v14_label": "sakarca",
+   "v15_row": "absent_in_core:sakarca",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:sakarca"
+   ]
+  },
+  {
+   "id": "MEB3-241",
+   "name": "TARHANA YO�URDU (DORAK A�I)",
+   "row": 4,
+   "v14_label": "tarhana otu",
+   "v15_row": "absent_in_core:tarhana otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r4:absent_in_core:tarhana otu"
+   ]
+  },
+  {
+   "id": "MEB3-245",
+   "name": "T�LK��EN KAVURMASI (SARMA�IK)",
+   "row": 1,
+   "v14_label": "tilki�en",
+   "v15_row": "absent_in_core:tilki�en",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:tilki�en"
+   ]
+  },
+  {
+   "id": "MEB3-247",
+   "name": "TOL�K (EBEG�MEC�)",
+   "row": 1,
+   "v14_label": "ebeg�meci",
+   "v15_row": "absent_in_core:ebeg�meci",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:ebeg�meci"
+   ]
+  },
+  {
+   "id": "MEB3-249",
+   "name": "TOMARA TAVASI",
+   "row": 1,
+   "v14_label": "tomara",
+   "v15_row": "absent_in_core:tomara",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:tomara"
+   ]
+  },
+  {
+   "id": "MEB3-251",
+   "name": "TUMB�",
+   "row": 1,
+   "v14_label": "s�tl� g�ce",
+   "v15_row": "absent_in_core:s�tl� g�ce",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:s�tl� g�ce"
+   ]
+  },
+  {
+   "id": "MEB3-253",
+   "name": "TURP OTU SALATASI",
+   "row": 1,
+   "v14_label": "turp otu",
+   "v15_row": "absent_in_core:turp otu",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:turp otu"
+   ]
+  },
+  {
+   "id": "MEB3-273",
+   "name": "ZILBIT TAVA",
+   "row": 1,
+   "v14_label": "z�lb�t",
+   "v15_row": "absent_in_core:z�lb�t",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r1:absent_in_core:z�lb�t"
+   ]
+  },
+  {
+   "id": "TEZ656367-062",
+   "name": "PEYN�RL� MAKARNA",
+   "row": 4,
+   "v14_label": "az ya�l� beyaz peynir",
+   "v15_row": "no_amount_in_source:az ya�l� beyaz peynir",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r4:no_amount_in_source:az ya�l� beyaz peynir"
+   ]
+  },
+  {
+   "id": "TEZ656367-071",
+   "name": "S�GARA B�RE��",
+   "row": 2,
+   "v14_label": "az ya�l� beyaz peynir",
+   "v15_row": "no_amount_in_source:az ya�l� beyaz peynir",
+   "v15_complete_input": false,
+   "v15_per_portion_available": false,
+   "v15_open_rows": [
+    "r2:no_amount_in_source:az ya�l� beyaz peynir"
+   ]
+  }
+ ]
+}
