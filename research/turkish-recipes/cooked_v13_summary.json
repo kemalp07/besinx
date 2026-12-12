@@ -1,0 +1,518 @@
+{
+ "version": 13,
+ "release_approved": false,
+ "metrics": {
+  "complete_input": 154,
+  "complete_29": 144,
+  "cooked_computed": 138,
+  "qc_pass": 138,
+  "ready_with_salt_note": 99,
+  "ready": 91,
+  "per100_sourced_yield": 35,
+  "ready_with_salt_note_and_sourced_yield": 30,
+  "ready_per100_sourced_yield": 26,
+  "release_approved": 0
+ },
+ "metrics_v12": {
+  "complete_input": 154,
+  "complete_29_before_v12": 123,
+  "complete_29": 144,
+  "cooked_computed": 129,
+  "qc_pass": 127,
+  "ready_with_salt_note": 21,
+  "ready": 15,
+  "ready_per100_sourced_yield": 0
+ },
+ "not_ready_first_reason": {
+  "29_besin_eksik": 10,
+  "porsiyon_yok": 25,
+  "olculmemis_tuz": 8,
+  "pisirme_bilgisi_eksik(blocker)": 6,
+  "senaryo_satiri": 3,
+  "dusuk_guvenli_dolgu": 11
+ },
+ "per100_basis": {
+  "raw_mass_proxy": 92,
+  "yield_recipe_analog": 32,
+  "yield_ingredient_analog": 3,
+  "yield_recipe_analog_weak": 3,
+  "yield_ingredient_with_assumption": 8
+ },
+ "per100_basis_all": {
+  "raw_mass_proxy": 104,
+  "yield_recipe_analog": 36,
+  "yield_ingredient_analog": 3,
+  "yield_recipe_analog_weak": 3,
+  "yield_ingredient_with_assumption": 8
+ },
+ "yield_rejected": {},
+ "status_changes_vs_v12": {
+  "cooked_computed:False->True": [
+   "MEB1-193",
+   "MEB2-181",
+   "MEB2-259",
+   "MEB3-147",
+   "TEZ656367-001",
+   "TEZ656367-028",
+   "TEZ656367-031",
+   "TEZ656367-034",
+   "TEZ656367-070"
+  ],
+  "qc_pass:False->True": [
+   "MEB1-193",
+   "MEB2-181",
+   "MEB2-259",
+   "MEB3-147",
+   "TEZ656367-001",
+   "TEZ656367-002",
+   "TEZ656367-003",
+   "TEZ656367-028",
+   "TEZ656367-031",
+   "TEZ656367-034",
+   "TEZ656367-070"
+  ],
+  "ready_with_salt_note:False->True": [
+   "MEB1-193",
+   "MEB2-067",
+   "MEB2-181",
+   "MEB2-203",
+   "TEZ656367-001",
+   "TEZ656367-002",
+   "TEZ656367-003",
+   "TEZ656367-004",
+   "TEZ656367-005",
+   "TEZ656367-006",
+   "TEZ656367-007",
+   "TEZ656367-008",
+   "TEZ656367-009",
+   "TEZ656367-010",
+   "TEZ656367-011",
+   "TEZ656367-012",
+   "TEZ656367-013",
+   "TEZ656367-014",
+   "TEZ656367-015",
+   "TEZ656367-019",
+   "TEZ656367-020",
+   "TEZ656367-021",
+   "TEZ656367-022",
+   "TEZ656367-023",
+   "TEZ656367-024",
+   "TEZ656367-025",
+   "TEZ656367-026",
+   "TEZ656367-027",
+   "TEZ656367-028",
+   "TEZ656367-029",
+   "TEZ656367-030",
+   "TEZ656367-031",
+   "TEZ656367-032",
+   "TEZ656367-033",
+   "TEZ656367-034",
+   "TEZ656367-035",
+   "TEZ656367-036",
+   "TEZ656367-037",
+   "TEZ656367-038",
+   "TEZ656367-039",
+   "TEZ656367-040",
+   "TEZ656367-041",
+   "TEZ656367-042",
+   "TEZ656367-043",
+   "TEZ656367-044",
+   "TEZ656367-045",
+   "TEZ656367-049",
+   "TEZ656367-050",
+   "TEZ656367-051",
+   "TEZ656367-052",
+   "TEZ656367-053",
+   "TEZ656367-054",
+   "TEZ656367-058",
+   "TEZ656367-059",
+   "TEZ656367-060",
+   "TEZ656367-064",
+   "TEZ656367-065",
+   "TEZ656367-066",
+   "TEZ656367-067",
+   "TEZ656367-068",
+   "TEZ656367-069",
+   "TEZ656367-070",
+   "TEZ656367-072",
+   "TEZ656367-076",
+   "TEZ656367-077",
+   "TEZ656367-078",
+   "TEZ656367-079",
+   "TEZ656367-080",
+   "TEZ656367-081",
+   "TEZ656367-082",
+   "TEZ656367-083",
+   "TEZ656367-084",
+   "TEZ656367-085",
+   "TEZ656367-086",
+   "TEZ656367-087",
+   "TEZ656367-088",
+   "TEZ656367-089",
+   "TEZ656367-090"
+  ],
+  "ready:False->True": [
+   "MEB2-067",
+   "MEB2-203",
+   "TEZ656367-001",
+   "TEZ656367-002",
+   "TEZ656367-003",
+   "TEZ656367-004",
+   "TEZ656367-005",
+   "TEZ656367-006",
+   "TEZ656367-007",
+   "TEZ656367-008",
+   "TEZ656367-009",
+   "TEZ656367-010",
+   "TEZ656367-011",
+   "TEZ656367-012",
+   "TEZ656367-013",
+   "TEZ656367-014",
+   "TEZ656367-015",
+   "TEZ656367-019",
+   "TEZ656367-020",
+   "TEZ656367-021",
+   "TEZ656367-022",
+   "TEZ656367-023",
+   "TEZ656367-024",
+   "TEZ656367-025",
+   "TEZ656367-026",
+   "TEZ656367-027",
+   "TEZ656367-028",
+   "TEZ656367-029",
+   "TEZ656367-030",
+   "TEZ656367-031",
+   "TEZ656367-032",
+   "TEZ656367-033",
+   "TEZ656367-034",
+   "TEZ656367-035",
+   "TEZ656367-036",
+   "TEZ656367-037",
+   "TEZ656367-038",
+   "TEZ656367-039",
+   "TEZ656367-040",
+   "TEZ656367-041",
+   "TEZ656367-042",
+   "TEZ656367-043",
+   "TEZ656367-044",
+   "TEZ656367-045",
+   "TEZ656367-049",
+   "TEZ656367-050",
+   "TEZ656367-051",
+   "TEZ656367-052",
+   "TEZ656367-053",
+   "TEZ656367-054",
+   "TEZ656367-058",
+   "TEZ656367-059",
+   "TEZ656367-060",
+   "TEZ656367-064",
+   "TEZ656367-065",
+   "TEZ656367-066",
+   "TEZ656367-067",
+   "TEZ656367-068",
+   "TEZ656367-069",
+   "TEZ656367-070",
+   "TEZ656367-072",
+   "TEZ656367-076",
+   "TEZ656367-077",
+   "TEZ656367-078",
+   "TEZ656367-079",
+   "TEZ656367-080",
+   "TEZ656367-081",
+   "TEZ656367-082",
+   "TEZ656367-083",
+   "TEZ656367-084",
+   "TEZ656367-085",
+   "TEZ656367-086",
+   "TEZ656367-087",
+   "TEZ656367-088",
+   "TEZ656367-089",
+   "TEZ656367-090"
+  ]
+ },
+ "qc_failures": {},
+ "diagnostics": {
+  "MEB1-193": [
+   "portion_energy_over_1000_kcal_servings_confirmed_by_page_check"
+  ],
+  "MEB2-067": [
+   "portion_energy_over_1000_kcal_servings_confirmed_by_page_check"
+  ],
+  "MEB2-201": [
+   "portion_energy_over_1000_kcal_servings_confirmed_by_page_check"
+  ],
+  "MEB2-203": [
+   "portion_energy_over_1000_kcal_servings_confirmed_by_page_check"
+  ],
+  "MEB2-221": [
+   "portion_energy_over_1000_kcal_servings_confirmed_by_page_check"
+  ],
+  "MEB2-263": [
+   "portion_energy_over_1000_kcal_servings_confirmed_by_page_check"
+  ]
+ },
+ "swaps": {
+  "TEZ656367-001:1": {
+   "old": "BLS_4_0:T422100",
+   "new": "USDA_SR:175153",
+   "why": "BLS T422100 trout: saturated + mono + poly fatty acids (8.19 g) exceed total fat (7.63 g); USDA SR 175153 trout, mixed species, raw has all 29 values and its fatty acids (5.90 g) stay under its fat (6.61 g)",
+   "url": "https://fdc.nal.usda.gov/food-details/175153/nutrients",
+   "alternative": "USDA SR 173717 rainbow trout, farmed, raw (fat 6.18 g)"
+  },
+  "TEZ656367-002:1": {
+   "old": "BLS_4_0:T422100",
+   "new": "USDA_SR:175153",
+   "why": "BLS T422100 trout: saturated + mono + poly fatty acids (8.19 g) exceed total fat (7.63 g); USDA SR 175153 trout, mixed species, raw has all 29 values and its fatty acids (5.90 g) stay under its fat (6.61 g)",
+   "url": "https://fdc.nal.usda.gov/food-details/175153/nutrients",
+   "alternative": "USDA SR 173717 rainbow trout, farmed, raw (fat 6.18 g)"
+  },
+  "TEZ656367-003:1": {
+   "old": "BLS_4_0:T422100",
+   "new": "USDA_SR:175153",
+   "why": "BLS T422100 trout: saturated + mono + poly fatty acids (8.19 g) exceed total fat (7.63 g); USDA SR 175153 trout, mixed species, raw has all 29 values and its fatty acids (5.90 g) stay under its fat (6.61 g)",
+   "url": "https://fdc.nal.usda.gov/food-details/175153/nutrients",
+   "alternative": "USDA SR 173717 rainbow trout, farmed, raw (fat 6.18 g)"
+  }
+ },
+ "scenario_rows": {
+  "MEB2-259": {
+   "1": {
+    "g": 83.33,
+    "from_g": 250.0,
+    "conf": "medium",
+    "why": "stated use of the butter is 83.33 g; full 250 g kept as an alternative",
+    "alternatives": {
+     "butter_full_250g": 250.0
+    }
+   }
+  },
+  "MEB3-147": {
+   "4": {
+    "g": 45.4,
+    "from_g": 420.0,
+    "conf": "low",
+    "why": "5 g oil per 100 g ready-to-fry base (aubergine 558 + egg 150 + cheese 200 = 908 g), Bognár 2002 breaded vegetables, pan frying",
+    "src": "https://www.fao.org/uploads/media/bognar_bfe-r-02-03.pdf (Table 29, PDF p72, as cited in AUDIT_12_V13_SOURCE_CHECK.md)",
+    "alternatives": {}
+   }
+  }
+ },
+ "oil_tiers": {
+  "TEZ656367-001": {
+   "rows": [
+    3
+   ],
+   "listed_g": 50,
+   "absorbed_g": 40,
+   "base_g": 260,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-004": {
+   "rows": [
+    6
+   ],
+   "listed_g": 30,
+   "absorbed_g": 13,
+   "base_g": 86.7,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-028": {
+   "rows": [
+    11
+   ],
+   "listed_g": 50,
+   "absorbed_g": 28,
+   "base_g": null,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-031": {
+   "rows": [
+    7
+   ],
+   "listed_g": 50,
+   "absorbed_g": 30,
+   "base_g": 192.6,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-034": {
+   "rows": [
+    5
+   ],
+   "listed_g": 50,
+   "absorbed_g": 30,
+   "base_g": 208,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-037": {
+   "rows": [
+    2
+   ],
+   "listed_g": 30,
+   "absorbed_g": 10,
+   "base_g": 160,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-064": {
+   "rows": [
+    2
+   ],
+   "listed_g": 20,
+   "absorbed_g": 6,
+   "base_g": 16,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-070": {
+   "rows": [
+    5
+   ],
+   "listed_g": 40,
+   "absorbed_g": 20,
+   "base_g": 116.4,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  },
+  "TEZ656367-082": {
+   "rows": [
+    3,
+    7
+   ],
+   "listed_g": 30,
+   "absorbed_g": 5,
+   "base_g": 37.5,
+   "tier": "thesis_specified_absorbed_oil",
+   "added_again": false
+  }
+ },
+ "fills": {
+  "USDA_SR:172239": {
+   "vit_e_mg": {
+    "value": 1.14,
+    "conf": "low",
+    "source": "Matvaretabellen 2024, 'Mint, dried': 1 mg alpha-TE, marked imputed/estimated, water 22 g; scaled to target water 11.3 g",
+    "url": "https://www.matvaretabellen.no/en/mint-dried/",
+    "why": "dried spearmint; the only located value is itself an estimate and earlier checks found conflicting values"
+   }
+  },
+  "BLS_4_0:H750100": {
+   "tekli_doymamis_g": {
+    "value": 0.302,
+    "conf": "medium",
+    "source": "USDA SR Legacy 175205 broad beans mature raw 0.303 g, water 10.98 g; scaled to water 11.4 g",
+    "url": "https://fdc.nal.usda.gov/food-details/175205/nutrients",
+    "why": "same food (dry fava bean), other database"
+   },
+   "vit_k_ug": {
+    "value": 8.96,
+    "conf": "medium",
+    "source": "USDA SR Legacy 175205 broad beans mature raw 9.0 ug, water 10.98 g; scaled to water 11.4 g",
+    "url": "https://fdc.nal.usda.gov/food-details/175205/nutrients",
+    "why": "same food (dry fava bean), other database"
+   }
+  },
+  "BLS_4_0:Q901000": {
+   "vit_k_ug": {
+    "value": 0.0,
+    "conf": "medium",
+    "source": "USDA SR Legacy 170189 tahini from roasted kernels reports 0.0 ug",
+    "url": "https://fdc.nal.usda.gov/food-details/170189/nutrients",
+    "why": "same food, other database"
+   }
+  },
+  "BLS_4_0:U886100": {
+   "vit_c_mg": {
+    "value": 0.0,
+    "conf": "medium",
+    "source": "USDA SR Legacy 174311 lamb leg raw reports 0.0 mg",
+    "url": "https://fdc.nal.usda.gov/food-details/174311/nutrients",
+    "why": "raw lamb/mutton leg"
+   },
+   "vit_k_ug": {
+    "value": 3.56,
+    "conf": "medium",
+    "source": "USDA SR Legacy 174312 lamb leg roasted 4.2 ug, water 57.48 g; scaled to raw target water 64.0 g",
+    "url": "https://fdc.nal.usda.gov/food-details/174312/nutrients",
+    "why": "no raw value; roasted value moved to raw dry matter (vit K treated as heat-stable for this scaling)"
+   }
+  },
+  "BLS_4_0:U291100": {
+   "vit_k_ug": {
+    "value": 1.24,
+    "conf": "medium",
+    "source": "USDA SR Legacy 168694 beef round raw 1.5 ug, water 65.44 g; scaled to water 71.4 g",
+    "url": "https://fdc.nal.usda.gov/food-details/168694/nutrients",
+    "why": "beef cut proxy (round for hind shank)"
+   }
+  },
+  "RES_V10:YEAST_FRESH": {
+   "vit_k_ug": {
+    "value": 0.12,
+    "conf": "medium",
+    "source": "BLS 4.0 R458000 baker's yeast dried 0.4 ug, water 5.08 g; scaled to water 72 g",
+    "url": "https://blsdb.de/ (BLS 4.0, code R458000)",
+    "why": "same organism, dried form moved to fresh dry matter"
+   }
+  },
+  "RES_V11:CHESTNUT_DRIED_IN_SHELL": {
+   "seker_g": {
+    "value": 23.31,
+    "conf": "medium",
+    "source": "BLS 4.0 H230100 sweet chestnut 13.9 g, water 44.87 g; scaled to water 7.56 g",
+    "url": "https://blsdb.de/ (BLS 4.0, code H230100)",
+    "why": "fresh chestnut moved to dried dry matter"
+   },
+   "vit_e_mg": {
+    "value": 0.838,
+    "conf": "medium",
+    "source": "BLS 4.0 H230100 sweet chestnut 0.5 mg, water 44.87 g; scaled to water 7.56 g",
+    "url": "https://blsdb.de/ (BLS 4.0, code H230100)",
+    "why": "fresh chestnut moved to dried dry matter"
+   },
+   "vit_k_ug": {
+    "value": 12.11,
+    "conf": "medium",
+    "source": "USDA SR Legacy 170190 european chestnut roasted 7.8 ug, water 40.48 g; scaled to water 7.56 g",
+    "url": "https://fdc.nal.usda.gov/food-details/170190/nutrients",
+    "why": "roasted chestnut moved to dried dry matter"
+   }
+  }
+ },
+ "not_filled": {
+  "BLS_4_0:U981700": {
+   "nutrients": "vit_d_ug, vit_e_mg, vit_k_ug",
+   "why": "canned basic stock: no donor with these vitamins found"
+  },
+  "RES_V10:BAKING_POWDER_TR": {
+   "nutrients": "tekli_doymamis_g, tiamin_mg, riboflavin_mg, niasin_mg, vit_b6_mg, vit_c_mg, vit_e_mg, vit_k_ug",
+   "why": "USDA leavening rows are not in the core CSV and the USDA API host is not reachable from this session"
+  },
+  "BLS_4_0:G431100": {
+   "nutrients": "vit_e_mg",
+   "why": "BLS and USDA fennel values differ about tenfold; no value chosen"
+  },
+  "BLS_4_0:G730100": {
+   "nutrients": "vit_k_ug",
+   "why": "fresh broad bean donors differ about sixfold; no value chosen"
+  },
+  "USDA_SR:169393": {
+   "nutrients": "seker_g",
+   "why": "raw-leaf donor (USDA 168575, 6.3 g scaled to 5.64 g) is above the canned leaf's available carbohydrate (1.81 g), so it failed the sugar <= carbohydrate check; brining leaches sugar. Upper bound only: 1.81 g"
+  }
+ },
+ "tests": {
+  "unity_factor_equals_base_raw_totals_values_checked": 4405
+ },
+ "notes": [
+  "Retention: USDA Release 6 per ingredient row; D, E, K and the macronutrients have no factor and are carried raw (uncertain, not a bound).",
+  "per100_basis: yield_recipe_* = Bognár recipe yield (direct or analog dish); yield_ingredient_analog = only one row changes mass, the rest are served raw; yield_ingredient_with_assumption = pasta yield, sauce kept at raw mass; raw_mass_proxy = no accepted yield, raw ingredient mass used.",
+  "ready and ready_with_salt_note are research levels, not release approval. No recipe has a measured cooked weight.",
+  "Portion energy over 1000 kcal is a diagnostic only from V13; the outside page check confirmed the serving counts.",
+  "Unquantified salt and spices are not in the totals."
+ ]
+}
