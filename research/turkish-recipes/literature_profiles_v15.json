@@ -1,0 +1,46 @@
+{
+ "version": 15,
+ "status": "research_only_partial_profiles_not_used_in_totals",
+ "policy": "Published composition values for foods that are not in the core table. Each profile covers only some of the 29 nutrients, so none is used as a food in the recipe totals; the recipe rows stay open as absent_in_core. Values are copied as reported, with their basis. Nothing is estimated or set to zero.",
+ "profiles": {
+  "nar ekşisi": {
+   "food": "pomegranate molasses (nar ekşisi), seven commercial brands from Bursa",
+   "source": "İncedayı B, Tamer CE, Çopur ÖU (2010). A research on the composition of pomegranate molasses. Uludağ Üniversitesi Ziraat Fakültesi Dergisi 24(2):37-47.",
+   "source_page": "acikerisim.uludag.edu.tr, item 4299a9a7-e2b3-429f-bd7d-9805423873fa",
+   "basis": "per 100 g product (polyphenols per kg); ranges across brands",
+   "values": {"protein_g": [0.08, 1.54], "invert_sugar_g": [21.6, 57.6], "total_sugar_g": [44.8, 65.3], "total_polyphenols_mg_per_kg": [551.61, 9695.17],
+              "potasyum_mg": [450, 4700], "kalsiyum_mg": [71.88, 1803.63], "magnezyum_mg": [7.48, 409.1], "demir_mg": [1.05, 22.99]},
+   "not_reported": ["enerji_kcal", "su_g", "yag_g", "sodyum_mg", "fosfor_mg", "cinko_mg", "vitamins"],
+   "caution": "Four of seven samples contained added glucose syrup; brands differ widely."
+  },
+  "kaymak": {
+   "food": "buffalo milk kaymak bought in markets (proxy for cow milk kaymak)",
+   "source": "Özbek Ç, Güzeler N, Kalender M (2021). Int J Agric Environ Food Sci 5(4):666-674.",
+   "doi": "10.31015/jaefs.2021.4.28",
+   "basis": "per 100 g product; minerals as reported in mg/L; Fe and Zn in ppm",
+   "values": {"dry_matter_pct": 85.31, "yag_g": 78.0, "protein_g": 4.01, "ash_g": 0.44,
+              "kalsiyum_mg_per_L": 408.96, "potasyum_mg_per_L": 542.42, "sodyum_mg_per_L": 238.84, "magnezyum_mg_per_L": 289.39, "demir_ppm": 5.65, "cinko_ppm": 14.70},
+   "not_reported": ["karbonhidrat_g", "fatty acid totals", "vitamins", "kolesterol_mg"],
+   "caution": "Buffalo kaymak is fattier than typical cow kaymak; mineral units are per litre."
+  },
+  "ebegümeci": {
+   "food": "common mallow leaves (Malva neglecta), 22 samples",
+   "source": "Özbakır Özer M, Aksoy M (2019). Turkish Journal of Food and Agriculture Sciences 1(1):18-23.",
+   "basis": "minerals, protein and ash per 100 g dry weight; dry matter 20.3 % (fresh = dry x 0.203)",
+   "values": {"dry_matter_pct": 20.3, "protein_g_dw": 16.9, "ash_g_dw": 15.6, "vit_c_mg_basis_not_stated": 83.5,
+              "potasyum_mg_dw": 2828.6, "kalsiyum_mg_dw": 1519.9, "magnezyum_mg_dw": 408.5, "demir_mg_dw": 19.2, "cinko_mg_dw": 8.1, "sodyum_mg_dw": 610.2, "fosfor_mg_dw": 610.8},
+   "not_reported": ["yag_g", "lif_g", "karbonhidrat_g", "most vitamins"]
+  },
+  "madımak": {
+   "food": "Polygonum cognatum (madımak)",
+   "source": "Güzelsoy NA et al. (2017). Anadolu Journal of AARI 27(2):39-45.",
+   "basis": "per 100 g; basis (fresh or dry) not stated",
+   "values": {"ash_g": 3.05, "dietary_fibre_g": 9.52, "demir_mg": 37.4},
+   "not_reported": ["most nutrients"],
+   "also_found": ["Coban F et al. (2021) Indian J Tradit Knowl 20(1):221-229, doi 10.56042/ijtk.v20i1.28438: abstract gives no composition values",
+                  "Cankurtaran-Kömürcü and Bilgiçli (2026) Plant Foods Hum Nutr, doi 10.1007/s11130-026-01518-9: madımak powder in crackers, no fresh-leaf profile"],
+   "caution": "Too few values for a profile; recorded only."
+  }
+ },
+ "not_found_with_composition": ["sumak (sumac) in the core table", "regional wild greens (merevcen, çıntar, galdirik, kenger and others)", "tarhana", "sucuk", "erik ekşisi"]
+}
